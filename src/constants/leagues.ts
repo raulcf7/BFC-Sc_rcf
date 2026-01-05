@@ -1,0 +1,28 @@
+import { League } from '../types';
+
+export const LEAGUES: League[] = [
+    { id: 'esp-1', name: 'LaLiga EA Sports', country: 'España', flag: '🇪🇸', logo: '/leagues/laliga.png' },
+    { id: 'eng-1', name: 'Premier League', country: 'Inglaterra', flag: '🏴󠁧󠁢󠁥󠁮󠁧󠁿', logo: '/leagues/premier.png' },
+    { id: 'eng-2', name: 'EFL Championship', country: 'Inglaterra', flag: '🏴󠁧󠁢󠁥󠁮󠁧󠁿', logo: '/leagues/championship.png' },
+    { id: 'fra-1', name: 'Ligue 1', country: 'Francia', flag: '🇫🇷', logo: '/leagues/ligue1.png' },
+    { id: 'fra-2', name: 'Ligue 2', country: 'Francia', flag: '🇫🇷', logo: '/leagues/ligue2.png' },
+    { id: 'ger-1', name: 'Bundesliga', country: 'Alemania', flag: '🇩🇪', logo: '/leagues/bundesliga.png' },
+    { id: 'ger-2', name: '2. Bundesliga', country: 'Alemania', flag: '🇩🇪', logo: '/leagues/bundesliga2.png' },
+    { id: 'ita-1', name: 'Serie A', country: 'Italia', flag: '🇮🇹', logo: '/leagues/seriea.png' },
+    { id: 'por-1', name: 'Primeira Liga', country: 'Portugal', flag: '🇵🇹', logo: '/leagues/primeira.png' },
+    { id: 'bel-1', name: 'Jupiler Pro League', country: 'Bélgica', flag: '🇧🇪', logo: '/leagues/jupiler.png' },
+    { id: 'ned-1', name: 'Eredivisie', country: 'Países Bajos', flag: '🇳🇱', logo: '/leagues/eredivisie.png' },
+    { id: 'sui-1', name: 'Suisse Super League', country: 'Suiza', flag: '🇨🇭', logo: '/leagues/swiss.png' },
+    { id: 'sco-1', name: 'Scottish Premiership', country: 'Escocia', flag: '🏴󠁧󠁢󠁳󠁣󠁴󠁿', logo: '/leagues/scottish.png' },
+    { id: 'den-1', name: '3F Superliga', country: 'Dinamarca', flag: '🇩🇰', logo: '/leagues/denmark.png' },
+    { id: 'swe-1', name: 'Allsvenskan', country: 'Suecia', flag: '🇸🇪', logo: '/leagues/swe.png' },
+    { id: 'nor-1', name: 'Eliteserien', country: 'Noruega', flag: '🇳🇴', logo: '/leagues/norway.png' },
+    { id: 'rus-1', name: 'Russian Premier Liga', country: 'Rusia', flag: '🇷🇺', logo: '/leagues/russia.png' },
+    { id: 'tur-1', name: 'Süper Lig', country: 'Turquía', flag: '🇹🇷', logo: '/leagues/turkey.png' },
+    { id: 'gre-1', name: 'Super League', country: 'Grecia', flag: '🇬🇷', logo: '/leagues/greece.png' },
+    { id: 'bra-1', name: 'Brasileirão Série A', country: 'Brasil', flag: '🇧🇷', logo: '/leagues/brasil.png' },
+    { id: 'arg-1', name: 'Liga Profesional', country: 'Argentina', flag: '🇦🇷', logo: '/leagues/argentina.png' },
+    { id: 'usa-1', name: 'MLS', country: 'USA/Canada', flag: '🇺🇸', logo: '/leagues/mls.png' },
+    { id: 'kor-1', name: 'K League 1', country: 'Corea del Sur', flag: '🇰🇷', logo: '/leagues/korea.png' },
+    { id: 'jpn-1', name: 'J1 League', country: 'Japón', flag: '🇯🇵', logo: '/leagues/japan.png' },
+];
