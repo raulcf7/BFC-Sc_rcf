@@ -36,35 +36,47 @@ export default function HomePage() {
           >
             <Link
               href={`/league/${league.id}`}
-              className="group relative block bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-xl hover:border-brentford-red transition-all duration-300 overflow-hidden"
+              className="group relative block bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-2xl hover:border-brentford-red transition-all duration-500 overflow-hidden"
             >
-              {/* Card Accent */}
-              <div className="absolute top-0 right-0 w-16 h-16 bg-gray-50 -mr-8 -mt-8 rounded-full group-hover:bg-red-50 transition-colors" />
+              {/* Card Header Accent - Gradient for the Bees */}
+              <div className="h-1.5 w-full bg-gray-50 group-hover:bg-gradient-to-r group-hover:from-brentford-red group-hover:via-brentford-yellow group-hover:to-brentford-black transition-all duration-500" />
 
               <div className="p-6 flex items-start gap-4 h-full relative z-10">
-                <div className="flex-shrink-0 w-14 h-14 bg-gray-50 rounded-xl flex items-center justify-center border border-gray-100 group-hover:bg-white transition-colors">
-                  <span className="text-3xl grayscale group-hover:grayscale-0 transition-all">{league.flag}</span>
+                <div className="flex-shrink-0 relative">
+                  <div className="w-14 h-14 bg-gray-50 rounded-xl flex items-center justify-center border border-gray-100 group-hover:scale-110 group-hover:rotate-3 group-hover:border-brentford-yellow transition-all duration-500 overflow-hidden">
+                    {league.flagUrl ? (
+                      <img src={league.flagUrl} alt={league.country} className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all" />
+                    ) : (
+                      <span className="text-3xl grayscale group-hover:grayscale-0 transition-all">{league.flag}</span>
+                    )}
+                  </div>
+                  {/* Small League Badge Overlay */}
+                  <div className="absolute -bottom-2 -right-2 w-8 h-8 bg-white rounded-lg shadow-lg border border-gray-100 flex items-center justify-center p-1 group-hover:scale-110 transition-transform duration-500">
+                    <img src={league.logo} alt={league.name} className="w-full h-full object-contain" />
+                  </div>
                 </div>
 
-                <div className="flex-1 min-w-0">
-                  <h3 className="font-bold text-gray-900 group-hover:text-brentford-red transition-colors truncate">
+                <div className="flex-1 min-w-0 ml-2">
+                  <h3 className="font-extrabold text-gray-900 group-hover:text-brentford-red transition-colors truncate">
                     {league.name}
                   </h3>
-                  <p className="text-sm text-gray-500 font-medium">
+                  <p className="text-sm text-gray-500 font-bold group-hover:text-brentford-black transition-colors">
                     {league.country}
                   </p>
 
                   <div className="mt-4 flex items-center justify-between">
-                    <span className="text-[10px] font-bold uppercase tracking-wider text-gray-400 group-hover:text-gray-600">
+                    <span className="text-[10px] font-black uppercase tracking-widest text-gray-400 group-hover:text-gray-900">
                       View Analytics
                     </span>
-                    <ChevronRight size={16} className="text-gray-300 group-hover:text-brentford-red transform group-hover:translate-x-1 transition-all" />
+                    <div className="w-6 h-6 rounded-full bg-gray-50 flex items-center justify-center group-hover:bg-brentford-yellow group-hover:text-black transition-all duration-500 shadow-sm group-hover:shadow-md">
+                      <ChevronRight size={14} className="transform group-hover:translate-x-0.5 transition-all" />
+                    </div>
                   </div>
                 </div>
               </div>
 
-              {/* Bottom Decoration */}
-              <div className="h-1 w-0 bg-brentford-red transition-all duration-300 group-hover:w-full" />
+              {/* Background Accent Glow */}
+              <div className="absolute inset-0 bg-gradient-to-br from-transparent via-transparent to-brentford-yellow/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
             </Link>
           </motion.div>
         ))}

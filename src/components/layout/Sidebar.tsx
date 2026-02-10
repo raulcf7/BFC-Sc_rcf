@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 import { useState } from "react";
 import { cn } from "@/lib/utils";
+import { SafeImage } from "@/components/common/SafeImage";
 
 const NAV_ITEMS = [
     { name: "Home", href: "/", icon: Home },
@@ -53,14 +54,12 @@ export function Sidebar() {
             )}>
                 <div className="flex flex-col h-full">
                     {/* Logo Section */}
-                    <div className="p-6 border-b flex items-center gap-3">
-                        <div className="w-8 h-8 bg-brentford-red rounded-full flex items-center justify-center">
-                            <span className="text-white font-bold text-xs">BFC</span>
-                        </div>
-                        <div>
-                            <h1 className="font-bold text-lg leading-tight">Brentford</h1>
-                            <p className="text-xs text-muted-foreground uppercase tracking-wider">Scouting Hub</p>
-                        </div>
+                    <div className="pt-6 pb-0 px-4 flex items-center justify-center">
+                        <SafeImage
+                            src="/logos/logo.png"
+                            alt="Brentford Scouting"
+                            className="w-full h-auto max-h-32 object-contain"
+                        />
                     </div>
 
                     {/* Navigation Links */}
@@ -73,14 +72,20 @@ export function Sidebar() {
                                     href={item.href}
                                     onClick={() => setIsOpen(false)}
                                     className={cn(
-                                        "flex items-center gap-3 px-3 py-2 rounded-lg transition-all duration-200 font-medium",
+                                        "group flex items-center gap-3 px-4 py-2.5 rounded-xl transition-all duration-300 font-bold",
                                         isActive
-                                            ? "bg-brentford-red text-white shadow-md shadow-red-200"
-                                            : "text-gray-600 hover:bg-gray-100 hover:text-brentford-red"
+                                            ? "bg-brentford-red text-white shadow-lg shadow-red-200 translate-x-1"
+                                            : "text-gray-600 hover:bg-red-50 hover:text-brentford-red"
                                     )}
                                 >
-                                    <item.icon size={20} />
+                                    <item.icon size={20} className={cn(
+                                        "transition-colors duration-300",
+                                        isActive ? "text-white" : "group-hover:text-brentford-red"
+                                    )} />
                                     <span>{item.name}</span>
+                                    {isActive && (
+                                        <div className="ml-auto w-1.5 h-1.5 bg-brentford-yellow rounded-full shadow-[0_0_8px_rgba(251,179,22,0.8)] animate-pulse" />
+                                    )}
                                 </Link>
                             );
                         })}

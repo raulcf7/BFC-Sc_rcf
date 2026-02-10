@@ -51,7 +51,7 @@ function SummaryView() {
     ];
 
     return (
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 animate-in fade-in duration-300">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4 gap-6 animate-in fade-in duration-300">
             {players.map((p) => (
                 <div key={p.name} className="bg-white p-6 rounded-3xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
                     <div className="flex justify-between items-start mb-4">
@@ -76,7 +76,7 @@ function SummaryView() {
 
 function EvaluateView() {
     return (
-        <div className="max-w-3xl bg-white p-8 rounded-[2.5rem] border border-gray-100 shadow-xl animate-in slide-in-from-bottom-4 duration-500">
+        <div className="max-w-4xl mx-auto bg-white p-8 md:p-12 rounded-[2.5rem] border border-gray-100 shadow-xl animate-in slide-in-from-bottom-4 duration-500">
             <div className="flex items-center gap-4 mb-8">
                 <div className="w-16 h-16 bg-red-50 text-brentford-red rounded-3xl flex items-center justify-center">
                     <ClipboardList size={32} />

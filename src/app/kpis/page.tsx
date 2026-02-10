@@ -54,7 +54,7 @@ export default function KPIsPage() {
                 <p className="text-gray-500 font-medium">Style-specific analytics mapped to each position.</p>
             </div>
 
-            <div className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-8">
+            <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4 gap-8">
                 {POSITIONS.map((pos) => (
                     <motion.div
                         key={pos.id}

@@ -39,3 +39,14 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# scraped data
+/scripts/scraping/data/
+/scripts/scraping/*.json
+!/scripts/scraping/league_mapping.json
+
+# scraped images
+/public/assets/images/leagues/
+/public/assets/images/countries/
+/public/assets/images/teams/
+/public/assets/images/players/

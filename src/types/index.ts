@@ -48,6 +48,7 @@ export interface League {
     name: string;
     country: string;
     flag: string;
+    flagUrl?: string;
     logo: string;
 }
 

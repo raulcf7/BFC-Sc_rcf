@@ -1,8 +1,10 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f8f9fa;
+  --foreground: #1a1a1a;
+  --sidebar-bg: #ffffff;
+  --sidebar-border: #eef0f2;
 }
 
 @theme inline {
@@ -13,9 +15,14 @@
 
   /* Brentford Palette */
   --color-brentford-red: #e30613;
+  --color-brentford-red-light: #ff1a2b;
+  --color-brentford-red-dark: #b30510;
   --color-brentford-yellow: #fbb316;
+  --color-brentford-yellow-light: #ffcf59;
   --color-brentford-black: #000000;
-  --color-sidebar-bg: #ffffff;
+  --color-brentford-black-soft: #1a1a1a;
+  --color-sidebar-bg: var(--sidebar-bg);
+  --color-sidebar-border: var(--sidebar-border);
 }
 
 @media (prefers-color-scheme: dark) {

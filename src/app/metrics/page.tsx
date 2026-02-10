@@ -16,31 +16,34 @@ export default function MetricsPage() {
 
     return (
         <div className="space-y-8">
-            <section className="flex flex-col md:flex-row md:items-center justify-between gap-4">
-                <div>
-                    <h1 className="text-3xl font-black text-gray-900">Accumulated <span className="text-brentford-red">Metrics</span></h1>
-                    <p className="text-gray-500 font-medium">Full eventing and performance data hub.</p>
+            <section className="flex flex-col xl:flex-row xl:items-center justify-between gap-6 w-full">
+                <div className="flex-1">
+                    <h1 className="text-4xl font-black text-gray-900 tracking-tight">Accumulated <span className="text-brentford-red uppercase">Metrics</span></h1>
+                    <p className="text-gray-500 font-bold text-lg">Full eventing and performance data hub.</p>
                 </div>
-                <div className="flex gap-3">
-                    <button className="flex items-center gap-2 px-4 py-2 border border-gray-200 rounded-xl hover:bg-gray-50 font-bold text-sm">
-                        <Filter size={18} /> Filters
+                <div className="flex items-center gap-4">
+                    <button className="flex items-center gap-2 px-6 py-3 border-2 border-gray-100 rounded-2xl hover:bg-white hover:border-brentford-yellow hover:shadow-md font-black text-sm transition-all">
+                        <Filter size={20} className="text-brentford-yellow" /> FILTERS
                     </button>
-                    <button className="flex items-center gap-2 px-4 py-2 bg-brentford-red text-white rounded-xl hover:bg-red-700 font-bold text-sm shadow-lg shadow-red-200">
-                        <Download size={18} /> Export CSV
+                    <button className="flex items-center gap-2 px-6 py-3 bg-brentford-red text-white rounded-2xl hover:bg-brentford-black hover:shadow-xl font-black text-sm shadow-lg shadow-red-200 transition-all">
+                        <Download size={20} /> EXPORT CSV
                     </button>
                 </div>
             </section>
 
-            {/* Search Bar */}
-            <div className="relative">
-                <Search className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-400" size={20} />
+            {/* Search Bar - Full Width with Bees accent */}
+            <div className="relative group">
+                <Search className="absolute left-5 top-1/2 -translate-y-1/2 text-gray-400 group-focus-within:text-brentford-red transition-colors" size={24} />
                 <input
                     type="text"
                     placeholder="Search players by name, team or position..."
-                    className="w-full pl-12 pr-4 py-4 bg-white border border-gray-100 rounded-2xl shadow-sm focus:ring-2 focus:ring-brentford-red focus:border-transparent outline-none transition-all"
+                    className="w-full pl-14 pr-6 py-5 bg-white border border-gray-100 rounded-[2rem] shadow-sm focus:ring-4 focus:ring-brentford-red/5 focus:border-brentford-red outline-none transition-all text-lg font-medium"
                     value={search}
                     onChange={(e) => setSearch(e.target.value)}
                 />
+                <div className="absolute right-6 top-1/2 -translate-y-1/2 hidden md:flex items-center gap-2">
+                    <span className="px-2 py-1 bg-gray-50 text-[10px] font-black text-gray-400 rounded-md border border-gray-100 uppercase tracking-widest">Type to search</span>
+                </div>
             </div>
 
             {/* Metrics Table */}
