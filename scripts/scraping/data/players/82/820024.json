@@ -1,0 +1,3353 @@
+{
+    "id": 820024,
+    "name": "Sean Longstaff",
+    "birthDate": {
+        "utcTime": "1997-10-30T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2029-06-30T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 8463,
+        "teamName": "Leeds United",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#0060A0",
+            "colorAlternate": "#ffffff",
+            "colorAway": "#FFCD00",
+            "colorAwayAlternate": "#FFCD00"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Defensive Midfielder",
+                    "key": "centerdefensivemidfielder"
+                },
+                "strPosShort": {
+                    "label": "DM",
+                    "key": "centerdefensivemidfielder_short"
+                },
+                "occurences": 1,
+                "position": "66",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Central Midfielder",
+                    "key": "centermidfielder"
+                },
+                "strPosShort": {
+                    "label": "CM",
+                    "key": "centermidfielder_short"
+                },
+                "occurences": 9,
+                "position": "73",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.42
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Attacking Midfielder",
+                    "key": "centerattackingmidfielder"
+                },
+                "strPosShort": {
+                    "label": "AM",
+                    "key": "centerattackingmidfielder_short"
+                },
+                "occurences": 3,
+                "position": "84",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.26,
+                    "ratio": 0.4307692307692308
+                }
+            }
+        ],
+        "primaryPosition": {
+            "label": "Central Midfielder",
+            "key": "centermidfielder"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Attacking Midfielder",
+                "key": "centerattackingmidfielder"
+            }
+        ]
+    },
+    "injuryInformation": null,
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 181,
+                "key": null,
+                "fallback": "181 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 8,
+                "options": {},
+                "key": null,
+                "fallback": 8
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 28,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "28"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "right",
+                "fallback": "Right"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "England"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "ENG"
+            },
+            "countryCode": "ENG"
+        },
+        {
+            "value": {
+                "numberValue": 18436239,
+                "key": null,
+                "fallback": "€18.4M"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1877472000000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2029-06-30T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 47,
+        "leagueName": "Premier League",
+        "season": "2025/2026",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 1
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 2
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 10
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 12
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 880
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 7.08
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 1
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": {
+        "playerTrophies": [
+            {
+                "ccode": "ENG",
+                "teamId": 10261,
+                "teamName": "Newcastle United",
+                "tournaments": [
+                    {
+                        "ccode": "ENG",
+                        "leagueId": 133,
+                        "leagueName": "EFL Cup",
+                        "seasonsWon": [
+                            "2024/2025"
+                        ],
+                        "seasonsRunnerUp": [
+                            "2022/2023"
+                        ]
+                    }
+                ]
+            }
+        ],
+        "coachTrophies": []
+    },
+    "recentMatches": [
+        {
+            "teamId": 8463,
+            "teamName": "Leeds United",
+            "opponentTeamId": 10260,
+            "opponentTeamName": "Manchester United",
+            "isHomeTeam": true,
+            "id": 4813570,
+            "matchDate": {
+                "utcTime": "2026-01-04T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/leeds-united-vs-manchester-united/2wd539#4813570",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8463,
+            "teamName": "Leeds United",
+            "opponentTeamId": 10252,
+            "opponentTeamName": "Aston Villa",
+            "isHomeTeam": true,
+            "id": 4813490,
+            "matchDate": {
+                "utcTime": "2025-11-23T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/leeds-united-vs-aston-villa/2w9xjd#4813490",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8463,
+            "teamName": "Leeds United",
+            "opponentTeamId": 10203,
+            "opponentTeamName": "Nottingham Forest",
+            "isHomeTeam": false,
+            "id": 4813481,
+            "matchDate": {
+                "utcTime": "2025-11-09T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/leeds-united-vs-nottingham-forest/2vqauu#4813481",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 74,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8463,
+            "teamName": "Leeds United",
+            "opponentTeamId": 10204,
+            "opponentTeamName": "Brighton & Hove Albion",
+            "isHomeTeam": false,
+            "id": 4813465,
+            "matchDate": {
+                "utcTime": "2025-11-01T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/leeds-united-vs-brighton-hove-albion/2vqp9d#4813465",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 60,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8463,
+            "teamName": "Leeds United",
+            "opponentTeamId": 8654,
+            "opponentTeamName": "West Ham United",
+            "isHomeTeam": true,
+            "id": 4813461,
+            "matchDate": {
+                "utcTime": "2025-10-24T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/leeds-united-vs-west-ham-united/2f8a75#4813461",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8463,
+            "teamName": "Leeds United",
+            "opponentTeamId": 8191,
+            "opponentTeamName": "Burnley",
+            "isHomeTeam": false,
+            "id": 4813446,
+            "matchDate": {
+                "utcTime": "2025-10-18T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/burnley-vs-leeds-united/2akph4#4813446",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8463,
+            "teamName": "Leeds United",
+            "opponentTeamId": 8586,
+            "opponentTeamName": "Tottenham Hotspur",
+            "isHomeTeam": true,
+            "id": 4813441,
+            "matchDate": {
+                "utcTime": "2025-10-04T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/leeds-united-vs-tottenham-hotspur/2ejdsf#4813441",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8463,
+            "teamName": "Leeds United",
+            "opponentTeamId": 8678,
+            "opponentTeamName": "AFC Bournemouth",
+            "isHomeTeam": true,
+            "id": 4813430,
+            "matchDate": {
+                "utcTime": "2025-09-27T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/leeds-united-vs-afc-bournemouth/2fh3fh#4813430",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "9.2",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 8463,
+            "teamName": "Leeds United",
+            "opponentTeamId": 8602,
+            "opponentTeamName": "Wolverhampton Wanderers",
+            "isHomeTeam": false,
+            "id": 4813424,
+            "matchDate": {
+                "utcTime": "2025-09-20T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/leeds-united-vs-wolverhampton-wanderers/2ep8dz#4813424",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 83,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8463,
+            "teamName": "Leeds United",
+            "opponentTeamId": 9879,
+            "opponentTeamName": "Fulham",
+            "isHomeTeam": false,
+            "id": 4813411,
+            "matchDate": {
+                "utcTime": "2025-09-13T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/leeds-united-vs-fulham/2s5tto#4813411",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8463,
+            "teamName": "Leeds United",
+            "opponentTeamId": 10261,
+            "opponentTeamName": "Newcastle United",
+            "isHomeTeam": true,
+            "id": 4813398,
+            "matchDate": {
+                "utcTime": "2025-08-30T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/leeds-united-vs-newcastle-united/2wdjjd#4813398",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8463,
+            "teamName": "Leeds United",
+            "opponentTeamId": 10163,
+            "opponentTeamName": "Sheffield Wednesday",
+            "isHomeTeam": false,
+            "id": 4927198,
+            "matchDate": {
+                "utcTime": "2025-08-26T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/leeds-united-vs-sheffield-wednesday/2vabci#4927198",
+            "leagueId": 133,
+            "leagueName": "EFL Cup",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8463,
+            "teamName": "Leeds United",
+            "opponentTeamId": 9825,
+            "opponentTeamName": "Arsenal",
+            "isHomeTeam": false,
+            "id": 4813386,
+            "matchDate": {
+                "utcTime": "2025-08-23T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/leeds-united-vs-arsenal/2rkmmx#4813386",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 5,
+            "awayScore": 0,
+            "minutesPlayed": 32,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8463,
+            "teamName": "Leeds United",
+            "opponentTeamId": 8668,
+            "opponentTeamName": "Everton",
+            "isHomeTeam": true,
+            "id": 4813383,
+            "matchDate": {
+                "utcTime": "2025-08-18T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/leeds-united-vs-everton/2fdf72#4813383",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 1,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8463,
+            "teamName": "Leeds United",
+            "opponentTeamId": 8564,
+            "opponentTeamName": "Milan",
+            "isHomeTeam": true,
+            "id": 4797490,
+            "matchDate": {
+                "utcTime": "2025-08-09T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/leeds-united-vs-milan/2ebcje#4797490",
+            "leagueId": 489,
+            "leagueName": "Club Friendlies",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 23,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8463,
+            "teamName": "Leeds United",
+            "opponentTeamId": 10260,
+            "opponentTeamName": "Manchester United",
+            "isHomeTeam": false,
+            "id": 4759293,
+            "matchDate": {
+                "utcTime": "2025-07-19T15:10:00.000Z"
+            },
+            "matchPageUrl": "/matches/leeds-united-vs-manchester-united/2wd539#4759293",
+            "leagueId": 489,
+            "leagueName": "Club Friendlies",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10261,
+            "teamName": "Newcastle United",
+            "opponentTeamId": 8668,
+            "opponentTeamName": "Everton",
+            "isHomeTeam": true,
+            "id": 4506598,
+            "matchDate": {
+                "utcTime": "2025-05-25T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/everton-vs-newcastle-united/2yo9qd#4506598",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10261,
+            "teamName": "Newcastle United",
+            "opponentTeamId": 9825,
+            "opponentTeamName": "Arsenal",
+            "isHomeTeam": false,
+            "id": 4506583,
+            "matchDate": {
+                "utcTime": "2025-05-18T17:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/arsenal-vs-newcastle-united/3c42by#4506583",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10261,
+            "teamName": "Newcastle United",
+            "opponentTeamId": 8455,
+            "opponentTeamName": "Chelsea",
+            "isHomeTeam": true,
+            "id": 4506578,
+            "matchDate": {
+                "utcTime": "2025-05-11T13:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/chelsea-vs-newcastle-united/2wabz1#4506578",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 1,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10261,
+            "teamName": "Newcastle United",
+            "opponentTeamId": 10204,
+            "opponentTeamName": "Brighton & Hove Albion",
+            "isHomeTeam": false,
+            "id": 4506572,
+            "matchDate": {
+                "utcTime": "2025-05-04T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/brighton-hove-albion-vs-newcastle-united/3gos5a#4506572",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10261,
+            "teamName": "Newcastle United",
+            "opponentTeamId": 9902,
+            "opponentTeamName": "Ipswich Town",
+            "isHomeTeam": true,
+            "id": 4506559,
+            "matchDate": {
+                "utcTime": "2025-04-26T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/ipswich-town-vs-newcastle-united/3d1a38#4506559",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10261,
+            "teamName": "Newcastle United",
+            "opponentTeamId": 10252,
+            "opponentTeamName": "Aston Villa",
+            "isHomeTeam": false,
+            "id": 4506543,
+            "matchDate": {
+                "utcTime": "2025-04-19T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/aston-villa-vs-newcastle-united/3h9v0m#4506543",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10261,
+            "teamName": "Newcastle United",
+            "opponentTeamId": 9826,
+            "opponentTeamName": "Crystal Palace",
+            "isHomeTeam": true,
+            "id": 4506361,
+            "matchDate": {
+                "utcTime": "2025-04-16T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/crystal-palace-vs-newcastle-united/3c4hty#4506361",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 5,
+            "awayScore": 0,
+            "minutesPlayed": 18,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10261,
+            "teamName": "Newcastle United",
+            "opponentTeamId": 10260,
+            "opponentTeamName": "Manchester United",
+            "isHomeTeam": true,
+            "id": 4506389,
+            "matchDate": {
+                "utcTime": "2025-04-13T17:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/manchester-united-vs-newcastle-united/3hddo2#4506389",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 1,
+            "minutesPlayed": 5,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10261,
+            "teamName": "Newcastle United",
+            "opponentTeamId": 8197,
+            "opponentTeamName": "Leicester City",
+            "isHomeTeam": false,
+            "id": 4506379,
+            "matchDate": {
+                "utcTime": "2025-04-07T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/leicester-city-vs-newcastle-united/2tfjhg#4506379",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 25,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10261,
+            "teamName": "Newcastle United",
+            "opponentTeamId": 9937,
+            "opponentTeamName": "Brentford",
+            "isHomeTeam": true,
+            "id": 4506370,
+            "matchDate": {
+                "utcTime": "2025-04-02T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/brentford-vs-newcastle-united/3dgf4m#4506370",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10261,
+            "teamName": "Newcastle United",
+            "opponentTeamId": 8650,
+            "opponentTeamName": "Liverpool",
+            "isHomeTeam": false,
+            "id": 4694911,
+            "matchDate": {
+                "utcTime": "2025-03-16T17:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/liverpool-vs-newcastle-united/2ygyxm#4694911",
+            "leagueId": 133,
+            "leagueName": "EFL Cup",
+            "stage": "final",
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10261,
+            "teamName": "Newcastle United",
+            "opponentTeamId": 8654,
+            "opponentTeamName": "West Ham United",
+            "isHomeTeam": false,
+            "id": 4506351,
+            "matchDate": {
+                "utcTime": "2025-03-10T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/west-ham-united-vs-newcastle-united/2yilb8#4506351",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 2,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10261,
+            "teamName": "Newcastle United",
+            "opponentTeamId": 10204,
+            "opponentTeamName": "Brighton & Hove Albion",
+            "isHomeTeam": true,
+            "id": 4730566,
+            "matchDate": {
+                "utcTime": "2025-03-02T14:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/brighton-hove-albion-vs-newcastle-united/3gos5a#4730566",
+            "leagueId": 132,
+            "leagueName": "FA Cup",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10261,
+            "teamName": "Newcastle United",
+            "opponentTeamId": 8650,
+            "opponentTeamName": "Liverpool",
+            "isHomeTeam": false,
+            "id": 4506341,
+            "matchDate": {
+                "utcTime": "2025-02-26T21:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/liverpool-vs-newcastle-united/2ygyxm#4506341",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 2,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10261,
+            "teamName": "Newcastle United",
+            "opponentTeamId": 10203,
+            "opponentTeamName": "Nottingham Forest",
+            "isHomeTeam": true,
+            "id": 4506641,
+            "matchDate": {
+                "utcTime": "2025-02-23T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/nottingham-forest-vs-newcastle-united/3gocct#4506641",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 3,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10261,
+            "teamName": "Newcastle United",
+            "opponentTeamId": 8456,
+            "opponentTeamName": "Manchester City",
+            "isHomeTeam": false,
+            "id": 4506629,
+            "matchDate": {
+                "utcTime": "2025-02-15T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/manchester-city-vs-newcastle-united/2waqez#4506629",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 0,
+            "minutesPlayed": 18,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10261,
+            "teamName": "Newcastle United",
+            "opponentTeamId": 8658,
+            "opponentTeamName": "Birmingham City",
+            "isHomeTeam": false,
+            "id": 4710571,
+            "matchDate": {
+                "utcTime": "2025-02-08T18:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/birmingham-city-vs-newcastle-united/2yk7pa#4710571",
+            "leagueId": 132,
+            "leagueName": "FA Cup",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10261,
+            "teamName": "Newcastle United",
+            "opponentTeamId": 9825,
+            "opponentTeamName": "Arsenal",
+            "isHomeTeam": true,
+            "id": 4694760,
+            "matchDate": {
+                "utcTime": "2025-02-05T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/arsenal-vs-newcastle-united/3c42by#4694760",
+            "leagueId": 133,
+            "leagueName": "EFL Cup",
+            "stage": "1/2",
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 3,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10261,
+            "teamName": "Newcastle United",
+            "opponentTeamId": 9879,
+            "opponentTeamName": "Fulham",
+            "isHomeTeam": true,
+            "id": 4506620,
+            "matchDate": {
+                "utcTime": "2025-02-01T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fulham-vs-newcastle-united/3crcfp#4506620",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10261,
+            "teamName": "Newcastle United",
+            "opponentTeamId": 8466,
+            "opponentTeamName": "Southampton",
+            "isHomeTeam": false,
+            "id": 4506610,
+            "matchDate": {
+                "utcTime": "2025-01-25T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/southampton-vs-newcastle-united/2weqvy#4506610",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 1,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10261,
+            "teamName": "Newcastle United",
+            "opponentTeamId": 8678,
+            "opponentTeamName": "AFC Bournemouth",
+            "isHomeTeam": true,
+            "id": 4506530,
+            "matchDate": {
+                "utcTime": "2025-01-18T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/afc-bournemouth-vs-newcastle-united/2ysbu8#4506530",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 4,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10261,
+            "teamName": "Newcastle United",
+            "opponentTeamId": 8602,
+            "opponentTeamName": "Wolverhampton Wanderers",
+            "isHomeTeam": true,
+            "id": 4506521,
+            "matchDate": {
+                "utcTime": "2025-01-15T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/wolverhampton-wanderers-vs-newcastle-united/2xxjcy#4506521",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10261,
+            "teamName": "Newcastle United",
+            "opponentTeamId": 45729,
+            "opponentTeamName": "Bromley",
+            "isHomeTeam": true,
+            "id": 4684092,
+            "matchDate": {
+                "utcTime": "2025-01-12T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/newcastle-united-vs-bromley/px99da#4684092",
+            "leagueId": 132,
+            "leagueName": "FA Cup",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10261,
+            "teamName": "Newcastle United",
+            "opponentTeamId": 9825,
+            "opponentTeamName": "Arsenal",
+            "isHomeTeam": false,
+            "id": 4694759,
+            "matchDate": {
+                "utcTime": "2025-01-07T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/arsenal-vs-newcastle-united/3c42by#4694759",
+            "leagueId": 133,
+            "leagueName": "EFL Cup",
+            "stage": "1/2",
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 25,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 820024,
+                        "teamId": 8463,
+                        "team": "Leeds United",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2025-07-18T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "13",
+                        "goals": "1",
+                        "assists": "2",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 820024,
+                        "teamId": 10261,
+                        "team": "Newcastle United",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        },
+                        "startDate": "2018-07-01T00:00:00",
+                        "endDate": "2025-07-18T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "214",
+                        "goals": "16",
+                        "assists": "11",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 820024,
+                        "teamId": 8483,
+                        "team": "Blackpool",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2017-07-21T00:00:00",
+                        "endDate": "2018-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "45",
+                        "goals": "9",
+                        "assists": "5",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 820024,
+                        "teamId": 8597,
+                        "team": "Kilmarnock",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2017-01-09T00:00:00",
+                        "endDate": "2017-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "17",
+                        "goals": "3",
+                        "assists": "2",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 820024,
+                        "teamId": 10261,
+                        "team": "Newcastle United",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2016-07-01T00:00:00",
+                        "endDate": "2016-07-02T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "13",
+                        "goals": "1",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "7.1"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 47,
+                                "leagueName": "Premier League",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27110,
+                                "goals": "1",
+                                "assists": "2",
+                                "appearances": "12",
+                                "rating": {
+                                    "rating": "7.1"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 133,
+                                "leagueName": "EFL Cup",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27199,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "7.1"
+                                }
+                            }
+                        ],
+                        "teamId": 8463,
+                        "team": "Leeds United",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "32",
+                        "goals": "0",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.6"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 47,
+                                "leagueName": "Premier League",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23685,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "25",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 132,
+                                "leagueName": "FA Cup",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 24289,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 133,
+                                "leagueName": "EFL Cup",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23747,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            }
+                        ],
+                        "teamId": 10261,
+                        "team": "Newcastle United",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "46",
+                        "goals": "8",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "7.0"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 47,
+                                "leagueName": "Premier League",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 20720,
+                                "goals": "6",
+                                "assists": "2",
+                                "appearances": "35",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 132,
+                                "leagueName": "FA Cup",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 21876,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 133,
+                                "leagueName": "EFL Cup",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 21054,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "7.1"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 42,
+                                "leagueName": "Champions League",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 20961,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            }
+                        ],
+                        "teamId": 10261,
+                        "team": "Newcastle United",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "41",
+                        "goals": "3",
+                        "assists": "4",
+                        "rating": {
+                            "rating": "6.9"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 47,
+                                "leagueName": "Premier League",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 17664,
+                                "goals": "1",
+                                "assists": "4",
+                                "appearances": "33",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 132,
+                                "leagueName": "FA Cup",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 17927,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 133,
+                                "leagueName": "EFL Cup",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 17837,
+                                "goals": "2",
+                                "assists": "0",
+                                "appearances": "7",
+                                "rating": {
+                                    "rating": "7.2"
+                                }
+                            }
+                        ],
+                        "teamId": 10261,
+                        "team": "Newcastle United",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2021/2022",
+                        "appearances": "26",
+                        "goals": "1",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.7"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 47,
+                                "leagueName": "Premier League",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16390,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "24",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 132,
+                                "leagueName": "FA Cup",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16818,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.6"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 133,
+                                "leagueName": "EFL Cup",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16490,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "7.4"
+                                }
+                            }
+                        ],
+                        "teamId": 10261,
+                        "team": "Newcastle United",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2020/2021",
+                        "appearances": "27",
+                        "goals": "0",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.6"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 47,
+                                "leagueName": "Premier League",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15382,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "22",
+                                "rating": {
+                                    "rating": "6.6"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 132,
+                                "leagueName": "FA Cup",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15661,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 133,
+                                "leagueName": "EFL Cup",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15532,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": "6.4"
+                                }
+                            }
+                        ],
+                        "teamId": 10261,
+                        "team": "Newcastle United",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2019/2020",
+                        "appearances": "29",
+                        "goals": "2",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.4"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 47,
+                                "leagueName": "Premier League",
+                                "seasonName": "2019/2020",
+                                "tournamentId": 14022,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "23",
+                                "rating": {
+                                    "rating": "6.3"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 132,
+                                "leagueName": "FA Cup",
+                                "seasonName": "2019/2020",
+                                "tournamentId": 14445,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            }
+                        ],
+                        "teamId": 10261,
+                        "team": "Newcastle United",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2018/2019",
+                        "appearances": "13",
+                        "goals": "2",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "7.0"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 47,
+                                "leagueName": "Premier League",
+                                "seasonName": "2018/2019",
+                                "tournamentId": 12776,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "9",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 132,
+                                "leagueName": "FA Cup",
+                                "seasonName": "2018/2019",
+                                "tournamentId": 13150,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "7.6"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 133,
+                                "leagueName": "EFL Cup",
+                                "seasonName": "2018/2019",
+                                "tournamentId": 12785,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 10261,
+                        "team": "Newcastle United",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2017/2018",
+                        "appearances": "45",
+                        "goals": "9",
+                        "assists": "5",
+                        "rating": {
+                            "rating": "4.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 108,
+                                "leagueName": "League One",
+                                "seasonName": "2017/2018",
+                                "tournamentId": 11550,
+                                "goals": "8",
+                                "assists": "4",
+                                "appearances": "42",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 142,
+                                "leagueName": "EFL Trophy",
+                                "seasonName": "2017/2018",
+                                "tournamentId": 11667,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 132,
+                                "leagueName": "FA Cup",
+                                "seasonName": "2017/2018",
+                                "tournamentId": 11952,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "4.5"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 133,
+                                "leagueName": "EFL Cup",
+                                "seasonName": "2017/2018",
+                                "tournamentId": 11540,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8483,
+                        "team": "Blackpool",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2016/2017",
+                        "appearances": "17",
+                        "goals": "3",
+                        "assists": "2",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 64,
+                                "leagueName": "Premiership",
+                                "seasonName": "2016/2017",
+                                "tournamentId": 10428,
+                                "goals": "3",
+                                "assists": "2",
+                                "appearances": "16",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 137,
+                                "leagueName": "Scottish Cup",
+                                "seasonName": "2016/2017",
+                                "tournamentId": 10829,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8597,
+                        "team": "Kilmarnock",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    }
+                ]
+            },
+            "youth": {
+                "teamEntries": [
+                    {
+                        "participantId": 820024,
+                        "teamId": 357205,
+                        "team": "Newcastle United U23",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        },
+                        "startDate": "2018-07-01T00:00:00",
+                        "endDate": "2019-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "10",
+                        "goals": "1",
+                        "assists": "4",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 820024,
+                        "teamId": 860798,
+                        "team": "Newcastle United U21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        },
+                        "startDate": "2018-07-01T00:00:00",
+                        "endDate": "2019-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "1",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 820024,
+                        "teamId": 357205,
+                        "team": "Newcastle United U23",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2016-07-01T00:00:00",
+                        "endDate": "2017-01-09T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "11",
+                        "goals": "6",
+                        "assists": "2",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2018/2019",
+                        "appearances": "10",
+                        "goals": "1",
+                        "assists": "4",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10176,
+                                "leagueName": "Premier League 2 Div 2",
+                                "seasonName": "2018/2019",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "4",
+                                "appearances": "10",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 357205,
+                        "team": "Newcastle United U23",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2018/2019",
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "1",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 142,
+                                "leagueName": "EFL Trophy",
+                                "seasonName": "2018/2019",
+                                "tournamentId": 12987,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 860798,
+                        "team": "Newcastle United U21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2016/2017",
+                        "appearances": "11",
+                        "goals": "6",
+                        "assists": "2",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10176,
+                                "leagueName": "Premier League 2 Div 2",
+                                "seasonName": "2016/2017",
+                                "tournamentId": -1,
+                                "goals": "6",
+                                "assists": "2",
+                                "appearances": "11",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 357205,
+                        "team": "Newcastle United U23",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_midfielders",
+        "title": "Stats compared to other midfielders",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.86
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.57
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.69
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.46
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.46
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.55
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "sean-longstaff",
+        "pageurl": "/players/820024/sean-longstaff",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Sean Longstaff?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Sean Longstaff is 28 years old. Born on Thu Oct 30 1997."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Sean Longstaff?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Sean Longstaff is 181 cm tall. Or 5 ft 11.3 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Sean Longstaff born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Sean Longstaff was born Thu Oct 30 1997 and is now 28 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Sean Longstaff's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Sean Longstaff's preferred foot is right."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Sean Longstaff's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Sean Longstaff's transfer value is estimated to be around €18.4M."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Sean Longstaff from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Sean Longstaff is from England."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Sean Longstaff scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Sean Longstaff has scored 1 goals in the Premier League."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Sean Longstaff",
+            "birthDate": "1997-10-30T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/820024/sean-longstaff",
+            "nationality": {
+                "@type": "Country",
+                "name": "England"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Leeds United"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "181"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "65"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Premier League 2025/2026",
+                    "item": "https://www.fotmob.com/leagues/47/overview/premier-league-20252026"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Leeds United",
+                    "item": "https://www.fotmob.com/teams/8463/overview/leeds-united"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Sean Longstaff",
+                    "item": "https://www.fotmob.com/leagues/820024/overview/sean-longstaff"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025/2026",
+            "tournaments": [
+                {
+                    "name": "Premier League",
+                    "tournamentId": 47,
+                    "entryId": "0-0"
+                },
+                {
+                    "name": "EFL Cup",
+                    "tournamentId": 133,
+                    "entryId": "0-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024/2025",
+            "tournaments": [
+                {
+                    "name": "Premier League",
+                    "tournamentId": 47,
+                    "entryId": "1-0"
+                },
+                {
+                    "name": "FA Cup",
+                    "tournamentId": 132,
+                    "entryId": "1-1"
+                },
+                {
+                    "name": "EFL Cup",
+                    "tournamentId": 133,
+                    "entryId": "1-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023/2024",
+            "tournaments": [
+                {
+                    "name": "Premier League",
+                    "tournamentId": 47,
+                    "entryId": "2-0"
+                },
+                {
+                    "name": "FA Cup",
+                    "tournamentId": 132,
+                    "entryId": "2-1"
+                },
+                {
+                    "name": "EFL Cup",
+                    "tournamentId": 133,
+                    "entryId": "2-2"
+                },
+                {
+                    "name": "Champions League",
+                    "tournamentId": 42,
+                    "entryId": "2-3"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022/2023",
+            "tournaments": [
+                {
+                    "name": "Premier League",
+                    "tournamentId": 47,
+                    "entryId": "3-0"
+                },
+                {
+                    "name": "FA Cup",
+                    "tournamentId": 132,
+                    "entryId": "3-1"
+                },
+                {
+                    "name": "EFL Cup",
+                    "tournamentId": 133,
+                    "entryId": "3-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2021/2022",
+            "tournaments": [
+                {
+                    "name": "Premier League",
+                    "tournamentId": 47,
+                    "entryId": "4-0"
+                },
+                {
+                    "name": "FA Cup",
+                    "tournamentId": 132,
+                    "entryId": "4-1"
+                },
+                {
+                    "name": "EFL Cup",
+                    "tournamentId": 133,
+                    "entryId": "4-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2020/2021",
+            "tournaments": [
+                {
+                    "name": "Premier League",
+                    "tournamentId": 47,
+                    "entryId": "5-0"
+                },
+                {
+                    "name": "FA Cup",
+                    "tournamentId": 132,
+                    "entryId": "5-1"
+                },
+                {
+                    "name": "EFL Cup",
+                    "tournamentId": 133,
+                    "entryId": "5-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2019/2020",
+            "tournaments": [
+                {
+                    "name": "Premier League",
+                    "tournamentId": 47,
+                    "entryId": "6-0"
+                },
+                {
+                    "name": "FA Cup",
+                    "tournamentId": 132,
+                    "entryId": "6-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2018/2019",
+            "tournaments": [
+                {
+                    "name": "Premier League",
+                    "tournamentId": 47,
+                    "entryId": "7-0"
+                },
+                {
+                    "name": "FA Cup",
+                    "tournamentId": 132,
+                    "entryId": "7-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2017/2018",
+            "tournaments": [
+                {
+                    "name": "League One",
+                    "tournamentId": 108,
+                    "entryId": "8-0"
+                },
+                {
+                    "name": "FA Cup",
+                    "tournamentId": 132,
+                    "entryId": "8-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2016/2017",
+            "tournaments": [
+                {
+                    "name": "Premiership",
+                    "tournamentId": 64,
+                    "entryId": "9-0"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2845375011,
+                "playerName": "Sean Longstaff",
+                "eventType": "Post",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8463,
+                "playerId": 820024,
+                "x": 87.2117647056,
+                "y": 37.672,
+                "min": 43,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 33.77125,
+                "goalCrossedZ": 2.458,
+                "expectedGoals": 0.0419866442680359,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.06051587301587,
+                    "y": 0.65026455026455,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9879,
+                "awayTeamId": 8463,
+                "homeTeamName": "Fulham",
+                "awayTeamName": "Leeds United",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4813411,
+                "matchDate": "2025-09-13T14:00:00Z",
+                "teamColor": "#0060A0",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2848653633,
+                "playerName": "Sean Longstaff",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8463,
+                "playerId": 820024,
+                "x": 84.5121359224,
+                "y": 38.78857143,
+                "min": 58,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.9568965518,
+                "blockedY": 34.38125,
+                "goalCrossedY": 33.16125,
+                "goalCrossedZ": 0.2439999988,
+                "expectedGoals": 0.0643828436732292,
+                "expectedGoalsOnTarget": 0.0446930415928364,
+                "onGoalShot": {
+                    "x": 1.22189153439154,
+                    "y": 0.0645502642328042,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8602,
+                "awayTeamId": 8463,
+                "homeTeamName": "Wolverhampton Wanderers",
+                "awayTeamName": "Leeds United",
+                "homeScore": 1,
+                "awayScore": 3,
+                "matchId": 4813424,
+                "matchDate": "2025-09-20T14:00:00Z",
+                "teamColor": "#0060A0",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2851991311,
+                "playerName": "Sean Longstaff",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8463,
+                "playerId": 820024,
+                "x": 91.4,
+                "y": 24.1393630621,
+                "min": 18,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 98.7280701752,
+                "blockedY": 36.8975,
+                "goalCrossedY": 48.2045859845,
+                "goalCrossedZ": 1.0723157842,
+                "expectedGoals": 0.0538481399416924,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.0754908158090709,
+                    "zoomRatio": 0.266111240702455
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8463,
+                "awayTeamId": 8678,
+                "homeTeamName": "Leeds United",
+                "awayTeamName": "AFC Bournemouth",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4813430,
+                "matchDate": "2025-09-27T14:00:00Z",
+                "teamColor": "#0060A0",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2852091205,
+                "playerName": "Sean Longstaff",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 8463,
+                "playerId": 820024,
+                "x": 90.5,
+                "y": 25.9384375,
+                "min": 54,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 31.02625,
+                "goalCrossedZ": 1.6245263078,
+                "expectedGoals": 0.0435977950692177,
+                "expectedGoalsOnTarget": 0.56201696395874,
+                "onGoalShot": {
+                    "x": 1.78670634920635,
+                    "y": 0.429768864497354,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8463,
+                "awayTeamId": 8678,
+                "homeTeamName": "Leeds United",
+                "awayTeamName": "AFC Bournemouth",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4813430,
+                "matchDate": "2025-09-27T14:00:00Z",
+                "teamColor": "#0060A0",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2855353963,
+                "playerName": "Sean Longstaff",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8463,
+                "playerId": 820024,
+                "x": 82.8228155344,
+                "y": 37.355,
+                "min": 37,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 86.889705882,
+                "blockedY": 37.27875,
+                "goalCrossedY": 37.05,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0460032261908054,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.193121693121694,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8463,
+                "awayTeamId": 8586,
+                "homeTeamName": "Leeds United",
+                "awayTeamName": "Tottenham Hotspur",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4813441,
+                "matchDate": "2025-10-04T11:30:00Z",
+                "teamColor": "#0060A0",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2855353999,
+                "playerName": "Sean Longstaff",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8463,
+                "playerId": 820024,
+                "x": 86.4602941172,
+                "y": 36.8975,
+                "min": 37,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 35.60125,
+                "goalCrossedZ": 4.9409655248,
+                "expectedGoals": 0.10257563740015,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.780519730607038,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.518117357255518
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8463,
+                "awayTeamId": 8586,
+                "homeTeamName": "Leeds United",
+                "awayTeamName": "Tottenham Hotspur",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4813441,
+                "matchDate": "2025-10-04T11:30:00Z",
+                "teamColor": "#0060A0",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2855411803,
+                "playerName": "Sean Longstaff",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8463,
+                "playerId": 820024,
+                "x": 83.4985436896,
+                "y": 36.5925,
+                "min": 71,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 39.62904762,
+                "goalCrossedZ": 0.2696842092,
+                "expectedGoals": 0.0496141538023949,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.0479093849271789,
+                    "zoomRatio": 0.671516792035951
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8463,
+                "awayTeamId": 8586,
+                "homeTeamName": "Leeds United",
+                "awayTeamName": "Tottenham Hotspur",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4813441,
+                "matchDate": "2025-10-04T11:30:00Z",
+                "teamColor": "#0060A0",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2855444089,
+                "playerName": "Sean Longstaff",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "IndividualPlay",
+                "teamId": 8463,
+                "playerId": 820024,
+                "x": 81.6966019424,
+                "y": 26.774047619,
+                "min": 90,
+                "minAdded": 1,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 23.5788535077,
+                "goalCrossedZ": 1.6951578864,
+                "expectedGoals": 0.0263170152902603,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.162665200767739,
+                    "zoomRatio": 0.362724005731325
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8463,
+                "awayTeamId": 8586,
+                "homeTeamName": "Leeds United",
+                "awayTeamName": "Tottenham Hotspur",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4813441,
+                "matchDate": "2025-10-04T11:30:00Z",
+                "teamColor": "#0060A0",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2867244493,
+                "playerName": "Sean Longstaff",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "FreeKick",
+                "teamId": 8463,
+                "playerId": 820024,
+                "x": 79.21893204,
+                "y": 38.872619049,
+                "min": 20,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 35.0675,
+                "goalCrossedZ": 5.5492413888,
+                "expectedGoals": 0.063240759074688,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.869718595334109,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.461324318161187
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10204,
+                "awayTeamId": 8463,
+                "homeTeamName": "Brighton & Hove Albion",
+                "awayTeamName": "Leeds United",
+                "homeScore": 3,
+                "awayScore": 0,
+                "matchId": 4813465,
+                "matchDate": "2025-11-01T15:00:00Z",
+                "teamColor": "#0060A0",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2867292295,
+                "playerName": "Sean Longstaff",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FastBreak",
+                "teamId": 8463,
+                "playerId": 820024,
+                "x": 93.3,
+                "y": 28.118809523,
+                "min": 45,
+                "minAdded": 1,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 98.1491228066,
+                "blockedY": 29.967857141,
+                "goalCrossedY": 31.7125,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.190515622496605,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.60515873015873,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10204,
+                "awayTeamId": 8463,
+                "homeTeamName": "Brighton & Hove Albion",
+                "awayTeamName": "Leeds United",
+                "homeScore": 3,
+                "awayScore": 0,
+                "matchId": 4813465,
+                "matchDate": "2025-11-01T15:00:00Z",
+                "teamColor": "#0060A0",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2875781781,
+                "playerName": "Sean Longstaff",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8463,
+                "playerId": 820024,
+                "x": 91.1,
+                "y": 25.8228125,
+                "min": 49,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 96.5087719289,
+                "blockedY": 31.255,
+                "goalCrossedY": 42.9865625,
+                "goalCrossedZ": 0.9824210478,
+                "expectedGoals": 0.0649161860346794,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.109321116700629,
+                    "zoomRatio": 0.420628021003582
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8463,
+                "awayTeamId": 10252,
+                "homeTeamName": "Leeds United",
+                "awayTeamName": "Aston Villa",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4813490,
+                "matchDate": "2025-11-23T14:00:00Z",
+                "teamColor": "#0060A0",
+                "teamColorDark": "#ffffff"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0.10227272727272727,
+                            "percentileRank": 44.303797468354425,
+                            "percentileRankPer90": 58.22784810126582,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.07647954469377344,
+                            "percentileRank": 54.43037974683544,
+                            "percentileRankPer90": 55.69620253164557,
+                            "statFormat": "fraction",
+                            "statValue": "0.75",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.07148863646117123,
+                            "percentileRank": 46.835443037974684,
+                            "percentileRankPer90": 48.10126582278481,
+                            "statFormat": "fraction",
+                            "statValue": "0.70",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.07647954469377344,
+                            "percentileRank": 55.69620253164557,
+                            "percentileRankPer90": 58.22784810126582,
+                            "statFormat": "fraction",
+                            "statValue": "0.75",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 1.125,
+                            "percentileRank": 56.9620253164557,
+                            "percentileRankPer90": 64.55696202531645,
+                            "statFormat": "number",
+                            "statValue": "11",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.20454545454545453,
+                            "percentileRank": 34.177215189873415,
+                            "percentileRankPer90": 35.44303797468354,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0.20454545454545453,
+                            "percentileRank": 70.88607594936708,
+                            "percentileRankPer90": 83.54430379746836,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.13159064948558807,
+                            "percentileRank": 74.68354430379746,
+                            "percentileRankPer90": 79.74683544303798,
+                            "statFormat": "fraction",
+                            "statValue": "1.29",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 33.85227272727273,
+                            "percentileRank": 43.037974683544306,
+                            "percentileRankPer90": 26.582278481012654,
+                            "statFormat": "number",
+                            "statValue": "331",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 85.08997429305913,
+                            "percentileRank": 49.36708860759494,
+                            "percentileRankPer90": 49.36708860759494,
+                            "statFormat": "percent",
+                            "statValue": "85.1",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 1.125,
+                            "percentileRank": 36.708860759493675,
+                            "percentileRankPer90": 31.645569620253166,
+                            "statFormat": "number",
+                            "statValue": "11",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 40.74074074074074,
+                            "percentileRank": 12.658227848101266,
+                            "percentileRankPer90": 12.658227848101266,
+                            "statFormat": "percent",
+                            "statValue": "40.7",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 2.0454545454545454,
+                            "percentileRank": 84.81012658227847,
+                            "percentileRankPer90": 93.67088607594937,
+                            "statFormat": "number",
+                            "statValue": "20",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 2.25,
+                            "percentileRank": 94.9367088607595,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "22",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 50,
+                            "percentileRank": 92.40506329113924,
+                            "percentileRankPer90": 92.40506329113924,
+                            "statFormat": "percent",
+                            "statValue": "50.0",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 58.5,
+                            "percentileRank": 45.56962025316456,
+                            "percentileRankPer90": 36.708860759493675,
+                            "statFormat": "number",
+                            "statValue": "572",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 0.9204545454545454,
+                            "percentileRank": 29.11392405063291,
+                            "percentileRankPer90": 37.9746835443038,
+                            "statFormat": "number",
+                            "statValue": "9",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 0.9204545454545454,
+                            "percentileRank": 39.24050632911392,
+                            "percentileRankPer90": 30.37974683544304,
+                            "statFormat": "number",
+                            "statValue": "9",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 1.7386363636363635,
+                            "percentileRank": 65.82278481012658,
+                            "percentileRankPer90": 81.0126582278481,
+                            "statFormat": "number",
+                            "statValue": "17",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 3.5795454545454546,
+                            "percentileRank": 75.9493670886076,
+                            "percentileRankPer90": 91.13924050632912,
+                            "statFormat": "number",
+                            "statValue": "35",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 6.136363636363636,
+                            "percentileRank": 53.16455696202531,
+                            "percentileRankPer90": 78.48101265822784,
+                            "statFormat": "number",
+                            "statValue": "60",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 55.55555555555556,
+                            "percentileRank": 67.08860759493672,
+                            "percentileRankPer90": 67.08860759493672,
+                            "statFormat": "percent",
+                            "statValue": "55.6",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 0.8181818181818181,
+                            "percentileRank": 31.645569620253166,
+                            "percentileRankPer90": 31.645569620253166,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 50,
+                            "percentileRank": 45.56962025316456,
+                            "percentileRankPer90": 45.56962025316456,
+                            "statFormat": "percent",
+                            "statValue": "50.0",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 0.9204545454545454,
+                            "percentileRank": 40.50632911392405,
+                            "percentileRankPer90": 44.303797468354425,
+                            "statFormat": "number",
+                            "statValue": "9",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "blocked_shots",
+                            "per90": 0.5113636363636364,
+                            "percentileRank": 59.49367088607595,
+                            "percentileRankPer90": 73.41772151898735,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Blocked scoring attempt"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 0.8181818181818181,
+                            "percentileRank": 26.582278481012654,
+                            "percentileRankPer90": 18.9873417721519,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 3.6818181818181817,
+                            "percentileRank": 31.645569620253166,
+                            "percentileRankPer90": 22.78481012658228,
+                            "statFormat": "number",
+                            "statValue": "36",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 0.40909090909090906,
+                            "percentileRank": 46.835443037974684,
+                            "percentileRankPer90": 59.49367088607595,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Possession won final 3rd"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 1.9431818181818181,
+                            "percentileRank": 11.39240506329114,
+                            "percentileRankPer90": 1.2658227848101267,
+                            "statFormat": "number",
+                            "statValue": "19",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0.10227272727272727,
+                            "percentileRank": 60.75949367088608,
+                            "percentileRankPer90": 74.68354430379746,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0.10227272727272727,
+                    "percentileRank": 44.303797468354425,
+                    "percentileRankPer90": 58.22784810126582,
+                    "statFormat": "number",
+                    "statValue": "1",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0.20454545454545453,
+                    "percentileRank": 70.88607594936708,
+                    "percentileRankPer90": 83.54430379746836,
+                    "statFormat": "number",
+                    "statValue": "2",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 7.080909090909091,
+                    "percentileRank": 73.41772151898735,
+                    "percentileRankPer90": 73.41772151898735,
+                    "statFormat": "fraction",
+                    "statValue": "7.08",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 12,
+                    "percentileRank": 21.518987341772153,
+                    "percentileRankPer90": 21.518987341772153,
+                    "statFormat": "number",
+                    "statValue": "12",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 10,
+                    "percentileRank": 41.77215189873418,
+                    "percentileRankPer90": 51.89873417721519,
+                    "statFormat": "number",
+                    "statValue": "10",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 43.037974683544306,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "880",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

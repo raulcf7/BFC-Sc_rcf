@@ -1,0 +1,3541 @@
+{
+    "id": 865066,
+    "name": "Joel Grodowski",
+    "birthDate": {
+        "utcTime": "1997-11-30T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2026-06-30T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 9912,
+        "teamName": "Arminia Bielefeld",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#003090",
+            "colorAlternate": "#2152b5",
+            "colorAway": "#000000",
+            "colorAwayAlternate": "#ffffff"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Right Midfielder",
+                    "key": "rightmidfielder"
+                },
+                "strPosShort": {
+                    "label": "RM",
+                    "key": "rightmidfielder_short"
+                },
+                "occurences": 1,
+                "position": "72",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Attacking Midfielder",
+                    "key": "centerattackingmidfielder"
+                },
+                "strPosShort": {
+                    "label": "AM",
+                    "key": "centerattackingmidfielder_short"
+                },
+                "occurences": 1,
+                "position": "84",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Left Winger",
+                    "key": "leftwinger"
+                },
+                "strPosShort": {
+                    "label": "LW",
+                    "key": "leftwinger_short"
+                },
+                "occurences": 4,
+                "position": "87",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.17,
+                    "top": 0.26,
+                    "ratio": 0.3111111111111111
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Right Winger",
+                    "key": "rightwinger"
+                },
+                "strPosShort": {
+                    "label": "RW",
+                    "key": "rightwinger_short"
+                },
+                "occurences": 5,
+                "position": "103",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.26,
+                    "ratio": 0.3388888888888889
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Striker",
+                    "key": "striker"
+                },
+                "strPosShort": {
+                    "label": "ST",
+                    "key": "striker_short"
+                },
+                "occurences": 25,
+                "position": "104",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.1
+                }
+            }
+        ],
+        "primaryPosition": {
+            "label": "Striker",
+            "key": "striker"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Left Winger",
+                "key": "leftwinger"
+            },
+            {
+                "label": "Right Winger",
+                "key": "rightwinger"
+            }
+        ]
+    },
+    "injuryInformation": null,
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 185,
+                "key": null,
+                "fallback": "185 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 11,
+                "options": {},
+                "key": null,
+                "fallback": 11
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 28,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "28"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "left",
+                "fallback": "Left"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Germany"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "GER"
+            },
+            "countryCode": "GER"
+        },
+        {
+            "value": {
+                "numberValue": 465378,
+                "key": null,
+                "fallback": "€465.4K"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1782777600000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2026-06-30T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 146,
+        "leagueName": "2. Bundesliga",
+        "season": "2025/2026",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 7
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 2
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 15
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 16
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 1117
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 6.84
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 2
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": {
+        "playerTrophies": [
+            {
+                "ccode": "GER",
+                "teamId": 9912,
+                "teamName": "Arminia Bielefeld",
+                "tournaments": [
+                    {
+                        "ccode": "GER",
+                        "leagueId": -1,
+                        "leagueName": "Reg. Cup Westfalen",
+                        "seasonsWon": [
+                            "2024/2025"
+                        ],
+                        "seasonsRunnerUp": []
+                    },
+                    {
+                        "ccode": "GER",
+                        "leagueId": 208,
+                        "leagueName": "3. Liga",
+                        "seasonsWon": [
+                            "2024/2025"
+                        ],
+                        "seasonsRunnerUp": []
+                    }
+                ]
+            },
+            {
+                "ccode": "GER",
+                "teamId": 8171,
+                "teamName": "Preussen Münster",
+                "tournaments": [
+                    {
+                        "ccode": "GER",
+                        "leagueId": -1,
+                        "leagueName": "Reg. Cup Westfalen",
+                        "seasonsWon": [
+                            "2020/2021"
+                        ],
+                        "seasonsRunnerUp": []
+                    }
+                ]
+            }
+        ],
+        "coachTrophies": []
+    },
+    "recentMatches": [
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 8350,
+            "opponentTeamName": "Kaiserslautern",
+            "isHomeTeam": true,
+            "id": 4829788,
+            "matchDate": {
+                "utcTime": "2025-12-13T13:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/kaiserslautern-vs-arminia-bielefeld/2rag2d#4829788",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 23,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 9911,
+            "opponentTeamName": "Bochum",
+            "isHomeTeam": false,
+            "id": 4829779,
+            "matchDate": {
+                "utcTime": "2025-12-06T13:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/bochum-vs-arminia-bielefeld/38zkw0#4829779",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 59,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 8171,
+            "opponentTeamName": "Preussen Münster",
+            "isHomeTeam": true,
+            "id": 4829770,
+            "matchDate": {
+                "utcTime": "2025-11-30T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/preussen-munster-vs-arminia-bielefeld/2pcq26#4829770",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 45,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 8165,
+            "opponentTeamName": "1. FC Nürnberg",
+            "isHomeTeam": false,
+            "id": 4829767,
+            "matchDate": {
+                "utcTime": "2025-11-23T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/1-fc-nurnberg-vs-arminia-bielefeld/2paecr#4829767",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 71,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 8295,
+            "opponentTeamName": "Karlsruher SC",
+            "isHomeTeam": true,
+            "id": 4829752,
+            "matchDate": {
+                "utcTime": "2025-11-08T13:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/karlsruher-sc-vs-arminia-bielefeld/2qoy7c#4829752",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 0,
+            "minutesPlayed": 75,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 8262,
+            "opponentTeamName": "Darmstadt",
+            "isHomeTeam": false,
+            "id": 4829744,
+            "matchDate": {
+                "utcTime": "2025-11-01T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/darmstadt-vs-arminia-bielefeld/2qc309#4829744",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 89,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 8149,
+            "opponentTeamName": "Union Berlin",
+            "isHomeTeam": false,
+            "id": 4951156,
+            "matchDate": {
+                "utcTime": "2025-10-29T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/union-berlin-vs-arminia-bielefeld/2p479v#4951156",
+            "leagueId": 209,
+            "leagueName": "DFB Pokal",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 73,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 8232,
+            "opponentTeamName": "Elversberg",
+            "isHomeTeam": true,
+            "id": 4829734,
+            "matchDate": {
+                "utcTime": "2025-10-25T13:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/elversberg-vs-arminia-bielefeld/2q0enc#4829734",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 66,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 8460,
+            "opponentTeamName": "Paderborn",
+            "isHomeTeam": false,
+            "id": 4829732,
+            "matchDate": {
+                "utcTime": "2025-10-18T13:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/paderborn-vs-arminia-bielefeld/2shmsi#4829732",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 3,
+            "minutesPlayed": 66,
+            "goals": 1,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 10189,
+            "opponentTeamName": "Schalke 04",
+            "isHomeTeam": true,
+            "id": 4829716,
+            "matchDate": {
+                "utcTime": "2025-10-05T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/arminia-bielefeld-vs-schalke-04/3caiyv#4829716",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 73,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 9904,
+            "opponentTeamName": "Hannover 96",
+            "isHomeTeam": false,
+            "id": 4829710,
+            "matchDate": {
+                "utcTime": "2025-09-28T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/hannover-96-vs-arminia-bielefeld/38wlu4#4829710",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 8357,
+            "opponentTeamName": "Greuther Fürth",
+            "isHomeTeam": true,
+            "id": 4829698,
+            "matchDate": {
+                "utcTime": "2025-09-19T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/greuther-furth-vs-arminia-bielefeld/2rd6q3#4829698",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 8188,
+            "opponentTeamName": "Magdeburg",
+            "isHomeTeam": true,
+            "id": 4829689,
+            "matchDate": {
+                "utcTime": "2025-09-12T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/magdeburg-vs-arminia-bielefeld/2pjbdm#4829689",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 89,
+            "goals": 1,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.6",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 9776,
+            "opponentTeamName": "Eintracht Braunschweig",
+            "isHomeTeam": false,
+            "id": 4829681,
+            "matchDate": {
+                "utcTime": "2025-08-30T13:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/eintracht-braunschweig-vs-arminia-bielefeld/37eez0#4829681",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 8480,
+            "opponentTeamName": "Dynamo Dresden",
+            "isHomeTeam": true,
+            "id": 4829671,
+            "matchDate": {
+                "utcTime": "2025-08-24T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/dynamo-dresden-vs-arminia-bielefeld/2spih0#4829671",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 78,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 8697,
+            "opponentTeamName": "Werder Bremen",
+            "isHomeTeam": true,
+            "id": 4810482,
+            "matchDate": {
+                "utcTime": "2025-08-15T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/werder-bremen-vs-arminia-bielefeld/2v3k8x#4810482",
+            "leagueId": 209,
+            "leagueName": "DFB Pokal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 79,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 8150,
+            "opponentTeamName": "Holstein Kiel",
+            "isHomeTeam": false,
+            "id": 4829666,
+            "matchDate": {
+                "utcTime": "2025-08-10T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/holstein-kiel-vs-arminia-bielefeld/2p4l7l#4829666",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 72,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 8194,
+            "opponentTeamName": "Fortuna Düsseldorf",
+            "isHomeTeam": true,
+            "id": 4829622,
+            "matchDate": {
+                "utcTime": "2025-08-02T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fortuna-dusseldorf-vs-arminia-bielefeld/2pln6v#4829622",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 5,
+            "awayScore": 1,
+            "minutesPlayed": 86,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.1",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 10269,
+            "opponentTeamName": "VfB Stuttgart",
+            "isHomeTeam": true,
+            "id": 4744322,
+            "matchDate": {
+                "utcTime": "2025-05-24T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/arminia-bielefeld-vs-vfb-stuttgart/3d929r#4744322",
+            "leagueId": 209,
+            "leagueName": "DFB Pokal",
+            "stage": "final",
+            "homeScore": 2,
+            "awayScore": 4,
+            "minutesPlayed": 80,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 9743,
+            "opponentTeamName": "Waldhof Mannheim",
+            "isHomeTeam": true,
+            "id": 4544421,
+            "matchDate": {
+                "utcTime": "2025-05-17T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/waldhof-mannheim-vs-arminia-bielefeld/370i2c#4544421",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 83,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 8486,
+            "opponentTeamName": "Unterhaching",
+            "isHomeTeam": false,
+            "id": 4544407,
+            "matchDate": {
+                "utcTime": "2025-05-11T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/unterhaching-vs-arminia-bielefeld/2srvmx#4544407",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 8480,
+            "opponentTeamName": "Dynamo Dresden",
+            "isHomeTeam": true,
+            "id": 4544436,
+            "matchDate": {
+                "utcTime": "2025-05-03T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/dynamo-dresden-vs-arminia-bielefeld/2spih0#4544436",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 8234,
+            "opponentTeamName": "Ingolstadt",
+            "isHomeTeam": false,
+            "id": 4544429,
+            "matchDate": {
+                "utcTime": "2025-04-27T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/ingolstadt-vs-arminia-bielefeld/2q16nf#4544429",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 64,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 8294,
+            "opponentTeamName": "Hansa Rostock",
+            "isHomeTeam": true,
+            "id": 4544381,
+            "matchDate": {
+                "utcTime": "2025-04-19T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/hansa-rostock-vs-arminia-bielefeld/2qok5l#4544381",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 0,
+            "minutesPlayed": 74,
+            "goals": 2,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "9.2",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 276267,
+            "opponentTeamName": "Viktoria Köln 1904",
+            "isHomeTeam": false,
+            "id": 4544402,
+            "matchDate": {
+                "utcTime": "2025-04-13T19:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/arminia-bielefeld-vs-viktoria-koln-1904/it86yq6#4544402",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 79,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 8196,
+            "opponentTeamName": "Wehen Wiesbaden",
+            "isHomeTeam": true,
+            "id": 4544384,
+            "matchDate": {
+                "utcTime": "2025-04-08T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/wehen-wiesbaden-vs-arminia-bielefeld/2pmf4u#4544384",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 2,
+            "minutesPlayed": 71,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 8396,
+            "opponentTeamName": "Alemannia Aachen",
+            "isHomeTeam": false,
+            "id": 4544394,
+            "matchDate": {
+                "utcTime": "2025-04-05T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/alemannia-aachen-vs-arminia-bielefeld/2rsh36#4544394",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 8178,
+            "opponentTeamName": "Bayer Leverkusen",
+            "isHomeTeam": true,
+            "id": 4744319,
+            "matchDate": {
+                "utcTime": "2025-04-01T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/bayer-leverkusen-vs-arminia-bielefeld/2pffr3#4744319",
+            "leagueId": 209,
+            "leagueName": "DFB Pokal",
+            "stage": "1/2",
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 84,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 8167,
+            "opponentTeamName": "Hannover 96 II",
+            "isHomeTeam": true,
+            "id": 4544358,
+            "matchDate": {
+                "utcTime": "2025-03-29T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/hannover-96-ii-vs-arminia-bielefeld/2pb694#4544358",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 62,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 9775,
+            "opponentTeamName": "VfL Osnabrück",
+            "isHomeTeam": false,
+            "id": 4544331,
+            "matchDate": {
+                "utcTime": "2025-03-15T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/vfl-osnabruck-vs-arminia-bielefeld/37dzs4#4544331",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 75,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 8271,
+            "opponentTeamName": "Saarbrücken",
+            "isHomeTeam": true,
+            "id": 4544348,
+            "matchDate": {
+                "utcTime": "2025-03-11T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/saarbrucken-vs-arminia-bielefeld/2qfl90#4544348",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 85,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 7783,
+            "opponentTeamName": "SC Verl",
+            "isHomeTeam": false,
+            "id": 4544308,
+            "matchDate": {
+                "utcTime": "2025-03-08T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/sc-verl-vs-arminia-bielefeld/2l7y94#4544308",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 64,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 8458,
+            "opponentTeamName": "VfB Stuttgart II",
+            "isHomeTeam": true,
+            "id": 4544299,
+            "matchDate": {
+                "utcTime": "2025-03-02T19:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/vfb-stuttgart-ii-vs-arminia-bielefeld/2sgufv#4544299",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 1,
+            "minutesPlayed": 82,
+            "goals": 2,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "9.4",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 8697,
+            "opponentTeamName": "Werder Bremen",
+            "isHomeTeam": true,
+            "id": 4689854,
+            "matchDate": {
+                "utcTime": "2025-02-25T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/werder-bremen-vs-arminia-bielefeld/2v3k8x#4689854",
+            "leagueId": 209,
+            "leagueName": "DFB Pokal",
+            "stage": "1/4",
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 1,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 9753,
+            "opponentTeamName": "1860 München",
+            "isHomeTeam": false,
+            "id": 4544300,
+            "matchDate": {
+                "utcTime": "2025-02-21T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/1860-munchen-vs-arminia-bielefeld/374prl#4544300",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 81,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 8319,
+            "opponentTeamName": "Erzgebirge Aue",
+            "isHomeTeam": true,
+            "id": 4544319,
+            "matchDate": {
+                "utcTime": "2025-02-15T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/erzgebirge-aue-vs-arminia-bielefeld/2qyblo#4544319",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 71,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 8086,
+            "opponentTeamName": "Sandhausen",
+            "isHomeTeam": false,
+            "id": 4544268,
+            "matchDate": {
+                "utcTime": "2025-02-07T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sandhausen-vs-arminia-bielefeld/2ofutd#4544268",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 68,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9912,
+            "teamName": "Arminia Bielefeld",
+            "opponentTeamId": 8296,
+            "opponentTeamName": "RW Essen",
+            "isHomeTeam": true,
+            "id": 4544252,
+            "matchDate": {
+                "utcTime": "2025-02-02T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/rw-essen-vs-arminia-bielefeld/2qpc94#4544252",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 69,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8171,
+            "teamName": "Preussen Münster",
+            "opponentTeamId": 8357,
+            "opponentTeamName": "Greuther Fürth",
+            "isHomeTeam": true,
+            "id": 4535024,
+            "matchDate": {
+                "utcTime": "2025-01-18T13:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/preussen-munster-vs-greuther-furth/29bwbx#4535024",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 865066,
+                        "teamId": 9912,
+                        "team": "Arminia Bielefeld",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2025-01-28T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "38",
+                        "goals": "12",
+                        "assists": "6",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 865066,
+                        "teamId": 8171,
+                        "team": "Preussen Münster",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        },
+                        "startDate": "2023-07-01T00:00:00",
+                        "endDate": "2025-01-28T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "53",
+                        "goals": "18",
+                        "assists": "5",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 865066,
+                        "teamId": 7783,
+                        "team": "SC Verl",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        },
+                        "startDate": "2021-07-01T00:00:00",
+                        "endDate": "2023-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "47",
+                        "goals": "7",
+                        "assists": "3",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 865066,
+                        "teamId": 8171,
+                        "team": "Preussen Münster",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2019-07-01T00:00:00",
+                        "endDate": "2021-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "47",
+                        "goals": "9",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 865066,
+                        "teamId": 8484,
+                        "team": "Bradford City",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2017-07-01T00:00:00",
+                        "endDate": "2018-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "18",
+                        "goals": "7",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 146,
+                                "leagueName": "2. Bundesliga",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 26892,
+                                "goals": "7",
+                                "assists": "2",
+                                "appearances": "16",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 209,
+                                "leagueName": "DFB Pokal",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 26893,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            }
+                        ],
+                        "teamId": 9912,
+                        "team": "Arminia Bielefeld",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "20",
+                        "goals": "5",
+                        "assists": "4",
+                        "rating": {
+                            "rating": "6.9"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 208,
+                                "leagueName": "3. Liga",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23847,
+                                "goals": "5",
+                                "assists": "4",
+                                "appearances": "17",
+                                "rating": {
+                                    "rating": "7.1"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 209,
+                                "leagueName": "DFB Pokal",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23599,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "5.9"
+                                }
+                            }
+                        ],
+                        "teamId": 9912,
+                        "team": "Arminia Bielefeld",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "16",
+                        "goals": "1",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 146,
+                                "leagueName": "2. Bundesliga",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23795,
+                                "goals": "1",
+                                "assists": "2",
+                                "appearances": "15",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 209,
+                                "leagueName": "DFB Pokal",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23599,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "5.9"
+                                }
+                            }
+                        ],
+                        "teamId": 8171,
+                        "team": "Preussen Münster",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "37",
+                        "goals": "17",
+                        "assists": "3",
+                        "rating": {
+                            "rating": "7.0"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 208,
+                                "leagueName": "3. Liga",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 20949,
+                                "goals": "17",
+                                "assists": "3",
+                                "appearances": "36",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 209,
+                                "leagueName": "DFB Pokal",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 20948,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "5.6"
+                                }
+                            }
+                        ],
+                        "teamId": 8171,
+                        "team": "Preussen Münster",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "35",
+                        "goals": "6",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.6"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 208,
+                                "leagueName": "3. Liga",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 17868,
+                                "goals": "6",
+                                "assists": "1",
+                                "appearances": "35",
+                                "rating": {
+                                    "rating": "6.6"
+                                }
+                            }
+                        ],
+                        "teamId": 7783,
+                        "team": "SC Verl",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2021/2022",
+                        "appearances": "12",
+                        "goals": "1",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 208,
+                                "leagueName": "3. Liga",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16540,
+                                "goals": "1",
+                                "assists": "2",
+                                "appearances": "12",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            }
+                        ],
+                        "teamId": 7783,
+                        "team": "SC Verl",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2020/2021",
+                        "appearances": "32",
+                        "goals": "8",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 512,
+                                "leagueName": "Regionalliga",
+                                "seasonName": "2020/2021",
+                                "tournamentId": -1,
+                                "goals": "8",
+                                "assists": "undefined",
+                                "appearances": "32",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8171,
+                        "team": "Preussen Münster",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2019/2020",
+                        "appearances": "15",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 208,
+                                "leagueName": "3. Liga",
+                                "seasonName": "2019/2020",
+                                "tournamentId": 14171,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "15",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8171,
+                        "team": "Preussen Münster",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2017/2018",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 108,
+                                "leagueName": "League One",
+                                "seasonName": "2017/2018",
+                                "tournamentId": 11550,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8484,
+                        "team": "Bradford City",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_forwards",
+        "title": "Stats compared to other forwards",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.42
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.29
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.45
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.61
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.33
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.79
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "joel-grodowski",
+        "pageurl": "/players/865066/joel-grodowski",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Joel Grodowski?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Joel Grodowski is 28 years old. Born on Sun Nov 30 1997."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Joel Grodowski?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Joel Grodowski is 185 cm tall. Or 6 ft 0.8 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Joel Grodowski born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Joel Grodowski was born Sun Nov 30 1997 and is now 28 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Joel Grodowski's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Joel Grodowski's preferred foot is left."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Joel Grodowski's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Joel Grodowski's transfer value is estimated to be around €465.4K."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Joel Grodowski from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Joel Grodowski is from Germany."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Joel Grodowski scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Joel Grodowski has scored 7 goals in the 2. Bundesliga."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Joel Grodowski",
+            "birthDate": "1997-11-30T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/865066/joel-grodowski",
+            "nationality": {
+                "@type": "Country",
+                "name": "Germany"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Arminia Bielefeld"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "185"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "78"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "2. Bundesliga 2025/2026",
+                    "item": "https://www.fotmob.com/leagues/146/overview/2-bundesliga-20252026"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Arminia Bielefeld",
+                    "item": "https://www.fotmob.com/teams/9912/overview/arminia-bielefeld"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Joel Grodowski",
+                    "item": "https://www.fotmob.com/leagues/865066/overview/joel-grodowski"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025/2026",
+            "tournaments": [
+                {
+                    "name": "2. Bundesliga",
+                    "tournamentId": 146,
+                    "entryId": "0-0"
+                },
+                {
+                    "name": "DFB Pokal",
+                    "tournamentId": 209,
+                    "entryId": "0-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024/2025",
+            "tournaments": [
+                {
+                    "name": "2. Bundesliga",
+                    "tournamentId": 146,
+                    "entryId": "1-0"
+                },
+                {
+                    "name": "3. Liga",
+                    "tournamentId": 208,
+                    "entryId": "1-1"
+                },
+                {
+                    "name": "DFB Pokal",
+                    "tournamentId": 209,
+                    "entryId": "1-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023/2024",
+            "tournaments": [
+                {
+                    "name": "3. Liga",
+                    "tournamentId": 208,
+                    "entryId": "2-0"
+                },
+                {
+                    "name": "DFB Pokal",
+                    "tournamentId": 209,
+                    "entryId": "2-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022/2023",
+            "tournaments": [
+                {
+                    "name": "3. Liga",
+                    "tournamentId": 208,
+                    "entryId": "3-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2021/2022",
+            "tournaments": [
+                {
+                    "name": "3. Liga",
+                    "tournamentId": 208,
+                    "entryId": "4-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2020/2021",
+            "tournaments": [
+                {
+                    "name": "Regionalliga West",
+                    "tournamentId": 512,
+                    "entryId": "5-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2017/2018",
+            "tournaments": [
+                {
+                    "name": "League One",
+                    "tournamentId": 108,
+                    "entryId": "6-0"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2831327679,
+                "playerName": "Joel Grodowski",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9912,
+                "playerId": 865066,
+                "x": 96.3157894727,
+                "y": 17.9737579637,
+                "min": 42,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 29.631666665,
+                "goalCrossedZ": 2.0483157794,
+                "expectedGoals": 0.0290046371519566,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.468900979462456,
+                    "zoomRatio": 0.865318580364243
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9912,
+                "awayTeamId": 8194,
+                "homeTeamName": "Arminia Bielefeld",
+                "awayTeamName": "Fortuna Düsseldorf",
+                "homeScore": 5,
+                "awayScore": 1,
+                "matchId": 4829622,
+                "matchDate": "2025-08-02T18:30:00Z",
+                "teamColor": "#003090",
+                "teamColorDark": "#2152b5"
+            },
+            {
+                "id": 2831352421,
+                "playerName": "Joel Grodowski",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9912,
+                "playerId": 865066,
+                "x": 85.1720588228,
+                "y": 37.684,
+                "min": 61,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 26.111875,
+                "goalCrossedZ": 0.1797894728,
+                "expectedGoals": 0.0909949019551277,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.0227924218746534,
+                    "zoomRatio": 0.479201331114809
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9912,
+                "awayTeamId": 8194,
+                "homeTeamName": "Arminia Bielefeld",
+                "awayTeamName": "Fortuna Düsseldorf",
+                "homeScore": 5,
+                "awayScore": 1,
+                "matchId": 4829622,
+                "matchDate": "2025-08-02T18:30:00Z",
+                "teamColor": "#003090",
+                "teamColorDark": "#2152b5"
+            },
+            {
+                "id": 2831360273,
+                "playerName": "Joel Grodowski",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 9912,
+                "playerId": 865066,
+                "x": 103.6724137932,
+                "y": 33.695,
+                "min": 78,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 34.07625,
+                "goalCrossedZ": 1.5474736766,
+                "expectedGoals": 0.945964395999908,
+                "expectedGoalsOnTarget": 0.887557744979858,
+                "onGoalShot": {
+                    "x": 0.979828042328042,
+                    "y": 0.409384570529101,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9912,
+                "awayTeamId": 8194,
+                "homeTeamName": "Arminia Bielefeld",
+                "awayTeamName": "Fortuna Düsseldorf",
+                "homeScore": 5,
+                "awayScore": 1,
+                "matchId": 4829622,
+                "matchDate": "2025-08-02T18:30:00Z",
+                "teamColor": "#003090",
+                "teamColorDark": "#2152b5"
+            },
+            {
+                "id": 2838998285,
+                "playerName": "Joel Grodowski",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 9912,
+                "playerId": 865066,
+                "x": 95.4473684198,
+                "y": 45.8224203783,
+                "min": 24,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 104.1465517242,
+                "blockedY": 35.22,
+                "goalCrossedY": 34.07625,
+                "goalCrossedZ": 0.6934736808,
+                "expectedGoals": 0.0346118994057178,
+                "expectedGoalsOnTarget": 0.018328445032239,
+                "onGoalShot": {
+                    "x": 0.979828042328042,
+                    "y": 0.183458645714286,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9912,
+                "awayTeamId": 8480,
+                "homeTeamName": "Arminia Bielefeld",
+                "awayTeamName": "Dynamo Dresden",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4829671,
+                "matchDate": "2025-08-24T11:30:00Z",
+                "teamColor": "#003090",
+                "teamColorDark": "#2152b5"
+            },
+            {
+                "id": 2839006847,
+                "playerName": "Joel Grodowski",
+                "eventType": "Miss",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 9912,
+                "playerId": 865066,
+                "x": 96.0263157884,
+                "y": 33.46625,
+                "min": 37,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 25.3025,
+                "goalCrossedZ": 0.8925263114,
+                "expectedGoals": 0.0662743300199509,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.102618719333142,
+                    "zoomRatio": 0.434607645875252
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9912,
+                "awayTeamId": 8480,
+                "homeTeamName": "Arminia Bielefeld",
+                "awayTeamName": "Dynamo Dresden",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4829671,
+                "matchDate": "2025-08-24T11:30:00Z",
+                "teamColor": "#003090",
+                "teamColorDark": "#2152b5"
+            },
+            {
+                "id": 2839033487,
+                "playerName": "Joel Grodowski",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9912,
+                "playerId": 865066,
+                "x": 91.1,
+                "y": 43.8606369379,
+                "min": 49,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 41.057857143,
+                "goalCrossedZ": 3.255172416,
+                "expectedGoals": 0.054935485124588,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.461212567787446,
+                    "zoomRatio": 0.535573322527364
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9912,
+                "awayTeamId": 8480,
+                "homeTeamName": "Arminia Bielefeld",
+                "awayTeamName": "Dynamo Dresden",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4829671,
+                "matchDate": "2025-08-24T11:30:00Z",
+                "teamColor": "#003090",
+                "teamColorDark": "#2152b5"
+            },
+            {
+                "id": 2839040169,
+                "playerName": "Joel Grodowski",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9912,
+                "playerId": 865066,
+                "x": 97.1842105256,
+                "y": 40.217380953,
+                "min": 57,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 36.44,
+                "goalCrossedZ": 0.7319999964,
+                "expectedGoals": 0.0944804325699806,
+                "expectedGoalsOnTarget": 0.549564182758331,
+                "onGoalShot": {
+                    "x": 0.354497354497353,
+                    "y": 0.193650792698413,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9912,
+                "awayTeamId": 8480,
+                "homeTeamName": "Arminia Bielefeld",
+                "awayTeamName": "Dynamo Dresden",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4829671,
+                "matchDate": "2025-08-24T11:30:00Z",
+                "teamColor": "#003090",
+                "teamColorDark": "#2152b5"
+            },
+            {
+                "id": 2840819911,
+                "playerName": "Joel Grodowski",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9912,
+                "playerId": 865066,
+                "x": 91.9,
+                "y": 23.0183439533,
+                "min": 5,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.577586207,
+                "blockedY": 33.00875,
+                "goalCrossedY": 37.05,
+                "goalCrossedZ": 0.0385263156,
+                "expectedGoals": 0.0424839556217194,
+                "expectedGoalsOnTarget": 0.246428683400154,
+                "onGoalShot": {
+                    "x": 0.193121693121694,
+                    "y": 0.010192146984127,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9776,
+                "awayTeamId": 9912,
+                "homeTeamName": "Eintracht Braunschweig",
+                "awayTeamName": "Arminia Bielefeld",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4829681,
+                "matchDate": "2025-08-30T11:00:00Z",
+                "teamColor": "#003090",
+                "teamColorDark": "#2152b5"
+            },
+            {
+                "id": 2844773861,
+                "playerName": "Joel Grodowski",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9912,
+                "playerId": 865066,
+                "x": 88.9,
+                "y": 53.0389808912,
+                "min": 8,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.577586207,
+                "blockedY": 35.0675,
+                "goalCrossedY": 30.7975,
+                "goalCrossedZ": 0.449473682,
+                "expectedGoals": 0.018630214035511,
+                "expectedGoalsOnTarget": 0.266266584396362,
+                "onGoalShot": {
+                    "x": 1.84722222222222,
+                    "y": 0.118908381481481,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9912,
+                "awayTeamId": 8188,
+                "homeTeamName": "Arminia Bielefeld",
+                "awayTeamName": "Magdeburg",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4829689,
+                "matchDate": "2025-09-12T16:30:00Z",
+                "teamColor": "#003090",
+                "teamColorDark": "#2152b5"
+            },
+            {
+                "id": 2844783743,
+                "playerName": "Joel Grodowski",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9912,
+                "playerId": 865066,
+                "x": 91.4,
+                "y": 20.2858598756,
+                "min": 33,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 33.695,
+                "goalCrossedZ": 3.8547586248,
+                "expectedGoals": 0.0260143596678972,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.05358593537658,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.664114215486793
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9912,
+                "awayTeamId": 8188,
+                "homeTeamName": "Arminia Bielefeld",
+                "awayTeamName": "Magdeburg",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4829689,
+                "matchDate": "2025-09-12T16:30:00Z",
+                "teamColor": "#003090",
+                "teamColorDark": "#2152b5"
+            },
+            {
+                "id": 2844790815,
+                "playerName": "Joel Grodowski",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "FastBreak",
+                "teamId": 9912,
+                "playerId": 865066,
+                "x": 86.2455882348,
+                "y": 36.97375,
+                "min": 43,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 39.460952382,
+                "goalCrossedZ": 1.0723157842,
+                "expectedGoals": 0.179909124970436,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.196360581303454,
+                    "zoomRatio": 0.692186954872445
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9912,
+                "awayTeamId": 8188,
+                "homeTeamName": "Arminia Bielefeld",
+                "awayTeamName": "Magdeburg",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4829689,
+                "matchDate": "2025-09-12T16:30:00Z",
+                "teamColor": "#003090",
+                "teamColorDark": "#2152b5"
+            },
+            {
+                "id": 2844815439,
+                "playerName": "Joel Grodowski",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9912,
+                "playerId": 865066,
+                "x": 100.0689655176,
+                "y": 21.8272611502,
+                "min": 62,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 35.14375,
+                "goalCrossedZ": 0.0385263156,
+                "expectedGoals": 0.210094332695007,
+                "expectedGoalsOnTarget": 0.241203278303146,
+                "onGoalShot": {
+                    "x": 0.697420634920634,
+                    "y": 0.010192146984127,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9912,
+                "awayTeamId": 8188,
+                "homeTeamName": "Arminia Bielefeld",
+                "awayTeamName": "Magdeburg",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4829689,
+                "matchDate": "2025-09-12T16:30:00Z",
+                "teamColor": "#003090",
+                "teamColorDark": "#2152b5"
+            },
+            {
+                "id": 2848030947,
+                "playerName": "Joel Grodowski",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9912,
+                "playerId": 865066,
+                "x": 100.25862069,
+                "y": 21.1266242072,
+                "min": 62,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 27.950714285,
+                "goalCrossedZ": 4.5846896616,
+                "expectedGoals": 0.058229424059391,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.89359826971436,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.558380215228481
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9912,
+                "awayTeamId": 8357,
+                "homeTeamName": "Arminia Bielefeld",
+                "awayTeamName": "Greuther Fürth",
+                "homeScore": 1,
+                "awayScore": 3,
+                "matchId": 4829698,
+                "matchDate": "2025-09-19T16:30:00Z",
+                "teamColor": "#003090",
+                "teamColorDark": "#2152b5"
+            },
+            {
+                "id": 2848038949,
+                "playerName": "Joel Grodowski",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 9912,
+                "playerId": 865066,
+                "x": 96.605263157,
+                "y": 27.110238095,
+                "min": 75,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 101.8706896554,
+                "blockedY": 31.78875,
+                "goalCrossedY": 35.525,
+                "goalCrossedZ": 0.3659999982,
+                "expectedGoals": 0.545590400695801,
+                "expectedGoalsOnTarget": 0.458896607160568,
+                "onGoalShot": {
+                    "x": 0.596560846560845,
+                    "y": 0.0968253963492064,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9912,
+                "awayTeamId": 8357,
+                "homeTeamName": "Arminia Bielefeld",
+                "awayTeamName": "Greuther Fürth",
+                "homeScore": 1,
+                "awayScore": 3,
+                "matchId": 4829698,
+                "matchDate": "2025-09-19T16:30:00Z",
+                "teamColor": "#003090",
+                "teamColorDark": "#2152b5"
+            },
+            {
+                "id": 2848038969,
+                "playerName": "Joel Grodowski",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9912,
+                "playerId": 865066,
+                "x": 96.3157894727,
+                "y": 26.774047619,
+                "min": 75,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 100.5431034486,
+                "blockedY": 26.4009375,
+                "goalCrossedY": 27.278333333,
+                "goalCrossedZ": 1.60526315,
+                "expectedGoals": 0.168985247612,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.238819213972784,
+                    "zoomRatio": 0.562360525635391
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9912,
+                "awayTeamId": 8357,
+                "homeTeamName": "Arminia Bielefeld",
+                "awayTeamName": "Greuther Fürth",
+                "homeScore": 1,
+                "awayScore": 3,
+                "matchId": 4829698,
+                "matchDate": "2025-09-19T16:30:00Z",
+                "teamColor": "#003090",
+                "teamColorDark": "#2152b5"
+            },
+            {
+                "id": 2860150051,
+                "playerName": "Joel Grodowski",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "Penalty",
+                "teamId": 9912,
+                "playerId": 865066,
+                "x": 94,
+                "y": 34,
+                "min": 16,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 37.27875,
+                "goalCrossedZ": 0.160526315,
+                "expectedGoals": 0.7884,
+                "expectedGoalsOnTarget": 0.924098670482636,
+                "onGoalShot": {
+                    "x": 0.13260582010582,
+                    "y": 0.0424672791005291,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8460,
+                "awayTeamId": 9912,
+                "homeTeamName": "Paderborn",
+                "awayTeamName": "Arminia Bielefeld",
+                "homeScore": 4,
+                "awayScore": 3,
+                "matchId": 4829732,
+                "matchDate": "2025-10-18T11:00:00Z",
+                "teamColor": "#003090",
+                "teamColorDark": "#2152b5"
+            },
+            {
+                "id": 2860153145,
+                "playerName": "Joel Grodowski",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 9912,
+                "playerId": 865066,
+                "x": 99.5948275866,
+                "y": 30.7975,
+                "min": 23,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 102.0603448278,
+                "blockedY": 36.21125,
+                "goalCrossedY": 42.2928125,
+                "goalCrossedZ": 0.802631575,
+                "expectedGoals": 0.206219121813774,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.0967864129328862,
+                    "zoomRatio": 0.455816407280401
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8460,
+                "awayTeamId": 9912,
+                "homeTeamName": "Paderborn",
+                "awayTeamName": "Arminia Bielefeld",
+                "homeScore": 4,
+                "awayScore": 3,
+                "matchId": 4829732,
+                "matchDate": "2025-10-18T11:00:00Z",
+                "teamColor": "#003090",
+                "teamColorDark": "#2152b5"
+            },
+            {
+                "id": 2860166931,
+                "playerName": "Joel Grodowski",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FastBreak",
+                "teamId": 9912,
+                "playerId": 865066,
+                "x": 96.3157894727,
+                "y": 22.3877707046,
+                "min": 41,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 97.2807017537,
+                "blockedY": 23.8591082849,
+                "goalCrossedY": 36.05875,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0603707805275917,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.455357142857142,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8460,
+                "awayTeamId": 9912,
+                "homeTeamName": "Paderborn",
+                "awayTeamName": "Arminia Bielefeld",
+                "homeScore": 4,
+                "awayScore": 3,
+                "matchId": 4829732,
+                "matchDate": "2025-10-18T11:00:00Z",
+                "teamColor": "#003090",
+                "teamColorDark": "#2152b5"
+            },
+            {
+                "id": 2863529719,
+                "playerName": "Joel Grodowski",
+                "eventType": "Goal",
+                "shotType": "LeftFoot",
+                "situation": "FastBreak",
+                "teamId": 9912,
+                "playerId": 865066,
+                "x": 86.9970588232,
+                "y": 35.9825,
+                "min": 17,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 31.94125,
+                "goalCrossedZ": 1.4639999928,
+                "expectedGoals": 0.102548778057098,
+                "expectedGoalsOnTarget": 0.211626142263412,
+                "onGoalShot": {
+                    "x": 1.54464285714286,
+                    "y": 0.387301585396825,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9912,
+                "awayTeamId": 8232,
+                "homeTeamName": "Arminia Bielefeld",
+                "awayTeamName": "Elversberg",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4829734,
+                "matchDate": "2025-10-25T11:00:00Z",
+                "teamColor": "#003090",
+                "teamColorDark": "#2152b5"
+            },
+            {
+                "id": 2867656893,
+                "playerName": "Joel Grodowski",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 9912,
+                "playerId": 865066,
+                "x": 90.4,
+                "y": 44.7014012695,
+                "min": 45,
+                "minAdded": 2,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 28.118809523,
+                "goalCrossedZ": 3.9764137976,
+                "expectedGoals": 0.0273192226886749,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.676123960472094,
+                    "zoomRatio": 0.642727015012135
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8262,
+                "awayTeamId": 9912,
+                "homeTeamName": "Darmstadt",
+                "awayTeamName": "Arminia Bielefeld",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4829744,
+                "matchDate": "2025-11-01T19:30:00Z",
+                "teamColor": "#003090",
+                "teamColorDark": "#2152b5"
+            },
+            {
+                "id": 2867707385,
+                "playerName": "Joel Grodowski",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9912,
+                "playerId": 865066,
+                "x": 94.1929824545,
+                "y": 25.186875,
+                "min": 82,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 41.7146875,
+                "goalCrossedZ": 0.5329473658,
+                "expectedGoals": 0.237087413668632,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.0690821716109694,
+                    "zoomRatio": 0.489974480495808
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8262,
+                "awayTeamId": 9912,
+                "homeTeamName": "Darmstadt",
+                "awayTeamName": "Arminia Bielefeld",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4829744,
+                "matchDate": "2025-11-01T19:30:00Z",
+                "teamColor": "#003090",
+                "teamColorDark": "#2152b5"
+            },
+            {
+                "id": 2870452171,
+                "playerName": "Joel Grodowski",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "SetPiece",
+                "teamId": 9912,
+                "playerId": 865066,
+                "x": 90.1,
+                "y": 15.6616560518,
+                "min": 45,
+                "minAdded": 0,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 93,
+                "blockedY": 18.8845859896,
+                "goalCrossedY": 32.9325,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0172253977507353,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.28240740740741,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9912,
+                "awayTeamId": 8295,
+                "homeTeamName": "Arminia Bielefeld",
+                "awayTeamName": "Karlsruher SC",
+                "homeScore": 4,
+                "awayScore": 0,
+                "matchId": 4829752,
+                "matchDate": "2025-11-08T12:00:00Z",
+                "teamColor": "#003090",
+                "teamColorDark": "#2152b5"
+            },
+            {
+                "id": 2870455169,
+                "playerName": "Joel Grodowski",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "Penalty",
+                "teamId": 9912,
+                "playerId": 865066,
+                "x": 94,
+                "y": 34,
+                "min": 45,
+                "minAdded": 3,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 30.645,
+                "goalCrossedZ": 0.4879999976,
+                "expectedGoals": 0.7884,
+                "expectedGoalsOnTarget": 0.880067884922028,
+                "onGoalShot": {
+                    "x": 1.88756613756614,
+                    "y": 0.129100528465608,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9912,
+                "awayTeamId": 8295,
+                "homeTeamName": "Arminia Bielefeld",
+                "awayTeamName": "Karlsruher SC",
+                "homeScore": 4,
+                "awayScore": 0,
+                "matchId": 4829752,
+                "matchDate": "2025-11-08T12:00:00Z",
+                "teamColor": "#003090",
+                "teamColorDark": "#2152b5"
+            },
+            {
+                "id": 2870491011,
+                "playerName": "Joel Grodowski",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 9912,
+                "playerId": 865066,
+                "x": 95.2543859636,
+                "y": 46.1727388498,
+                "min": 63,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 38.620476192,
+                "goalCrossedZ": 1.2456842044,
+                "expectedGoals": 0.0681793689727783,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.26960082741186,
+                    "zoomRatio": 0.818097495350107
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9912,
+                "awayTeamId": 8295,
+                "homeTeamName": "Arminia Bielefeld",
+                "awayTeamName": "Karlsruher SC",
+                "homeScore": 4,
+                "awayScore": 0,
+                "matchId": 4829752,
+                "matchDate": "2025-11-08T12:00:00Z",
+                "teamColor": "#003090",
+                "teamColorDark": "#2152b5"
+            },
+            {
+                "id": 2870492911,
+                "playerName": "Joel Grodowski",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9912,
+                "playerId": 865066,
+                "x": 84.9573529404,
+                "y": 43.044375,
+                "min": 65,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 104.3362068966,
+                "blockedY": 34.1525,
+                "goalCrossedY": 34.7625,
+                "goalCrossedZ": 2.0290526216,
+                "expectedGoals": 0.0374834276735783,
+                "expectedGoalsOnTarget": 0.0779473856091499,
+                "onGoalShot": {
+                    "x": 0.798280423280423,
+                    "y": 0.536786407830688,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9912,
+                "awayTeamId": 8295,
+                "homeTeamName": "Arminia Bielefeld",
+                "awayTeamName": "Karlsruher SC",
+                "homeScore": 4,
+                "awayScore": 0,
+                "matchId": 4829752,
+                "matchDate": "2025-11-08T12:00:00Z",
+                "teamColor": "#003090",
+                "teamColorDark": "#2152b5"
+            },
+            {
+                "id": 2878383241,
+                "playerName": "Joel Grodowski",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "Penalty",
+                "teamId": 9912,
+                "playerId": 865066,
+                "x": 94,
+                "y": 34,
+                "min": 8,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 31.56,
+                "goalCrossedZ": 0.8539999958,
+                "expectedGoals": 0.7884,
+                "expectedGoalsOnTarget": 0.632394790649414,
+                "onGoalShot": {
+                    "x": 1.64550264550265,
+                    "y": 0.225925924814815,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9912,
+                "awayTeamId": 8171,
+                "homeTeamName": "Arminia Bielefeld",
+                "awayTeamName": "Preussen Münster",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4829770,
+                "matchDate": "2025-11-30T12:30:00Z",
+                "teamColor": "#003090",
+                "teamColorDark": "#2152b5"
+            },
+            {
+                "id": 2878390363,
+                "playerName": "Joel Grodowski",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "SetPiece",
+                "teamId": 9912,
+                "playerId": 865066,
+                "x": 93.3,
+                "y": 44.7014012695,
+                "min": 21,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 96.0263157884,
+                "blockedY": 42.6396875,
+                "goalCrossedY": 35.29625,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0248281881213188,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.657076719576718,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9912,
+                "awayTeamId": 8171,
+                "homeTeamName": "Arminia Bielefeld",
+                "awayTeamName": "Preussen Münster",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4829770,
+                "matchDate": "2025-11-30T12:30:00Z",
+                "teamColor": "#003090",
+                "teamColorDark": "#2152b5"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0.5640107430617726,
+                            "percentileRank": 87.93103448275862,
+                            "percentileRankPer90": 75.86206896551724,
+                            "statFormat": "number",
+                            "statValue": "7",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.45285227902787223,
+                            "percentileRank": 82.75862068965517,
+                            "percentileRankPer90": 62.06896551724138,
+                            "statFormat": "fraction",
+                            "statValue": "5.62",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.4346428028472108,
+                            "percentileRank": 82.75862068965517,
+                            "percentileRankPer90": 62.06896551724138,
+                            "statFormat": "fraction",
+                            "statValue": "5.39",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "goals_subtitle",
+                            "per90": 0.24171888988361684,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 94.82758620689656,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Penalty goals"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.2622811028011804,
+                            "percentileRank": 74.13793103448276,
+                            "percentileRankPer90": 36.206896551724135,
+                            "statFormat": "fraction",
+                            "statValue": "3.26",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 2.1754700089525514,
+                            "percentileRank": 77.58620689655173,
+                            "percentileRankPer90": 34.48275862068966,
+                            "statFormat": "number",
+                            "statValue": "27",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.9668755595344674,
+                            "percentileRank": 79.3103448275862,
+                            "percentileRankPer90": 51.724137931034484,
+                            "statFormat": "number",
+                            "statValue": "12",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0.1611459265890779,
+                            "percentileRank": 79.3103448275862,
+                            "percentileRankPer90": 68.96551724137932,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.1331750153428012,
+                            "percentileRank": 96.55172413793103,
+                            "percentileRankPer90": 74.13793103448276,
+                            "statFormat": "fraction",
+                            "statValue": "1.65",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 8.943598925693824,
+                            "percentileRank": 74.13793103448276,
+                            "percentileRankPer90": 13.793103448275861,
+                            "statFormat": "number",
+                            "statValue": "111",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 63.06818181818182,
+                            "percentileRank": 34.48275862068966,
+                            "percentileRankPer90": 34.48275862068966,
+                            "statFormat": "percent",
+                            "statValue": "63.1",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 0.4028648164726947,
+                            "percentileRank": 87.93103448275862,
+                            "percentileRankPer90": 62.06896551724138,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 50,
+                            "percentileRank": 39.6551724137931,
+                            "percentileRankPer90": 39.6551724137931,
+                            "statFormat": "percent",
+                            "statValue": "50.0",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 0.4834377797672337,
+                            "percentileRank": 63.793103448275865,
+                            "percentileRankPer90": 15.517241379310345,
+                            "statFormat": "number",
+                            "statValue": "6",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 0.3222918531781558,
+                            "percentileRank": 91.37931034482759,
+                            "percentileRankPer90": 86.20689655172413,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 15.384615384615385,
+                            "percentileRank": 68.96551724137932,
+                            "percentileRankPer90": 68.96551724137932,
+                            "statFormat": "percent",
+                            "statValue": "15.4",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 1.7726051924798567,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 93.10344827586206,
+                            "statFormat": "number",
+                            "statValue": "22",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 38.59649122807018,
+                            "percentileRank": 50,
+                            "percentileRankPer90": 50,
+                            "statFormat": "percent",
+                            "statValue": "38.6",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 36.338406445837066,
+                            "percentileRank": 93.10344827586206,
+                            "percentileRankPer90": 62.06896551724138,
+                            "statFormat": "number",
+                            "statValue": "451",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 4.995523724261415,
+                            "percentileRank": 86.20689655172413,
+                            "percentileRankPer90": 48.275862068965516,
+                            "statFormat": "number",
+                            "statValue": "62",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 1.6920322291853178,
+                            "percentileRank": 5.172413793103448,
+                            "percentileRankPer90": 29.310344827586203,
+                            "statFormat": "number",
+                            "statValue": "21",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 1.7726051924798567,
+                            "percentileRank": 94.82758620689656,
+                            "percentileRankPer90": 77.58620689655173,
+                            "statFormat": "number",
+                            "statValue": "22",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 0.9668755595344674,
+                            "percentileRank": 91.37931034482759,
+                            "percentileRankPer90": 65.51724137931035,
+                            "statFormat": "number",
+                            "statValue": "12",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 6.042972247090422,
+                            "percentileRank": 91.37931034482759,
+                            "percentileRankPer90": 60.3448275862069,
+                            "statFormat": "number",
+                            "statValue": "75",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 37.5,
+                            "percentileRank": 25.862068965517242,
+                            "percentileRankPer90": 25.862068965517242,
+                            "statFormat": "percent",
+                            "statValue": "37.5",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 1.5308863025962398,
+                            "percentileRank": 62.06896551724138,
+                            "percentileRankPer90": 31.03448275862069,
+                            "statFormat": "number",
+                            "statValue": "19",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 29.6875,
+                            "percentileRank": 27.586206896551722,
+                            "percentileRankPer90": 27.586206896551722,
+                            "statFormat": "percent",
+                            "statValue": "29.7",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 0.08057296329453895,
+                            "percentileRank": 32.758620689655174,
+                            "percentileRankPer90": 36.206896551724135,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 1.7726051924798567,
+                            "percentileRank": 93.10344827586206,
+                            "percentileRankPer90": 56.896551724137936,
+                            "statFormat": "number",
+                            "statValue": "22",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 1.6114592658907787,
+                            "percentileRank": 77.58620689655173,
+                            "percentileRankPer90": 31.03448275862069,
+                            "statFormat": "number",
+                            "statValue": "20",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 0.6445837063563116,
+                            "percentileRank": 91.37931034482759,
+                            "percentileRankPer90": 74.13793103448276,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Possession won final 3rd"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 0.3222918531781558,
+                            "percentileRank": 18.96551724137931,
+                            "percentileRankPer90": 51.724137931034484,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0.1611459265890779,
+                            "percentileRank": 15.517241379310345,
+                            "percentileRankPer90": 46.55172413793103,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0.5640107430617726,
+                    "percentileRank": 87.93103448275862,
+                    "percentileRankPer90": 75.86206896551724,
+                    "statFormat": "number",
+                    "statValue": "7",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0.1611459265890779,
+                    "percentileRank": 79.3103448275862,
+                    "percentileRankPer90": 68.96551724137932,
+                    "statFormat": "number",
+                    "statValue": "2",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.8375,
+                    "percentileRank": 67.24137931034483,
+                    "percentileRankPer90": 67.24137931034483,
+                    "statFormat": "fraction",
+                    "statValue": "6.84",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 16,
+                    "percentileRank": 77.58620689655173,
+                    "percentileRankPer90": 77.58620689655173,
+                    "statFormat": "number",
+                    "statValue": "16",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 15,
+                    "percentileRank": 87.93103448275862,
+                    "percentileRankPer90": 84.48275862068965,
+                    "statFormat": "number",
+                    "statValue": "15",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 86.20689655172413,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "1117",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

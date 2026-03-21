@@ -1,0 +1,3527 @@
+{
+    "id": 955203,
+    "name": "Thomas van den Belt",
+    "birthDate": {
+        "utcTime": "2001-06-18T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2029-06-30T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 8611,
+        "teamName": "FC Twente",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#CA0216",
+            "colorAlternate": "#CA0216",
+            "colorAway": "#11284F",
+            "colorAwayAlternate": "#176887"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Defensive Midfielder",
+                    "key": "centerdefensivemidfielder"
+                },
+                "strPosShort": {
+                    "label": "DM",
+                    "key": "centerdefensivemidfielder_short"
+                },
+                "occurences": 25,
+                "position": "64",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.58
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Central Midfielder",
+                    "key": "centermidfielder"
+                },
+                "strPosShort": {
+                    "label": "CM",
+                    "key": "centermidfielder_short"
+                },
+                "occurences": 7,
+                "position": "73",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.42,
+                    "ratio": 0.4121212121212121
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Left Midfielder",
+                    "key": "leftmidfielder"
+                },
+                "strPosShort": {
+                    "label": "LM",
+                    "key": "leftmidfielder_short"
+                },
+                "occurences": 1,
+                "position": "78",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            }
+        ],
+        "primaryPosition": {
+            "label": "Defensive Midfielder",
+            "key": "centerdefensivemidfielder"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Central Midfielder",
+                "key": "centermidfielder"
+            }
+        ]
+    },
+    "injuryInformation": null,
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 178,
+                "key": null,
+                "fallback": "178 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 20,
+                "options": {},
+                "key": null,
+                "fallback": 20
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 24,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "24"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "right",
+                "fallback": "Right"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Netherlands"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "NED"
+            },
+            "countryCode": "NED"
+        },
+        {
+            "value": {
+                "numberValue": 1702347,
+                "key": null,
+                "fallback": "€1.7M"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1877472000000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2029-06-30T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 57,
+        "leagueName": "Eredivisie",
+        "season": "2025/2026",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 2
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 1
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 13
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 17
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 1054
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 7.08
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 2
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": {
+        "playerTrophies": [
+            {
+                "ccode": "NED",
+                "teamId": 10235,
+                "teamName": "Feyenoord",
+                "tournaments": [
+                    {
+                        "ccode": "NED",
+                        "leagueId": 235,
+                        "leagueName": "KNVB Cup",
+                        "seasonsWon": [
+                            "2023/2024"
+                        ],
+                        "seasonsRunnerUp": []
+                    }
+                ]
+            }
+        ],
+        "coachTrophies": []
+    },
+    "recentMatches": [
+        {
+            "teamId": 8611,
+            "teamName": "FC Twente",
+            "opponentTeamId": 10235,
+            "opponentTeamName": "Feyenoord",
+            "isHomeTeam": false,
+            "id": 4815370,
+            "matchDate": {
+                "utcTime": "2025-12-21T14:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-twente-vs-feyenoord/2xqo1g#4815370",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8611,
+            "teamName": "FC Twente",
+            "opponentTeamId": 1746,
+            "opponentTeamName": "Spakenburg",
+            "isHomeTeam": false,
+            "id": 5036368,
+            "matchDate": {
+                "utcTime": "2025-12-18T18:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/spakenburg-vs-fc-twente/vxuoq#5036368",
+            "leagueId": 235,
+            "leagueName": "KNVB Cup",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 6,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 2,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "9.2",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 8611,
+            "teamName": "FC Twente",
+            "opponentTeamId": 6433,
+            "opponentTeamName": "Go Ahead Eagles",
+            "isHomeTeam": true,
+            "id": 4815365,
+            "matchDate": {
+                "utcTime": "2025-12-14T14:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/go-ahead-eagles-vs-fc-twente/1vds0d#4815365",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 80,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8611,
+            "teamName": "FC Twente",
+            "opponentTeamId": 9908,
+            "opponentTeamName": "FC Utrecht",
+            "isHomeTeam": false,
+            "id": 4815356,
+            "matchDate": {
+                "utcTime": "2025-12-07T12:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-twente-vs-fc-utrecht/2u3r1k#4815356",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8611,
+            "teamName": "FC Twente",
+            "opponentTeamId": 10229,
+            "opponentTeamName": "AZ Alkmaar",
+            "isHomeTeam": true,
+            "id": 4815344,
+            "matchDate": {
+                "utcTime": "2025-11-30T16:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-twente-vs-az-alkmaar/2xo8sv#4815344",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8611,
+            "teamName": "FC Twente",
+            "opponentTeamId": 6601,
+            "opponentTeamName": "FC Volendam",
+            "isHomeTeam": false,
+            "id": 4815326,
+            "matchDate": {
+                "utcTime": "2025-11-22T18:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-volendam-vs-fc-twente/1ww941#4815326",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 75,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8611,
+            "teamName": "FC Twente",
+            "opponentTeamId": 6414,
+            "opponentTeamName": "Telstar",
+            "isHomeTeam": true,
+            "id": 4815313,
+            "matchDate": {
+                "utcTime": "2025-11-07T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/telstar-vs-fc-twente/1v7nl8#4815313",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8611,
+            "teamName": "FC Twente",
+            "opponentTeamId": 8674,
+            "opponentTeamName": "FC Groningen",
+            "isHomeTeam": false,
+            "id": 4815310,
+            "matchDate": {
+                "utcTime": "2025-11-02T14:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-twente-vs-fc-groningen/2gy81d#4815310",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8611,
+            "teamName": "FC Twente",
+            "opponentTeamId": 1818779,
+            "opponentTeamName": "Rohda Raalte",
+            "isHomeTeam": false,
+            "id": 4980824,
+            "matchDate": {
+                "utcTime": "2025-10-30T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-twente-vs-rohda-raalte/lb1f6s04#4980824",
+            "leagueId": 235,
+            "leagueName": "KNVB Cup",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 4,
+            "minutesPlayed": 31,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8611,
+            "teamName": "FC Twente",
+            "opponentTeamId": 8593,
+            "opponentTeamName": "Ajax",
+            "isHomeTeam": true,
+            "id": 4815298,
+            "matchDate": {
+                "utcTime": "2025-10-26T12:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/ajax-vs-fc-twente/2g4a6d#4815298",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 3,
+            "minutesPlayed": 77,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8611,
+            "teamName": "FC Twente",
+            "opponentTeamId": 8464,
+            "opponentTeamName": "NEC Nijmegen",
+            "isHomeTeam": false,
+            "id": 4815291,
+            "matchDate": {
+                "utcTime": "2025-10-18T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/nec-nijmegen-vs-fc-twente/2esw41#4815291",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 3,
+            "minutesPlayed": 72,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8611,
+            "teamName": "FC Twente",
+            "opponentTeamId": 9791,
+            "opponentTeamName": "Heracles",
+            "isHomeTeam": true,
+            "id": 4815277,
+            "matchDate": {
+                "utcTime": "2025-10-05T12:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-twente-vs-heracles/2stgc2#4815277",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 85,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.7",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 8611,
+            "teamName": "FC Twente",
+            "opponentTeamId": 6422,
+            "opponentTeamName": "Fortuna Sittard",
+            "isHomeTeam": true,
+            "id": 4815259,
+            "matchDate": {
+                "utcTime": "2025-09-26T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fortuna-sittard-vs-fc-twente/1va8d4#4815259",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 45,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8611,
+            "teamName": "FC Twente",
+            "opponentTeamId": 8614,
+            "opponentTeamName": "Sparta Rotterdam",
+            "isHomeTeam": false,
+            "id": 4815249,
+            "matchDate": {
+                "utcTime": "2025-09-19T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-twente-vs-sparta-rotterdam/2gc14j#4815249",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 5,
+            "minutesPlayed": 17,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8611,
+            "teamName": "FC Twente",
+            "opponentTeamId": 9761,
+            "opponentTeamName": "NAC Breda",
+            "isHomeTeam": true,
+            "id": 4815243,
+            "matchDate": {
+                "utcTime": "2025-09-13T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-twente-vs-nac-breda/2shmob#4815243",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 16,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8611,
+            "teamName": "FC Twente",
+            "opponentTeamId": 10218,
+            "opponentTeamName": "Excelsior",
+            "isHomeTeam": false,
+            "id": 4815234,
+            "matchDate": {
+                "utcTime": "2025-08-30T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-twente-vs-excelsior/2xjsxq#4815234",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 40,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8611,
+            "teamName": "FC Twente",
+            "opponentTeamId": 10228,
+            "opponentTeamName": "SC Heerenveen",
+            "isHomeTeam": false,
+            "id": 4815226,
+            "matchDate": {
+                "utcTime": "2025-08-24T12:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-twente-vs-sc-heerenveen/2xnu9j#4815226",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 70,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8611,
+            "teamName": "FC Twente",
+            "opponentTeamId": 8640,
+            "opponentTeamName": "PSV Eindhoven",
+            "isHomeTeam": true,
+            "id": 4815219,
+            "matchDate": {
+                "utcTime": "2025-08-17T14:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-twente-vs-psv-eindhoven/2glmza#4815219",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 27,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8611,
+            "teamName": "FC Twente",
+            "opponentTeamId": 6413,
+            "opponentTeamName": "PEC Zwolle",
+            "isHomeTeam": false,
+            "id": 4815209,
+            "matchDate": {
+                "utcTime": "2025-08-10T12:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/pec-zwolle-vs-fc-twente/1v7bzv#4815209",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10279,
+            "teamName": "Castellon",
+            "opponentTeamId": 8394,
+            "opponentTeamName": "Real Zaragoza",
+            "isHomeTeam": true,
+            "id": 4522267,
+            "matchDate": {
+                "utcTime": "2025-05-30T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/real-zaragoza-vs-castellon/2vt3n7#4522267",
+            "leagueId": 140,
+            "leagueName": "LaLiga2",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10279,
+            "teamName": "Castellon",
+            "opponentTeamId": 7878,
+            "opponentTeamName": "Granada",
+            "isHomeTeam": false,
+            "id": 4522273,
+            "matchDate": {
+                "utcTime": "2025-05-25T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/granada-vs-castellon/2q5f5d#4522273",
+            "leagueId": 140,
+            "leagueName": "LaLiga2",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10279,
+            "teamName": "Castellon",
+            "opponentTeamId": 8288,
+            "opponentTeamName": "Eldense",
+            "isHomeTeam": true,
+            "id": 4522247,
+            "matchDate": {
+                "utcTime": "2025-05-18T16:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/eldense-vs-castellon/2umsl8#4522247",
+            "leagueId": 140,
+            "leagueName": "LaLiga2",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10279,
+            "teamName": "Castellon",
+            "opponentTeamId": 4032,
+            "opponentTeamName": "CD Mirandes",
+            "isHomeTeam": false,
+            "id": 4522254,
+            "matchDate": {
+                "utcTime": "2025-05-10T16:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/cd-mirandes-vs-castellon/1oz2ss#4522254",
+            "leagueId": 140,
+            "leagueName": "LaLiga2",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10279,
+            "teamName": "Castellon",
+            "opponentTeamId": 9869,
+            "opponentTeamName": "Sporting Gijon",
+            "isHomeTeam": true,
+            "id": 4522218,
+            "matchDate": {
+                "utcTime": "2025-05-05T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/sporting-gijon-vs-castellon/3cusrz#4522218",
+            "leagueId": 140,
+            "leagueName": "LaLiga2",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10279,
+            "teamName": "Castellon",
+            "opponentTeamId": 9864,
+            "opponentTeamName": "Malaga",
+            "isHomeTeam": false,
+            "id": 4522228,
+            "matchDate": {
+                "utcTime": "2025-04-27T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/malaga-vs-castellon/3csn1s#4522228",
+            "leagueId": 140,
+            "leagueName": "LaLiga2",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10279,
+            "teamName": "Castellon",
+            "opponentTeamId": 9865,
+            "opponentTeamName": "Almeria",
+            "isHomeTeam": true,
+            "id": 4522191,
+            "matchDate": {
+                "utcTime": "2025-04-18T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/almeria-vs-castellon/3ct2ld#4522191",
+            "leagueId": 140,
+            "leagueName": "LaLiga2",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10279,
+            "teamName": "Castellon",
+            "opponentTeamId": 8696,
+            "opponentTeamName": "Racing Santander",
+            "isHomeTeam": false,
+            "id": 4522179,
+            "matchDate": {
+                "utcTime": "2025-04-13T16:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/racing-santander-vs-castellon/2z6yg8#4522179",
+            "leagueId": 140,
+            "leagueName": "LaLiga2",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.1",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 10279,
+            "teamName": "Castellon",
+            "opponentTeamId": 8393,
+            "opponentTeamName": "Albacete",
+            "isHomeTeam": true,
+            "id": 4522207,
+            "matchDate": {
+                "utcTime": "2025-04-04T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/albacete-vs-castellon/2vsp8h#4522207",
+            "leagueId": 140,
+            "leagueName": "LaLiga2",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10279,
+            "teamName": "Castellon",
+            "opponentTeamId": 8554,
+            "opponentTeamName": "Cartagena",
+            "isHomeTeam": false,
+            "id": 4522152,
+            "matchDate": {
+                "utcTime": "2025-03-29T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/cartagena-vs-castellon/2xlf0j#4522152",
+            "leagueId": 140,
+            "leagueName": "LaLiga2",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10279,
+            "teamName": "Castellon",
+            "opponentTeamId": 8581,
+            "opponentTeamName": "Levante",
+            "isHomeTeam": false,
+            "id": 4522146,
+            "matchDate": {
+                "utcTime": "2025-03-23T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/levante-vs-castellon/2xwboj#4522146",
+            "leagueId": 140,
+            "leagueName": "LaLiga2",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10279,
+            "teamName": "Castellon",
+            "opponentTeamId": 9783,
+            "opponentTeamName": "Deportivo La Coruna",
+            "isHomeTeam": true,
+            "id": 4522170,
+            "matchDate": {
+                "utcTime": "2025-03-17T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/deportivo-la-coruna-vs-castellon/3btqjs#4522170",
+            "leagueId": 140,
+            "leagueName": "LaLiga2",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10279,
+            "teamName": "Castellon",
+            "opponentTeamId": 10268,
+            "opponentTeamName": "Elche",
+            "isHomeTeam": false,
+            "id": 4522161,
+            "matchDate": {
+                "utcTime": "2025-03-08T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/elche-vs-castellon/3hotn1#4522161",
+            "leagueId": 140,
+            "leagueName": "LaLiga2",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10279,
+            "teamName": "Castellon",
+            "opponentTeamId": 7876,
+            "opponentTeamName": "Burgos CF",
+            "isHomeTeam": true,
+            "id": 4522124,
+            "matchDate": {
+                "utcTime": "2025-03-01T16:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/burgos-cf-vs-castellon/2q4n4m#4522124",
+            "leagueId": 140,
+            "leagueName": "LaLiga2",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 89,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10279,
+            "teamName": "Castellon",
+            "opponentTeamId": 8372,
+            "opponentTeamName": "Eibar",
+            "isHomeTeam": true,
+            "id": 4522110,
+            "matchDate": {
+                "utcTime": "2025-02-15T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/eibar-vs-castellon/2vkatq#4522110",
+            "leagueId": 140,
+            "leagueName": "LaLiga2",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10279,
+            "teamName": "Castellon",
+            "opponentTeamId": 8474,
+            "opponentTeamName": "Racing de Ferrol",
+            "isHomeTeam": false,
+            "id": 4522116,
+            "matchDate": {
+                "utcTime": "2025-02-08T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/racing-de-ferrol-vs-castellon/2wp6uz#4522116",
+            "leagueId": 140,
+            "leagueName": "LaLiga2",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10279,
+            "teamName": "Castellon",
+            "opponentTeamId": 96925,
+            "opponentTeamName": "SD Huesca",
+            "isHomeTeam": true,
+            "id": 4522065,
+            "matchDate": {
+                "utcTime": "2025-02-02T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/castellon-vs-sd-huesca/2n1bf9j#4522065",
+            "leagueId": 140,
+            "leagueName": "LaLiga2",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10279,
+            "teamName": "Castellon",
+            "opponentTeamId": 8670,
+            "opponentTeamName": "Real Oviedo",
+            "isHomeTeam": false,
+            "id": 4522059,
+            "matchDate": {
+                "utcTime": "2025-01-26T16:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/real-oviedo-vs-castellon/2ywe0d#4522059",
+            "leagueId": 140,
+            "leagueName": "LaLiga2",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10279,
+            "teamName": "Castellon",
+            "opponentTeamId": 7869,
+            "opponentTeamName": "Cordoba",
+            "isHomeTeam": true,
+            "id": 4522082,
+            "matchDate": {
+                "utcTime": "2025-01-19T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/cordoba-vs-castellon/2q1x2v#4522082",
+            "leagueId": 140,
+            "leagueName": "LaLiga2",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10279,
+            "teamName": "Castellon",
+            "opponentTeamId": 9867,
+            "opponentTeamName": "Tenerife",
+            "isHomeTeam": false,
+            "id": 4522036,
+            "matchDate": {
+                "utcTime": "2025-01-11T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/tenerife-vs-castellon/3ctxom#4522036",
+            "leagueId": 140,
+            "leagueName": "LaLiga2",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 955203,
+                        "teamId": 8611,
+                        "team": "FC Twente",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2025-06-23T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "19",
+                        "goals": "3",
+                        "assists": "3",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 955203,
+                        "teamId": 10279,
+                        "team": "Castellon",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2024-08-01T00:00:00",
+                        "endDate": "2025-06-22T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "40",
+                        "goals": "6",
+                        "assists": "3",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 955203,
+                        "teamId": 10235,
+                        "team": "Feyenoord",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2023-07-01T00:00:00",
+                        "endDate": "2024-08-01T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "11",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 955203,
+                        "teamId": 6413,
+                        "team": "PEC Zwolle",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2018-08-09T00:00:00",
+                        "endDate": "2023-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "79",
+                        "goals": "19",
+                        "assists": "10",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "19",
+                        "goals": "3",
+                        "assists": "3",
+                        "rating": {
+                            "rating": "7.2"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 57,
+                                "leagueName": "Eredivisie",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27131,
+                                "goals": "2",
+                                "assists": "1",
+                                "appearances": "17",
+                                "rating": {
+                                    "rating": "7.1"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 235,
+                                "leagueName": "KNVB Cup",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 28512,
+                                "goals": "1",
+                                "assists": "2",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "8.1"
+                                }
+                            }
+                        ],
+                        "teamId": 8611,
+                        "team": "FC Twente",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "40",
+                        "goals": "6",
+                        "assists": "3",
+                        "rating": {
+                            "rating": "7.0"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 140,
+                                "leagueName": "LaLiga2",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23755,
+                                "goals": "6",
+                                "assists": "3",
+                                "appearances": "39",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 138,
+                                "leagueName": "Copa del Rey",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 24269,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            }
+                        ],
+                        "teamId": 10279,
+                        "team": "Castellon",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "11",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 57,
+                                "leagueName": "Eredivisie",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 21111,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "9",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 237,
+                                "leagueName": "Super Cup",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 23522,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 42,
+                                "leagueName": "Champions League",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 20961,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            }
+                        ],
+                        "teamId": 10235,
+                        "team": "Feyenoord",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "37",
+                        "goals": "16",
+                        "assists": "8",
+                        "rating": {
+                            "rating": "8.0"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 111,
+                                "leagueName": "Eerste Divisie",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 17804,
+                                "goals": "16",
+                                "assists": "8",
+                                "appearances": "35",
+                                "rating": {
+                                    "rating": "8.0"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 235,
+                                "leagueName": "KNVB Cup",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 18277,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 6413,
+                        "team": "PEC Zwolle",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2021/2022",
+                        "appearances": "33",
+                        "goals": "3",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.9"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 57,
+                                "leagueName": "Eredivisie",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16412,
+                                "goals": "3",
+                                "assists": "1",
+                                "appearances": "30",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 235,
+                                "leagueName": "KNVB Cup",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16916,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 6413,
+                        "team": "PEC Zwolle",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2020/2021",
+                        "appearances": "9",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.7"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 57,
+                                "leagueName": "Eredivisie",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15295,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "9",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            }
+                        ],
+                        "teamId": 6413,
+                        "team": "PEC Zwolle",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            },
+            "national team": {
+                "teamEntries": [
+                    {
+                        "participantId": 955203,
+                        "teamId": -1,
+                        "team": "Netherlands Under 18",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2018-11-01T00:00:00",
+                        "endDate": "2021-08-27T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": null
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_midfielders",
+        "title": "Stats compared to other midfielders",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.58
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.64
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.4
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.88
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.94
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.7
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "thomas-van-den-belt",
+        "pageurl": "/players/955203/thomas-van-den-belt",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Thomas van den Belt?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Thomas van den Belt is 24 years old. Born on Mon Jun 18 2001."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Thomas van den Belt?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Thomas van den Belt is 178 cm tall. Or 5 ft 10.1 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Thomas van den Belt born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Thomas van den Belt was born Mon Jun 18 2001 and is now 24 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Thomas van den Belt's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Thomas van den Belt's preferred foot is right."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Thomas van den Belt's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Thomas van den Belt's transfer value is estimated to be around €1.7M."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Thomas van den Belt from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Thomas van den Belt is from Netherlands."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Thomas van den Belt scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Thomas van den Belt has scored 2 goals in the Eredivisie."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Thomas van den Belt",
+            "birthDate": "2001-06-18T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/955203/thomas-van-den-belt",
+            "nationality": {
+                "@type": "Country",
+                "name": "Netherlands"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "FC Twente"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "178"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "74"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Eredivisie 2025/2026",
+                    "item": "https://www.fotmob.com/leagues/57/overview/eredivisie-20252026"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "FC Twente",
+                    "item": "https://www.fotmob.com/teams/8611/overview/fc-twente"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Thomas van den Belt",
+                    "item": "https://www.fotmob.com/leagues/955203/overview/thomas-van-den-belt"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025/2026",
+            "tournaments": [
+                {
+                    "name": "Eredivisie",
+                    "tournamentId": 57,
+                    "entryId": "0-0"
+                },
+                {
+                    "name": "KNVB Cup",
+                    "tournamentId": 235,
+                    "entryId": "0-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024/2025",
+            "tournaments": [
+                {
+                    "name": "LaLiga2",
+                    "tournamentId": 140,
+                    "entryId": "1-0"
+                },
+                {
+                    "name": "Copa del Rey",
+                    "tournamentId": 138,
+                    "entryId": "1-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023/2024",
+            "tournaments": [
+                {
+                    "name": "Eredivisie",
+                    "tournamentId": 57,
+                    "entryId": "2-0"
+                },
+                {
+                    "name": "Champions League",
+                    "tournamentId": 42,
+                    "entryId": "2-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022/2023",
+            "tournaments": [
+                {
+                    "name": "Eerste Divisie",
+                    "tournamentId": 111,
+                    "entryId": "3-0"
+                },
+                {
+                    "name": "Super Cup",
+                    "tournamentId": 237,
+                    "entryId": "3-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2021/2022",
+            "tournaments": [
+                {
+                    "name": "Eredivisie",
+                    "tournamentId": 57,
+                    "entryId": "4-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2020/2021",
+            "tournaments": [
+                {
+                    "name": "Eredivisie",
+                    "tournamentId": 57,
+                    "entryId": "5-0"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2836318771,
+                "playerName": "Thomas van den Belt",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "SetPiece",
+                "teamId": 8611,
+                "playerId": 955203,
+                "x": 81.0208737872,
+                "y": 41.9459375,
+                "min": 90,
+                "minAdded": 6,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 36.8975,
+                "goalCrossedZ": 4.8280000072,
+                "expectedGoals": 0.0221379473805428,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.59355260161524,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.530240264329385
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8611,
+                "awayTeamId": 8640,
+                "homeTeamName": "FC Twente",
+                "awayTeamName": "PSV Eindhoven",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4815219,
+                "matchDate": "2025-08-17T12:30:00Z",
+                "teamColor": "#CA0216",
+                "teamColorDark": "#CA0216"
+            },
+            {
+                "id": 2841402807,
+                "playerName": "Thomas van den Belt",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8611,
+                "playerId": 955203,
+                "x": 80.1199029136,
+                "y": 42.813125,
+                "min": 32,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 84.7373786408,
+                "blockedY": 41.888125,
+                "goalCrossedY": 36.44,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0236644558608532,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.354497354497353,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10218,
+                "awayTeamId": 8611,
+                "homeTeamName": "Excelsior",
+                "awayTeamName": "FC Twente",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4815234,
+                "matchDate": "2025-08-30T19:00:00Z",
+                "teamColor": "#CA0216",
+                "teamColorDark": "#CA0216"
+            },
+            {
+                "id": 2841405967,
+                "playerName": "Thomas van den Belt",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8611,
+                "playerId": 955203,
+                "x": 100.25862069,
+                "y": 25.418125,
+                "min": 34,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.1982758622,
+                "blockedY": 30.41625,
+                "goalCrossedY": 33.00875,
+                "goalCrossedZ": 0.1219999994,
+                "expectedGoals": 0.0685873255133629,
+                "expectedGoalsOnTarget": 0.335444629192352,
+                "onGoalShot": {
+                    "x": 1.26223544973545,
+                    "y": 0.0322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10218,
+                "awayTeamId": 8611,
+                "homeTeamName": "Excelsior",
+                "awayTeamName": "FC Twente",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4815234,
+                "matchDate": "2025-08-30T19:00:00Z",
+                "teamColor": "#CA0216",
+                "teamColorDark": "#CA0216"
+            },
+            {
+                "id": 2848135133,
+                "playerName": "Thomas van den Belt",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8611,
+                "playerId": 955203,
+                "x": 92.7,
+                "y": 28.623095237,
+                "min": 76,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 95.7368421041,
+                "blockedY": 30.22,
+                "goalCrossedY": 34.61,
+                "goalCrossedZ": 0.8539999958,
+                "expectedGoals": 0.424101442098618,
+                "expectedGoalsOnTarget": 0.217972472310066,
+                "onGoalShot": {
+                    "x": 0.838624338624339,
+                    "y": 0.225925924814815,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8614,
+                "awayTeamId": 8611,
+                "homeTeamName": "Sparta Rotterdam",
+                "awayTeamName": "FC Twente",
+                "homeScore": 1,
+                "awayScore": 5,
+                "matchId": 4815249,
+                "matchDate": "2025-09-19T18:00:00Z",
+                "teamColor": "#CA0216",
+                "teamColorDark": "#CA0216"
+            },
+            {
+                "id": 2851560825,
+                "playerName": "Thomas van den Belt",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "IndividualPlay",
+                "teamId": 8611,
+                "playerId": 955203,
+                "x": 87.5338235292,
+                "y": 35.75375,
+                "min": 59,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 34.07625,
+                "goalCrossedZ": 4.2197241432,
+                "expectedGoals": 0.0625238195061684,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.987762183050892,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.606674728755762
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8611,
+                "awayTeamId": 6422,
+                "homeTeamName": "FC Twente",
+                "awayTeamName": "Fortuna Sittard",
+                "homeScore": 3,
+                "awayScore": 2,
+                "matchId": 4815259,
+                "matchDate": "2025-09-26T18:00:00Z",
+                "teamColor": "#CA0216",
+                "teamColorDark": "#CA0216"
+            },
+            {
+                "id": 2851584583,
+                "playerName": "Thomas van den Belt",
+                "eventType": "Goal",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8611,
+                "playerId": 955203,
+                "x": 84.3995145632,
+                "y": 33.8475,
+                "min": 78,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 36.5925,
+                "goalCrossedZ": 0.160526315,
+                "expectedGoals": 0.0710473582148552,
+                "expectedGoalsOnTarget": 0.409344434738159,
+                "onGoalShot": {
+                    "x": 0.314153439153439,
+                    "y": 0.0424672791005291,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8611,
+                "awayTeamId": 6422,
+                "homeTeamName": "FC Twente",
+                "awayTeamName": "Fortuna Sittard",
+                "homeScore": 3,
+                "awayScore": 2,
+                "matchId": 4815259,
+                "matchDate": "2025-09-26T18:00:00Z",
+                "teamColor": "#CA0216",
+                "teamColorDark": "#CA0216"
+            },
+            {
+                "id": 2856286277,
+                "playerName": "Thomas van den Belt",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8611,
+                "playerId": 955203,
+                "x": 85.6014705876,
+                "y": 42.350625,
+                "min": 45,
+                "minAdded": 0,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 25.8228125,
+                "goalCrossedZ": 0.2696842092,
+                "expectedGoals": 0.0463064089417458,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.0329800691496924,
+                    "zoomRatio": 0.462261627240417
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8611,
+                "awayTeamId": 9791,
+                "homeTeamName": "FC Twente",
+                "awayTeamName": "Heracles",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4815277,
+                "matchDate": "2025-10-05T10:15:00Z",
+                "teamColor": "#CA0216",
+                "teamColorDark": "#CA0216"
+            },
+            {
+                "id": 2856320961,
+                "playerName": "Thomas van den Belt",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8611,
+                "playerId": 955203,
+                "x": 87.1044117644,
+                "y": 35.3725,
+                "min": 69,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 104.3362068966,
+                "blockedY": 34.83875,
+                "goalCrossedY": 33.2375,
+                "goalCrossedZ": 0.0385263156,
+                "expectedGoals": 0.0833889693021774,
+                "expectedGoalsOnTarget": 0.0962542295455933,
+                "onGoalShot": {
+                    "x": 1.20171957671958,
+                    "y": 0.010192146984127,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8611,
+                "awayTeamId": 9791,
+                "homeTeamName": "FC Twente",
+                "awayTeamName": "Heracles",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4815277,
+                "matchDate": "2025-10-05T10:15:00Z",
+                "teamColor": "#CA0216",
+                "teamColorDark": "#CA0216"
+            },
+            {
+                "id": 2856334579,
+                "playerName": "Thomas van den Belt",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8611,
+                "playerId": 955203,
+                "x": 83.2733009712,
+                "y": 42.46625,
+                "min": 84,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 36.97375,
+                "goalCrossedZ": 0.2054736832,
+                "expectedGoals": 0.0541271828114986,
+                "expectedGoalsOnTarget": 0.472059667110443,
+                "onGoalShot": {
+                    "x": 0.21329365079365,
+                    "y": 0.0543581172486773,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8611,
+                "awayTeamId": 9791,
+                "homeTeamName": "FC Twente",
+                "awayTeamName": "Heracles",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4815277,
+                "matchDate": "2025-10-05T10:15:00Z",
+                "teamColor": "#CA0216",
+                "teamColorDark": "#CA0216"
+            },
+            {
+                "id": 2864506425,
+                "playerName": "Thomas van den Belt",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8611,
+                "playerId": 955203,
+                "x": 95.640350876,
+                "y": 44.5612738809,
+                "min": 13,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 97.7631578942,
+                "blockedY": 42.2928125,
+                "goalCrossedY": 33.77125,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0467476360499859,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.06051587301587,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8611,
+                "awayTeamId": 8593,
+                "homeTeamName": "FC Twente",
+                "awayTeamName": "Ajax",
+                "homeScore": 2,
+                "awayScore": 3,
+                "matchId": 4815298,
+                "matchDate": "2025-10-26T11:15:00Z",
+                "teamColor": "#CA0216",
+                "teamColorDark": "#CA0216"
+            },
+            {
+                "id": 2864509325,
+                "playerName": "Thomas van den Belt",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8611,
+                "playerId": 955203,
+                "x": 88.6,
+                "y": 30.316,
+                "min": 19,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 93,
+                "blockedY": 30.95,
+                "goalCrossedY": 33.2375,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0790584534406662,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.20171957671958,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8611,
+                "awayTeamId": 8593,
+                "homeTeamName": "FC Twente",
+                "awayTeamName": "Ajax",
+                "homeScore": 2,
+                "awayScore": 3,
+                "matchId": 4815298,
+                "matchDate": "2025-10-26T11:15:00Z",
+                "teamColor": "#CA0216",
+                "teamColorDark": "#CA0216"
+            },
+            {
+                "id": 2864510957,
+                "playerName": "Thomas van den Belt",
+                "eventType": "AttemptSaved",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 8611,
+                "playerId": 955203,
+                "x": 97.9561403504,
+                "y": 34.38125,
+                "min": 22,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.6724137932,
+                "blockedY": 33.61875,
+                "goalCrossedY": 33.31375,
+                "goalCrossedZ": 1.829999991,
+                "expectedGoals": 0.220652058720589,
+                "expectedGoalsOnTarget": 0.249998807907104,
+                "onGoalShot": {
+                    "x": 1.18154761904762,
+                    "y": 0.484126981746032,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8611,
+                "awayTeamId": 8593,
+                "homeTeamName": "FC Twente",
+                "awayTeamName": "Ajax",
+                "homeScore": 2,
+                "awayScore": 3,
+                "matchId": 4815298,
+                "matchDate": "2025-10-26T11:15:00Z",
+                "teamColor": "#CA0216",
+                "teamColorDark": "#CA0216"
+            },
+            {
+                "id": 2864544983,
+                "playerName": "Thomas van den Belt",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8611,
+                "playerId": 955203,
+                "x": 87.1044117644,
+                "y": 41.656875,
+                "min": 50,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 93.4,
+                "blockedY": 38.78857143,
+                "goalCrossedY": 34,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0462693907320499,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8611,
+                "awayTeamId": 8593,
+                "homeTeamName": "FC Twente",
+                "awayTeamName": "Ajax",
+                "homeScore": 2,
+                "awayScore": 3,
+                "matchId": 4815298,
+                "matchDate": "2025-10-26T11:15:00Z",
+                "teamColor": "#CA0216",
+                "teamColorDark": "#CA0216"
+            },
+            {
+                "id": 2864558873,
+                "playerName": "Thomas van den Belt",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8611,
+                "playerId": 955203,
+                "x": 85.279411764,
+                "y": 39.797142858,
+                "min": 68,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 27.362380952,
+                "goalCrossedZ": 0.4430526294,
+                "expectedGoals": 0.0339446365833282,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.0667487281502691,
+                    "zoomRatio": 0.569481311395682
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8611,
+                "awayTeamId": 8593,
+                "homeTeamName": "FC Twente",
+                "awayTeamName": "Ajax",
+                "homeScore": 2,
+                "awayScore": 3,
+                "matchId": 4815298,
+                "matchDate": "2025-10-26T11:15:00Z",
+                "teamColor": "#CA0216",
+                "teamColorDark": "#CA0216"
+            },
+            {
+                "id": 2870176617,
+                "playerName": "Thomas van den Belt",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8611,
+                "playerId": 955203,
+                "x": 85.1720588228,
+                "y": 39.545000001,
+                "min": 45,
+                "minAdded": 2,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 26.4009375,
+                "goalCrossedZ": 2.509,
+                "expectedGoals": 0.0550769492983818,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.33017230743924,
+                    "zoomRatio": 0.497429781634248
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8611,
+                "awayTeamId": 6414,
+                "homeTeamName": "FC Twente",
+                "awayTeamName": "Telstar",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4815313,
+                "matchDate": "2025-11-07T19:00:00Z",
+                "teamColor": "#CA0216",
+                "teamColorDark": "#CA0216"
+            },
+            {
+                "id": 2875303539,
+                "playerName": "Thomas van den Belt",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8611,
+                "playerId": 955203,
+                "x": 91.3,
+                "y": 28.286904761,
+                "min": 37,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 40.301428572,
+                "goalCrossedZ": 0.2696842092,
+                "expectedGoals": 0.182463243603706,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": -2.22044604925e-16,
+                    "y": 0.0427973127233918,
+                    "zoomRatio": 0.599863976368184
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6601,
+                "awayTeamId": 8611,
+                "homeTeamName": "FC Volendam",
+                "awayTeamName": "FC Twente",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4815326,
+                "matchDate": "2025-11-22T17:45:00Z",
+                "teamColor": "#CA0216",
+                "teamColorDark": "#CA0216"
+            },
+            {
+                "id": 2875336661,
+                "playerName": "Thomas van den Belt",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8611,
+                "playerId": 955203,
+                "x": 92.5,
+                "y": 44.0007643265,
+                "min": 58,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 26.111875,
+                "goalCrossedZ": 0.9824210478,
+                "expectedGoals": 0.113689817488194,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.124544305243642,
+                    "zoomRatio": 0.479201331114809
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6601,
+                "awayTeamId": 8611,
+                "homeTeamName": "FC Volendam",
+                "awayTeamName": "FC Twente",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4815326,
+                "matchDate": "2025-11-22T17:45:00Z",
+                "teamColor": "#CA0216",
+                "teamColorDark": "#CA0216"
+            },
+            {
+                "id": 2875350429,
+                "playerName": "Thomas van den Belt",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8611,
+                "playerId": 955203,
+                "x": 88.6,
+                "y": 33.31375,
+                "min": 71,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 100.8275862072,
+                "blockedY": 33.31375,
+                "goalCrossedY": 34.4575,
+                "goalCrossedZ": 0.4045263138,
+                "expectedGoals": 0.124997675418854,
+                "expectedGoalsOnTarget": 0.0967333540320396,
+                "onGoalShot": {
+                    "x": 0.878968253968253,
+                    "y": 0.107017543333333,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6601,
+                "awayTeamId": 8611,
+                "homeTeamName": "FC Volendam",
+                "awayTeamName": "FC Twente",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4815326,
+                "matchDate": "2025-11-22T17:45:00Z",
+                "teamColor": "#CA0216",
+                "teamColorDark": "#CA0216"
+            },
+            {
+                "id": 2878582159,
+                "playerName": "Thomas van den Belt",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8611,
+                "playerId": 955203,
+                "x": 96.8947368413,
+                "y": 32.0175,
+                "min": 34,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 33.5425,
+                "goalCrossedZ": 7.1133793248,
+                "expectedGoals": 0.507558703422546,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.04355753513116,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.359885208296828
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8611,
+                "awayTeamId": 10229,
+                "homeTeamName": "FC Twente",
+                "awayTeamName": "AZ Alkmaar",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4815344,
+                "matchDate": "2025-11-30T15:45:00Z",
+                "teamColor": "#CA0216",
+                "teamColorDark": "#CA0216"
+            },
+            {
+                "id": 2880845439,
+                "playerName": "Thomas van den Belt",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8611,
+                "playerId": 955203,
+                "x": 90.9,
+                "y": 42.1771875,
+                "min": 44,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 92.6,
+                "blockedY": 41.888125,
+                "goalCrossedY": 35.9825,
+                "goalCrossedZ": 0.5329473658,
+                "expectedGoals": 0.0336892679333687,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.4755291005291,
+                    "y": 0.140991366613757,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9908,
+                "awayTeamId": 8611,
+                "homeTeamName": "FC Utrecht",
+                "awayTeamName": "FC Twente",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4815356,
+                "matchDate": "2025-12-07T11:15:00Z",
+                "teamColor": "#CA0216",
+                "teamColorDark": "#CA0216"
+            },
+            {
+                "id": 2880860617,
+                "playerName": "Thomas van den Belt",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "ThrowInSetPiece",
+                "teamId": 8611,
+                "playerId": 955203,
+                "x": 89.9,
+                "y": 32.85625,
+                "min": 48,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 92.8,
+                "blockedY": 33.00875,
+                "goalCrossedY": 33.8475,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0594696514308453,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.04034391534392,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9908,
+                "awayTeamId": 8611,
+                "homeTeamName": "FC Utrecht",
+                "awayTeamName": "FC Twente",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4815356,
+                "matchDate": "2025-12-07T11:15:00Z",
+                "teamColor": "#CA0216",
+                "teamColorDark": "#CA0216"
+            },
+            {
+                "id": 2880881443,
+                "playerName": "Thomas van den Belt",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8611,
+                "playerId": 955203,
+                "x": 78.9936893216,
+                "y": 36.745,
+                "min": 78,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 28.959285713,
+                "goalCrossedZ": 0.5329473658,
+                "expectedGoals": 0.0253082402050495,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.105728540729728,
+                    "zoomRatio": 0.749893722353719
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9908,
+                "awayTeamId": 8611,
+                "homeTeamName": "FC Utrecht",
+                "awayTeamName": "FC Twente",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4815356,
+                "matchDate": "2025-12-07T11:15:00Z",
+                "teamColor": "#CA0216",
+                "teamColorDark": "#CA0216"
+            },
+            {
+                "id": 2880889195,
+                "playerName": "Thomas van den Belt",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 8611,
+                "playerId": 955203,
+                "x": 103.2931034484,
+                "y": 32.0175,
+                "min": 86,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 104.525862069,
+                "blockedY": 32.9325,
+                "goalCrossedY": 33.2375,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.529623031616211,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.20171957671958,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9908,
+                "awayTeamId": 8611,
+                "homeTeamName": "FC Utrecht",
+                "awayTeamName": "FC Twente",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4815356,
+                "matchDate": "2025-12-07T11:15:00Z",
+                "teamColor": "#CA0216",
+                "teamColorDark": "#CA0216"
+            },
+            {
+                "id": 2883237913,
+                "playerName": "Thomas van den Belt",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8611,
+                "playerId": 955203,
+                "x": 83.6111650488,
+                "y": 31.865,
+                "min": 6,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 42.350625,
+                "goalCrossedZ": 0.2696842092,
+                "expectedGoals": 0.0928449332714081,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.0322950927864681,
+                    "zoomRatio": 0.452660728987352
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8611,
+                "awayTeamId": 6433,
+                "homeTeamName": "FC Twente",
+                "awayTeamName": "Go Ahead Eagles",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4815365,
+                "matchDate": "2025-12-14T13:30:00Z",
+                "teamColor": "#CA0216",
+                "teamColorDark": "#CA0216"
+            },
+            {
+                "id": 2883262225,
+                "playerName": "Thomas van den Belt",
+                "eventType": "Post",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 8611,
+                "playerId": 955203,
+                "x": 101.3017241382,
+                "y": 37.66,
+                "min": 37,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 36.82125,
+                "goalCrossedZ": 2.458,
+                "expectedGoals": 0.204071834683418,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.253637566137564,
+                    "y": 0.65026455026455,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8611,
+                "awayTeamId": 6433,
+                "homeTeamName": "FC Twente",
+                "awayTeamName": "Go Ahead Eagles",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4815365,
+                "matchDate": "2025-12-14T13:30:00Z",
+                "teamColor": "#CA0216",
+                "teamColorDark": "#CA0216"
+            },
+            {
+                "id": 2883262291,
+                "playerName": "Thomas van den Belt",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8611,
+                "playerId": 955203,
+                "x": 99.5948275866,
+                "y": 39.208809525,
+                "min": 37,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 101.1120689658,
+                "blockedY": 30.7975,
+                "goalCrossedY": 25.99625,
+                "goalCrossedZ": 0.9824210478,
+                "expectedGoals": 0.130280166864395,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.122745094212088,
+                    "zoomRatio": 0.472278619397158
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8611,
+                "awayTeamId": 6433,
+                "homeTeamName": "FC Twente",
+                "awayTeamName": "Go Ahead Eagles",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4815365,
+                "matchDate": "2025-12-14T13:30:00Z",
+                "teamColor": "#CA0216",
+                "teamColorDark": "#CA0216"
+            },
+            {
+                "id": 2883268611,
+                "playerName": "Thomas van den Belt",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8611,
+                "playerId": 955203,
+                "x": 79.3315533992,
+                "y": 50.5867515907,
+                "min": 43,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 26.4009375,
+                "goalCrossedZ": 1.2456842044,
+                "expectedGoals": 0.0128276608884335,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.163926037507916,
+                    "zoomRatio": 0.497429781634248
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8611,
+                "awayTeamId": 6433,
+                "homeTeamName": "FC Twente",
+                "awayTeamName": "Go Ahead Eagles",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4815365,
+                "matchDate": "2025-12-14T13:30:00Z",
+                "teamColor": "#CA0216",
+                "teamColorDark": "#CA0216"
+            },
+            {
+                "id": 2885283691,
+                "playerName": "Thomas van den Belt",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8611,
+                "playerId": 955203,
+                "x": 86.9970588232,
+                "y": 34.07625,
+                "min": 7,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 102.629310345,
+                "blockedY": 33.695,
+                "goalCrossedY": 34.99125,
+                "goalCrossedZ": 0.1219999994,
+                "expectedGoals": 0.130978494882584,
+                "expectedGoalsOnTarget": 0.121262833476067,
+                "onGoalShot": {
+                    "x": 0.73776455026455,
+                    "y": 0.0322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10235,
+                "awayTeamId": 8611,
+                "homeTeamName": "Feyenoord",
+                "awayTeamName": "FC Twente",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4815370,
+                "matchDate": "2025-12-21T13:30:00Z",
+                "teamColor": "#CA0216",
+                "teamColorDark": "#CA0216"
+            },
+            {
+                "id": 2885292721,
+                "playerName": "Thomas van den Belt",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 8611,
+                "playerId": 955203,
+                "x": 97.9561403504,
+                "y": 50.4466242021,
+                "min": 18,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 38.78857143,
+                "goalCrossedZ": 0.2696842092,
+                "expectedGoals": 0.036990012973547,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.0563183014271127,
+                    "zoomRatio": 0.78937947470484
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10235,
+                "awayTeamId": 8611,
+                "homeTeamName": "Feyenoord",
+                "awayTeamName": "FC Twente",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4815370,
+                "matchDate": "2025-12-21T13:30:00Z",
+                "teamColor": "#CA0216",
+                "teamColorDark": "#CA0216"
+            },
+            {
+                "id": 2885375809,
+                "playerName": "Thomas van den Belt",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8611,
+                "playerId": 955203,
+                "x": 86.9970588232,
+                "y": 44.7014012695,
+                "min": 90,
+                "minAdded": 4,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 90.6,
+                "blockedY": 42.5240625,
+                "goalCrossedY": 32.6275,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0525650903582573,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.36309523809524,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10235,
+                "awayTeamId": 8611,
+                "homeTeamName": "Feyenoord",
+                "awayTeamName": "FC Twente",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4815370,
+                "matchDate": "2025-12-21T13:30:00Z",
+                "teamColor": "#CA0216",
+                "teamColorDark": "#CA0216"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0.17077798861480076,
+                            "percentileRank": 72.97297297297297,
+                            "percentileRankPer90": 78.37837837837837,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.3030028515115408,
+                            "percentileRank": 95.94594594594594,
+                            "percentileRankPer90": 94.5945945945946,
+                            "statFormat": "fraction",
+                            "statValue": "3.55",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.17069259563026212,
+                            "percentileRank": 82.43243243243244,
+                            "percentileRankPer90": 82.43243243243244,
+                            "statFormat": "fraction",
+                            "statValue": "2.00",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.3030028515115408,
+                            "percentileRank": 97.2972972972973,
+                            "percentileRankPer90": 94.5945945945946,
+                            "statFormat": "fraction",
+                            "statValue": "3.55",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 2.5616698292220113,
+                            "percentileRank": 94.5945945945946,
+                            "percentileRankPer90": 93.24324324324324,
+                            "statFormat": "number",
+                            "statValue": "30",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.683111954459203,
+                            "percentileRank": 90.54054054054053,
+                            "percentileRankPer90": 85.13513513513513,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0.08538899430740038,
+                            "percentileRank": 47.2972972972973,
+                            "percentileRankPer90": 59.45945945945946,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.12219300419374932,
+                            "percentileRank": 74.32432432432432,
+                            "percentileRankPer90": 56.75675675675676,
+                            "statFormat": "fraction",
+                            "statValue": "1.43",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 36.631878557874764,
+                            "percentileRank": 70.27027027027027,
+                            "percentileRankPer90": 55.4054054054054,
+                            "statFormat": "number",
+                            "statValue": "429",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 81.55893536121673,
+                            "percentileRank": 32.432432432432435,
+                            "percentileRankPer90": 32.432432432432435,
+                            "statFormat": "percent",
+                            "statValue": "81.6",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 1.110056925996205,
+                            "percentileRank": 47.2972972972973,
+                            "percentileRankPer90": 24.324324324324326,
+                            "statFormat": "number",
+                            "statValue": "13",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 43.333333333333336,
+                            "percentileRank": 27.027027027027028,
+                            "percentileRankPer90": 27.027027027027028,
+                            "statFormat": "percent",
+                            "statValue": "43.3",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 1.110056925996205,
+                            "percentileRank": 72.97297297297297,
+                            "percentileRankPer90": 56.75675675675676,
+                            "statFormat": "number",
+                            "statValue": "13",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 0.08538899430740038,
+                            "percentileRank": 37.83783783783784,
+                            "percentileRankPer90": 45.94594594594595,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 14.285714285714286,
+                            "percentileRank": 40.54054054054054,
+                            "percentileRankPer90": 40.54054054054054,
+                            "statFormat": "percent",
+                            "statValue": "14.3",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 0.5123339658444023,
+                            "percentileRank": 60.810810810810814,
+                            "percentileRankPer90": 51.35135135135135,
+                            "statFormat": "number",
+                            "statValue": "6",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 60,
+                            "percentileRank": 74.32432432432432,
+                            "percentileRankPer90": 74.32432432432432,
+                            "statFormat": "percent",
+                            "statValue": "60.0",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 59.94307400379506,
+                            "percentileRank": 68.91891891891892,
+                            "percentileRankPer90": 54.054054054054056,
+                            "statFormat": "number",
+                            "statValue": "702",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 3.159392789373814,
+                            "percentileRank": 91.8918918918919,
+                            "percentileRankPer90": 87.83783783783784,
+                            "statFormat": "number",
+                            "statValue": "37",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 0.3415559772296015,
+                            "percentileRank": 52.702702702702695,
+                            "percentileRankPer90": 87.83783783783784,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 0.5123339658444023,
+                            "percentileRank": 37.83783783783784,
+                            "percentileRankPer90": 16.216216216216218,
+                            "statFormat": "number",
+                            "statValue": "6",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 1.9639468690702087,
+                            "percentileRank": 59.45945945945946,
+                            "percentileRankPer90": 35.13513513513514,
+                            "statFormat": "number",
+                            "statValue": "23",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 4.44022770398482,
+                            "percentileRank": 58.108108108108105,
+                            "percentileRankPer90": 37.83783783783784,
+                            "statFormat": "number",
+                            "statValue": "52",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 61.1764705882353,
+                            "percentileRank": 86.48648648648648,
+                            "percentileRankPer90": 86.48648648648648,
+                            "statFormat": "percent",
+                            "statValue": "61.2",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 1.4516129032258065,
+                            "percentileRank": 82.43243243243244,
+                            "percentileRankPer90": 72.97297297297297,
+                            "statFormat": "number",
+                            "statValue": "17",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 62.96296296296296,
+                            "percentileRank": 78.37837837837837,
+                            "percentileRankPer90": 78.37837837837837,
+                            "statFormat": "percent",
+                            "statValue": "63.0",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 1.110056925996205,
+                            "percentileRank": 66.21621621621621,
+                            "percentileRankPer90": 54.054054054054056,
+                            "statFormat": "number",
+                            "statValue": "13",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "blocked_shots",
+                            "per90": 0.08538899430740038,
+                            "percentileRank": 20.27027027027027,
+                            "percentileRankPer90": 21.62162162162162,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Blocked scoring attempt"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 0.8538899430740038,
+                            "percentileRank": 52.702702702702695,
+                            "percentileRankPer90": 29.72972972972973,
+                            "statFormat": "number",
+                            "statValue": "10",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 5.208728652751423,
+                            "percentileRank": 67.56756756756756,
+                            "percentileRankPer90": 62.16216216216216,
+                            "statFormat": "number",
+                            "statValue": "61",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 0.9392789373814042,
+                            "percentileRank": 89.1891891891892,
+                            "percentileRankPer90": 87.83783783783784,
+                            "statFormat": "number",
+                            "statValue": "11",
+                            "title": "Possession won final 3rd"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 0.4269449715370019,
+                            "percentileRank": 50,
+                            "percentileRankPer90": 86.48648648648648,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0.17077798861480076,
+                            "percentileRank": 21.62162162162162,
+                            "percentileRankPer90": 45.94594594594595,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0.17077798861480076,
+                    "percentileRank": 72.97297297297297,
+                    "percentileRankPer90": 78.37837837837837,
+                    "statFormat": "number",
+                    "statValue": "2",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0.08538899430740038,
+                    "percentileRank": 47.2972972972973,
+                    "percentileRankPer90": 59.45945945945946,
+                    "statFormat": "number",
+                    "statValue": "1",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 7.080588235294118,
+                    "percentileRank": 70.27027027027027,
+                    "percentileRankPer90": 70.27027027027027,
+                    "statFormat": "fraction",
+                    "statValue": "7.08",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 17,
+                    "percentileRank": 100,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "17",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 13,
+                    "percentileRank": 62.16216216216216,
+                    "percentileRankPer90": 79.72972972972973,
+                    "statFormat": "number",
+                    "statValue": "13",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 62.16216216216216,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "1054",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

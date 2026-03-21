@@ -1,0 +1,2326 @@
+{
+    "id": 1231090,
+    "name": "Mohamed Belloumi",
+    "birthDate": {
+        "utcTime": "2002-06-01T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2028-06-30T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 8667,
+        "teamName": "Hull City",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#ED8B00",
+            "colorAlternate": "#fd9416",
+            "colorAway": "#000000",
+            "colorAwayAlternate": "#ffffff"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Right Midfielder",
+                    "key": "rightmidfielder"
+                },
+                "strPosShort": {
+                    "label": "RM",
+                    "key": "rightmidfielder_short"
+                },
+                "occurences": 2,
+                "position": "72",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.42,
+                    "ratio": 0.6000000000000001
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Right Winger",
+                    "key": "rightwinger"
+                },
+                "strPosShort": {
+                    "label": "RW",
+                    "key": "rightwinger_short"
+                },
+                "occurences": 2,
+                "position": "83",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.26
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Attacking Midfielder",
+                    "key": "centerattackingmidfielder"
+                },
+                "strPosShort": {
+                    "label": "AM",
+                    "key": "centerattackingmidfielder_short"
+                },
+                "occurences": 1,
+                "position": "85",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            }
+        ],
+        "primaryPosition": {
+            "label": "Right Winger",
+            "key": "rightwinger"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Right Midfielder",
+                "key": "rightmidfielder"
+            }
+        ]
+    },
+    "injuryInformation": {
+        "name": "Hamstring injury",
+        "key": "injury_42",
+        "expectedReturn": {
+            "expectedReturnKey": "expected_return_date_late",
+            "expectedReturnDateParam": "January 2026",
+            "expectedReturnFallback": "Late January 2026"
+        },
+        "lastUpdated": {
+            "utcTime": "2025-12-26T00:00:00.000Z",
+            "timezone": null
+        }
+    },
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 177,
+                "key": null,
+                "fallback": "177 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 10,
+                "options": {},
+                "key": null,
+                "fallback": 10
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 23,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "23"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "left",
+                "fallback": "Left"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Algeria"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "ALG"
+            },
+            "countryCode": "ALG"
+        },
+        {
+            "value": {
+                "numberValue": 3802681,
+                "key": null,
+                "fallback": "€3.8M"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1845936000000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2028-06-30T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 48,
+        "leagueName": "Championship",
+        "season": "2025/2026",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 1
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 3
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 5
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 12
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 518
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 6.94
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 1
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": {
+        "playerTrophies": [],
+        "coachTrophies": []
+    },
+    "recentMatches": [
+        {
+            "teamId": 8667,
+            "teamName": "Hull City",
+            "opponentTeamId": 10163,
+            "opponentTeamName": "Sheffield Wednesday",
+            "isHomeTeam": false,
+            "id": 4825306,
+            "matchDate": {
+                "utcTime": "2025-12-26T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/hull-city-vs-sheffield-wednesday/2xk7ic#4825306",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 72,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8667,
+            "teamName": "Hull City",
+            "opponentTeamId": 8659,
+            "opponentTeamName": "West Bromwich Albion",
+            "isHomeTeam": true,
+            "id": 4825290,
+            "matchDate": {
+                "utcTime": "2025-12-20T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/west-bromwich-albion-vs-hull-city/2hdfis#4825290",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 72,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8667,
+            "teamName": "Hull City",
+            "opponentTeamId": 10004,
+            "opponentTeamName": "Millwall",
+            "isHomeTeam": false,
+            "id": 4825278,
+            "matchDate": {
+                "utcTime": "2025-12-13T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/hull-city-vs-millwall/2vsb1f#4825278",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 73,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8667,
+            "teamName": "Hull City",
+            "opponentTeamId": 9841,
+            "opponentTeamName": "Wrexham",
+            "isHomeTeam": true,
+            "id": 4825272,
+            "matchDate": {
+                "utcTime": "2025-12-10T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/hull-city-vs-wrexham/2tzdun#4825272",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 70,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8667,
+            "teamName": "Hull City",
+            "opponentTeamId": 8549,
+            "opponentTeamName": "Middlesbrough",
+            "isHomeTeam": true,
+            "id": 4825253,
+            "matchDate": {
+                "utcTime": "2025-12-05T21:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/middlesbrough-vs-hull-city/2g8pkr#4825253",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 4,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8667,
+            "teamName": "Hull City",
+            "opponentTeamId": 10194,
+            "opponentTeamName": "Stoke City",
+            "isHomeTeam": false,
+            "id": 4825246,
+            "matchDate": {
+                "utcTime": "2025-11-29T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/hull-city-vs-stoke-city/2xwqau#4825246",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 2,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.5",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 8667,
+            "teamName": "Hull City",
+            "opponentTeamId": 9902,
+            "opponentTeamName": "Ipswich Town",
+            "isHomeTeam": true,
+            "id": 4825225,
+            "matchDate": {
+                "utcTime": "2025-11-25T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/hull-city-vs-ipswich-town/2unmhn#4825225",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 26,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8667,
+            "teamName": "Hull City",
+            "opponentTeamId": 10172,
+            "opponentTeamName": "Queens Park Rangers",
+            "isHomeTeam": false,
+            "id": 4825223,
+            "matchDate": {
+                "utcTime": "2025-11-22T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/hull-city-vs-queens-park-rangers/2xnub3#4825223",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 18,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8667,
+            "teamName": "Hull City",
+            "opponentTeamId": 8462,
+            "opponentTeamName": "Portsmouth",
+            "isHomeTeam": true,
+            "id": 4825202,
+            "matchDate": {
+                "utcTime": "2025-11-08T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/portsmouth-vs-hull-city/2fcorc#4825202",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8667,
+            "teamName": "Hull City",
+            "opponentTeamId": 8466,
+            "opponentTeamName": "Southampton",
+            "isHomeTeam": true,
+            "id": 4825097,
+            "matchDate": {
+                "utcTime": "2025-09-20T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/southampton-vs-hull-city/2fe5mu#4825097",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 44,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8667,
+            "teamName": "Hull City",
+            "opponentTeamId": 10003,
+            "opponentTeamName": "Swansea City",
+            "isHomeTeam": false,
+            "id": 4825089,
+            "matchDate": {
+                "utcTime": "2025-09-13T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/hull-city-vs-swansea-city/2vrwms#4825089",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 26,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8667,
+            "teamName": "Hull City",
+            "opponentTeamId": 8427,
+            "opponentTeamName": "Bristol City",
+            "isHomeTeam": false,
+            "id": 4825070,
+            "matchDate": {
+                "utcTime": "2025-08-30T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/bristol-city-vs-hull-city/2ezumo#4825070",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 2,
+            "minutesPlayed": 22,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8667,
+            "teamName": "Hull City",
+            "opponentTeamId": 8655,
+            "opponentTeamName": "Blackburn Rovers",
+            "isHomeTeam": true,
+            "id": 4825061,
+            "matchDate": {
+                "utcTime": "2025-08-23T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/blackburn-rovers-vs-hull-city/2hby1u#4825061",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 5,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 1231090,
+                        "teamId": 8667,
+                        "team": "Hull City",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2024-08-30T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "22",
+                        "goals": "3",
+                        "assists": "5",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1231090,
+                        "teamId": 6004,
+                        "team": "Farense",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        },
+                        "startDate": "2022-11-08T00:00:00",
+                        "endDate": "2024-08-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "41",
+                        "goals": "7",
+                        "assists": "5",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1231090,
+                        "teamId": 101636,
+                        "team": "MC Oran",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2020-07-01T00:00:00",
+                        "endDate": "2022-07-01T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "29",
+                        "goals": "3",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "12",
+                        "goals": "1",
+                        "assists": "3",
+                        "rating": {
+                            "rating": "6.9"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 48,
+                                "leagueName": "Championship",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27195,
+                                "goals": "1",
+                                "assists": "3",
+                                "appearances": "12",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            }
+                        ],
+                        "teamId": 8667,
+                        "team": "Hull City",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "10",
+                        "goals": "2",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "7.4"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 48,
+                                "leagueName": "Championship",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23744,
+                                "goals": "2",
+                                "assists": "2",
+                                "appearances": "10",
+                                "rating": {
+                                    "rating": "7.4"
+                                }
+                            }
+                        ],
+                        "teamId": 8667,
+                        "team": "Hull City",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.6"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 61,
+                                "leagueName": "Liga Portugal",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23826,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "6.6"
+                                }
+                            }
+                        ],
+                        "teamId": 6004,
+                        "team": "Farense",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "35",
+                        "goals": "7",
+                        "assists": "5",
+                        "rating": {
+                            "rating": "7.0"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 61,
+                                "leagueName": "Liga Portugal",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 21251,
+                                "goals": "7",
+                                "assists": "4",
+                                "appearances": "33",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Taça da Liga",
+                                "seasonName": "2023/2024",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 6004,
+                        "team": "Farense",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Taça de Portugal",
+                                "seasonName": "2022/2023",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Segunda Liga",
+                                "seasonName": "2022/2023",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Taça da Liga",
+                                "seasonName": "2022/2023",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 6004,
+                        "team": "Farense",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2020/2021",
+                        "appearances": "29",
+                        "goals": "3",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 516,
+                                "leagueName": "Ligue 1",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15799,
+                                "goals": "3",
+                                "assists": "undefined",
+                                "appearances": "28",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Coupe de la Ligue",
+                                "seasonName": "2020/2021",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 101636,
+                        "team": "MC Oran",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            },
+            "youth": {
+                "teamEntries": [
+                    {
+                        "participantId": 1231090,
+                        "teamId": -1,
+                        "team": "Hull City Under 21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2025-07-01T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "1",
+                        "goals": "2",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "1",
+                        "goals": "2",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Premier League Cup",
+                                "seasonName": "2025/2026",
+                                "tournamentId": -1,
+                                "goals": "2",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": -1,
+                        "team": "Hull City Under 21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            },
+            "national team": {
+                "teamEntries": [
+                    {
+                        "participantId": 1231090,
+                        "teamId": 6317,
+                        "team": "Algeria",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2021-06-16T00:00:00",
+                        "endDate": "2025-03-14T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2021",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2021",
+                                "tournamentId": 15943,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 6317,
+                        "team": "Algeria",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_att_mid_wingers",
+        "title": "Stats compared to other attacking midfielders/wingers",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.88
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.53
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.85
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.38
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.95
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.72
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "mohamed-belloumi",
+        "pageurl": "/players/1231090/mohamed-belloumi",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Mohamed Belloumi?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Mohamed Belloumi is 23 years old. Born on Sat Jun 01 2002."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Mohamed Belloumi?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Mohamed Belloumi is 177 cm tall. Or 5 ft 9.7 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Mohamed Belloumi born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Mohamed Belloumi was born Sat Jun 01 2002 and is now 23 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Mohamed Belloumi's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Mohamed Belloumi's preferred foot is left."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Mohamed Belloumi's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Mohamed Belloumi's transfer value is estimated to be around €3.8M."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Mohamed Belloumi from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Mohamed Belloumi is from Algeria."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Mohamed Belloumi scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Mohamed Belloumi has scored 1 goals in the Championship."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Mohamed Belloumi",
+            "birthDate": "2002-06-01T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/1231090/mohamed-belloumi",
+            "nationality": {
+                "@type": "Country",
+                "name": "Algeria"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Hull City"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "177"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "71"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Championship 2025/2026",
+                    "item": "https://www.fotmob.com/leagues/48/overview/championship-20252026"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Hull City",
+                    "item": "https://www.fotmob.com/teams/8667/overview/hull-city"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Mohamed Belloumi",
+                    "item": "https://www.fotmob.com/leagues/1231090/overview/mohamed-belloumi"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025/2026",
+            "tournaments": [
+                {
+                    "name": "Championship",
+                    "tournamentId": 48,
+                    "entryId": "0-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024/2025",
+            "tournaments": [
+                {
+                    "name": "Championship",
+                    "tournamentId": 48,
+                    "entryId": "1-0"
+                },
+                {
+                    "name": "Liga Portugal",
+                    "tournamentId": 61,
+                    "entryId": "1-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023/2024",
+            "tournaments": [
+                {
+                    "name": "Liga Portugal",
+                    "tournamentId": 61,
+                    "entryId": "2-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2020/2021",
+            "tournaments": [
+                {
+                    "name": "Ligue 1",
+                    "tournamentId": 516,
+                    "entryId": "3-0"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2841090891,
+                "playerName": "Mohamed Belloumi",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8667,
+                "playerId": 1231090,
+                "x": 72.9121359248,
+                "y": 28.454999999,
+                "min": 74,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 104.051724138,
+                "blockedY": 33.695,
+                "goalCrossedY": 36.21125,
+                "goalCrossedZ": 0.2054736832,
+                "expectedGoals": 0.0118093639612198,
+                "expectedGoalsOnTarget": 0.048473808914423,
+                "onGoalShot": {
+                    "x": 0.415013227513228,
+                    "y": 0.0543581172486773,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8427,
+                "awayTeamId": 8667,
+                "homeTeamName": "Bristol City",
+                "awayTeamName": "Hull City",
+                "homeScore": 4,
+                "awayScore": 2,
+                "matchId": 4825070,
+                "matchDate": "2025-08-30T14:00:00Z",
+                "teamColor": "#ED8B00",
+                "teamColorDark": "#fd9416"
+            },
+            {
+                "id": 2841104423,
+                "playerName": "Mohamed Belloumi",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8667,
+                "playerId": 1231090,
+                "x": 87.3191176468,
+                "y": 21.6871337616,
+                "min": 81,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.6724137932,
+                "blockedY": 31.94125,
+                "goalCrossedY": 35.90625,
+                "goalCrossedZ": 0.3659999982,
+                "expectedGoals": 0.0629394873976707,
+                "expectedGoalsOnTarget": 0.207367226481438,
+                "onGoalShot": {
+                    "x": 0.495701058201058,
+                    "y": 0.0968253963492064,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8427,
+                "awayTeamId": 8667,
+                "homeTeamName": "Bristol City",
+                "awayTeamName": "Hull City",
+                "homeScore": 4,
+                "awayScore": 2,
+                "matchId": 4825070,
+                "matchDate": "2025-08-30T14:00:00Z",
+                "teamColor": "#ED8B00",
+                "teamColorDark": "#fd9416"
+            },
+            {
+                "id": 2841107331,
+                "playerName": "Mohamed Belloumi",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8667,
+                "playerId": 1231090,
+                "x": 89.4,
+                "y": 33.31375,
+                "min": 83,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 41.425625,
+                "goalCrossedZ": 0.4430526294,
+                "expectedGoals": 0.112994879484177,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.0596653654608198,
+                    "zoomRatio": 0.509048059927616
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8427,
+                "awayTeamId": 8667,
+                "homeTeamName": "Bristol City",
+                "awayTeamName": "Hull City",
+                "homeScore": 4,
+                "awayScore": 2,
+                "matchId": 4825070,
+                "matchDate": "2025-08-30T14:00:00Z",
+                "teamColor": "#ED8B00",
+                "teamColorDark": "#fd9416"
+            },
+            {
+                "id": 2845484971,
+                "playerName": "Mohamed Belloumi",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8667,
+                "playerId": 1231090,
+                "x": 90.5,
+                "y": 29.715714284,
+                "min": 80,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 104.1465517242,
+                "blockedY": 32.78,
+                "goalCrossedY": 31.865,
+                "goalCrossedZ": 0.1219999994,
+                "expectedGoals": 0.0558371916413307,
+                "expectedGoalsOnTarget": 0.113961383700371,
+                "onGoalShot": {
+                    "x": 1.56481481481482,
+                    "y": 0.0322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10003,
+                "awayTeamId": 8667,
+                "homeTeamName": "Swansea City",
+                "awayTeamName": "Hull City",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4825089,
+                "matchDate": "2025-09-13T14:00:00Z",
+                "teamColor": "#ED8B00",
+                "teamColorDark": "#fd9416"
+            },
+            {
+                "id": 2848582407,
+                "playerName": "Mohamed Belloumi",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8667,
+                "playerId": 1231090,
+                "x": 90.5,
+                "y": 19.9355414041,
+                "min": 36,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 93.7,
+                "blockedY": 22.8081528704,
+                "goalCrossedY": 33.16125,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0481106489896774,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.22189153439154,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8667,
+                "awayTeamId": 8466,
+                "homeTeamName": "Hull City",
+                "awayTeamName": "Southampton",
+                "homeScore": 3,
+                "awayScore": 1,
+                "matchId": 4825097,
+                "matchDate": "2025-09-20T14:00:00Z",
+                "teamColor": "#ED8B00",
+                "teamColorDark": "#fd9416"
+            },
+            {
+                "id": 2876722905,
+                "playerName": "Mohamed Belloumi",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8667,
+                "playerId": 1231090,
+                "x": 85.81617647,
+                "y": 45.2619108239,
+                "min": 90,
+                "minAdded": 2,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 88.8,
+                "blockedY": 43.650445855,
+                "goalCrossedY": 34.1525,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0538826137781143,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.959656084656084,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8667,
+                "awayTeamId": 9902,
+                "homeTeamName": "Hull City",
+                "awayTeamName": "Ipswich Town",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4825225,
+                "matchDate": "2025-11-25T19:45:00Z",
+                "teamColor": "#ED8B00",
+                "teamColorDark": "#fd9416"
+            },
+            {
+                "id": 2877707239,
+                "playerName": "Mohamed Belloumi",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "FromCorner",
+                "teamId": 8667,
+                "playerId": 1231090,
+                "x": 76.966504856,
+                "y": 24.6998726165,
+                "min": 88,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.103448276,
+                "blockedY": 32.78,
+                "goalCrossedY": 30.87375,
+                "goalCrossedZ": 0.8154736802,
+                "expectedGoals": 0.00614102790132165,
+                "expectedGoalsOnTarget": 0.118792481720448,
+                "onGoalShot": {
+                    "x": 1.82705026455026,
+                    "y": 0.215733777830688,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10194,
+                "awayTeamId": 8667,
+                "homeTeamName": "Stoke City",
+                "awayTeamName": "Hull City",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4825246,
+                "matchDate": "2025-11-29T12:30:00Z",
+                "teamColor": "#ED8B00",
+                "teamColorDark": "#fd9416"
+            },
+            {
+                "id": 2880102541,
+                "playerName": "Mohamed Belloumi",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8667,
+                "playerId": 1231090,
+                "x": 86.352941176,
+                "y": 16.7826751606,
+                "min": 63,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 89.2,
+                "blockedY": 19.3049681554,
+                "goalCrossedY": 34.38125,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0233653467148542,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.899140211640211,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8667,
+                "awayTeamId": 8549,
+                "homeTeamName": "Hull City",
+                "awayTeamName": "Middlesbrough",
+                "homeScore": 1,
+                "awayScore": 4,
+                "matchId": 4825253,
+                "matchDate": "2025-12-05T20:15:00Z",
+                "teamColor": "#ED8B00",
+                "teamColorDark": "#fd9416"
+            },
+            {
+                "id": 2882047547,
+                "playerName": "Mohamed Belloumi",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8667,
+                "playerId": 1231090,
+                "x": 82.1470873792,
+                "y": 25.9384375,
+                "min": 7,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 87.963235294,
+                "blockedY": 28.286904761,
+                "goalCrossedY": 35.75375,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0292832423001528,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.536044973544974,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8667,
+                "awayTeamId": 9841,
+                "homeTeamName": "Hull City",
+                "awayTeamName": "Wrexham",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4825272,
+                "matchDate": "2025-12-10T20:00:00Z",
+                "teamColor": "#ED8B00",
+                "teamColorDark": "#fd9416"
+            },
+            {
+                "id": 2882083837,
+                "playerName": "Mohamed Belloumi",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "FreeKick",
+                "teamId": 8667,
+                "playerId": 1231090,
+                "x": 77.6422330112,
+                "y": 35.60125,
+                "min": 58,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 87.3191176468,
+                "blockedY": 36.05875,
+                "goalCrossedY": 36.51625,
+                "goalCrossedZ": 1.1622105206,
+                "expectedGoals": 0.0793090984225273,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.334325396825397,
+                    "y": 0.307463100687831,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8667,
+                "awayTeamId": 9841,
+                "homeTeamName": "Hull City",
+                "awayTeamName": "Wrexham",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4825272,
+                "matchDate": "2025-12-10T20:00:00Z",
+                "teamColor": "#ED8B00",
+                "teamColorDark": "#fd9416"
+            },
+            {
+                "id": 2882733451,
+                "playerName": "Mohamed Belloumi",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "FastBreak",
+                "teamId": 8667,
+                "playerId": 1231090,
+                "x": 79.3315533992,
+                "y": 40.889761905,
+                "min": 22,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.8620689656,
+                "blockedY": 34.68625,
+                "goalCrossedY": 36.66875,
+                "goalCrossedZ": 0.9374736796,
+                "expectedGoals": 0.0370434001088142,
+                "expectedGoalsOnTarget": 0.100412756204605,
+                "onGoalShot": {
+                    "x": 0.293981481481481,
+                    "y": 0.24800890994709,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10004,
+                "awayTeamId": 8667,
+                "homeTeamName": "Millwall",
+                "awayTeamName": "Hull City",
+                "homeScore": 1,
+                "awayScore": 3,
+                "matchId": 4825278,
+                "matchDate": "2025-12-13T15:00:00Z",
+                "teamColor": "#ED8B00",
+                "teamColorDark": "#fd9416"
+            },
+            {
+                "id": 2882762119,
+                "playerName": "Mohamed Belloumi",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8667,
+                "playerId": 1231090,
+                "x": 93.6,
+                "y": 25.3025,
+                "min": 37,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 38.620476192,
+                "goalCrossedZ": 3.8547586248,
+                "expectedGoals": 0.101079307496548,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.188221184808073,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.664114215486793
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10004,
+                "awayTeamId": 8667,
+                "homeTeamName": "Millwall",
+                "awayTeamName": "Hull City",
+                "homeScore": 1,
+                "awayScore": 3,
+                "matchId": 4825278,
+                "matchDate": "2025-12-13T15:00:00Z",
+                "teamColor": "#ED8B00",
+                "teamColorDark": "#fd9416"
+            },
+            {
+                "id": 2882779429,
+                "playerName": "Mohamed Belloumi",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "IndividualPlay",
+                "teamId": 8667,
+                "playerId": 1231090,
+                "x": 83.0480582528,
+                "y": 19.5852229326,
+                "min": 44,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.1982758622,
+                "blockedY": 32.6275,
+                "goalCrossedY": 35.75375,
+                "goalCrossedZ": 0.6934736808,
+                "expectedGoals": 0.0299604553729296,
+                "expectedGoalsOnTarget": 0.047445997595787,
+                "onGoalShot": {
+                    "x": 0.536044973544974,
+                    "y": 0.183458645714286,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10004,
+                "awayTeamId": 8667,
+                "homeTeamName": "Millwall",
+                "awayTeamName": "Hull City",
+                "homeScore": 1,
+                "awayScore": 3,
+                "matchId": 4825278,
+                "matchDate": "2025-12-13T15:00:00Z",
+                "teamColor": "#ED8B00",
+                "teamColorDark": "#fd9416"
+            },
+            {
+                "id": 2882834903,
+                "playerName": "Mohamed Belloumi",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8667,
+                "playerId": 1231090,
+                "x": 86.9970588232,
+                "y": 21.6871337616,
+                "min": 59,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 90.1,
+                "blockedY": 23.8591082849,
+                "goalCrossedY": 34.915,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.041632566601038,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.757936507936506,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10004,
+                "awayTeamId": 8667,
+                "homeTeamName": "Millwall",
+                "awayTeamName": "Hull City",
+                "homeScore": 1,
+                "awayScore": 3,
+                "matchId": 4825278,
+                "matchDate": "2025-12-13T15:00:00Z",
+                "teamColor": "#ED8B00",
+                "teamColorDark": "#fd9416"
+            },
+            {
+                "id": 2884919533,
+                "playerName": "Mohamed Belloumi",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "FromCorner",
+                "teamId": 8667,
+                "playerId": 1231090,
+                "x": 76.1781553416,
+                "y": 23.0183439533,
+                "min": 51,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 43.3701910778,
+                "goalCrossedZ": 6.6354482888,
+                "expectedGoals": 0.01561030279845,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.0436291209263493,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.385806638614159
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8667,
+                "awayTeamId": 8659,
+                "homeTeamName": "Hull City",
+                "awayTeamName": "West Bromwich Albion",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4825290,
+                "matchDate": "2025-12-20T15:00:00Z",
+                "teamColor": "#ED8B00",
+                "teamColorDark": "#fd9416"
+            },
+            {
+                "id": 2886167531,
+                "playerName": "Mohamed Belloumi",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8667,
+                "playerId": 1231090,
+                "x": 90.4,
+                "y": 16.5724840777,
+                "min": 26,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 42.8709375,
+                "goalCrossedZ": 6.0271724248,
+                "expectedGoals": 0.024201663210988,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.00320908970344536,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.424743116600808
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10163,
+                "awayTeamId": 8667,
+                "homeTeamName": "Sheffield Wednesday",
+                "awayTeamName": "Hull City",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4825306,
+                "matchDate": "2025-12-26T15:00:00Z",
+                "teamColor": "#ED8B00",
+                "teamColorDark": "#fd9416"
+            },
+            {
+                "id": 2886175325,
+                "playerName": "Mohamed Belloumi",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8667,
+                "playerId": 1231090,
+                "x": 100.8275862072,
+                "y": 26.858095238,
+                "min": 32,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": true,
+                "isFromInsideBox": true,
+                "blockedX": 104.525862069,
+                "blockedY": 34.68625,
+                "goalCrossedY": 35.6775,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.198619112372398,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.556216931216931,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10163,
+                "awayTeamId": 8667,
+                "homeTeamName": "Sheffield Wednesday",
+                "awayTeamName": "Hull City",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4825306,
+                "matchDate": "2025-12-26T15:00:00Z",
+                "teamColor": "#ED8B00",
+                "teamColorDark": "#fd9416"
+            },
+            {
+                "id": 2886181171,
+                "playerName": "Mohamed Belloumi",
+                "eventType": "Goal",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8667,
+                "playerId": 1231090,
+                "x": 93.5,
+                "y": 24.4196178393,
+                "min": 37,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 31.7125,
+                "goalCrossedZ": 0.3274736826,
+                "expectedGoals": 0.318024605512619,
+                "expectedGoalsOnTarget": 0.840391576290131,
+                "onGoalShot": {
+                    "x": 1.60515873015873,
+                    "y": 0.0866332493650794,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10163,
+                "awayTeamId": 8667,
+                "homeTeamName": "Sheffield Wednesday",
+                "awayTeamName": "Hull City",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4825306,
+                "matchDate": "2025-12-26T15:00:00Z",
+                "teamColor": "#ED8B00",
+                "teamColorDark": "#fd9416"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0.17374517374517376,
+                            "percentileRank": 28.46153846153846,
+                            "percentileRankPer90": 54.61538461538461,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.20995366987574512,
+                            "percentileRank": 40,
+                            "percentileRankPer90": 62.30769230769231,
+                            "statFormat": "fraction",
+                            "statValue": "1.21",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.24774324019443114,
+                            "percentileRank": 46.92307692307692,
+                            "percentileRankPer90": 67.6923076923077,
+                            "statFormat": "fraction",
+                            "statValue": "1.43",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.20995366987574512,
+                            "percentileRank": 40,
+                            "percentileRankPer90": 64.61538461538461,
+                            "statFormat": "fraction",
+                            "statValue": "1.21",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 3.1274131274131274,
+                            "percentileRank": 53.84615384615385,
+                            "percentileRankPer90": 92.3076923076923,
+                            "statFormat": "number",
+                            "statValue": "18",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 1.38996138996139,
+                            "percentileRank": 63.07692307692307,
+                            "percentileRankPer90": 95.38461538461539,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0.5212355212355212,
+                            "percentileRank": 79.23076923076923,
+                            "percentileRankPer90": 97.6923076923077,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.1522798795957823,
+                            "percentileRank": 43.84615384615385,
+                            "percentileRankPer90": 66.15384615384615,
+                            "statFormat": "fraction",
+                            "statValue": "0.88",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 17.72200772200772,
+                            "percentileRank": 32.30769230769231,
+                            "percentileRankPer90": 36.92307692307693,
+                            "statFormat": "number",
+                            "statValue": "102",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 68,
+                            "percentileRank": 9.230769230769232,
+                            "percentileRankPer90": 9.230769230769232,
+                            "statFormat": "percent",
+                            "statValue": "68.0",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 0.8687258687258687,
+                            "percentileRank": 40,
+                            "percentileRankPer90": 58.46153846153847,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 45.45454545454545,
+                            "percentileRank": 49.23076923076923,
+                            "percentileRankPer90": 49.23076923076923,
+                            "statFormat": "percent",
+                            "statValue": "45.5",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 2.0849420849420848,
+                            "percentileRank": 51.53846153846153,
+                            "percentileRankPer90": 90.76923076923077,
+                            "statFormat": "number",
+                            "statValue": "12",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 0.5212355212355212,
+                            "percentileRank": 43.84615384615385,
+                            "percentileRankPer90": 54.61538461538461,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 20,
+                            "percentileRank": 53.07692307692308,
+                            "percentileRankPer90": 53.07692307692308,
+                            "statFormat": "percent",
+                            "statValue": "20.0",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 2.2586872586872584,
+                            "percentileRank": 66.15384615384615,
+                            "percentileRankPer90": 91.53846153846153,
+                            "statFormat": "number",
+                            "statValue": "13",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 46.42857142857143,
+                            "percentileRank": 64.61538461538461,
+                            "percentileRankPer90": 64.61538461538461,
+                            "statFormat": "percent",
+                            "statValue": "46.4",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 52.64478764478765,
+                            "percentileRank": 40,
+                            "percentileRankPer90": 76.92307692307693,
+                            "statFormat": "number",
+                            "statValue": "303",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 4.864864864864865,
+                            "percentileRank": 51.53846153846153,
+                            "percentileRankPer90": 83.07692307692308,
+                            "statFormat": "number",
+                            "statValue": "28",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 1.5637065637065637,
+                            "percentileRank": 56.15384615384615,
+                            "percentileRankPer90": 29.230769230769234,
+                            "statFormat": "number",
+                            "statValue": "9",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 1.0424710424710424,
+                            "percentileRank": 22.30769230769231,
+                            "percentileRankPer90": 40.76923076923077,
+                            "statFormat": "number",
+                            "statValue": "6",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 2.0849420849420848,
+                            "percentileRank": 45.38461538461539,
+                            "percentileRankPer90": 83.84615384615385,
+                            "statFormat": "number",
+                            "statValue": "12",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 6.081081081081082,
+                            "percentileRank": 40,
+                            "percentileRankPer90": 79.23076923076923,
+                            "statFormat": "number",
+                            "statValue": "35",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 39.325842696629216,
+                            "percentileRank": 31.538461538461537,
+                            "percentileRankPer90": 31.538461538461537,
+                            "statFormat": "percent",
+                            "statValue": "39.3",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 0.694980694980695,
+                            "percentileRank": 22.30769230769231,
+                            "percentileRankPer90": 33.07692307692307,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 18.181818181818183,
+                            "percentileRank": 9.230769230769232,
+                            "percentileRankPer90": 9.230769230769232,
+                            "statFormat": "percent",
+                            "statValue": "18.2",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 1.9111969111969112,
+                            "percentileRank": 89.23076923076924,
+                            "percentileRankPer90": 97.6923076923077,
+                            "statFormat": "number",
+                            "statValue": "11",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 0.694980694980695,
+                            "percentileRank": 16.923076923076923,
+                            "percentileRankPer90": 20,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 4.864864864864865,
+                            "percentileRank": 40.76923076923077,
+                            "percentileRankPer90": 80,
+                            "statFormat": "number",
+                            "statValue": "28",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 0.5212355212355212,
+                            "percentileRank": 26.153846153846157,
+                            "percentileRankPer90": 45.38461538461539,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Possession won final 3rd"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 1.38996138996139,
+                            "percentileRank": 36.15384615384615,
+                            "percentileRankPer90": 7.6923076923076925,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0.17374517374517376,
+                            "percentileRank": 39.23076923076923,
+                            "percentileRankPer90": 34.61538461538461,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0.17374517374517376,
+                    "percentileRank": 28.46153846153846,
+                    "percentileRankPer90": 54.61538461538461,
+                    "statFormat": "number",
+                    "statValue": "1",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0.5212355212355212,
+                    "percentileRank": 79.23076923076923,
+                    "percentileRankPer90": 97.6923076923077,
+                    "statFormat": "number",
+                    "statValue": "3",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.943636363636363,
+                    "percentileRank": 76.15384615384615,
+                    "percentileRankPer90": 76.15384615384615,
+                    "statFormat": "fraction",
+                    "statValue": "6.94",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 12,
+                    "percentileRank": 26.923076923076923,
+                    "percentileRankPer90": 26.923076923076923,
+                    "statFormat": "number",
+                    "statValue": "12",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 5,
+                    "percentileRank": 24.615384615384617,
+                    "percentileRankPer90": 18.461538461538463,
+                    "statFormat": "number",
+                    "statValue": "5",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 29.230769230769234,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "518",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

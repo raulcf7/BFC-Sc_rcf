@@ -1,0 +1,3583 @@
+{
+    "id": 191315,
+    "name": "Isco",
+    "birthDate": {
+        "utcTime": "1992-04-21T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2028-06-30T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 8603,
+        "teamName": "Real Betis",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#009048",
+            "colorAlternate": "#009048",
+            "colorAway": "#DA8B00",
+            "colorAwayAlternate": "#FFFFFF"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Central Midfielder",
+                    "key": "centermidfielder"
+                },
+                "strPosShort": {
+                    "label": "CM",
+                    "key": "centermidfielder_short"
+                },
+                "occurences": 4,
+                "position": "75",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.42,
+                    "ratio": 0.35384615384615387
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Attacking Midfielder",
+                    "key": "centerattackingmidfielder"
+                },
+                "strPosShort": {
+                    "label": "AM",
+                    "key": "centerattackingmidfielder_short"
+                },
+                "occurences": 22,
+                "position": "85",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.26
+                }
+            }
+        ],
+        "primaryPosition": {
+            "label": "Attacking Midfielder",
+            "key": "centerattackingmidfielder"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Central Midfielder",
+                "key": "centermidfielder"
+            }
+        ]
+    },
+    "injuryInformation": {
+        "name": "Thigh injury",
+        "key": "injury_69",
+        "expectedReturn": {
+            "expectedReturnKey": "expected_return_date_doubtful",
+            "expectedReturnDateParam": null,
+            "expectedReturnFallback": "Doubtful"
+        },
+        "lastUpdated": {
+            "utcTime": "2025-11-27T00:00:00.000Z",
+            "timezone": null
+        }
+    },
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 176,
+                "key": null,
+                "fallback": "176 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 22,
+                "options": {},
+                "key": null,
+                "fallback": 22
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 33,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "33"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "right",
+                "fallback": "Right"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Spain"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "ESP"
+            },
+            "countryCode": "ESP"
+        },
+        {
+            "value": {
+                "numberValue": 3659546,
+                "key": null,
+                "fallback": "€3.7M"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1845936000000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2028-06-30T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 87,
+        "leagueName": "LaLiga",
+        "season": "2025/2026",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 0
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 1
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 0
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 1
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 30
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 7.24
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 0
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": {
+        "playerTrophies": [
+            {
+                "ccode": "ESP",
+                "teamId": 8633,
+                "teamName": "Real Madrid",
+                "tournaments": [
+                    {
+                        "ccode": "ESP",
+                        "leagueId": 87,
+                        "leagueName": "LaLiga",
+                        "seasonsWon": [
+                            "2021/2022",
+                            "2019/2020",
+                            "2016/2017"
+                        ],
+                        "seasonsRunnerUp": [
+                            "2020/2021",
+                            "2015/2016",
+                            "2014/2015"
+                        ]
+                    },
+                    {
+                        "ccode": "INT",
+                        "leagueId": 42,
+                        "leagueName": "Champions League",
+                        "seasonsWon": [
+                            "2021/2022",
+                            "2017/2018",
+                            "2016/2017",
+                            "2015/2016",
+                            "2013/2014"
+                        ],
+                        "seasonsRunnerUp": []
+                    },
+                    {
+                        "ccode": "INT",
+                        "leagueId": 74,
+                        "leagueName": "UEFA Super Cup",
+                        "seasonsWon": [
+                            "2017/2018",
+                            "2016/2017",
+                            "2014/2015"
+                        ],
+                        "seasonsRunnerUp": [
+                            "2018/2019"
+                        ]
+                    },
+                    {
+                        "ccode": "ESP",
+                        "leagueId": 138,
+                        "leagueName": "Copa del Rey",
+                        "seasonsWon": [
+                            "2013/2014"
+                        ],
+                        "seasonsRunnerUp": []
+                    },
+                    {
+                        "ccode": "INT",
+                        "leagueId": 9408,
+                        "leagueName": "International Champions Cup",
+                        "seasonsWon": [
+                            "2013"
+                        ],
+                        "seasonsRunnerUp": []
+                    },
+                    {
+                        "ccode": "INT",
+                        "leagueId": 78,
+                        "leagueName": "FIFA Club World Cup",
+                        "seasonsWon": [
+                            "2018 UAE",
+                            "2017 UAE",
+                            "2016 Japan",
+                            "2014 Morocco"
+                        ],
+                        "seasonsRunnerUp": []
+                    },
+                    {
+                        "ccode": "ESP",
+                        "leagueId": 139,
+                        "leagueName": "Super Cup",
+                        "seasonsWon": [
+                            "2021/2022",
+                            "2019/2020",
+                            "2017/2018"
+                        ],
+                        "seasonsRunnerUp": [
+                            "2014/2015"
+                        ]
+                    }
+                ]
+            },
+            {
+                "ccode": "INT",
+                "teamId": 8505,
+                "teamName": "Spain U21",
+                "tournaments": [
+                    {
+                        "ccode": "INT",
+                        "leagueId": 288,
+                        "leagueName": "EURO U21",
+                        "seasonsWon": [
+                            "2013 Israel"
+                        ],
+                        "seasonsRunnerUp": []
+                    }
+                ]
+            },
+            {
+                "ccode": "INT",
+                "teamId": 5932,
+                "teamName": "Spain U19",
+                "tournaments": [
+                    {
+                        "ccode": "INT",
+                        "leagueId": -1,
+                        "leagueName": "UEFA U19 Championship",
+                        "seasonsWon": [
+                            "2011 Romania"
+                        ],
+                        "seasonsRunnerUp": [
+                            "2010 France"
+                        ]
+                    }
+                ]
+            }
+        ],
+        "coachTrophies": []
+    },
+    "recentMatches": [
+        {
+            "teamId": 8603,
+            "teamName": "Real Betis",
+            "opponentTeamId": 9908,
+            "opponentTeamName": "FC Utrecht",
+            "isHomeTeam": true,
+            "id": 4947799,
+            "matchDate": {
+                "utcTime": "2025-11-27T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/real-betis-vs-fc-utrecht/2u0kr0#4947799",
+            "leagueId": 73,
+            "leagueName": "Europa League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 9,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8603,
+            "teamName": "Real Betis",
+            "opponentTeamId": 7732,
+            "opponentTeamName": "Girona",
+            "isHomeTeam": true,
+            "id": 4837231,
+            "matchDate": {
+                "utcTime": "2025-11-23T16:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-real-betis/27fxgz#4837231",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 30,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8603,
+            "teamName": "Real Betis",
+            "opponentTeamId": 8472,
+            "opponentTeamName": "Sunderland",
+            "isHomeTeam": false,
+            "id": 4809779,
+            "matchDate": {
+                "utcTime": "2025-08-02T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sunderland-vs-real-betis/2esw3t#4809779",
+            "leagueId": 489,
+            "leagueName": "Club Friendlies",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6720,
+            "teamName": "Spain",
+            "opponentTeamId": 8361,
+            "opponentTeamName": "Portugal",
+            "isHomeTeam": false,
+            "id": 4679454,
+            "matchDate": {
+                "utcTime": "2025-06-08T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/spain-vs-portugal/1vppuu#4679454",
+            "leagueId": 9806,
+            "leagueName": "UEFA Nations League A Championship Playoff",
+            "stage": "final",
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6720,
+            "teamName": "Spain",
+            "opponentTeamId": 6723,
+            "opponentTeamName": "France",
+            "isHomeTeam": true,
+            "id": 4679452,
+            "matchDate": {
+                "utcTime": "2025-06-05T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/spain-vs-france/1hsydl#4679452",
+            "leagueId": 9806,
+            "leagueName": "UEFA Nations League A Championship Playoff",
+            "stage": "1/2",
+            "homeScore": 5,
+            "awayScore": 4,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8603,
+            "teamName": "Real Betis",
+            "opponentTeamId": 8455,
+            "opponentTeamName": "Chelsea",
+            "isHomeTeam": true,
+            "id": 4737763,
+            "matchDate": {
+                "utcTime": "2025-05-28T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/chelsea-vs-real-betis/2emo8e#4737763",
+            "leagueId": 10216,
+            "leagueName": "Conference League Final Stage",
+            "stage": "final",
+            "homeScore": 1,
+            "awayScore": 4,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8603,
+            "teamName": "Real Betis",
+            "opponentTeamId": 10267,
+            "opponentTeamName": "Valencia",
+            "isHomeTeam": true,
+            "id": 4507127,
+            "matchDate": {
+                "utcTime": "2025-05-23T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/real-betis-vs-valencia/2y0d9k#4507127",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 73,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.4",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 8603,
+            "teamName": "Real Betis",
+            "opponentTeamId": 9906,
+            "opponentTeamName": "Atletico Madrid",
+            "isHomeTeam": false,
+            "id": 4507116,
+            "matchDate": {
+                "utcTime": "2025-05-18T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/real-betis-vs-atletico-madrid/2tzs6l#4507116",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 1,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8603,
+            "teamName": "Real Betis",
+            "opponentTeamId": 8370,
+            "opponentTeamName": "Rayo Vallecano",
+            "isHomeTeam": false,
+            "id": 4507110,
+            "matchDate": {
+                "utcTime": "2025-05-15T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/rayo-vallecano-vs-real-betis/2dro7q#4507110",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 69,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8603,
+            "teamName": "Real Betis",
+            "opponentTeamId": 8371,
+            "opponentTeamName": "Osasuna",
+            "isHomeTeam": true,
+            "id": 4507098,
+            "matchDate": {
+                "utcTime": "2025-05-11T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/osasuna-vs-real-betis/2ds1b8#4507098",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8603,
+            "teamName": "Real Betis",
+            "opponentTeamId": 8535,
+            "opponentTeamName": "Fiorentina",
+            "isHomeTeam": false,
+            "id": 4737760,
+            "matchDate": {
+                "utcTime": "2025-05-08T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fiorentina-vs-real-betis/2ffzp2#4737760",
+            "leagueId": 10216,
+            "leagueName": "Conference League Final Stage",
+            "stage": "1/2",
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 120,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8603,
+            "teamName": "Real Betis",
+            "opponentTeamId": 8558,
+            "opponentTeamName": "Espanyol",
+            "isHomeTeam": false,
+            "id": 4507089,
+            "matchDate": {
+                "utcTime": "2025-05-04T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/espanyol-vs-real-betis/2fog20#4507089",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 31,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8603,
+            "teamName": "Real Betis",
+            "opponentTeamId": 8535,
+            "opponentTeamName": "Fiorentina",
+            "isHomeTeam": true,
+            "id": 4737759,
+            "matchDate": {
+                "utcTime": "2025-05-01T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fiorentina-vs-real-betis/2ffzp2#4737759",
+            "leagueId": 10216,
+            "leagueName": "Conference League Final Stage",
+            "stage": "1/2",
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8603,
+            "teamName": "Real Betis",
+            "opponentTeamId": 10281,
+            "opponentTeamName": "Real Valladolid",
+            "isHomeTeam": true,
+            "id": 4507079,
+            "matchDate": {
+                "utcTime": "2025-04-24T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/real-betis-vs-real-valladolid/2y616t#4507079",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 5,
+            "awayScore": 1,
+            "minutesPlayed": 80,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8603,
+            "teamName": "Real Betis",
+            "opponentTeamId": 7732,
+            "opponentTeamName": "Girona",
+            "isHomeTeam": false,
+            "id": 4507071,
+            "matchDate": {
+                "utcTime": "2025-04-21T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-real-betis/27fxgz#4507071",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 60,
+            "goals": 1,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.6",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 8603,
+            "teamName": "Real Betis",
+            "opponentTeamId": 1957,
+            "opponentTeamName": "Jagiellonia Bialystok",
+            "isHomeTeam": false,
+            "id": 4737751,
+            "matchDate": {
+                "utcTime": "2025-04-17T18:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/jagiellonia-bialystok-vs-real-betis/x7cxn#4737751",
+            "leagueId": 10216,
+            "leagueName": "Conference League Final Stage",
+            "stage": "1/4",
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 8,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8603,
+            "teamName": "Real Betis",
+            "opponentTeamId": 10205,
+            "opponentTeamName": "Villarreal",
+            "isHomeTeam": true,
+            "id": 4507057,
+            "matchDate": {
+                "utcTime": "2025-04-13T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/real-betis-vs-villarreal/2xbbzr#4507057",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8603,
+            "teamName": "Real Betis",
+            "opponentTeamId": 1957,
+            "opponentTeamName": "Jagiellonia Bialystok",
+            "isHomeTeam": true,
+            "id": 4737750,
+            "matchDate": {
+                "utcTime": "2025-04-10T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/jagiellonia-bialystok-vs-real-betis/x7cxn#4737750",
+            "leagueId": 10216,
+            "leagueName": "Conference League Final Stage",
+            "stage": "1/4",
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8603,
+            "teamName": "Real Betis",
+            "opponentTeamId": 8302,
+            "opponentTeamName": "Sevilla",
+            "isHomeTeam": true,
+            "id": 4507037,
+            "matchDate": {
+                "utcTime": "2025-03-30T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sevilla-vs-real-betis/2d2zew#4507037",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 71,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8603,
+            "teamName": "Real Betis",
+            "opponentTeamId": 7854,
+            "opponentTeamName": "Leganes",
+            "isHomeTeam": false,
+            "id": 4507029,
+            "matchDate": {
+                "utcTime": "2025-03-16T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/leganes-vs-real-betis/28msyw#4507029",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.8",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 8603,
+            "teamName": "Real Betis",
+            "opponentTeamId": 7844,
+            "opponentTeamName": "Vitoria de Guimaraes",
+            "isHomeTeam": false,
+            "id": 4737732,
+            "matchDate": {
+                "utcTime": "2025-03-13T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/vitoria-de-guimaraes-vs-real-betis/28ja0r#4737732",
+            "leagueId": 10216,
+            "leagueName": "Conference League Final Stage",
+            "stage": "1/8",
+            "homeScore": 0,
+            "awayScore": 4,
+            "minutesPlayed": 82,
+            "goals": 1,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8603,
+            "teamName": "Real Betis",
+            "opponentTeamId": 8306,
+            "opponentTeamName": "Las Palmas",
+            "isHomeTeam": true,
+            "id": 4507017,
+            "matchDate": {
+                "utcTime": "2025-03-09T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/las-palmas-vs-real-betis/2d4fli#4507017",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8603,
+            "teamName": "Real Betis",
+            "opponentTeamId": 7844,
+            "opponentTeamName": "Vitoria de Guimaraes",
+            "isHomeTeam": true,
+            "id": 4737731,
+            "matchDate": {
+                "utcTime": "2025-03-06T18:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/vitoria-de-guimaraes-vs-real-betis/28ja0r#4737731",
+            "leagueId": 10216,
+            "leagueName": "Conference League Final Stage",
+            "stage": "1/8",
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.6",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 8603,
+            "teamName": "Real Betis",
+            "opponentTeamId": 8633,
+            "opponentTeamName": "Real Madrid",
+            "isHomeTeam": true,
+            "id": 4507006,
+            "matchDate": {
+                "utcTime": "2025-03-01T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/real-betis-vs-real-madrid/2gg3e3#4507006",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 1,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "9.1",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 8603,
+            "teamName": "Real Betis",
+            "opponentTeamId": 8305,
+            "opponentTeamName": "Getafe",
+            "isHomeTeam": false,
+            "id": 4507001,
+            "matchDate": {
+                "utcTime": "2025-02-23T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/getafe-vs-real-betis/2d42jt#4507001",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 89,
+            "goals": 2,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "9.2",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 8603,
+            "teamName": "Real Betis",
+            "opponentTeamId": 9991,
+            "opponentTeamName": "Gent",
+            "isHomeTeam": true,
+            "id": 4695838,
+            "matchDate": {
+                "utcTime": "2025-02-20T18:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/real-betis-vs-gent/2uxl0a#4695838",
+            "leagueId": 10216,
+            "leagueName": "Conference League Final Stage",
+            "stage": "1/16",
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 31,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8603,
+            "teamName": "Real Betis",
+            "opponentTeamId": 8560,
+            "opponentTeamName": "Real Sociedad",
+            "isHomeTeam": true,
+            "id": 4506987,
+            "matchDate": {
+                "utcTime": "2025-02-16T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/real-sociedad-vs-real-betis/2fp6jh#4506987",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 82,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8603,
+            "teamName": "Real Betis",
+            "opponentTeamId": 9991,
+            "opponentTeamName": "Gent",
+            "isHomeTeam": false,
+            "id": 4695830,
+            "matchDate": {
+                "utcTime": "2025-02-13T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/real-betis-vs-gent/2uxl0a#4695830",
+            "leagueId": 10216,
+            "leagueName": "Conference League Final Stage",
+            "stage": "1/16",
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 74,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8603,
+            "teamName": "Real Betis",
+            "opponentTeamId": 9910,
+            "opponentTeamName": "Celta Vigo",
+            "isHomeTeam": false,
+            "id": 4506982,
+            "matchDate": {
+                "utcTime": "2025-02-08T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/real-betis-vs-celta-vigo/2u1dbj#4506982",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8603,
+            "teamName": "Real Betis",
+            "opponentTeamId": 8315,
+            "opponentTeamName": "Athletic Club",
+            "isHomeTeam": true,
+            "id": 4506972,
+            "matchDate": {
+                "utcTime": "2025-02-02T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/athletic-club-vs-real-betis/2d7p20#4506972",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.9",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 8603,
+            "teamName": "Real Betis",
+            "opponentTeamId": 8661,
+            "opponentTeamName": "Mallorca",
+            "isHomeTeam": false,
+            "id": 4506960,
+            "matchDate": {
+                "utcTime": "2025-01-25T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/real-betis-vs-mallorca/2gqg3x#4506960",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8603,
+            "teamName": "Real Betis",
+            "opponentTeamId": 9866,
+            "opponentTeamName": "Deportivo Alaves",
+            "isHomeTeam": true,
+            "id": 4506954,
+            "matchDate": {
+                "utcTime": "2025-01-18T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/real-betis-vs-deportivo-alaves/2tjxhl#4506954",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8603,
+            "teamName": "Real Betis",
+            "opponentTeamId": 8634,
+            "opponentTeamName": "Barcelona",
+            "isHomeTeam": false,
+            "id": 4707274,
+            "matchDate": {
+                "utcTime": "2025-01-15T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/real-betis-vs-barcelona/2gggox#4707274",
+            "leagueId": 138,
+            "leagueName": "Copa del Rey",
+            "stage": "1/8",
+            "homeScore": 5,
+            "awayScore": 1,
+            "minutesPlayed": 64,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8603,
+            "teamName": "Real Betis",
+            "opponentTeamId": 10281,
+            "opponentTeamName": "Real Valladolid",
+            "isHomeTeam": false,
+            "id": 4506942,
+            "matchDate": {
+                "utcTime": "2025-01-11T16:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/real-betis-vs-real-valladolid/2y616t#4506942",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 191315,
+                        "teamId": 8603,
+                        "team": "Real Betis",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free agent",
+                            "localizationKey": "transfer_type_free_agent"
+                        },
+                        "startDate": "2023-07-26T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "71",
+                        "goals": "21",
+                        "assists": "19",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 191315,
+                        "teamId": 8302,
+                        "team": "Sevilla",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        },
+                        "startDate": "2022-08-07T00:00:00",
+                        "endDate": "2022-12-21T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "19",
+                        "goals": "1",
+                        "assists": "3",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 191315,
+                        "teamId": 8633,
+                        "team": "Real Madrid",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2013-07-01T00:00:00",
+                        "endDate": "2022-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "353",
+                        "goals": "53",
+                        "assists": "52",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 191315,
+                        "teamId": 9864,
+                        "team": "Malaga",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2011-07-12T00:00:00",
+                        "endDate": "2013-07-01T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "82",
+                        "goals": "17",
+                        "assists": "11",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 191315,
+                        "teamId": 10267,
+                        "team": "Valencia",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2009-12-18T00:00:00",
+                        "endDate": "2011-07-12T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "7",
+                        "goals": "2",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "7.2"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 87,
+                                "leagueName": "LaLiga",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27233,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "7.2"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 73,
+                                "leagueName": "Europa League",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 28190,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8603,
+                        "team": "Real Betis",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free agent",
+                            "localizationKey": "transfer_type_free_agent"
+                        }
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "33",
+                        "goals": "12",
+                        "assists": "11",
+                        "rating": {
+                            "rating": "7.7"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 87,
+                                "leagueName": "LaLiga",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23686,
+                                "goals": "9",
+                                "assists": "8",
+                                "appearances": "22",
+                                "rating": {
+                                    "rating": "7.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 138,
+                                "leagueName": "Copa del Rey",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 24269,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "7.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10216,
+                                "leagueName": "Conference League",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 24113,
+                                "goals": "2",
+                                "assists": "3",
+                                "appearances": "9",
+                                "rating": {
+                                    "rating": "7.8"
+                                }
+                            }
+                        ],
+                        "teamId": 8603,
+                        "team": "Real Betis",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free agent",
+                            "localizationKey": "transfer_type_free_agent"
+                        }
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "36",
+                        "goals": "9",
+                        "assists": "7",
+                        "rating": {
+                            "rating": "7.6"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 87,
+                                "leagueName": "LaLiga",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 21053,
+                                "goals": "8",
+                                "assists": "5",
+                                "appearances": "29",
+                                "rating": {
+                                    "rating": "7.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 138,
+                                "leagueName": "Copa del Rey",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 22078,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.4"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 73,
+                                "leagueName": "Europa League",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 21513,
+                                "goals": "1",
+                                "assists": "2",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": "7.4"
+                                }
+                            }
+                        ],
+                        "teamId": 8603,
+                        "team": "Real Betis",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free agent",
+                            "localizationKey": "transfer_type_free_agent"
+                        }
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "19",
+                        "goals": "1",
+                        "assists": "3",
+                        "rating": {
+                            "rating": "7.0"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 87,
+                                "leagueName": "LaLiga",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 17852,
+                                "goals": "0",
+                                "assists": "2",
+                                "appearances": "12",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 138,
+                                "leagueName": "Copa del Rey",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 18381,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "7.3"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 42,
+                                "leagueName": "Champions League",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 17697,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            }
+                        ],
+                        "teamId": 8302,
+                        "team": "Sevilla",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2021/2022",
+                        "appearances": "17",
+                        "goals": "2",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 87,
+                                "leagueName": "LaLiga",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16520,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "14",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 138,
+                                "leagueName": "Copa del Rey",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 17075,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "7.1"
+                                }
+                            }
+                        ],
+                        "teamId": 8633,
+                        "team": "Real Madrid",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2020/2021",
+                        "appearances": "29",
+                        "goals": "0",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.7"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 87,
+                                "leagueName": "LaLiga",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15585,
+                                "goals": "0",
+                                "assists": "2",
+                                "appearances": "25",
+                                "rating": {
+                                    "rating": "6.6"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 138,
+                                "leagueName": "Copa del Rey",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15839,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "7.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 42,
+                                "leagueName": "Champions League",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15237,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            }
+                        ],
+                        "teamId": 8633,
+                        "team": "Real Madrid",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2019/2020",
+                        "appearances": "30",
+                        "goals": "3",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.9"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 87,
+                                "leagueName": "LaLiga",
+                                "seasonName": "2019/2020",
+                                "tournamentId": 14180,
+                                "goals": "1",
+                                "assists": "2",
+                                "appearances": "23",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 138,
+                                "leagueName": "Copa del Rey",
+                                "seasonName": "2019/2020",
+                                "tournamentId": 14765,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 139,
+                                "leagueName": "Super Cup",
+                                "seasonName": "2019/2020",
+                                "tournamentId": 15919,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 42,
+                                "leagueName": "Champions League",
+                                "seasonName": "2019/2020",
+                                "tournamentId": 14006,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": "7.2"
+                                }
+                            }
+                        ],
+                        "teamId": 8633,
+                        "team": "Real Madrid",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2018/2019",
+                        "appearances": "37",
+                        "goals": "6",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 87,
+                                "leagueName": "LaLiga",
+                                "seasonName": "2018/2019",
+                                "tournamentId": 13025,
+                                "goals": "3",
+                                "assists": "2",
+                                "appearances": "27",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 138,
+                                "leagueName": "Copa del Rey",
+                                "seasonName": "2018/2019",
+                                "tournamentId": 13054,
+                                "goals": "2",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 42,
+                                "leagueName": "Champions League",
+                                "seasonName": "2018/2019",
+                                "tournamentId": 12764,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": "7.2"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 74,
+                                "leagueName": "UEFA Super Cup",
+                                "seasonName": "2018/2019",
+                                "tournamentId": 13943,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 78,
+                                "leagueName": "FIFA Club World Cup",
+                                "seasonName": "2018",
+                                "tournamentId": 12959,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8633,
+                        "team": "Real Madrid",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2017/2018",
+                        "appearances": "49",
+                        "goals": "9",
+                        "assists": "10",
+                        "rating": {
+                            "rating": "7.3"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 87,
+                                "leagueName": "LaLiga",
+                                "seasonName": "2017/2018",
+                                "tournamentId": 11742,
+                                "goals": "7",
+                                "assists": "7",
+                                "appearances": "30",
+                                "rating": {
+                                    "rating": "7.3"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 138,
+                                "leagueName": "Copa del Rey",
+                                "seasonName": "2017/2018",
+                                "tournamentId": 11811,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 139,
+                                "leagueName": "Super Cup",
+                                "seasonName": "2017/2018",
+                                "tournamentId": 12655,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 42,
+                                "leagueName": "Champions League",
+                                "seasonName": "2017/2018",
+                                "tournamentId": 11542,
+                                "goals": "0",
+                                "assists": "2",
+                                "appearances": "11",
+                                "rating": {
+                                    "rating": "7.3"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 74,
+                                "leagueName": "UEFA Super Cup",
+                                "seasonName": "2017/2018",
+                                "tournamentId": 12705,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 78,
+                                "leagueName": "FIFA Club World Cup",
+                                "seasonName": "2017",
+                                "tournamentId": 12071,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8633,
+                        "team": "Real Madrid",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2016/2017",
+                        "appearances": "42",
+                        "goals": "11",
+                        "assists": "9",
+                        "rating": {
+                            "rating": "7.3"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 87,
+                                "leagueName": "LaLiga",
+                                "seasonName": "2016/2017",
+                                "tournamentId": 10639,
+                                "goals": "10",
+                                "assists": "8",
+                                "appearances": "30",
+                                "rating": {
+                                    "rating": "7.3"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 138,
+                                "leagueName": "Copa del Rey",
+                                "seasonName": "2016/2017",
+                                "tournamentId": 10712,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 42,
+                                "leagueName": "Champions League",
+                                "seasonName": "2016/2017",
+                                "tournamentId": 10436,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": "7.3"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 74,
+                                "leagueName": "UEFA Super Cup",
+                                "seasonName": "2016/2017",
+                                "tournamentId": 11463,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 78,
+                                "leagueName": "FIFA Club World Cup",
+                                "seasonName": "2016",
+                                "tournamentId": 10889,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8633,
+                        "team": "Real Madrid",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2015/2016",
+                        "appearances": "43",
+                        "goals": "5",
+                        "assists": "10",
+                        "rating": {
+                            "rating": "7.1"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 87,
+                                "leagueName": "LaLiga",
+                                "seasonName": "2015/2016",
+                                "tournamentId": 9671,
+                                "goals": "3",
+                                "assists": "7",
+                                "appearances": "31",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 138,
+                                "leagueName": "Copa del Rey",
+                                "seasonName": "2015/2016",
+                                "tournamentId": 9717,
+                                "goals": "2",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 42,
+                                "leagueName": "Champions League",
+                                "seasonName": "2015/2016",
+                                "tournamentId": 9528,
+                                "goals": "0",
+                                "assists": "3",
+                                "appearances": "11",
+                                "rating": {
+                                    "rating": "7.1"
+                                }
+                            }
+                        ],
+                        "teamId": 8633,
+                        "team": "Real Madrid",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2014/2015",
+                        "appearances": "53",
+                        "goals": "6",
+                        "assists": "10",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 87,
+                                "leagueName": "LaLiga",
+                                "seasonName": "2014/2015",
+                                "tournamentId": 8812,
+                                "goals": "4",
+                                "assists": "9",
+                                "appearances": "34",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 138,
+                                "leagueName": "Copa del Rey",
+                                "seasonName": "2014/2015",
+                                "tournamentId": 8866,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 139,
+                                "leagueName": "Super Cup",
+                                "seasonName": "2014/2015",
+                                "tournamentId": 9453,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 42,
+                                "leagueName": "Champions League",
+                                "seasonName": "2014/2015",
+                                "tournamentId": 8630,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "11",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 74,
+                                "leagueName": "UEFA Super Cup",
+                                "seasonName": "2014/2015",
+                                "tournamentId": 9480,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 78,
+                                "leagueName": "FIFA Club World Cup",
+                                "seasonName": "2014",
+                                "tournamentId": 8587,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8633,
+                        "team": "Real Madrid",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2013/2014",
+                        "appearances": "53",
+                        "goals": "11",
+                        "assists": "7",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 87,
+                                "leagueName": "LaLiga",
+                                "seasonName": "2013/2014",
+                                "tournamentId": 7870,
+                                "goals": "8",
+                                "assists": "6",
+                                "appearances": "32",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 138,
+                                "leagueName": "Copa del Rey",
+                                "seasonName": "2013/2014",
+                                "tournamentId": 8030,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "9",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 42,
+                                "leagueName": "Champions League",
+                                "seasonName": "2013/2014",
+                                "tournamentId": 7781,
+                                "goals": "3",
+                                "assists": "1",
+                                "appearances": "12",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8633,
+                        "team": "Real Madrid",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2012/2013",
+                        "appearances": "47",
+                        "goals": "12",
+                        "assists": "6",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 87,
+                                "leagueName": "LaLiga",
+                                "seasonName": "2012/2013",
+                                "tournamentId": 7056,
+                                "goals": "9",
+                                "assists": "1",
+                                "appearances": "37",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 42,
+                                "leagueName": "Champions League",
+                                "seasonName": "2012/2013",
+                                "tournamentId": 6981,
+                                "goals": "3",
+                                "assists": "5",
+                                "appearances": "10",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9864,
+                        "team": "Malaga",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2011/2012",
+                        "appearances": "35",
+                        "goals": "5",
+                        "assists": "5",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 87,
+                                "leagueName": "LaLiga",
+                                "seasonName": "2011/2012",
+                                "tournamentId": 6226,
+                                "goals": "5",
+                                "assists": "5",
+                                "appearances": "32",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 138,
+                                "leagueName": "Copa del Rey",
+                                "seasonName": "2011/2012",
+                                "tournamentId": 6340,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9864,
+                        "team": "Malaga",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2010/2011",
+                        "appearances": "7",
+                        "goals": "2",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 87,
+                                "leagueName": "LaLiga",
+                                "seasonName": "2010/2011",
+                                "tournamentId": 5451,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 138,
+                                "leagueName": "Copa del Rey",
+                                "seasonName": "2010/2011",
+                                "tournamentId": 5477,
+                                "goals": "2",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 42,
+                                "leagueName": "Champions League",
+                                "seasonName": "2010/2011",
+                                "tournamentId": 5279,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 10267,
+                        "team": "Valencia",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            },
+            "national team": {
+                "teamEntries": [
+                    {
+                        "participantId": 191315,
+                        "teamId": 6720,
+                        "team": "Spain",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2012-01-01T00:00:00",
+                        "endDate": "2025-08-29T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "39",
+                        "goals": "12",
+                        "assists": "4",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 191315,
+                        "teamId": 8505,
+                        "team": "Spain U21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2011-08-01T00:00:00",
+                        "endDate": "2014-10-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "17",
+                        "goals": "9",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 191315,
+                        "teamId": 307602,
+                        "team": "Spain U23",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2012-07-03T00:00:00",
+                        "endDate": "2012-09-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 191315,
+                        "teamId": 5861,
+                        "team": "Spain U20",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2011-07-01T00:00:00",
+                        "endDate": "2011-12-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "4",
+                        "goals": "1",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 191315,
+                        "teamId": 5932,
+                        "team": "Spain U19",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2010-04-01T00:00:00",
+                        "endDate": "2011-12-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "9",
+                        "goals": "6",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 191315,
+                        "teamId": 6585,
+                        "team": "Spain U17",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2009-10-01T00:00:00",
+                        "endDate": "2009-12-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "6",
+                        "goals": "3",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.6"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9806,
+                                "leagueName": "UEFA Nations League A",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 22886,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.6"
+                                }
+                            }
+                        ],
+                        "teamId": 6720,
+                        "team": "Spain",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2020",
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "1",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10607,
+                                "leagueName": "EURO Qualification",
+                                "seasonName": "2020",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 6720,
+                        "team": "Spain",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2018",
+                        "appearances": "19",
+                        "goals": "10",
+                        "assists": "3",
+                        "rating": {
+                            "rating": "8.0"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10195,
+                                "leagueName": "World Cup Qualification UEFA",
+                                "seasonName": "2018",
+                                "tournamentId": 17271,
+                                "goals": "5",
+                                "assists": "2",
+                                "appearances": "8",
+                                "rating": {
+                                    "rating": "7.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 77,
+                                "leagueName": "World Cup",
+                                "seasonName": "2018",
+                                "tournamentId": 9731,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": "8.2"
+                                }
+                            },
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2018",
+                                "tournamentId": 11352,
+                                "goals": "3",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9806,
+                                "leagueName": "UEFA Nations League A",
+                                "seasonName": "2018/2019",
+                                "tournamentId": 12469,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 6720,
+                        "team": "Spain",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2017",
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2017",
+                                "tournamentId": 10882,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 6720,
+                        "team": "Spain",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2016",
+                        "appearances": "9",
+                        "goals": "2",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10607,
+                                "leagueName": "EURO Qualification",
+                                "seasonName": "2016",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2016",
+                                "tournamentId": 10041,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 6720,
+                        "team": "Spain",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2015",
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2015",
+                                "tournamentId": 9099,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 6720,
+                        "team": "Spain",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2014",
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10195,
+                                "leagueName": "World Cup Qualification UEFA",
+                                "seasonName": "2014",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2014",
+                                "tournamentId": 8170,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 6720,
+                        "team": "Spain",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2013",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2013",
+                                "tournamentId": 7374,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 6720,
+                        "team": "Spain",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2015",
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 288,
+                                "leagueName": "EURO U21",
+                                "seasonName": "2015",
+                                "tournamentId": 9077,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8505,
+                        "team": "Spain U21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2013",
+                        "appearances": "15",
+                        "goals": "9",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 288,
+                                "leagueName": "EURO U21",
+                                "seasonName": "2013",
+                                "tournamentId": 7388,
+                                "goals": "9",
+                                "assists": "0",
+                                "appearances": "15",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8505,
+                        "team": "Spain U21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2012",
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 66,
+                                "leagueName": "Summer Olympics",
+                                "seasonName": "2012",
+                                "tournamentId": 6774,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 307602,
+                        "team": "Spain U23",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2011",
+                        "appearances": "4",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "FIFA U20 World Cup",
+                                "seasonName": "2011",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "undefined",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5861,
+                        "team": "Spain U20",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2011",
+                        "appearances": "6",
+                        "goals": "6",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 287,
+                                "leagueName": "UEFA U19 Championship",
+                                "seasonName": "2011",
+                                "tournamentId": -1,
+                                "goals": "6",
+                                "assists": "undefined",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5932,
+                        "team": "Spain U19",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2010",
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 287,
+                                "leagueName": "UEFA U19 Championship",
+                                "seasonName": "2010",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5932,
+                        "team": "Spain U19",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2009",
+                        "appearances": "6",
+                        "goals": "3",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 306,
+                                "leagueName": "World Cup U17",
+                                "seasonName": "2009",
+                                "tournamentId": 4693,
+                                "goals": "3",
+                                "assists": "undefined",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 6585,
+                        "team": "Spain U17",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_att_mid_wingers",
+        "title": "Stats compared to other attacking midfielders/wingers",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 1
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.59
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.53
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.87
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.66
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 1
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "isco",
+        "pageurl": "/players/191315/isco",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Isco?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Isco is 33 years old. Born on Tue Apr 21 1992."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Isco?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Isco is 176 cm tall. Or 5 ft 9.3 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Isco born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Isco was born Tue Apr 21 1992 and is now 33 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Isco's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Isco's preferred foot is right."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Isco's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Isco's transfer value is estimated to be around €3.7M."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Isco from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Isco is from Spain."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Isco scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Isco has scored 0 goals in the LaLiga."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Isco",
+            "birthDate": "1992-04-21T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/191315/isco",
+            "nationality": {
+                "@type": "Country",
+                "name": "Spain"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Real Betis"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "176"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "74"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "LaLiga 2025/2026",
+                    "item": "https://www.fotmob.com/leagues/87/overview/laliga-20252026"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Real Betis",
+                    "item": "https://www.fotmob.com/teams/8603/overview/real-betis"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Isco",
+                    "item": "https://www.fotmob.com/leagues/191315/overview/isco"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025/2026",
+            "tournaments": [
+                {
+                    "name": "LaLiga",
+                    "tournamentId": 87,
+                    "entryId": "0-0"
+                },
+                {
+                    "name": "Europa League",
+                    "tournamentId": 73,
+                    "entryId": "0-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024/2025",
+            "tournaments": [
+                {
+                    "name": "LaLiga",
+                    "tournamentId": 87,
+                    "entryId": "1-0"
+                },
+                {
+                    "name": "Copa del Rey",
+                    "tournamentId": 138,
+                    "entryId": "1-1"
+                },
+                {
+                    "name": "Conference League",
+                    "tournamentId": 10216,
+                    "entryId": "1-2"
+                },
+                {
+                    "name": "UEFA Nations League A playoff",
+                    "tournamentId": 9806,
+                    "entryId": "1-3"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023/2024",
+            "tournaments": [
+                {
+                    "name": "LaLiga",
+                    "tournamentId": 87,
+                    "entryId": "2-0"
+                },
+                {
+                    "name": "Copa del Rey",
+                    "tournamentId": 138,
+                    "entryId": "2-1"
+                },
+                {
+                    "name": "Europa League",
+                    "tournamentId": 73,
+                    "entryId": "2-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022/2023",
+            "tournaments": [
+                {
+                    "name": "LaLiga",
+                    "tournamentId": 87,
+                    "entryId": "3-0"
+                },
+                {
+                    "name": "Copa del Rey",
+                    "tournamentId": 138,
+                    "entryId": "3-1"
+                },
+                {
+                    "name": "Champions League",
+                    "tournamentId": 42,
+                    "entryId": "3-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2021/2022",
+            "tournaments": [
+                {
+                    "name": "LaLiga",
+                    "tournamentId": 87,
+                    "entryId": "4-0"
+                },
+                {
+                    "name": "Copa del Rey",
+                    "tournamentId": 138,
+                    "entryId": "4-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2020/2021",
+            "tournaments": [
+                {
+                    "name": "LaLiga",
+                    "tournamentId": 87,
+                    "entryId": "5-0"
+                },
+                {
+                    "name": "Copa del Rey",
+                    "tournamentId": 138,
+                    "entryId": "5-1"
+                },
+                {
+                    "name": "Champions League",
+                    "tournamentId": 42,
+                    "entryId": "5-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2019/2020",
+            "tournaments": [
+                {
+                    "name": "LaLiga",
+                    "tournamentId": 87,
+                    "entryId": "6-0"
+                },
+                {
+                    "name": "Champions League",
+                    "tournamentId": 42,
+                    "entryId": "6-1"
+                },
+                {
+                    "name": "EURO Qualification qualification",
+                    "tournamentId": 10607,
+                    "entryId": "6-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2018/2019",
+            "tournaments": [
+                {
+                    "name": "LaLiga",
+                    "tournamentId": 87,
+                    "entryId": "7-0"
+                },
+                {
+                    "name": "Super Cup",
+                    "tournamentId": 139,
+                    "entryId": "7-1"
+                },
+                {
+                    "name": "Champions League",
+                    "tournamentId": 42,
+                    "entryId": "7-2"
+                },
+                {
+                    "name": "World Cup",
+                    "tournamentId": 77,
+                    "entryId": "7-3"
+                },
+                {
+                    "name": "UEFA Nations League A",
+                    "tournamentId": 9806,
+                    "entryId": "7-4"
+                }
+            ]
+        },
+        {
+            "seasonName": "2017/2018",
+            "tournaments": [
+                {
+                    "name": "LaLiga",
+                    "tournamentId": 87,
+                    "entryId": "8-0"
+                },
+                {
+                    "name": "Champions League",
+                    "tournamentId": 42,
+                    "entryId": "8-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2016/2017",
+            "tournaments": [
+                {
+                    "name": "LaLiga",
+                    "tournamentId": 87,
+                    "entryId": "9-0"
+                },
+                {
+                    "name": "Champions League",
+                    "tournamentId": 42,
+                    "entryId": "9-1"
+                },
+                {
+                    "name": "World Cup UEFA qualification",
+                    "tournamentId": 10195,
+                    "entryId": "9-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2015/2016",
+            "tournaments": [
+                {
+                    "name": "LaLiga",
+                    "tournamentId": 87,
+                    "entryId": "10-0"
+                },
+                {
+                    "name": "Champions League",
+                    "tournamentId": 42,
+                    "entryId": "10-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2014/2015",
+            "tournaments": [
+                {
+                    "name": "LaLiga",
+                    "tournamentId": 87,
+                    "entryId": "11-0"
+                },
+                {
+                    "name": "Champions League",
+                    "tournamentId": 42,
+                    "entryId": "11-1"
+                },
+                {
+                    "name": "EURO Qualification qualification",
+                    "tournamentId": 10607,
+                    "entryId": "11-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2013/2014",
+            "tournaments": [
+                {
+                    "name": "Primera Division",
+                    "tournamentId": 87,
+                    "entryId": "12-0"
+                },
+                {
+                    "name": "Champions League",
+                    "tournamentId": 42,
+                    "entryId": "12-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2012/2013",
+            "tournaments": [
+                {
+                    "name": "LaLiga",
+                    "tournamentId": 87,
+                    "entryId": "13-0"
+                },
+                {
+                    "name": "Champions League",
+                    "tournamentId": 42,
+                    "entryId": "13-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2011/2012",
+            "tournaments": [
+                {
+                    "name": "LaLiga",
+                    "tournamentId": 87,
+                    "entryId": "14-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2010/2011",
+            "tournaments": [
+                {
+                    "name": "LaLiga",
+                    "tournamentId": 87,
+                    "entryId": "15-0"
+                },
+                {
+                    "name": "Champions League",
+                    "tournamentId": 42,
+                    "entryId": "15-1"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2875887599,
+                "playerName": "Isco",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8603,
+                "playerId": 191315,
+                "x": 95.5438596479,
+                "y": 21.4068789844,
+                "min": 63,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 96.2192982446,
+                "blockedY": 22.8081528704,
+                "goalCrossedY": 35.75375,
+                "goalCrossedZ": 0.2696842092,
+                "expectedGoals": 0.0310061816126108,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.536044973544974,
+                    "y": 0.0713450288888889,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8603,
+                "awayTeamId": 7732,
+                "homeTeamName": "Real Betis",
+                "awayTeamName": "Girona",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4837231,
+                "matchDate": "2025-11-23T15:15:00Z",
+                "teamColor": "#009048",
+                "teamColorDark": "#009048"
+            },
+            {
+                "id": 2875902195,
+                "playerName": "Isco",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8603,
+                "playerId": 191315,
+                "x": 93.3,
+                "y": 40.46952381,
+                "min": 75,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 94.5789473669,
+                "blockedY": 39.545000001,
+                "goalCrossedY": 33.61875,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0509998463094234,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.10085978835979,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8603,
+                "awayTeamId": 7732,
+                "homeTeamName": "Real Betis",
+                "awayTeamName": "Girona",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4837231,
+                "matchDate": "2025-11-23T15:15:00Z",
+                "teamColor": "#009048",
+                "teamColorDark": "#009048"
+            }
+        ],
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 3,
+                    "percentileRank": 65.5511811023622,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "1",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 7.24,
+                    "percentileRank": 90.35433070866141,
+                    "percentileRankPer90": 90.35433070866141,
+                    "statFormat": "fraction",
+                    "statValue": "7.24",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 1,
+                    "percentileRank": 0.5905511811023622,
+                    "percentileRankPer90": 0.5905511811023622,
+                    "statFormat": "number",
+                    "statValue": "1",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 6.102362204724409,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "30",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

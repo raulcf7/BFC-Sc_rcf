@@ -1,0 +1,2583 @@
+{
+    "id": 1198713,
+    "name": "Adam Gabriel",
+    "birthDate": {
+        "utcTime": "2001-05-28T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2029-06-30T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 8113,
+        "teamName": "FC Midtjylland",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#000000",
+            "colorAlternate": "#BF0C0D",
+            "colorAway": "#BF0C0D",
+            "colorAwayAlternate": "#5e3a8e"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Right Back",
+                    "key": "rightback"
+                },
+                "strPosShort": {
+                    "label": "RB",
+                    "key": "rightback_short"
+                },
+                "occurences": 5,
+                "position": "32",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.74
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Right Wing-Back",
+                    "key": "right_wing_back"
+                },
+                "strPosShort": {
+                    "label": "RWB",
+                    "key": "right_wing_back_short"
+                },
+                "occurences": 1,
+                "position": "62",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Right Midfielder",
+                    "key": "rightmidfielder"
+                },
+                "strPosShort": {
+                    "label": "RM",
+                    "key": "rightmidfielder_short"
+                },
+                "occurences": 2,
+                "position": "71",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.42,
+                    "ratio": 0.45
+                }
+            }
+        ],
+        "primaryPosition": {
+            "label": "Right Back",
+            "key": "rightback"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Right Midfielder",
+                "key": "rightmidfielder"
+            }
+        ]
+    },
+    "injuryInformation": {
+        "name": "Foot injury",
+        "key": "injury_21",
+        "expectedReturn": {
+            "expectedReturnKey": "expected_return_date_a_few_days",
+            "expectedReturnDateParam": null,
+            "expectedReturnFallback": "A few days"
+        },
+        "lastUpdated": {
+            "utcTime": "2025-10-26T00:00:00.000Z",
+            "timezone": null
+        }
+    },
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 190,
+                "key": null,
+                "fallback": "190 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 13,
+                "options": {},
+                "key": null,
+                "fallback": 13
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 24,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "24"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "right",
+                "fallback": "Right"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Czechia"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "CZE"
+            },
+            "countryCode": "CZE"
+        },
+        {
+            "value": {
+                "numberValue": 1007139,
+                "key": null,
+                "fallback": "€1M"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1877472000000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2029-06-30T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 46,
+        "leagueName": "Superligaen",
+        "season": "2025/2026",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 1
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 1
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 3
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 7
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 245
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 6.98
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 0
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": {
+        "playerTrophies": [
+            {
+                "ccode": "DEN",
+                "teamId": 8113,
+                "teamName": "FC Midtjylland",
+                "tournaments": [
+                    {
+                        "ccode": "DEN",
+                        "leagueId": 46,
+                        "leagueName": "Superligaen",
+                        "seasonsWon": [
+                            "2023/2024"
+                        ],
+                        "seasonsRunnerUp": [
+                            "2024/2025"
+                        ]
+                    }
+                ]
+            }
+        ],
+        "coachTrophies": []
+    },
+    "recentMatches": [
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 7855,
+            "opponentTeamName": "Maccabi Tel Aviv",
+            "isHomeTeam": false,
+            "id": 4947842,
+            "matchDate": {
+                "utcTime": "2025-10-23T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/maccabi-tel-aviv-vs-fc-midtjylland/23wv6p#4947842",
+            "leagueId": 73,
+            "leagueName": "Europa League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 8231,
+            "opponentTeamName": "Vejle Boldklub",
+            "isHomeTeam": true,
+            "id": 4801998,
+            "matchDate": {
+                "utcTime": "2025-10-19T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-vejle-boldklub/27j2nn#4801998",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 5,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 8391,
+            "opponentTeamName": "FC København",
+            "isHomeTeam": false,
+            "id": 4801993,
+            "matchDate": {
+                "utcTime": "2025-10-05T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-fc-kobenhavn/293ehv#4801993",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 10203,
+            "opponentTeamName": "Nottingham Forest",
+            "isHomeTeam": false,
+            "id": 4947866,
+            "matchDate": {
+                "utcTime": "2025-10-02T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-nottingham-forest/2rvkqn#4947866",
+            "leagueId": 73,
+            "leagueName": "Europa League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 3,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 8410,
+            "opponentTeamName": "Randers FC",
+            "isHomeTeam": true,
+            "id": 4801987,
+            "matchDate": {
+                "utcTime": "2025-09-29T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-randers-fc/29a4m4#4801987",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 80,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 10014,
+            "opponentTeamName": "Sturm Graz",
+            "isHomeTeam": true,
+            "id": 4947854,
+            "matchDate": {
+                "utcTime": "2025-09-24T18:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-sturm-graz/2ptrd5#4947854",
+            "leagueId": 73,
+            "leagueName": "Europa League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 21,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 9939,
+            "opponentTeamName": "Viborg",
+            "isHomeTeam": true,
+            "id": 4801982,
+            "matchDate": {
+                "utcTime": "2025-09-20T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-viborg/2p0pwd#4801982",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 8470,
+            "opponentTeamName": "AaB",
+            "isHomeTeam": false,
+            "id": 4956701,
+            "matchDate": {
+                "utcTime": "2025-09-17T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-aab/29vf0y#4956701",
+            "leagueId": 242,
+            "leagueName": "DBU Pokalen",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 10202,
+            "opponentTeamName": "Nordsjælland",
+            "isHomeTeam": false,
+            "id": 4801977,
+            "matchDate": {
+                "utcTime": "2025-09-14T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-nordsjaelland/2rv6lv#4801977",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 30,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 8595,
+            "opponentTeamName": "Brøndby IF",
+            "isHomeTeam": false,
+            "id": 4801973,
+            "matchDate": {
+                "utcTime": "2025-08-31T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-brondby-if/2b40n1#4801973",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 11,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 1693,
+            "opponentTeamName": "KuPS",
+            "isHomeTeam": false,
+            "id": 4912269,
+            "matchDate": {
+                "utcTime": "2025-08-28T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/kups-vs-fc-midtjylland/smrwa#4912269",
+            "leagueId": 10613,
+            "leagueName": "Europa League Qualification",
+            "stage": "final",
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 73,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 8415,
+            "opponentTeamName": "Silkeborg",
+            "isHomeTeam": true,
+            "id": 4801964,
+            "matchDate": {
+                "utcTime": "2025-08-24T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-silkeborg/29bwdj#4801964",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 2,
+            "minutesPlayed": 4,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 1693,
+            "opponentTeamName": "KuPS",
+            "isHomeTeam": true,
+            "id": 4912257,
+            "matchDate": {
+                "utcTime": "2025-08-21T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/kups-vs-fc-midtjylland/smrwa#4912257",
+            "leagueId": 10613,
+            "leagueName": "Europa League Qualification",
+            "stage": "final",
+            "homeScore": 4,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 8231,
+            "opponentTeamName": "Vejle Boldklub",
+            "isHomeTeam": false,
+            "id": 4801958,
+            "matchDate": {
+                "utcTime": "2025-08-17T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-vejle-boldklub/27j2nn#4801958",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 8417,
+            "opponentTeamName": "Fredrikstad",
+            "isHomeTeam": true,
+            "id": 4885174,
+            "matchDate": {
+                "utcTime": "2025-08-14T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-fredrikstad/29clvw#4885174",
+            "leagueId": 10613,
+            "leagueName": "Europa League Qualification",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 8454,
+            "opponentTeamName": "Fredericia",
+            "isHomeTeam": true,
+            "id": 4801952,
+            "matchDate": {
+                "utcTime": "2025-08-10T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-fredericia/29pqdm#4801952",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 3,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 8417,
+            "opponentTeamName": "Fredrikstad",
+            "isHomeTeam": false,
+            "id": 4885173,
+            "matchDate": {
+                "utcTime": "2025-08-07T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-fredrikstad/29clvw#4885173",
+            "leagueId": 10613,
+            "leagueName": "Europa League Qualification",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 8071,
+            "opponentTeamName": "AGF",
+            "isHomeTeam": false,
+            "id": 4801948,
+            "matchDate": {
+                "utcTime": "2025-08-03T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/agf-vs-fc-midtjylland/25zalp#4801948",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 3,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 10251,
+            "opponentTeamName": "Hibernian",
+            "isHomeTeam": false,
+            "id": 4814319,
+            "matchDate": {
+                "utcTime": "2025-07-31T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-hibernian/2seg0n#4814319",
+            "leagueId": 10613,
+            "leagueName": "Europa League Qualification",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 8487,
+            "opponentTeamName": "Sønderjyske",
+            "isHomeTeam": true,
+            "id": 4801943,
+            "matchDate": {
+                "utcTime": "2025-07-28T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-sonderjyske/2a1goj#4801943",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 6,
+            "awayScore": 2,
+            "minutesPlayed": 72,
+            "goals": 1,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 10251,
+            "opponentTeamName": "Hibernian",
+            "isHomeTeam": true,
+            "id": 4814311,
+            "matchDate": {
+                "utcTime": "2025-07-24T19:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-hibernian/2seg0n#4814311",
+            "leagueId": 10613,
+            "leagueName": "Europa League Qualification",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 7,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 8414,
+            "opponentTeamName": "OB",
+            "isHomeTeam": true,
+            "id": 4801936,
+            "matchDate": {
+                "utcTime": "2025-07-20T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-ob/29bjme#4801936",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 3,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 8410,
+            "opponentTeamName": "Randers FC",
+            "isHomeTeam": true,
+            "id": 4757639,
+            "matchDate": {
+                "utcTime": "2025-05-25T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-randers-fc/29a4m4#4757639",
+            "leagueId": 46,
+            "leagueName": "Superligaen Championship Playoff",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 15,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 8595,
+            "opponentTeamName": "Brøndby IF",
+            "isHomeTeam": false,
+            "id": 4757638,
+            "matchDate": {
+                "utcTime": "2025-05-19T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-brondby-if/2b40n1#4757638",
+            "leagueId": 46,
+            "leagueName": "Superligaen Championship Playoff",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 13,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 8391,
+            "opponentTeamName": "FC København",
+            "isHomeTeam": false,
+            "id": 4757635,
+            "matchDate": {
+                "utcTime": "2025-05-11T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-fc-kobenhavn/293ehv#4757635",
+            "leagueId": 46,
+            "leagueName": "Superligaen Championship Playoff",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 8071,
+            "opponentTeamName": "AGF",
+            "isHomeTeam": true,
+            "id": 4757631,
+            "matchDate": {
+                "utcTime": "2025-05-04T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/agf-vs-fc-midtjylland/25zalp#4757631",
+            "leagueId": 46,
+            "leagueName": "Superligaen Championship Playoff",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 10202,
+            "opponentTeamName": "Nordsjælland",
+            "isHomeTeam": true,
+            "id": 4757628,
+            "matchDate": {
+                "utcTime": "2025-04-27T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-nordsjaelland/2rv6lv#4757628",
+            "leagueId": 46,
+            "leagueName": "Superligaen Championship Playoff",
+            "stage": null,
+            "homeScore": 5,
+            "awayScore": 0,
+            "minutesPlayed": 17,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 10202,
+            "opponentTeamName": "Nordsjælland",
+            "isHomeTeam": false,
+            "id": 4757626,
+            "matchDate": {
+                "utcTime": "2025-04-22T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-nordsjaelland/2rv6lv#4757626",
+            "leagueId": 46,
+            "leagueName": "Superligaen Championship Playoff",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 14,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 8071,
+            "opponentTeamName": "AGF",
+            "isHomeTeam": false,
+            "id": 4757618,
+            "matchDate": {
+                "utcTime": "2025-04-13T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/agf-vs-fc-midtjylland/25zalp#4757618",
+            "leagueId": 46,
+            "leagueName": "Superligaen Championship Playoff",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 8560,
+            "opponentTeamName": "Real Sociedad",
+            "isHomeTeam": false,
+            "id": 4723950,
+            "matchDate": {
+                "utcTime": "2025-02-20T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-real-sociedad/2arhup#4723950",
+            "leagueId": 73,
+            "leagueName": "Europa League Final Stage",
+            "stage": "1/16",
+            "homeScore": 5,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 9907,
+            "opponentTeamName": "Lyngby",
+            "isHomeTeam": true,
+            "id": 4494976,
+            "matchDate": {
+                "utcTime": "2025-02-16T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-lyngby/2oocj1#4494976",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 8560,
+            "opponentTeamName": "Real Sociedad",
+            "isHomeTeam": true,
+            "id": 4723942,
+            "matchDate": {
+                "utcTime": "2025-02-13T18:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-real-sociedad/2arhup#4723942",
+            "leagueId": 73,
+            "leagueName": "Europa League Final Stage",
+            "stage": "1/16",
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 8695,
+            "opponentTeamName": "Fenerbahçe",
+            "isHomeTeam": true,
+            "id": 4622109,
+            "matchDate": {
+                "utcTime": "2025-01-30T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-fenerbahce/2c3xt7#4622109",
+            "leagueId": 73,
+            "leagueName": "Europa League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 84,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 210173,
+            "opponentTeamName": "Ludogorets Razgrad",
+            "isHomeTeam": false,
+            "id": 4622094,
+            "matchDate": {
+                "utcTime": "2025-01-23T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-ludogorets-razgrad/ay0hulm#4622094",
+            "leagueId": 73,
+            "leagueName": "Europa League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8113,
+            "teamName": "FC Midtjylland",
+            "opponentTeamId": 10013,
+            "opponentTeamName": "Salzburg",
+            "isHomeTeam": true,
+            "id": 4707997,
+            "matchDate": {
+                "utcTime": "2025-01-15T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-salzburg/2ptddm#4707997",
+            "leagueId": 489,
+            "leagueName": "Club Friendlies",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 1198713,
+                        "teamId": 8113,
+                        "team": "FC Midtjylland",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2023-08-23T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "56",
+                        "goals": "4",
+                        "assists": "5",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1198713,
+                        "teamId": 1712,
+                        "team": "Hradec Kralove",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        },
+                        "startDate": "2022-07-01T00:00:00",
+                        "endDate": "2023-08-23T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "33",
+                        "goals": "3",
+                        "assists": "4",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1198713,
+                        "teamId": 132215,
+                        "team": "Sparta Prague B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2021-07-01T00:00:00",
+                        "endDate": "2022-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "23",
+                        "goals": "2",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1198713,
+                        "teamId": 10247,
+                        "team": "Sparta Prague",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2020-10-21T00:00:00",
+                        "endDate": "2022-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "13",
+                        "goals": "1",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.6"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 46,
+                                "leagueName": "Superligaen",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27018,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "7",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 242,
+                                "leagueName": "DBU Pokalen",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27306,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 73,
+                                "leagueName": "Europa League",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 28190,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": "6.1"
+                                }
+                            }
+                        ],
+                        "teamId": 8113,
+                        "team": "FC Midtjylland",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "20",
+                        "goals": "1",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.6"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 46,
+                                "leagueName": "Superligaen",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23624,
+                                "goals": "1",
+                                "assists": "2",
+                                "appearances": "11",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 42,
+                                "leagueName": "Champions League",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 24110,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 73,
+                                "leagueName": "Europa League",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 24112,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "6.3"
+                                }
+                            }
+                        ],
+                        "teamId": 8113,
+                        "team": "FC Midtjylland",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "23",
+                        "goals": "2",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 46,
+                                "leagueName": "Superligaen",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 20962,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "19",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 242,
+                                "leagueName": "DBU Pokalen",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 21258,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10216,
+                                "leagueName": "Conference League",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 21016,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8113,
+                        "team": "FC Midtjylland",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "5",
+                        "goals": "1",
+                        "assists": "2",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 122,
+                                "leagueName": "1. Liga",
+                                "seasonName": "2023/2024",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "2",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 1712,
+                        "team": "Hradec Kralove",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "28",
+                        "goals": "2",
+                        "assists": "2",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 122,
+                                "leagueName": "1. Liga",
+                                "seasonName": "2022/2023",
+                                "tournamentId": -1,
+                                "goals": "2",
+                                "assists": "2",
+                                "appearances": "26",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 254,
+                                "leagueName": "Cup",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 18182,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 1712,
+                        "team": "Hradec Kralove",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2021/2022",
+                        "appearances": "23",
+                        "goals": "2",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 253,
+                                "leagueName": "FNL",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16449,
+                                "goals": "2",
+                                "assists": "undefined",
+                                "appearances": "23",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 132215,
+                        "team": "Sparta Prague B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2021/2022",
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 122,
+                                "leagueName": "1. Liga",
+                                "seasonName": "2021/2022",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 254,
+                                "leagueName": "Cup",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16800,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 42,
+                                "leagueName": "Champions League",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16407,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 10247,
+                        "team": "Sparta Prague",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            },
+            "national team": {
+                "teamEntries": [
+                    {
+                        "participantId": 1198713,
+                        "teamId": 8496,
+                        "team": "Czechia",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2024-03-15T00:00:00",
+                        "endDate": "2024-05-27T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1198713,
+                        "teamId": 5833,
+                        "team": "Czechia U21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2021-08-24T00:00:00",
+                        "endDate": "2023-08-29T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "12",
+                        "goals": "3",
+                        "assists": "2",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2024",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.6"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2024",
+                                "tournamentId": 22275,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.6"
+                                }
+                            }
+                        ],
+                        "teamId": 8496,
+                        "team": "Czechia",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023",
+                        "appearances": "12",
+                        "goals": "3",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "7.2"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 288,
+                                "leagueName": "EURO U21",
+                                "seasonName": "2023",
+                                "tournamentId": 18334,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "7.2"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "UEFA U21 Championship Qualificat",
+                                "seasonName": "2023",
+                                "tournamentId": -1,
+                                "goals": "3",
+                                "assists": "2",
+                                "appearances": "9",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5833,
+                        "team": "Czechia U21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_fullbacks",
+        "title": "Stats compared to other fullbacks",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.61
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.74
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.23
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.83
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.91
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.84
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "adam-gabriel",
+        "pageurl": "/players/1198713/adam-gabriel",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Adam Gabriel?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Adam Gabriel is 24 years old. Born on Mon May 28 2001."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Adam Gabriel?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Adam Gabriel is 190 cm tall. Or 6 ft 2.8 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Adam Gabriel born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Adam Gabriel was born Mon May 28 2001 and is now 24 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Adam Gabriel's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Adam Gabriel's preferred foot is right."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Adam Gabriel's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Adam Gabriel's transfer value is estimated to be around €1M."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Adam Gabriel from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Adam Gabriel is from Czechia."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Adam Gabriel scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Adam Gabriel has scored 1 goals in the Superligaen."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Adam Gabriel",
+            "birthDate": "2001-05-28T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/1198713/adam-gabriel",
+            "nationality": {
+                "@type": "Country",
+                "name": "Czechia"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "FC Midtjylland"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "190"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "83"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Superligaen 2025/2026",
+                    "item": "https://www.fotmob.com/leagues/46/overview/superligaen-20252026"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "FC Midtjylland",
+                    "item": "https://www.fotmob.com/teams/8113/overview/fc-midtjylland"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Adam Gabriel",
+                    "item": "https://www.fotmob.com/leagues/1198713/overview/adam-gabriel"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025/2026",
+            "tournaments": [
+                {
+                    "name": "Superligaen",
+                    "tournamentId": 46,
+                    "entryId": "0-0"
+                },
+                {
+                    "name": "DBU Pokalen",
+                    "tournamentId": 242,
+                    "entryId": "0-1"
+                },
+                {
+                    "name": "Europa League",
+                    "tournamentId": 73,
+                    "entryId": "0-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024/2025",
+            "tournaments": [
+                {
+                    "name": "Superligaen",
+                    "tournamentId": 46,
+                    "entryId": "1-0"
+                },
+                {
+                    "name": "Europa League",
+                    "tournamentId": 73,
+                    "entryId": "1-1"
+                },
+                {
+                    "name": "Champions League Qualification qualification",
+                    "tournamentId": 10611,
+                    "entryId": "1-2"
+                },
+                {
+                    "name": "Europa League Qualification qualification",
+                    "tournamentId": 10613,
+                    "entryId": "1-3"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023/2024",
+            "tournaments": [
+                {
+                    "name": "Superligaen",
+                    "tournamentId": 46,
+                    "entryId": "2-0"
+                },
+                {
+                    "name": "1. Liga",
+                    "tournamentId": 122,
+                    "entryId": "2-1"
+                },
+                {
+                    "name": "EURO U21",
+                    "tournamentId": 288,
+                    "entryId": "2-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022/2023",
+            "tournaments": [
+                {
+                    "name": "1. Liga",
+                    "tournamentId": 122,
+                    "entryId": "3-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2021/2022",
+            "tournaments": [
+                {
+                    "name": "FNL",
+                    "tournamentId": 253,
+                    "entryId": "4-0"
+                },
+                {
+                    "name": "1. Liga",
+                    "tournamentId": 122,
+                    "entryId": "4-1"
+                },
+                {
+                    "name": "EURO U-21 Qualification qualification",
+                    "tournamentId": 10437,
+                    "entryId": "4-2"
+                },
+                {
+                    "name": "Champions League Qualification qualification",
+                    "tournamentId": 10611,
+                    "entryId": "4-3"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2830219897,
+                "playerName": "Adam Gabriel",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "FastBreak",
+                "teamId": 8113,
+                "playerId": 1198713,
+                "x": 99.0175438595,
+                "y": 23.9992356735,
+                "min": 27,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 32.09375,
+                "goalCrossedZ": 2.0290526216,
+                "expectedGoals": 0.201751962304115,
+                "expectedGoalsOnTarget": 0.688664436340332,
+                "onGoalShot": {
+                    "x": 1.50429894179894,
+                    "y": 0.536786407830688,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8113,
+                "awayTeamId": 8487,
+                "homeTeamName": "FC Midtjylland",
+                "awayTeamName": "Sønderjyske",
+                "homeScore": 6,
+                "awayScore": 2,
+                "matchId": 4801943,
+                "matchDate": "2025-07-28T17:00:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#BF0C0D"
+            },
+            {
+                "id": 2831735041,
+                "playerName": "Adam Gabriel",
+                "eventType": "Miss",
+                "shotType": "Header",
+                "situation": "SetPiece",
+                "teamId": 8113,
+                "playerId": 1198713,
+                "x": 95.5438596479,
+                "y": 33.92375,
+                "min": 88,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 102.629310345,
+                "blockedY": 30.41625,
+                "goalCrossedY": 28.959285713,
+                "goalCrossedZ": 2.509,
+                "expectedGoals": 0.0553258918225765,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.497746917826846,
+                    "zoomRatio": 0.749893722353719
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8071,
+                "awayTeamId": 8113,
+                "homeTeamName": "AGF",
+                "awayTeamName": "FC Midtjylland",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4801948,
+                "matchDate": "2025-08-03T14:00:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#BF0C0D"
+            },
+            {
+                "id": 2853643549,
+                "playerName": "Adam Gabriel",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8113,
+                "playerId": 1198713,
+                "x": 86.0308823524,
+                "y": 25.53375,
+                "min": 11,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 101.4913793106,
+                "blockedY": 32.24625,
+                "goalCrossedY": 34,
+                "goalCrossedZ": 1.829999991,
+                "expectedGoals": 0.0511245205998421,
+                "expectedGoalsOnTarget": 0.0152613501995802,
+                "onGoalShot": {
+                    "x": 1,
+                    "y": 0.484126981746032,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8113,
+                "awayTeamId": 8410,
+                "homeTeamName": "FC Midtjylland",
+                "awayTeamName": "Randers FC",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4801987,
+                "matchDate": "2025-09-29T17:00:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#BF0C0D"
+            },
+            {
+                "id": 2853666079,
+                "playerName": "Adam Gabriel",
+                "eventType": "Miss",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 8113,
+                "playerId": 1198713,
+                "x": 91.2,
+                "y": 29.547619046,
+                "min": 45,
+                "minAdded": 2,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 97.0877192975,
+                "blockedY": 37.696,
+                "goalCrossedY": 45.1918471296,
+                "goalCrossedZ": 1.2456842044,
+                "expectedGoals": 0.0438845567405224,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.111302825170426,
+                    "zoomRatio": 0.337745856982153
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8113,
+                "awayTeamId": 8410,
+                "homeTeamName": "FC Midtjylland",
+                "awayTeamName": "Randers FC",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4801987,
+                "matchDate": "2025-09-29T17:00:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#BF0C0D"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0.3673469387755102,
+                            "percentileRank": 51.21951219512195,
+                            "percentileRankPer90": 90.2439024390244,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.12934286253792898,
+                            "percentileRank": 39.02439024390244,
+                            "percentileRankPer90": 78.04878048780488,
+                            "statFormat": "fraction",
+                            "statValue": "0.35",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.2586122434966418,
+                            "percentileRank": 58.536585365853654,
+                            "percentileRankPer90": 90.2439024390244,
+                            "statFormat": "fraction",
+                            "statValue": "0.70",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.12934286253792898,
+                            "percentileRank": 39.02439024390244,
+                            "percentileRankPer90": 80.48780487804879,
+                            "statFormat": "fraction",
+                            "statValue": "0.35",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 1.469387755102041,
+                            "percentileRank": 29.268292682926827,
+                            "percentileRankPer90": 87.8048780487805,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.7346938775510204,
+                            "percentileRank": 39.02439024390244,
+                            "percentileRankPer90": 85.36585365853658,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0.3673469387755102,
+                            "percentileRank": 39.02439024390244,
+                            "percentileRankPer90": 87.8048780487805,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.24215151582445418,
+                            "percentileRank": 31.70731707317073,
+                            "percentileRankPer90": 90.2439024390244,
+                            "statFormat": "fraction",
+                            "statValue": "0.66",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 33.79591836734694,
+                            "percentileRank": 7.317073170731707,
+                            "percentileRankPer90": 36.58536585365854,
+                            "statFormat": "number",
+                            "statValue": "92",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 70.22900763358778,
+                            "percentileRank": 2.4390243902439024,
+                            "percentileRankPer90": 2.4390243902439024,
+                            "statFormat": "percent",
+                            "statValue": "70.2",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 1.469387755102041,
+                            "percentileRank": 9.75609756097561,
+                            "percentileRankPer90": 39.02439024390244,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 19.047619047619047,
+                            "percentileRank": 2.4390243902439024,
+                            "percentileRankPer90": 2.4390243902439024,
+                            "statFormat": "percent",
+                            "statValue": "19.0",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 0.7346938775510204,
+                            "percentileRank": 2.4390243902439024,
+                            "percentileRankPer90": 17.073170731707318,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 0.7346938775510204,
+                            "percentileRank": 9.75609756097561,
+                            "percentileRankPer90": 60.97560975609756,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 25,
+                            "percentileRank": 53.65853658536586,
+                            "percentileRankPer90": 53.65853658536586,
+                            "statFormat": "percent",
+                            "statValue": "25.0",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 0.3673469387755102,
+                            "percentileRank": 4.878048780487805,
+                            "percentileRankPer90": 24.390243902439025,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 14.285714285714286,
+                            "percentileRank": 4.878048780487805,
+                            "percentileRankPer90": 4.878048780487805,
+                            "statFormat": "percent",
+                            "statValue": "14.3",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 76.77551020408163,
+                            "percentileRank": 7.317073170731707,
+                            "percentileRankPer90": 75.60975609756098,
+                            "statFormat": "number",
+                            "statValue": "209",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 3.6734693877551017,
+                            "percentileRank": 19.51219512195122,
+                            "percentileRankPer90": 87.8048780487805,
+                            "statFormat": "number",
+                            "statValue": "10",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 1.1020408163265305,
+                            "percentileRank": 70.73170731707317,
+                            "percentileRankPer90": 17.073170731707318,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 1.8367346938775508,
+                            "percentileRank": 31.70731707317073,
+                            "percentileRankPer90": 92.6829268292683,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 2.204081632653061,
+                            "percentileRank": 14.634146341463413,
+                            "percentileRankPer90": 63.41463414634146,
+                            "statFormat": "number",
+                            "statValue": "6",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 5.5102040816326525,
+                            "percentileRank": 14.634146341463413,
+                            "percentileRankPer90": 68.29268292682927,
+                            "statFormat": "number",
+                            "statValue": "15",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 53.57142857142857,
+                            "percentileRank": 48.78048780487805,
+                            "percentileRankPer90": 48.78048780487805,
+                            "statFormat": "percent",
+                            "statValue": "53.6",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 1.1020408163265305,
+                            "percentileRank": 12.195121951219512,
+                            "percentileRankPer90": 68.29268292682927,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 50,
+                            "percentileRank": 39.02439024390244,
+                            "percentileRankPer90": 39.02439024390244,
+                            "statFormat": "percent",
+                            "statValue": "50.0",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 0.3673469387755102,
+                            "percentileRank": 2.4390243902439024,
+                            "percentileRankPer90": 7.317073170731707,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "blocked_shots",
+                            "per90": 1.469387755102041,
+                            "percentileRank": 68.29268292682927,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Blocked scoring attempt"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 0.3673469387755102,
+                            "percentileRank": 2.4390243902439024,
+                            "percentileRankPer90": 12.195121951219512,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 5.5102040816326525,
+                            "percentileRank": 14.634146341463413,
+                            "percentileRankPer90": 85.36585365853658,
+                            "statFormat": "number",
+                            "statValue": "15",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 0.7346938775510204,
+                            "percentileRank": 26.82926829268293,
+                            "percentileRankPer90": 82.92682926829268,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Possession won final 3rd"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0.3673469387755102,
+                    "percentileRank": 51.21951219512195,
+                    "percentileRankPer90": 90.2439024390244,
+                    "statFormat": "number",
+                    "statValue": "1",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0.3673469387755102,
+                    "percentileRank": 39.02439024390244,
+                    "percentileRankPer90": 87.8048780487805,
+                    "statFormat": "number",
+                    "statValue": "1",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.978,
+                    "percentileRank": 60.97560975609756,
+                    "percentileRankPer90": 60.97560975609756,
+                    "statFormat": "fraction",
+                    "statValue": "6.98",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 7,
+                    "percentileRank": 4.878048780487805,
+                    "percentileRankPer90": 4.878048780487805,
+                    "statFormat": "number",
+                    "statValue": "7",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 3,
+                    "percentileRank": 7.317073170731707,
+                    "percentileRankPer90": 80.48780487804879,
+                    "statFormat": "number",
+                    "statValue": "3",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 7.317073170731707,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "245",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

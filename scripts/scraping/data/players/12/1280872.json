@@ -1,0 +1,2701 @@
+{
+    "id": 1280872,
+    "name": "Bilal Brahimi",
+    "birthDate": {
+        "utcTime": "2000-03-28T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2029-06-30T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 9939,
+        "teamName": "Viborg",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#007848",
+            "colorAlternate": "#007848",
+            "colorAway": "#000000",
+            "colorAwayAlternate": "#ffffff"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Right Midfielder",
+                    "key": "rightmidfielder"
+                },
+                "strPosShort": {
+                    "label": "RM",
+                    "key": "rightmidfielder_short"
+                },
+                "occurences": 3,
+                "position": "71",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.42,
+                    "ratio": 0.35
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Central Midfielder",
+                    "key": "centermidfielder"
+                },
+                "strPosShort": {
+                    "label": "CM",
+                    "key": "centermidfielder_short"
+                },
+                "occurences": 1,
+                "position": "73",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Right Winger",
+                    "key": "rightwinger"
+                },
+                "strPosShort": {
+                    "label": "RW",
+                    "key": "rightwinger_short"
+                },
+                "occurences": 13,
+                "position": "82",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.26
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Attacking Midfielder",
+                    "key": "centerattackingmidfielder"
+                },
+                "strPosShort": {
+                    "label": "AM",
+                    "key": "centerattackingmidfielder_short"
+                },
+                "occurences": 3,
+                "position": "84",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.26,
+                    "ratio": 0.35
+                }
+            }
+        ],
+        "primaryPosition": {
+            "label": "Right Winger",
+            "key": "rightwinger"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Right Midfielder",
+                "key": "rightmidfielder"
+            },
+            {
+                "label": "Attacking Midfielder",
+                "key": "centerattackingmidfielder"
+            }
+        ]
+    },
+    "injuryInformation": {
+        "name": "Injured",
+        "key": "injury_6",
+        "expectedReturn": {
+            "expectedReturnKey": "expected_return_date_doubtful",
+            "expectedReturnDateParam": null,
+            "expectedReturnFallback": "Doubtful"
+        },
+        "lastUpdated": {
+            "utcTime": "2025-12-07T00:00:00.000Z",
+            "timezone": null
+        }
+    },
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 171,
+                "key": null,
+                "fallback": "171 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 21,
+                "options": {},
+                "key": null,
+                "fallback": 21
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 25,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "25"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "left",
+                "fallback": "Left"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "France"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "FRA"
+            },
+            "countryCode": "FRA"
+        },
+        {
+            "value": {
+                "numberValue": 1177520,
+                "key": null,
+                "fallback": "€1.2M"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1877472000000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2029-06-30T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 46,
+        "leagueName": "Superligaen",
+        "season": "2025/2026",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 2
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 1
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 7
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 10
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 576
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 6.98
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 0
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": null,
+    "recentMatches": [
+        {
+            "teamId": 9939,
+            "teamName": "Viborg",
+            "opponentTeamId": 8113,
+            "opponentTeamName": "FC Midtjylland",
+            "isHomeTeam": true,
+            "id": 4802039,
+            "matchDate": {
+                "utcTime": "2025-12-07T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-viborg/2p0pwd#4802039",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 3,
+            "minutesPlayed": 81,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9939,
+            "teamName": "Viborg",
+            "opponentTeamId": 8231,
+            "opponentTeamName": "Vejle Boldklub",
+            "isHomeTeam": true,
+            "id": 5036611,
+            "matchDate": {
+                "utcTime": "2025-12-03T20:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/vejle-boldklub-vs-viborg/2qaixu#5036611",
+            "leagueId": 242,
+            "leagueName": "DBU Pokalen",
+            "stage": "1/4",
+            "homeScore": 4,
+            "awayScore": 1,
+            "minutesPlayed": 45,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9939,
+            "teamName": "Viborg",
+            "opponentTeamId": 8487,
+            "opponentTeamName": "Sønderjyske",
+            "isHomeTeam": false,
+            "id": 4802032,
+            "matchDate": {
+                "utcTime": "2025-11-28T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sonderjyske-vs-viborg/2t2xgi#4802032",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 58,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9939,
+            "teamName": "Viborg",
+            "opponentTeamId": 8231,
+            "opponentTeamName": "Vejle Boldklub",
+            "isHomeTeam": true,
+            "id": 4802027,
+            "matchDate": {
+                "utcTime": "2025-11-23T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/vejle-boldklub-vs-viborg/2qaixu#4802027",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 5,
+            "awayScore": 2,
+            "minutesPlayed": 46,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9939,
+            "teamName": "Viborg",
+            "opponentTeamId": 8454,
+            "opponentTeamName": "Fredericia",
+            "isHomeTeam": false,
+            "id": 4802018,
+            "matchDate": {
+                "utcTime": "2025-11-09T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fredericia-vs-viborg/2spwoo#4802018",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 61,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9939,
+            "teamName": "Viborg",
+            "opponentTeamId": 8410,
+            "opponentTeamName": "Randers FC",
+            "isHomeTeam": true,
+            "id": 4802015,
+            "matchDate": {
+                "utcTime": "2025-11-02T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/randers-fc-vs-viborg/2s8kym#4802015",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 64,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9939,
+            "teamName": "Viborg",
+            "opponentTeamId": 8454,
+            "opponentTeamName": "Fredericia",
+            "isHomeTeam": false,
+            "id": 4982560,
+            "matchDate": {
+                "utcTime": "2025-10-29T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fredericia-vs-viborg/2spwoo#4982560",
+            "leagueId": 242,
+            "leagueName": "DBU Pokalen",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9939,
+            "teamName": "Viborg",
+            "opponentTeamId": 8391,
+            "opponentTeamName": "FC København",
+            "isHomeTeam": false,
+            "id": 4802005,
+            "matchDate": {
+                "utcTime": "2025-10-26T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-kobenhavn-vs-viborg/2s1436#4802005",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 9939,
+            "teamName": "Viborg",
+            "opponentTeamId": 8414,
+            "opponentTeamName": "OB",
+            "isHomeTeam": true,
+            "id": 4802003,
+            "matchDate": {
+                "utcTime": "2025-10-19T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/ob-vs-viborg/2sa5lo#4802003",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 65,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9939,
+            "teamName": "Viborg",
+            "opponentTeamId": 8410,
+            "opponentTeamName": "Randers FC",
+            "isHomeTeam": false,
+            "id": 4801995,
+            "matchDate": {
+                "utcTime": "2025-10-05T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/randers-fc-vs-viborg/2s8kym#4801995",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 79,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9939,
+            "teamName": "Viborg",
+            "opponentTeamId": 8454,
+            "opponentTeamName": "Fredericia",
+            "isHomeTeam": true,
+            "id": 4801991,
+            "matchDate": {
+                "utcTime": "2025-09-28T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fredericia-vs-viborg/2spwoo#4801991",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 74,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9939,
+            "teamName": "Viborg",
+            "opponentTeamId": 1782336,
+            "opponentTeamName": "BV Oksboel",
+            "isHomeTeam": false,
+            "id": 4956700,
+            "matchDate": {
+                "utcTime": "2025-09-24T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/viborg-vs-bv-oksboel/khudsrgx#4956700",
+            "leagueId": 242,
+            "leagueName": "DBU Pokalen",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 6,
+            "minutesPlayed": 61,
+            "goals": 1,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9939,
+            "teamName": "Viborg",
+            "opponentTeamId": 8113,
+            "opponentTeamName": "FC Midtjylland",
+            "isHomeTeam": false,
+            "id": 4801982,
+            "matchDate": {
+                "utcTime": "2025-09-20T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-viborg/2p0pwd#4801982",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 19,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9939,
+            "teamName": "Viborg",
+            "opponentTeamId": 8071,
+            "opponentTeamName": "AGF",
+            "isHomeTeam": true,
+            "id": 4801976,
+            "matchDate": {
+                "utcTime": "2025-09-14T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/agf-vs-viborg/2okhjm#4801976",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 29,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9939,
+            "teamName": "Viborg",
+            "opponentTeamId": 9814,
+            "opponentTeamName": "AC Horsens",
+            "isHomeTeam": false,
+            "id": 4925940,
+            "matchDate": {
+                "utcTime": "2025-09-04T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/ac-horsens-vs-viborg/385w34#4925940",
+            "leagueId": 242,
+            "leagueName": "DBU Pokalen",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 46,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7819,
+            "teamName": "Caen",
+            "opponentTeamId": 7794,
+            "opponentTeamName": "SC Bastia",
+            "isHomeTeam": false,
+            "id": 4513045,
+            "matchDate": {
+                "utcTime": "2025-05-10T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sc-bastia-vs-caen/20kphq#4513045",
+            "leagueId": 110,
+            "leagueName": "Ligue 2",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 73,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7819,
+            "teamName": "Caen",
+            "opponentTeamId": 6390,
+            "opponentTeamName": "Red Star",
+            "isHomeTeam": true,
+            "id": 4513713,
+            "matchDate": {
+                "utcTime": "2025-05-02T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/red-star-vs-caen/1o3zd8#4513713",
+            "leagueId": 110,
+            "leagueName": "Ligue 2",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 26,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7819,
+            "teamName": "Caen",
+            "opponentTeamId": 8689,
+            "opponentTeamName": "Lorient",
+            "isHomeTeam": false,
+            "id": 4513727,
+            "matchDate": {
+                "utcTime": "2025-04-26T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/caen-vs-lorient/294to7#4513727",
+            "leagueId": 110,
+            "leagueName": "Ligue 2",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 0,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7819,
+            "teamName": "Caen",
+            "opponentTeamId": 6482,
+            "opponentTeamName": "Martigues",
+            "isHomeTeam": true,
+            "id": 4513736,
+            "matchDate": {
+                "utcTime": "2025-04-18T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/martigues-vs-caen/1ow3by#4513736",
+            "leagueId": 110,
+            "leagueName": "Ligue 2",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 18,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7819,
+            "teamName": "Caen",
+            "opponentTeamId": 6379,
+            "opponentTeamName": "Paris FC",
+            "isHomeTeam": false,
+            "id": 4513706,
+            "matchDate": {
+                "utcTime": "2025-03-31T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/paris-fc-vs-caen/1o0mt4#4513706",
+            "leagueId": 110,
+            "leagueName": "Ligue 2",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 2,
+            "minutesPlayed": 72,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7819,
+            "teamName": "Caen",
+            "opponentTeamId": 8587,
+            "opponentTeamName": "Amiens",
+            "isHomeTeam": false,
+            "id": 4513703,
+            "matchDate": {
+                "utcTime": "2025-03-14T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/caen-vs-amiens/284ubs#4513703",
+            "leagueId": 110,
+            "leagueName": "Ligue 2",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 25,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7819,
+            "teamName": "Caen",
+            "opponentTeamId": 7853,
+            "opponentTeamName": "Laval",
+            "isHomeTeam": true,
+            "id": 4513657,
+            "matchDate": {
+                "utcTime": "2025-03-07T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/caen-vs-laval/214hnt#4513657",
+            "leagueId": 110,
+            "leagueName": "Ligue 2",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 82,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7819,
+            "teamName": "Caen",
+            "opponentTeamId": 8311,
+            "opponentTeamName": "Clermont Foot",
+            "isHomeTeam": false,
+            "id": 4513655,
+            "matchDate": {
+                "utcTime": "2025-02-28T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/caen-vs-clermont-foot/25gliy#4513655",
+            "leagueId": 110,
+            "leagueName": "Ligue 2",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 84,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7819,
+            "teamName": "Caen",
+            "opponentTeamId": 6355,
+            "opponentTeamName": "Pau",
+            "isHomeTeam": true,
+            "id": 4513669,
+            "matchDate": {
+                "utcTime": "2025-02-22T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/pau-vs-caen/1ntc3g#4513669",
+            "leagueId": 110,
+            "leagueName": "Ligue 2",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7819,
+            "teamName": "Caen",
+            "opponentTeamId": 47214,
+            "opponentTeamName": "Dunkerque",
+            "isHomeTeam": true,
+            "id": 4513647,
+            "matchDate": {
+                "utcTime": "2025-02-10T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/caen-vs-dunkerque/p1lsm8#4513647",
+            "leagueId": 110,
+            "leagueName": "Ligue 2",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 37,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 1,
+            "ratingProps": {
+                "rating": "4.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7819,
+            "teamName": "Caen",
+            "opponentTeamId": 10242,
+            "opponentTeamName": "Troyes",
+            "isHomeTeam": false,
+            "id": 4583396,
+            "matchDate": {
+                "utcTime": "2025-02-01T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/caen-vs-troyes/2p45nq#4583396",
+            "leagueId": 110,
+            "leagueName": "Ligue 2",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7819,
+            "teamName": "Caen",
+            "opponentTeamId": 9747,
+            "opponentTeamName": "Guingamp",
+            "isHomeTeam": true,
+            "id": 4513604,
+            "matchDate": {
+                "utcTime": "2025-01-24T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/caen-vs-guingamp/2jv76s#4513604",
+            "leagueId": 110,
+            "leagueName": "Ligue 2",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7819,
+            "teamName": "Caen",
+            "opponentTeamId": 8576,
+            "opponentTeamName": "AC Ajaccio",
+            "isHomeTeam": false,
+            "id": 4513631,
+            "matchDate": {
+                "utcTime": "2025-01-17T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/caen-vs-ac-ajaccio/280z42#4513631",
+            "leagueId": 110,
+            "leagueName": "Ligue 2",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7819,
+            "teamName": "Caen",
+            "opponentTeamId": 9855,
+            "opponentTeamName": "Grenoble",
+            "isHomeTeam": true,
+            "id": 4513615,
+            "matchDate": {
+                "utcTime": "2025-01-11T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/caen-vs-grenoble/2kzzna#4513615",
+            "leagueId": 110,
+            "leagueName": "Ligue 2",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 1280872,
+                        "teamId": 9939,
+                        "team": "Viborg",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2025-09-01T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "14",
+                        "goals": "4",
+                        "assists": "2",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1280872,
+                        "teamId": 7819,
+                        "team": "Caen",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2022-07-01T00:00:00",
+                        "endDate": "2025-09-01T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "107",
+                        "goals": "11",
+                        "assists": "10",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1280872,
+                        "teamId": 47214,
+                        "team": "Dunkerque",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2021-07-23T00:00:00",
+                        "endDate": "2022-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "37",
+                        "goals": "3",
+                        "assists": "2",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1280872,
+                        "teamId": 213345,
+                        "team": "Le Havre B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2020-07-01T00:00:00",
+                        "endDate": "2021-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1280872,
+                        "teamId": 558663,
+                        "team": "Troyes B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2018-01-01T00:00:00",
+                        "endDate": "2020-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "36",
+                        "goals": "8",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "14",
+                        "goals": "4",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "7.1"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 46,
+                                "leagueName": "Superligaen",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27018,
+                                "goals": "2",
+                                "assists": "1",
+                                "appearances": "10",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 242,
+                                "leagueName": "DBU Pokalen",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27306,
+                                "goals": "2",
+                                "assists": "1",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": "7.3"
+                                }
+                            }
+                        ],
+                        "teamId": 9939,
+                        "team": "Viborg",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "National 1",
+                                "seasonName": "2025/2026",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 7819,
+                        "team": "Caen",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "33",
+                        "goals": "6",
+                        "assists": "6",
+                        "rating": {
+                            "rating": "6.9"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 110,
+                                "leagueName": "Ligue 2",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23725,
+                                "goals": "3",
+                                "assists": "5",
+                                "appearances": "30",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 134,
+                                "leagueName": "Coupe de France",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 24294,
+                                "goals": "3",
+                                "assists": "1",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "7.7"
+                                }
+                            }
+                        ],
+                        "teamId": 7819,
+                        "team": "Caen",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "33",
+                        "goals": "2",
+                        "assists": "3",
+                        "rating": {
+                            "rating": "6.9"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 110,
+                                "leagueName": "Ligue 2",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 20971,
+                                "goals": "2",
+                                "assists": "3",
+                                "appearances": "30",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 134,
+                                "leagueName": "Coupe de France",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 22192,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            }
+                        ],
+                        "teamId": 7819,
+                        "team": "Caen",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "38",
+                        "goals": "3",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "7.0"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 110,
+                                "leagueName": "Ligue 2",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 17811,
+                                "goals": "3",
+                                "assists": "1",
+                                "appearances": "36",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 134,
+                                "leagueName": "Coupe de France",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 18310,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 7819,
+                        "team": "Caen",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2021/2022",
+                        "appearances": "37",
+                        "goals": "3",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "7.0"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 110,
+                                "leagueName": "Ligue 2",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16500,
+                                "goals": "3",
+                                "assists": "2",
+                                "appearances": "36",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 134,
+                                "leagueName": "Coupe de France",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16985,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 47214,
+                        "team": "Dunkerque",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2020/2021",
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "National 3",
+                                "seasonName": "2020/2021",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 213345,
+                        "team": "Le Havre B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2019/2020",
+                        "appearances": "14",
+                        "goals": "4",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "National 3",
+                                "seasonName": "2019/2020",
+                                "tournamentId": -1,
+                                "goals": "4",
+                                "assists": "undefined",
+                                "appearances": "14",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 558663,
+                        "team": "Troyes B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2018/2019",
+                        "appearances": "19",
+                        "goals": "4",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "National 3",
+                                "seasonName": "2018/2019",
+                                "tournamentId": -1,
+                                "goals": "4",
+                                "assists": "undefined",
+                                "appearances": "19",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 558663,
+                        "team": "Troyes B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2017/2018",
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "National 3",
+                                "seasonName": "2017/2018",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 558663,
+                        "team": "Troyes B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_att_mid_wingers",
+        "title": "Stats compared to other attacking midfielders/wingers",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.44
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.62
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.25
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.51
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.5
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.71
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "bilal-brahimi",
+        "pageurl": "/players/1280872/bilal-brahimi",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Bilal Brahimi?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Bilal Brahimi is 25 years old. Born on Tue Mar 28 2000."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Bilal Brahimi?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Bilal Brahimi is 171 cm tall. Or 5 ft 7.3 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Bilal Brahimi born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Bilal Brahimi was born Tue Mar 28 2000 and is now 25 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Bilal Brahimi's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Bilal Brahimi's preferred foot is left."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Bilal Brahimi's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Bilal Brahimi's transfer value is estimated to be around €1.2M."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Bilal Brahimi from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Bilal Brahimi is from France."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Bilal Brahimi scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Bilal Brahimi has scored 2 goals in the Superligaen."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Bilal Brahimi",
+            "birthDate": "2000-03-28T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/1280872/bilal-brahimi",
+            "nationality": {
+                "@type": "Country",
+                "name": "France"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Viborg"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "171"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "68"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Superligaen 2025/2026",
+                    "item": "https://www.fotmob.com/leagues/46/overview/superligaen-20252026"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Viborg",
+                    "item": "https://www.fotmob.com/teams/9939/overview/viborg"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Bilal Brahimi",
+                    "item": "https://www.fotmob.com/leagues/1280872/overview/bilal-brahimi"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025/2026",
+            "tournaments": [
+                {
+                    "name": "Superligaen",
+                    "tournamentId": 46,
+                    "entryId": "0-0"
+                },
+                {
+                    "name": "National",
+                    "tournamentId": 8970,
+                    "entryId": "0-1"
+                },
+                {
+                    "name": "DBU Pokalen",
+                    "tournamentId": 242,
+                    "entryId": "0-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024/2025",
+            "tournaments": [
+                {
+                    "name": "Ligue 2",
+                    "tournamentId": 110,
+                    "entryId": "1-0"
+                },
+                {
+                    "name": "Coupe de France",
+                    "tournamentId": 134,
+                    "entryId": "1-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023/2024",
+            "tournaments": [
+                {
+                    "name": "Ligue 2",
+                    "tournamentId": 110,
+                    "entryId": "2-0"
+                },
+                {
+                    "name": "Coupe de France",
+                    "tournamentId": 134,
+                    "entryId": "2-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022/2023",
+            "tournaments": [
+                {
+                    "name": "Ligue 2",
+                    "tournamentId": 110,
+                    "entryId": "3-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2021/2022",
+            "tournaments": [
+                {
+                    "name": "Ligue 2",
+                    "tournamentId": 110,
+                    "entryId": "4-0"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2846297221,
+                "playerName": "Bilal Brahimi",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 9939,
+                "playerId": 1280872,
+                "x": 95.9298245603,
+                "y": 51.9880254767,
+                "min": 90,
+                "minAdded": 5,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 104.1465517242,
+                "blockedY": 35.3725,
+                "goalCrossedY": 31.255,
+                "goalCrossedZ": 0.4879999976,
+                "expectedGoals": 0.0361723974347115,
+                "expectedGoalsOnTarget": 0.0877235978841782,
+                "onGoalShot": {
+                    "x": 1.72619047619048,
+                    "y": 0.129100528465608,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9939,
+                "awayTeamId": 8071,
+                "homeTeamName": "Viborg",
+                "awayTeamName": "AGF",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4801976,
+                "matchDate": "2025-09-14T12:00:00Z",
+                "teamColor": "#007848",
+                "teamColorDark": "#007848"
+            },
+            {
+                "id": 2852859385,
+                "playerName": "Bilal Brahimi",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "FastBreak",
+                "teamId": 9939,
+                "playerId": 1280872,
+                "x": 91.6,
+                "y": 17.4132484093,
+                "min": 3,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 39.292857144,
+                "goalCrossedZ": 3.255172416,
+                "expectedGoals": 0.0337228775024414,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.110223024625e-16,
+                    "y": 0.615012332174896,
+                    "zoomRatio": 0.714170040331624
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9939,
+                "awayTeamId": 8454,
+                "homeTeamName": "Viborg",
+                "awayTeamName": "Fredericia",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4801991,
+                "matchDate": "2025-09-28T12:00:00Z",
+                "teamColor": "#007848",
+                "teamColorDark": "#007848"
+            },
+            {
+                "id": 2852883845,
+                "playerName": "Bilal Brahimi",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 9939,
+                "playerId": 1280872,
+                "x": 82.1470873792,
+                "y": 25.53375,
+                "min": 30,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 36.51625,
+                "goalCrossedZ": 4.8280000072,
+                "expectedGoals": 0.0269105043262243,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.64703252245534,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.530240264329385
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9939,
+                "awayTeamId": 8454,
+                "homeTeamName": "Viborg",
+                "awayTeamName": "Fredericia",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4801991,
+                "matchDate": "2025-09-28T12:00:00Z",
+                "teamColor": "#007848",
+                "teamColorDark": "#007848"
+            },
+            {
+                "id": 2852893871,
+                "playerName": "Bilal Brahimi",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 9939,
+                "playerId": 1280872,
+                "x": 92.5,
+                "y": 27.110238095,
+                "min": 40,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 93.1,
+                "blockedY": 27.53047619,
+                "goalCrossedY": 31.7125,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.065612219274044,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.60515873015873,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9939,
+                "awayTeamId": 8454,
+                "homeTeamName": "Viborg",
+                "awayTeamName": "Fredericia",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4801991,
+                "matchDate": "2025-09-28T12:00:00Z",
+                "teamColor": "#007848",
+                "teamColorDark": "#007848"
+            },
+            {
+                "id": 2856347403,
+                "playerName": "Bilal Brahimi",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 9939,
+                "playerId": 1280872,
+                "x": 80.4577669912,
+                "y": 26.574375,
+                "min": 15,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 37.72,
+                "goalCrossedZ": 6.1488275976,
+                "expectedGoals": 0.0182280708104372,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.590269032693577,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.416339531295237
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8410,
+                "awayTeamId": 9939,
+                "homeTeamName": "Randers FC",
+                "awayTeamName": "Viborg",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4801995,
+                "matchDate": "2025-10-05T12:00:00Z",
+                "teamColor": "#007848",
+                "teamColorDark": "#007848"
+            },
+            {
+                "id": 2856430085,
+                "playerName": "Bilal Brahimi",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 9939,
+                "playerId": 1280872,
+                "x": 95.3508771917,
+                "y": 26.111875,
+                "min": 64,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 99.1140350876,
+                "blockedY": 30.05190476,
+                "goalCrossedY": 34.22875,
+                "goalCrossedZ": 0.6934736808,
+                "expectedGoals": 0.281343728303909,
+                "expectedGoalsOnTarget": 0.192607656121254,
+                "onGoalShot": {
+                    "x": 0.939484126984128,
+                    "y": 0.183458645714286,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8410,
+                "awayTeamId": 9939,
+                "homeTeamName": "Randers FC",
+                "awayTeamName": "Viborg",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4801995,
+                "matchDate": "2025-10-05T12:00:00Z",
+                "teamColor": "#007848",
+                "teamColorDark": "#007848"
+            },
+            {
+                "id": 2861246037,
+                "playerName": "Bilal Brahimi",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "FastBreak",
+                "teamId": 9939,
+                "playerId": 1280872,
+                "x": 76.6286407784,
+                "y": 35.90625,
+                "min": 23,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 26.69,
+                "goalCrossedZ": 0.4430526294,
+                "expectedGoals": 0.0847241654992104,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.0606091148290014,
+                    "zoomRatio": 0.517099863201094
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9939,
+                "awayTeamId": 8414,
+                "homeTeamName": "Viborg",
+                "awayTeamName": "OB",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4802003,
+                "matchDate": "2025-10-19T12:00:00Z",
+                "teamColor": "#007848",
+                "teamColorDark": "#007848"
+            },
+            {
+                "id": 2867992127,
+                "playerName": "Bilal Brahimi",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "FromCorner",
+                "teamId": 9939,
+                "playerId": 1280872,
+                "x": 87.6411764704,
+                "y": 35.22,
+                "min": 6,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 39.292857144,
+                "goalCrossedZ": 1.1622105206,
+                "expectedGoals": 0.0327549912035465,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.110223024625e-16,
+                    "y": 0.219580935018714,
+                    "zoomRatio": 0.714170040331624
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9939,
+                "awayTeamId": 8410,
+                "homeTeamName": "Viborg",
+                "awayTeamName": "Randers FC",
+                "homeScore": 3,
+                "awayScore": 2,
+                "matchId": 4802015,
+                "matchDate": "2025-11-02T13:00:00Z",
+                "teamColor": "#007848",
+                "teamColorDark": "#007848"
+            },
+            {
+                "id": 2871479599,
+                "playerName": "Bilal Brahimi",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "SetPiece",
+                "teamId": 9939,
+                "playerId": 1280872,
+                "x": 95.2543859636,
+                "y": 29.547619046,
+                "min": 45,
+                "minAdded": 3,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 98.6315789471,
+                "blockedY": 31.4075,
+                "goalCrossedY": 35.9825,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0707847103476524,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.4755291005291,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8454,
+                "awayTeamId": 9939,
+                "homeTeamName": "Fredericia",
+                "awayTeamName": "Viborg",
+                "homeScore": 0,
+                "awayScore": 3,
+                "matchId": 4802018,
+                "matchDate": "2025-11-09T13:00:00Z",
+                "teamColor": "#007848",
+                "teamColorDark": "#007848"
+            },
+            {
+                "id": 2877380139,
+                "playerName": "Bilal Brahimi",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 9939,
+                "playerId": 1280872,
+                "x": 84.286893204,
+                "y": 32.39875,
+                "min": 23,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 102.4396551726,
+                "blockedY": 34.68625,
+                "goalCrossedY": 36.36375,
+                "goalCrossedZ": 0.3274736826,
+                "expectedGoals": 0.0504166856408119,
+                "expectedGoalsOnTarget": 0.0699003040790558,
+                "onGoalShot": {
+                    "x": 0.374669312169311,
+                    "y": 0.0866332493650794,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8487,
+                "awayTeamId": 9939,
+                "homeTeamName": "Sønderjyske",
+                "awayTeamName": "Viborg",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4802032,
+                "matchDate": "2025-11-28T18:00:00Z",
+                "teamColor": "#007848",
+                "teamColorDark": "#007848"
+            },
+            {
+                "id": 2877389197,
+                "playerName": "Bilal Brahimi",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "SetPiece",
+                "teamId": 9939,
+                "playerId": 1280872,
+                "x": 98.0526315785,
+                "y": 21.0565605129,
+                "min": 41,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 30.22,
+                "goalCrossedZ": 3.7417931072,
+                "expectedGoals": 0.0158354435116053,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.68416396274664,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.684163962746636
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8487,
+                "awayTeamId": 9939,
+                "homeTeamName": "Sønderjyske",
+                "awayTeamName": "Viborg",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4802032,
+                "matchDate": "2025-11-28T18:00:00Z",
+                "teamColor": "#007848",
+                "teamColorDark": "#007848"
+            },
+            {
+                "id": 2877407751,
+                "playerName": "Bilal Brahimi",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9939,
+                "playerId": 1280872,
+                "x": 92.3,
+                "y": 29.883809522,
+                "min": 52,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 98.9210526314,
+                "blockedY": 31.56,
+                "goalCrossedY": 33.695,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.13906441628933,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.08068783068783,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8487,
+                "awayTeamId": 9939,
+                "homeTeamName": "Sønderjyske",
+                "awayTeamName": "Viborg",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4802032,
+                "matchDate": "2025-11-28T18:00:00Z",
+                "teamColor": "#007848",
+                "teamColorDark": "#007848"
+            },
+            {
+                "id": 2877410449,
+                "playerName": "Bilal Brahimi",
+                "eventType": "Goal",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 9939,
+                "playerId": 1280872,
+                "x": 101.3017241382,
+                "y": 31.63625,
+                "min": 55,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 33.00875,
+                "goalCrossedZ": 0.1219999994,
+                "expectedGoals": 0.863815367221832,
+                "expectedGoalsOnTarget": 0.992445766925812,
+                "onGoalShot": {
+                    "x": 1.26223544973545,
+                    "y": 0.0322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8487,
+                "awayTeamId": 9939,
+                "homeTeamName": "Sønderjyske",
+                "awayTeamName": "Viborg",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4802032,
+                "matchDate": "2025-11-28T18:00:00Z",
+                "teamColor": "#007848",
+                "teamColorDark": "#007848"
+            },
+            {
+                "id": 2880899787,
+                "playerName": "Bilal Brahimi",
+                "eventType": "Goal",
+                "shotType": "LeftFoot",
+                "situation": "FastBreak",
+                "teamId": 9939,
+                "playerId": 1280872,
+                "x": 91.1,
+                "y": 20.3559235699,
+                "min": 18,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 36.5925,
+                "goalCrossedZ": 1.829999991,
+                "expectedGoals": 0.0793154388666153,
+                "expectedGoalsOnTarget": 0.6794513463974,
+                "onGoalShot": {
+                    "x": 0.314153439153439,
+                    "y": 0.484126981746032,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9939,
+                "awayTeamId": 8113,
+                "homeTeamName": "Viborg",
+                "awayTeamName": "FC Midtjylland",
+                "homeScore": 3,
+                "awayScore": 3,
+                "matchId": 4802039,
+                "matchDate": "2025-12-07T13:00:00Z",
+                "teamColor": "#007848",
+                "teamColorDark": "#007848"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0.3125,
+                            "percentileRank": 41.86046511627907,
+                            "percentileRankPer90": 53.48837209302325,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.2727343887090683,
+                            "percentileRank": 44.18604651162791,
+                            "percentileRankPer90": 65.11627906976744,
+                            "statFormat": "fraction",
+                            "statValue": "1.75",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.3095624968409538,
+                            "percentileRank": 44.18604651162791,
+                            "percentileRankPer90": 58.139534883720934,
+                            "statFormat": "fraction",
+                            "statValue": "1.98",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.2727343887090683,
+                            "percentileRank": 44.18604651162791,
+                            "percentileRankPer90": 69.76744186046511,
+                            "statFormat": "fraction",
+                            "statValue": "1.75",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 2.1875,
+                            "percentileRank": 34.883720930232556,
+                            "percentileRankPer90": 55.81395348837209,
+                            "statFormat": "number",
+                            "statValue": "14",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.78125,
+                            "percentileRank": 30.23255813953488,
+                            "percentileRankPer90": 48.837209302325576,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0.15625,
+                            "percentileRank": 23.25581395348837,
+                            "percentileRankPer90": 53.48837209302325,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.20966727286577225,
+                            "percentileRank": 44.18604651162791,
+                            "percentileRankPer90": 76.74418604651163,
+                            "statFormat": "fraction",
+                            "statValue": "1.34",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 26.25,
+                            "percentileRank": 34.883720930232556,
+                            "percentileRankPer90": 65.11627906976744,
+                            "statFormat": "number",
+                            "statValue": "168",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 82.3529411764706,
+                            "percentileRank": 60.46511627906976,
+                            "percentileRankPer90": 60.46511627906976,
+                            "statFormat": "percent",
+                            "statValue": "82.4",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 1.875,
+                            "percentileRank": 67.44186046511628,
+                            "percentileRankPer90": 88.37209302325581,
+                            "statFormat": "number",
+                            "statValue": "12",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 60,
+                            "percentileRank": 72.09302325581395,
+                            "percentileRankPer90": 72.09302325581395,
+                            "statFormat": "percent",
+                            "statValue": "60.0",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 1.40625,
+                            "percentileRank": 37.2093023255814,
+                            "percentileRankPer90": 58.139534883720934,
+                            "statFormat": "number",
+                            "statValue": "9",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 1.25,
+                            "percentileRank": 79.06976744186046,
+                            "percentileRankPer90": 95.34883720930233,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 40,
+                            "percentileRank": 88.37209302325581,
+                            "percentileRankPer90": 88.37209302325581,
+                            "statFormat": "percent",
+                            "statValue": "40.0",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 0.15625,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 25,
+                            "percentileRank": 2.3255813953488373,
+                            "percentileRankPer90": 2.3255813953488373,
+                            "statFormat": "percent",
+                            "statValue": "25.0",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 47.65624999999999,
+                            "percentileRank": 27.906976744186046,
+                            "percentileRankPer90": 37.2093023255814,
+                            "statFormat": "number",
+                            "statValue": "305",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 3.90625,
+                            "percentileRank": 25.581395348837212,
+                            "percentileRankPer90": 46.51162790697674,
+                            "statFormat": "number",
+                            "statValue": "25",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 0.78125,
+                            "percentileRank": 86.04651162790698,
+                            "percentileRankPer90": 88.37209302325581,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 1.40625,
+                            "percentileRank": 34.883720930232556,
+                            "percentileRankPer90": 53.48837209302325,
+                            "statFormat": "number",
+                            "statValue": "9",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 0.625,
+                            "percentileRank": 11.627906976744185,
+                            "percentileRankPer90": 9.30232558139535,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 2.65625,
+                            "percentileRank": 11.627906976744185,
+                            "percentileRankPer90": 9.30232558139535,
+                            "statFormat": "number",
+                            "statValue": "17",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 48.57142857142857,
+                            "percentileRank": 76.74418604651163,
+                            "percentileRankPer90": 76.74418604651163,
+                            "statFormat": "percent",
+                            "statValue": "48.6",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 0.46875,
+                            "percentileRank": 39.53488372093023,
+                            "percentileRankPer90": 51.162790697674424,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 33.333333333333336,
+                            "percentileRank": 53.48837209302325,
+                            "percentileRankPer90": 53.48837209302325,
+                            "statFormat": "percent",
+                            "statValue": "33.3",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 0.78125,
+                            "percentileRank": 46.51162790697674,
+                            "percentileRankPer90": 72.09302325581395,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 0.46875,
+                            "percentileRank": 6.976744186046512,
+                            "percentileRankPer90": 9.30232558139535,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 3.90625,
+                            "percentileRank": 34.883720930232556,
+                            "percentileRankPer90": 53.48837209302325,
+                            "statFormat": "number",
+                            "statValue": "25",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 0.78125,
+                            "percentileRank": 39.53488372093023,
+                            "percentileRankPer90": 53.48837209302325,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Possession won final 3rd"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 0.15625,
+                            "percentileRank": 83.72093023255815,
+                            "percentileRankPer90": 90.69767441860465,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0.3125,
+                    "percentileRank": 41.86046511627907,
+                    "percentileRankPer90": 53.48837209302325,
+                    "statFormat": "number",
+                    "statValue": "2",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0.15625,
+                    "percentileRank": 23.25581395348837,
+                    "percentileRankPer90": 53.48837209302325,
+                    "statFormat": "number",
+                    "statValue": "1",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.976,
+                    "percentileRank": 67.44186046511628,
+                    "percentileRankPer90": 67.44186046511628,
+                    "statFormat": "fraction",
+                    "statValue": "6.98",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 10,
+                    "percentileRank": 18.6046511627907,
+                    "percentileRankPer90": 18.6046511627907,
+                    "statFormat": "number",
+                    "statValue": "10",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 7,
+                    "percentileRank": 32.55813953488372,
+                    "percentileRankPer90": 67.44186046511628,
+                    "statFormat": "number",
+                    "statValue": "7",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 32.55813953488372,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "576",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

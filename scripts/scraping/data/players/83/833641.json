@@ -1,0 +1,4158 @@
+{
+    "id": 833641,
+    "name": "Frantzdy Pierrot",
+    "birthDate": {
+        "utcTime": "1995-03-29T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2027-06-30T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 8563,
+        "teamName": "AEK Athens",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#de9d00",
+            "colorAlternate": "#F1C410",
+            "colorAway": "#000000",
+            "colorAwayAlternate": "#ffffff"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Left Midfielder",
+                    "key": "leftmidfielder"
+                },
+                "strPosShort": {
+                    "label": "LM",
+                    "key": "leftmidfielder_short"
+                },
+                "occurences": 1,
+                "position": "78",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Left Winger",
+                    "key": "leftwinger"
+                },
+                "strPosShort": {
+                    "label": "LW",
+                    "key": "leftwinger_short"
+                },
+                "occurences": 1,
+                "position": "87",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Striker",
+                    "key": "striker"
+                },
+                "strPosShort": {
+                    "label": "ST",
+                    "key": "striker_short"
+                },
+                "occurences": 35,
+                "position": "104",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.1
+                }
+            }
+        ],
+        "primaryPosition": {
+            "label": "Striker",
+            "key": "striker"
+        },
+        "nonPrimaryPositions": []
+    },
+    "injuryInformation": {
+        "name": "Muscle injury",
+        "key": "injury_87",
+        "expectedReturn": {
+            "expectedReturnKey": "expected_return_date_a_few_weeks",
+            "expectedReturnDateParam": null,
+            "expectedReturnFallback": "A few weeks"
+        },
+        "lastUpdated": {
+            "utcTime": "2025-11-22T00:00:00.000Z",
+            "timezone": null
+        }
+    },
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 194,
+                "key": null,
+                "fallback": "194 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 14,
+                "options": {},
+                "key": null,
+                "fallback": 14
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 30,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "30"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "right",
+                "fallback": "Right"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Haiti"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "HAI"
+            },
+            "countryCode": "HAI"
+        },
+        {
+            "value": {
+                "numberValue": 1893283,
+                "key": null,
+                "fallback": "€1.9M"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1814313600000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2027-06-30T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 135,
+        "leagueName": "Super League",
+        "season": "2025/2026",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 2
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 1
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 5
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 9
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 536
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 6.86
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 2
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": {
+        "playerTrophies": [
+            {
+                "ccode": "ISR",
+                "teamId": 10185,
+                "teamName": "Maccabi Haifa",
+                "tournaments": [
+                    {
+                        "ccode": "ISR",
+                        "leagueId": 9862,
+                        "leagueName": "Super Cup",
+                        "seasonsWon": [
+                            "2023/2024"
+                        ],
+                        "seasonsRunnerUp": [
+                            "2022/2023"
+                        ]
+                    },
+                    {
+                        "ccode": "ISR",
+                        "leagueId": 127,
+                        "leagueName": "Ligat HaAl",
+                        "seasonsWon": [
+                            "2022/2023"
+                        ],
+                        "seasonsRunnerUp": [
+                            "2023/2024"
+                        ]
+                    }
+                ]
+            }
+        ],
+        "coachTrophies": []
+    },
+    "recentMatches": [
+        {
+            "teamId": 5934,
+            "teamName": "Haiti",
+            "opponentTeamId": 5807,
+            "opponentTeamName": "Nicaragua",
+            "isHomeTeam": true,
+            "id": 4822558,
+            "matchDate": {
+                "utcTime": "2025-11-19T02:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/nicaragua-vs-haiti/151ke9#4822558",
+            "leagueId": 10198,
+            "leagueName": "World Cup Qualification CONCACAF 3rd Round Grp. C",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 32,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5934,
+            "teamName": "Haiti",
+            "opponentTeamId": 6705,
+            "opponentTeamName": "Costa Rica",
+            "isHomeTeam": true,
+            "id": 4822555,
+            "matchDate": {
+                "utcTime": "2025-11-14T03:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/haiti-vs-costa-rica/1bk7sx#4822555",
+            "leagueId": 10198,
+            "leagueName": "World Cup Qualification CONCACAF 3rd Round Grp. C",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 75,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 7753,
+            "opponentTeamName": "OFI Crete",
+            "isHomeTeam": false,
+            "id": 4859066,
+            "matchDate": {
+                "utcTime": "2025-11-09T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/ofi-crete-vs-aek-athens/279a3d#4859066",
+            "leagueId": 135,
+            "leagueName": "Super League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 25,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 4131,
+            "opponentTeamName": "Shamrock Rovers",
+            "isHomeTeam": true,
+            "id": 4948023,
+            "matchDate": {
+                "utcTime": "2025-11-06T18:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/shamrock-rovers-vs-aek-athens/1bz6sw#4948023",
+            "leagueId": 10216,
+            "leagueName": "Conference League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 162386,
+            "opponentTeamName": "Panetolikos",
+            "isHomeTeam": true,
+            "id": 4859055,
+            "matchDate": {
+                "utcTime": "2025-11-02T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/aek-athens-vs-panetolikos/6pnj6ea#4859055",
+            "leagueId": 135,
+            "leagueName": "Super League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 89,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 162366,
+            "opponentTeamName": "Ilioupoli GS",
+            "isHomeTeam": false,
+            "id": 4955873,
+            "matchDate": {
+                "utcTime": "2025-10-29T14:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/aek-athens-vs-ilioupoli-gs/6plhwfw#4955873",
+            "leagueId": 145,
+            "leagueName": "Cup",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 8638,
+            "opponentTeamName": "Olympiacos",
+            "isHomeTeam": false,
+            "id": 4859051,
+            "matchDate": {
+                "utcTime": "2025-10-26T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/aek-athens-vs-olympiacos/2g36dj#4859051",
+            "leagueId": 135,
+            "leagueName": "Super League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 19,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 8485,
+            "opponentTeamName": "Aberdeen",
+            "isHomeTeam": true,
+            "id": 4948024,
+            "matchDate": {
+                "utcTime": "2025-10-23T18:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/aberdeen-vs-aek-athens/2ej0m7#4948024",
+            "leagueId": 10216,
+            "leagueName": "Conference League",
+            "stage": null,
+            "homeScore": 6,
+            "awayScore": 0,
+            "minutesPlayed": 69,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 8619,
+            "opponentTeamName": "PAOK Thessaloniki",
+            "isHomeTeam": true,
+            "id": 4859041,
+            "matchDate": {
+                "utcTime": "2025-10-19T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/aek-athens-vs-paok-thessaloniki/2fw6bg#4859041",
+            "leagueId": 135,
+            "leagueName": "Super League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 34,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5934,
+            "teamName": "Haiti",
+            "opponentTeamId": 5808,
+            "opponentTeamName": "Honduras",
+            "isHomeTeam": false,
+            "id": 4822554,
+            "matchDate": {
+                "utcTime": "2025-10-14T02:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/honduras-vs-haiti/151tgf#4822554",
+            "leagueId": 10198,
+            "leagueName": "World Cup Qualification CONCACAF 3rd Round Grp. C",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 87,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5934,
+            "teamName": "Haiti",
+            "opponentTeamId": 5807,
+            "opponentTeamName": "Nicaragua",
+            "isHomeTeam": false,
+            "id": 4822552,
+            "matchDate": {
+                "utcTime": "2025-10-10T02:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/nicaragua-vs-haiti/151ke9#4822552",
+            "leagueId": 10198,
+            "leagueName": "World Cup Qualification CONCACAF 3rd Round Grp. C",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 488099,
+            "opponentTeamName": "Kifisia FC",
+            "isHomeTeam": false,
+            "id": 4859035,
+            "matchDate": {
+                "utcTime": "2025-10-05T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/aek-athens-vs-kifisia-fc/1knrk9kg#4859035",
+            "leagueId": 135,
+            "leagueName": "Super League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 4622,
+            "opponentTeamName": "NK Celje",
+            "isHomeTeam": false,
+            "id": 4948009,
+            "matchDate": {
+                "utcTime": "2025-10-02T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/nk-celje-vs-aek-athens/1frd84#4948009",
+            "leagueId": 10216,
+            "leagueName": "Conference League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 27,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 885256,
+            "opponentTeamName": "NFC Volos",
+            "isHomeTeam": true,
+            "id": 4859027,
+            "matchDate": {
+                "utcTime": "2025-09-28T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/aek-athens-vs-nfc-volos/53iapaaa#4859027",
+            "leagueId": 135,
+            "leagueName": "Super League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.4",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 162386,
+            "opponentTeamName": "Panetolikos",
+            "isHomeTeam": true,
+            "id": 4955862,
+            "matchDate": {
+                "utcTime": "2025-09-24T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/aek-athens-vs-panetolikos/6pnj6ea#4955862",
+            "leagueId": 145,
+            "leagueName": "Cup",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 63,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 8120,
+            "opponentTeamName": "AE Larissa",
+            "isHomeTeam": false,
+            "id": 4859020,
+            "matchDate": {
+                "utcTime": "2025-09-21T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/ae-larissa-vs-aek-athens/2av2jp#4859020",
+            "leagueId": 135,
+            "leagueName": "Super League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 13,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 6278,
+            "opponentTeamName": "Egaleo",
+            "isHomeTeam": false,
+            "id": 4955855,
+            "matchDate": {
+                "utcTime": "2025-09-17T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/egaleo-vs-aek-athens/1tkrd4#4955855",
+            "leagueId": 145,
+            "leagueName": "Cup",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 4493,
+            "opponentTeamName": "Levadiakos",
+            "isHomeTeam": false,
+            "id": 4859016,
+            "matchDate": {
+                "utcTime": "2025-09-14T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/levadiakos-vs-aek-athens/1er377#4859016",
+            "leagueId": 135,
+            "leagueName": "Super League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 5934,
+            "teamName": "Haiti",
+            "opponentTeamId": 6705,
+            "opponentTeamName": "Costa Rica",
+            "isHomeTeam": false,
+            "id": 4822549,
+            "matchDate": {
+                "utcTime": "2025-09-10T04:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/haiti-vs-costa-rica/1bk7sx#4822549",
+            "leagueId": 10198,
+            "leagueName": "World Cup Qualification CONCACAF 3rd Round Grp. C",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 3,
+            "minutesPlayed": 89,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5934,
+            "teamName": "Haiti",
+            "opponentTeamId": 5808,
+            "opponentTeamName": "Honduras",
+            "isHomeTeam": true,
+            "id": 4822548,
+            "matchDate": {
+                "utcTime": "2025-09-06T02:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/honduras-vs-haiti/151tgf#4822548",
+            "leagueId": 10198,
+            "leagueName": "World Cup Qualification CONCACAF 3rd Round Grp. C",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 74,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 80654,
+            "opponentTeamName": "Asteras Tripolis",
+            "isHomeTeam": true,
+            "id": 4859006,
+            "matchDate": {
+                "utcTime": "2025-08-31T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/aek-athens-vs-asteras-tripolis/1ttiuk4#4859006",
+            "leagueId": 135,
+            "leagueName": "Super League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 86,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 8635,
+            "opponentTeamName": "Anderlecht",
+            "isHomeTeam": true,
+            "id": 4912665,
+            "matchDate": {
+                "utcTime": "2025-08-28T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/aek-athens-vs-anderlecht/2g22k4#4912665",
+            "leagueId": 10615,
+            "leagueName": "Conference League Qualification",
+            "stage": "final",
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 73,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 104814,
+            "opponentTeamName": "Panserraikos FC",
+            "isHomeTeam": true,
+            "id": 4858999,
+            "matchDate": {
+                "utcTime": "2025-08-24T19:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/aek-athens-vs-panserraikos-fc/2yam01w#4858999",
+            "leagueId": 135,
+            "leagueName": "Super League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 8635,
+            "opponentTeamName": "Anderlecht",
+            "isHomeTeam": false,
+            "id": 4912641,
+            "matchDate": {
+                "utcTime": "2025-08-21T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/aek-athens-vs-anderlecht/2g22k4#4912641",
+            "leagueId": 10615,
+            "leagueName": "Conference League Qualification",
+            "stage": "final",
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 19,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 2136,
+            "opponentTeamName": "Aris Limassol",
+            "isHomeTeam": true,
+            "id": 4885247,
+            "matchDate": {
+                "utcTime": "2025-08-14T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/aris-limassol-vs-aek-athens/y3105#4885247",
+            "leagueId": 10615,
+            "leagueName": "Conference League Qualification",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 73,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 2136,
+            "opponentTeamName": "Aris Limassol",
+            "isHomeTeam": false,
+            "id": 4885217,
+            "matchDate": {
+                "utcTime": "2025-08-07T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/aris-limassol-vs-aek-athens/y3105#4885217",
+            "leagueId": 10615,
+            "leagueName": "Conference League Qualification",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 9754,
+            "opponentTeamName": "Hapoel Beer Sheva",
+            "isHomeTeam": false,
+            "id": 4814664,
+            "matchDate": {
+                "utcTime": "2025-07-31T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/aek-athens-vs-hapoel-beer-sheva/2rw051#4814664",
+            "leagueId": 10615,
+            "leagueName": "Conference League Qualification",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 25,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 9754,
+            "opponentTeamName": "Hapoel Beer Sheva",
+            "isHomeTeam": true,
+            "id": 4814663,
+            "matchDate": {
+                "utcTime": "2025-07-24T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/aek-athens-vs-hapoel-beer-sheva/2rw051#4814663",
+            "leagueId": 10615,
+            "leagueName": "Conference League Qualification",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 59,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5934,
+            "teamName": "Haiti",
+            "opponentTeamId": 6713,
+            "opponentTeamName": "USA",
+            "isHomeTeam": false,
+            "id": 4772442,
+            "matchDate": {
+                "utcTime": "2025-06-23T01:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/haiti-vs-usa/1bmdut#4772442",
+            "leagueId": 298,
+            "leagueName": "CONCACAF Gold Cup Grp. D",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5934,
+            "teamName": "Haiti",
+            "opponentTeamId": 7724,
+            "opponentTeamName": "Trinidad and Tobago",
+            "isHomeTeam": false,
+            "id": 4772439,
+            "matchDate": {
+                "utcTime": "2025-06-20T00:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/haiti-vs-trinidad-tobago/1jjf6z#4772439",
+            "leagueId": 298,
+            "leagueName": "CONCACAF Gold Cup Grp. D",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 81,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5934,
+            "teamName": "Haiti",
+            "opponentTeamId": 7795,
+            "opponentTeamName": "Saudi Arabia",
+            "isHomeTeam": true,
+            "id": 4772438,
+            "matchDate": {
+                "utcTime": "2025-06-16T02:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/haiti-vs-saudi-arabia/1k49gk#4772438",
+            "leagueId": 298,
+            "leagueName": "CONCACAF Gold Cup Grp. D",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5934,
+            "teamName": "Haiti",
+            "opponentTeamId": 287981,
+            "opponentTeamName": "Curacao",
+            "isHomeTeam": true,
+            "id": 4416461,
+            "matchDate": {
+                "utcTime": "2025-06-11T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/haiti-vs-curacao/juc3gko#4416461",
+            "leagueId": 10198,
+            "leagueName": "World Cup Qualification CONCACAF 2nd Round Grp. C",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 5,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5934,
+            "teamName": "Haiti",
+            "opponentTeamId": 262131,
+            "opponentTeamName": "Aruba",
+            "isHomeTeam": false,
+            "id": 4416459,
+            "matchDate": {
+                "utcTime": "2025-06-07T23:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/haiti-vs-aruba/gi7j7j3#4416459",
+            "leagueId": 10198,
+            "leagueName": "World Cup Qualification CONCACAF 2nd Round Grp. C",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 5,
+            "minutesPlayed": 74,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 8619,
+            "opponentTeamName": "PAOK Thessaloniki",
+            "isHomeTeam": false,
+            "id": 4754382,
+            "matchDate": {
+                "utcTime": "2025-05-11T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/aek-athens-vs-paok-thessaloniki/2fw6bg#4754382",
+            "leagueId": 135,
+            "leagueName": "Super League Championship Group",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 71,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 10200,
+            "opponentTeamName": "Panathinaikos",
+            "isHomeTeam": true,
+            "id": 4754379,
+            "matchDate": {
+                "utcTime": "2025-05-04T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/aek-athens-vs-panathinaikos/2wt7o5#4754379",
+            "leagueId": 135,
+            "leagueName": "Super League Championship Group",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 74,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 8638,
+            "opponentTeamName": "Olympiacos",
+            "isHomeTeam": true,
+            "id": 4754377,
+            "matchDate": {
+                "utcTime": "2025-04-27T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/aek-athens-vs-olympiacos/2g36dj#4754377",
+            "leagueId": 135,
+            "leagueName": "Super League Championship Group",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 63,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 8638,
+            "opponentTeamName": "Olympiacos",
+            "isHomeTeam": false,
+            "id": 4754376,
+            "matchDate": {
+                "utcTime": "2025-04-13T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/aek-athens-vs-olympiacos/2g36dj#4754376",
+            "leagueId": 135,
+            "leagueName": "Super League Championship Group",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 10200,
+            "opponentTeamName": "Panathinaikos",
+            "isHomeTeam": false,
+            "id": 4754374,
+            "matchDate": {
+                "utcTime": "2025-04-06T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/aek-athens-vs-panathinaikos/2wt7o5#4754374",
+            "leagueId": 135,
+            "leagueName": "Super League Championship Group",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 73,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 8638,
+            "opponentTeamName": "Olympiacos",
+            "isHomeTeam": true,
+            "id": 4727064,
+            "matchDate": {
+                "utcTime": "2025-04-02T19:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/aek-athens-vs-olympiacos/2g36dj#4727064",
+            "leagueId": 145,
+            "leagueName": "Cup",
+            "stage": "1/2",
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 61,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 8619,
+            "opponentTeamName": "PAOK Thessaloniki",
+            "isHomeTeam": true,
+            "id": 4751479,
+            "matchDate": {
+                "utcTime": "2025-03-30T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/aek-athens-vs-paok-thessaloniki/2fw6bg#4751479",
+            "leagueId": 135,
+            "leagueName": "Super League Championship Group",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 8239,
+            "opponentTeamName": "Aris Thessaloniki",
+            "isHomeTeam": false,
+            "id": 4560249,
+            "matchDate": {
+                "utcTime": "2025-03-09T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/aris-thessaloniki-vs-aek-athens/2c1rwm#4560249",
+            "leagueId": 135,
+            "leagueName": "Super League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 72,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 8638,
+            "opponentTeamName": "Olympiacos",
+            "isHomeTeam": true,
+            "id": 4560258,
+            "matchDate": {
+                "utcTime": "2025-03-02T19:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/aek-athens-vs-olympiacos/2g36dj#4560258",
+            "leagueId": 135,
+            "leagueName": "Super League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 8638,
+            "opponentTeamName": "Olympiacos",
+            "isHomeTeam": false,
+            "id": 4727063,
+            "matchDate": {
+                "utcTime": "2025-02-26T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/aek-athens-vs-olympiacos/2g36dj#4727063",
+            "leagueId": 145,
+            "leagueName": "Cup",
+            "stage": "1/2",
+            "homeScore": 6,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 80654,
+            "opponentTeamName": "Asteras Tripolis",
+            "isHomeTeam": false,
+            "id": 4560265,
+            "matchDate": {
+                "utcTime": "2025-02-23T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/aek-athens-vs-asteras-tripolis/1ttiuk4#4560265",
+            "leagueId": 135,
+            "leagueName": "Super League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 84,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 104814,
+            "opponentTeamName": "Panserraikos FC",
+            "isHomeTeam": true,
+            "id": 4560212,
+            "matchDate": {
+                "utcTime": "2025-02-09T19:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/aek-athens-vs-panserraikos-fc/2yam01w#4560212",
+            "leagueId": 135,
+            "leagueName": "Super League",
+            "stage": null,
+            "homeScore": 5,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 8619,
+            "opponentTeamName": "PAOK Thessaloniki",
+            "isHomeTeam": false,
+            "id": 4560213,
+            "matchDate": {
+                "utcTime": "2025-02-02T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/aek-athens-vs-paok-thessaloniki/2fw6bg#4560213",
+            "leagueId": 135,
+            "leagueName": "Super League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 65,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 162386,
+            "opponentTeamName": "Panetolikos",
+            "isHomeTeam": true,
+            "id": 4560210,
+            "matchDate": {
+                "utcTime": "2025-01-25T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/aek-athens-vs-panetolikos/6pnj6ea#4560210",
+            "leagueId": 135,
+            "leagueName": "Super League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 12,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 10200,
+            "opponentTeamName": "Panathinaikos",
+            "isHomeTeam": false,
+            "id": 4560229,
+            "matchDate": {
+                "utcTime": "2025-01-19T19:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/aek-athens-vs-panathinaikos/2wt7o5#4560229",
+            "leagueId": 135,
+            "leagueName": "Super League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 10,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 7975,
+            "opponentTeamName": "Athens Kallithea FC",
+            "isHomeTeam": true,
+            "id": 4560240,
+            "matchDate": {
+                "utcTime": "2025-01-12T19:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/athens-kallithea-fc-vs-aek-athens/29fg2a#4560240",
+            "leagueId": 135,
+            "leagueName": "Super League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 8619,
+            "opponentTeamName": "PAOK Thessaloniki",
+            "isHomeTeam": false,
+            "id": 4685061,
+            "matchDate": {
+                "utcTime": "2025-01-09T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/aek-athens-vs-paok-thessaloniki/2fw6bg#4685061",
+            "leagueId": 145,
+            "leagueName": "Cup",
+            "stage": "1/4",
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 44,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8563,
+            "teamName": "AEK Athens",
+            "opponentTeamId": 885256,
+            "opponentTeamName": "NFC Volos",
+            "isHomeTeam": false,
+            "id": 4560191,
+            "matchDate": {
+                "utcTime": "2025-01-05T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/aek-athens-vs-nfc-volos/53iapaaa#4560191",
+            "leagueId": 135,
+            "leagueName": "Super League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 4,
+            "minutesPlayed": 30,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 833641,
+                        "teamId": 8563,
+                        "team": "AEK Athens",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2024-09-10T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "55",
+                        "goals": "10",
+                        "assists": "1",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 833641,
+                        "teamId": 10185,
+                        "team": "Maccabi Haifa",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2022-07-01T00:00:00",
+                        "endDate": "2024-09-10T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "109",
+                        "goals": "43",
+                        "assists": "12",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 833641,
+                        "teamId": 9747,
+                        "team": "Guingamp",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2019-08-22T00:00:00",
+                        "endDate": "2022-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "78",
+                        "goals": "28",
+                        "assists": "5",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 833641,
+                        "teamId": 274581,
+                        "team": "Royal Excel Mouscron",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        },
+                        "startDate": "2018-07-27T00:00:00",
+                        "endDate": "2019-08-22T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "40",
+                        "goals": "9",
+                        "assists": "4",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 833641,
+                        "teamId": 8314,
+                        "team": "Colorado Rapids",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2018-01-19T00:00:00",
+                        "endDate": "2018-03-01T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 833641,
+                        "teamId": -1,
+                        "team": "Team X",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2018-01-01T00:00:00",
+                        "endDate": "2018-01-19T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 833641,
+                        "teamId": 540878,
+                        "team": "Reading United A.C.",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2016-05-01T00:00:00",
+                        "endDate": "2017-12-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "2",
+                        "goals": "3",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "21",
+                        "goals": "4",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 135,
+                                "leagueName": "Super League 1",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27184,
+                                "goals": "2",
+                                "assists": "1",
+                                "appearances": "9",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 145,
+                                "leagueName": "Greece Cup",
+                                "seasonName": "2025/2026",
+                                "tournamentId": -1,
+                                "goals": "2",
+                                "assists": "undefined",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10216,
+                                "leagueName": "Conference League",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 28191,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "9",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            }
+                        ],
+                        "teamId": 8563,
+                        "team": "AEK Athens",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "34",
+                        "goals": "6",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.6"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 135,
+                                "leagueName": "Super League 1",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23900,
+                                "goals": "6",
+                                "assists": "0",
+                                "appearances": "28",
+                                "rating": {
+                                    "rating": "6.6"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 145,
+                                "leagueName": "Greece Cup",
+                                "seasonName": "2024/2025",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8563,
+                        "team": "AEK Athens",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "6",
+                        "goals": "3",
+                        "assists": "2",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 127,
+                                "leagueName": "Ligat HaAl",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23738,
+                                "goals": "1",
+                                "assists": "2",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10216,
+                                "leagueName": "Conference League",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 24113,
+                                "goals": "2",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Toto Cup Ligat Al",
+                                "seasonName": "2024/2025",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 10185,
+                        "team": "Maccabi Haifa",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "51",
+                        "goals": "26",
+                        "assists": "8",
+                        "rating": {
+                            "rating": "6.7"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 127,
+                                "leagueName": "Ligat HaAl",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 21023,
+                                "goals": "18",
+                                "assists": "6",
+                                "appearances": "29",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9862,
+                                "leagueName": "Super Cup",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 23737,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 42,
+                                "leagueName": "Champions League",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 20961,
+                                "goals": "5",
+                                "assists": "1",
+                                "appearances": "8",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 73,
+                                "leagueName": "Europa League",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 21513,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": "6.2"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10216,
+                                "leagueName": "Conference League",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 21016,
+                                "goals": "2",
+                                "assists": "1",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": "7.3"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "State Cup",
+                                "seasonName": "2023/2024",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "undefined",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Toto Cup Ligat Al",
+                                "seasonName": "2023/2024",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 10185,
+                        "team": "Maccabi Haifa",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "52",
+                        "goals": "14",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.6"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 127,
+                                "leagueName": "Ligat HaAl",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 17762,
+                                "goals": "9",
+                                "assists": "undefined",
+                                "appearances": "35",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9862,
+                                "leagueName": "Super Cup",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 20974,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 42,
+                                "leagueName": "Champions League",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 17697,
+                                "goals": "5",
+                                "assists": "2",
+                                "appearances": "12",
+                                "rating": {
+                                    "rating": "6.6"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "State Cup",
+                                "seasonName": "2022/2023",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 10185,
+                        "team": "Maccabi Haifa",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2021/2022",
+                        "appearances": "36",
+                        "goals": "15",
+                        "assists": "3",
+                        "rating": {
+                            "rating": "7.1"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 110,
+                                "leagueName": "Ligue 2",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16500,
+                                "goals": "15",
+                                "assists": "3",
+                                "appearances": "34",
+                                "rating": {
+                                    "rating": "7.1"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 134,
+                                "leagueName": "Coupe de France",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16985,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9747,
+                        "team": "Guingamp",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2020/2021",
+                        "appearances": "23",
+                        "goals": "6",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.6"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 110,
+                                "leagueName": "Ligue 2",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15294,
+                                "goals": "6",
+                                "assists": "1",
+                                "appearances": "23",
+                                "rating": {
+                                    "rating": "6.6"
+                                }
+                            }
+                        ],
+                        "teamId": 9747,
+                        "team": "Guingamp",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2019/2020",
+                        "appearances": "19",
+                        "goals": "7",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.7"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 110,
+                                "leagueName": "Ligue 2",
+                                "seasonName": "2019/2020",
+                                "tournamentId": 14028,
+                                "goals": "7",
+                                "assists": "1",
+                                "appearances": "19",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            }
+                        ],
+                        "teamId": 9747,
+                        "team": "Guingamp",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2019/2020",
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "5.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 40,
+                                "leagueName": "First Division A",
+                                "seasonName": "2019/2020",
+                                "tournamentId": 14160,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "5.5"
+                                }
+                            }
+                        ],
+                        "teamId": 274581,
+                        "team": "Royal Excel Mouscron",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2018/2019",
+                        "appearances": "37",
+                        "goals": "9",
+                        "assists": "4",
+                        "rating": {
+                            "rating": "6.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 40,
+                                "leagueName": "First Division A",
+                                "seasonName": "2018/2019",
+                                "tournamentId": 12768,
+                                "goals": "6",
+                                "assists": "2",
+                                "appearances": "25",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 149,
+                                "leagueName": "Cup",
+                                "seasonName": "2018/2019",
+                                "tournamentId": 13135,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "UEFA Europa League Play-offs",
+                                "seasonName": "2018/2019",
+                                "tournamentId": -1,
+                                "goals": "2",
+                                "assists": "2",
+                                "appearances": "10",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 274581,
+                        "team": "Royal Excel Mouscron",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2017",
+                        "appearances": "2",
+                        "goals": "2",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9441,
+                                "leagueName": "Open Cup",
+                                "seasonName": "2017",
+                                "tournamentId": 11376,
+                                "goals": "2",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 540878,
+                        "team": "Reading United A.C.",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2016",
+                        "appearances": null,
+                        "goals": "1",
+                        "assists": null,
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9441,
+                                "leagueName": "Open Cup",
+                                "seasonName": "2016",
+                                "tournamentId": 10293,
+                                "goals": "1",
+                                "assists": null,
+                                "appearances": null,
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 540878,
+                        "team": "Reading United A.C.",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            },
+            "national team": {
+                "teamEntries": [
+                    {
+                        "participantId": 833641,
+                        "teamId": 5934,
+                        "team": "Haiti",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2017-03-01T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "48",
+                        "goals": "33",
+                        "assists": "1",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2026",
+                        "appearances": "10",
+                        "goals": "2",
+                        "assists": "1",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Concacaf World Cup Qualifiers",
+                                "seasonName": "2026",
+                                "tournamentId": -1,
+                                "goals": "2",
+                                "assists": "1",
+                                "appearances": "10",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5934,
+                        "team": "Haiti",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2025",
+                        "appearances": "4",
+                        "goals": "3",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 298,
+                                "leagueName": "CONCACAF Gold Cup",
+                                "seasonName": "2025",
+                                "tournamentId": 25901,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            },
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2025",
+                                "tournamentId": 24481,
+                                "goals": "2",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5934,
+                        "team": "Haiti",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "5",
+                        "goals": "7",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "8.3"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9821,
+                                "leagueName": "CONCACAF Nations League",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23542,
+                                "goals": "7",
+                                "assists": "0",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": "8.3"
+                                }
+                            }
+                        ],
+                        "teamId": 5934,
+                        "team": "Haiti",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023",
+                        "appearances": "4",
+                        "goals": "4",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.9"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 298,
+                                "leagueName": "CONCACAF Gold Cup",
+                                "seasonName": "2023",
+                                "tournamentId": 19561,
+                                "goals": "2",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9821,
+                                "leagueName": "CONCACAF Nations League",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 21463,
+                                "goals": "2",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "8.7"
+                                }
+                            }
+                        ],
+                        "teamId": 5934,
+                        "team": "Haiti",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022",
+                        "appearances": "6",
+                        "goals": "6",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Concacaf World Cup Qualifiers",
+                                "seasonName": "2022",
+                                "tournamentId": -1,
+                                "goals": "3",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9821,
+                                "leagueName": "CONCACAF Nations League",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 17526,
+                                "goals": "3",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5934,
+                        "team": "Haiti",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2021",
+                        "appearances": "2",
+                        "goals": "4",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Concacaf Gold Cup Qualification",
+                                "seasonName": "2021",
+                                "tournamentId": -1,
+                                "goals": "4",
+                                "assists": "undefined",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5934,
+                        "team": "Haiti",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2019",
+                        "appearances": "12",
+                        "goals": "5",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 298,
+                                "leagueName": "CONCACAF Gold Cup",
+                                "seasonName": "2019",
+                                "tournamentId": 13392,
+                                "goals": "2",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2019",
+                                "tournamentId": 13365,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9821,
+                                "leagueName": "CONCACAF Nations League",
+                                "seasonName": "2019/2020",
+                                "tournamentId": 13761,
+                                "goals": "2",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5934,
+                        "team": "Haiti",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2018",
+                        "appearances": "5",
+                        "goals": "2",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2018",
+                                "tournamentId": 11352,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Concacaf Nations League Qualific",
+                                "seasonName": "2018/2019",
+                                "tournamentId": -1,
+                                "goals": "2",
+                                "assists": "undefined",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5934,
+                        "team": "Haiti",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_forwards",
+        "title": "Stats compared to other forwards",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.33
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.87
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.54
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.32
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.52
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.23
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "frantzdy-pierrot",
+        "pageurl": "/players/833641/frantzdy-pierrot",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Frantzdy Pierrot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Frantzdy Pierrot is 30 years old. Born on Wed Mar 29 1995."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Frantzdy Pierrot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Frantzdy Pierrot is 194 cm tall. Or 6 ft 4.4 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Frantzdy Pierrot born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Frantzdy Pierrot was born Wed Mar 29 1995 and is now 30 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Frantzdy Pierrot's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Frantzdy Pierrot's preferred foot is right."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Frantzdy Pierrot's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Frantzdy Pierrot's transfer value is estimated to be around €1.9M."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Frantzdy Pierrot from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Frantzdy Pierrot is from Haiti."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Frantzdy Pierrot scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Frantzdy Pierrot has scored 2 goals in the Super League."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Frantzdy Pierrot",
+            "birthDate": "1995-03-29T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/833641/frantzdy-pierrot",
+            "nationality": {
+                "@type": "Country",
+                "name": "Haiti"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "AEK Athens"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "194"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "83"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Super League 2025/2026",
+                    "item": "https://www.fotmob.com/leagues/135/overview/super-league-20252026"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "AEK Athens",
+                    "item": "https://www.fotmob.com/teams/8563/overview/aek-athens"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Frantzdy Pierrot",
+                    "item": "https://www.fotmob.com/leagues/833641/overview/frantzdy-pierrot"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025/2026",
+            "tournaments": [
+                {
+                    "name": "Super League",
+                    "tournamentId": 135,
+                    "entryId": "0-0"
+                },
+                {
+                    "name": "Cup",
+                    "tournamentId": 145,
+                    "entryId": "0-1"
+                },
+                {
+                    "name": "CONCACAF Gold Cup",
+                    "tournamentId": 298,
+                    "entryId": "0-2"
+                },
+                {
+                    "name": "Conference League",
+                    "tournamentId": 10216,
+                    "entryId": "0-3"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024/2025",
+            "tournaments": [
+                {
+                    "name": "Super League",
+                    "tournamentId": 135,
+                    "entryId": "1-0"
+                },
+                {
+                    "name": "Ligat HaAl",
+                    "tournamentId": 127,
+                    "entryId": "1-1"
+                },
+                {
+                    "name": "World Cup CONCACAF qualification",
+                    "tournamentId": 10198,
+                    "entryId": "1-2"
+                },
+                {
+                    "name": "Conference League Qualification qualification",
+                    "tournamentId": 10615,
+                    "entryId": "1-3"
+                },
+                {
+                    "name": "CONCACAF Nations League",
+                    "tournamentId": 9821,
+                    "entryId": "1-4"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023/2024",
+            "tournaments": [
+                {
+                    "name": "Ligat HaAl",
+                    "tournamentId": 127,
+                    "entryId": "2-0"
+                },
+                {
+                    "name": "Europa League",
+                    "tournamentId": 73,
+                    "entryId": "2-1"
+                },
+                {
+                    "name": "CONCACAF Gold Cup",
+                    "tournamentId": 298,
+                    "entryId": "2-2"
+                },
+                {
+                    "name": "Champions League Qualification qualification",
+                    "tournamentId": 10611,
+                    "entryId": "2-3"
+                },
+                {
+                    "name": "CONCACAF Nations League",
+                    "tournamentId": 9821,
+                    "entryId": "2-4"
+                },
+                {
+                    "name": "Conference League",
+                    "tournamentId": 10216,
+                    "entryId": "2-5"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022/2023",
+            "tournaments": [
+                {
+                    "name": "Ligat HaAl",
+                    "tournamentId": 127,
+                    "entryId": "3-0"
+                },
+                {
+                    "name": "Champions League",
+                    "tournamentId": 42,
+                    "entryId": "3-1"
+                },
+                {
+                    "name": "CONCACAF Nations League",
+                    "tournamentId": 9821,
+                    "entryId": "3-2"
+                },
+                {
+                    "name": "Champions League Qualification qualification",
+                    "tournamentId": 10611,
+                    "entryId": "3-3"
+                }
+            ]
+        },
+        {
+            "seasonName": "2021/2022",
+            "tournaments": [
+                {
+                    "name": "Ligue 2",
+                    "tournamentId": 110,
+                    "entryId": "4-0"
+                },
+                {
+                    "name": "Coupe de France",
+                    "tournamentId": 134,
+                    "entryId": "4-1"
+                },
+                {
+                    "name": "World Cup CONCACAF qualification",
+                    "tournamentId": 10198,
+                    "entryId": "4-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2020/2021",
+            "tournaments": [
+                {
+                    "name": "Ligue 2",
+                    "tournamentId": 110,
+                    "entryId": "5-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2019/2020",
+            "tournaments": [
+                {
+                    "name": "Ligue 2",
+                    "tournamentId": 110,
+                    "entryId": "6-0"
+                },
+                {
+                    "name": "First Division A",
+                    "tournamentId": 40,
+                    "entryId": "6-1"
+                },
+                {
+                    "name": "CONCACAF Gold Cup",
+                    "tournamentId": 298,
+                    "entryId": "6-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2018/2019",
+            "tournaments": [
+                {
+                    "name": "First Division A",
+                    "tournamentId": 40,
+                    "entryId": "7-0"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2839255693,
+                "playerName": "Frantzdy Pierrot",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "FromCorner",
+                "teamId": 8563,
+                "playerId": 833641,
+                "x": 95.9298245603,
+                "y": 33.61875,
+                "min": 10,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 96.605263157,
+                "blockedY": 34,
+                "goalCrossedY": 35.44875,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0737861320376396,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.616732804232803,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8563,
+                "awayTeamId": 104814,
+                "homeTeamName": "AEK Athens",
+                "awayTeamName": "Panserraikos FC",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4858999,
+                "matchDate": "2025-08-24T17:15:00Z",
+                "teamColor": "#de9d00",
+                "teamColorDark": "#F1C410"
+            },
+            {
+                "id": 2839280287,
+                "playerName": "Frantzdy Pierrot",
+                "eventType": "AttemptSaved",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 8563,
+                "playerId": 833641,
+                "x": 97.0877192975,
+                "y": 38.78857143,
+                "min": 37,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 104.3362068966,
+                "blockedY": 35.525,
+                "goalCrossedY": 34.7625,
+                "goalCrossedZ": 0.2825263144,
+                "expectedGoals": 0.086324080824852,
+                "expectedGoalsOnTarget": 0.0519952066242695,
+                "onGoalShot": {
+                    "x": 0.798280423280423,
+                    "y": 0.0747424112169312,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8563,
+                "awayTeamId": 104814,
+                "homeTeamName": "AEK Athens",
+                "awayTeamName": "Panserraikos FC",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4858999,
+                "matchDate": "2025-08-24T17:15:00Z",
+                "teamColor": "#de9d00",
+                "teamColorDark": "#F1C410"
+            },
+            {
+                "id": 2839283005,
+                "playerName": "Frantzdy Pierrot",
+                "eventType": "Miss",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 8563,
+                "playerId": 833641,
+                "x": 94.5789473669,
+                "y": 33.46625,
+                "min": 41,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 21.547006373,
+                "goalCrossedZ": 1.3355789408,
+                "expectedGoals": 0.0415014624595642,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.107249628547489,
+                    "zoomRatio": 0.303541470687368
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8563,
+                "awayTeamId": 104814,
+                "homeTeamName": "AEK Athens",
+                "awayTeamName": "Panserraikos FC",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4858999,
+                "matchDate": "2025-08-24T17:15:00Z",
+                "teamColor": "#de9d00",
+                "teamColorDark": "#F1C410"
+            },
+            {
+                "id": 2839308111,
+                "playerName": "Frantzdy Pierrot",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8563,
+                "playerId": 833641,
+                "x": 82.4849514568,
+                "y": 26.4009375,
+                "min": 47,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 88.2852941176,
+                "blockedY": 28.454999999,
+                "goalCrossedY": 34.305,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0355532169342041,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.919312169312169,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8563,
+                "awayTeamId": 104814,
+                "homeTeamName": "AEK Athens",
+                "awayTeamName": "Panserraikos FC",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4858999,
+                "matchDate": "2025-08-24T17:15:00Z",
+                "teamColor": "#de9d00",
+                "teamColorDark": "#F1C410"
+            },
+            {
+                "id": 2839311017,
+                "playerName": "Frantzdy Pierrot",
+                "eventType": "AttemptSaved",
+                "shotType": "Header",
+                "situation": "FromCorner",
+                "teamId": 8563,
+                "playerId": 833641,
+                "x": 99.0175438595,
+                "y": 33.46625,
+                "min": 48,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 101.206896552,
+                "blockedY": 33.695,
+                "goalCrossedY": 34.1525,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.14724113047123,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.959656084656084,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8563,
+                "awayTeamId": 104814,
+                "homeTeamName": "AEK Athens",
+                "awayTeamName": "Panserraikos FC",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4858999,
+                "matchDate": "2025-08-24T17:15:00Z",
+                "teamColor": "#de9d00",
+                "teamColorDark": "#F1C410"
+            },
+            {
+                "id": 2839316407,
+                "playerName": "Frantzdy Pierrot",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8563,
+                "playerId": 833641,
+                "x": 96.0263157884,
+                "y": 36.36375,
+                "min": 56,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 43.5103184664,
+                "goalCrossedZ": 1.1622105206,
+                "expectedGoals": 0.116694517433643,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.122205215809134,
+                    "zoomRatio": 0.397463030639274
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8563,
+                "awayTeamId": 104814,
+                "homeTeamName": "AEK Athens",
+                "awayTeamName": "Panserraikos FC",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4858999,
+                "matchDate": "2025-08-24T17:15:00Z",
+                "teamColor": "#de9d00",
+                "teamColorDark": "#F1C410"
+            },
+            {
+                "id": 2842142679,
+                "playerName": "Frantzdy Pierrot",
+                "eventType": "Goal",
+                "shotType": "Header",
+                "situation": "FromCorner",
+                "teamId": 8563,
+                "playerId": 833641,
+                "x": 97.1842105256,
+                "y": 30.645,
+                "min": 38,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 35.525,
+                "goalCrossedZ": 1.0145263108,
+                "expectedGoals": 0.0631324723362923,
+                "expectedGoalsOnTarget": 0.347840219736099,
+                "onGoalShot": {
+                    "x": 0.596560846560845,
+                    "y": 0.268393203915344,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8563,
+                "awayTeamId": 80654,
+                "homeTeamName": "AEK Athens",
+                "awayTeamName": "Asteras Tripolis",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4859006,
+                "matchDate": "2025-08-31T17:00:00Z",
+                "teamColor": "#de9d00",
+                "teamColorDark": "#F1C410"
+            },
+            {
+                "id": 2842176027,
+                "playerName": "Frantzdy Pierrot",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8563,
+                "playerId": 833641,
+                "x": 96.0263157884,
+                "y": 30.4925,
+                "min": 58,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 96.4122807008,
+                "blockedY": 31.4075,
+                "goalCrossedY": 41.7725,
+                "goalCrossedZ": 1.5153684136,
+                "expectedGoals": 0.173417553305626,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.194965379684786,
+                    "zoomRatio": 0.486330009649405
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8563,
+                "awayTeamId": 80654,
+                "homeTeamName": "AEK Athens",
+                "awayTeamName": "Asteras Tripolis",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4859006,
+                "matchDate": "2025-08-31T17:00:00Z",
+                "teamColor": "#de9d00",
+                "teamColorDark": "#F1C410"
+            },
+            {
+                "id": 2849613845,
+                "playerName": "Frantzdy Pierrot",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8563,
+                "playerId": 833641,
+                "x": 91.6,
+                "y": 49.8160509534,
+                "min": 80,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 95.7368421041,
+                "blockedY": 44.1408917151,
+                "goalCrossedY": 31.02625,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0274686347693205,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.78670634920635,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8120,
+                "awayTeamId": 8563,
+                "homeTeamName": "AE Larissa",
+                "awayTeamName": "AEK Athens",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4859020,
+                "matchDate": "2025-09-21T14:30:00Z",
+                "teamColor": "#de9d00",
+                "teamColorDark": "#F1C410"
+            },
+            {
+                "id": 2849622833,
+                "playerName": "Frantzdy Pierrot",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "SetPiece",
+                "teamId": 8563,
+                "playerId": 833641,
+                "x": 94.7719298231,
+                "y": 41.5990625,
+                "min": 89,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 100.3534482762,
+                "blockedY": 37.696,
+                "goalCrossedY": 34.38125,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.124522656202316,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.899140211640211,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8120,
+                "awayTeamId": 8563,
+                "homeTeamName": "AE Larissa",
+                "awayTeamName": "AEK Athens",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4859020,
+                "matchDate": "2025-09-21T14:30:00Z",
+                "teamColor": "#de9d00",
+                "teamColorDark": "#F1C410"
+            },
+            {
+                "id": 2852984337,
+                "playerName": "Frantzdy Pierrot",
+                "eventType": "Miss",
+                "shotType": "Header",
+                "situation": "FromCorner",
+                "teamId": 8563,
+                "playerId": 833641,
+                "x": 99.3070175438,
+                "y": 34.07625,
+                "min": 11,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 46.9434394871,
+                "goalCrossedZ": 1.0723157842,
+                "expectedGoals": 0.168581202626228,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.0828462778590434,
+                    "zoomRatio": 0.292039840242411
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8563,
+                "awayTeamId": 885256,
+                "homeTeamName": "AEK Athens",
+                "awayTeamName": "NFC Volos",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4859027,
+                "matchDate": "2025-09-28T14:00:00Z",
+                "teamColor": "#de9d00",
+                "teamColorDark": "#F1C410"
+            },
+            {
+                "id": 2853057251,
+                "playerName": "Frantzdy Pierrot",
+                "eventType": "Goal",
+                "shotType": "Header",
+                "situation": "FastBreak",
+                "teamId": 8563,
+                "playerId": 833641,
+                "x": 97.1842105256,
+                "y": 32.24625,
+                "min": 54,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 34.07625,
+                "goalCrossedZ": 0.160526315,
+                "expectedGoals": 0.289578557014465,
+                "expectedGoalsOnTarget": 0.191682800650597,
+                "onGoalShot": {
+                    "x": 0.979828042328042,
+                    "y": 0.0424672791005291,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8563,
+                "awayTeamId": 885256,
+                "homeTeamName": "AEK Athens",
+                "awayTeamName": "NFC Volos",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4859027,
+                "matchDate": "2025-09-28T14:00:00Z",
+                "teamColor": "#de9d00",
+                "teamColorDark": "#F1C410"
+            },
+            {
+                "id": 2853099267,
+                "playerName": "Frantzdy Pierrot",
+                "eventType": "Post",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8563,
+                "playerId": 833641,
+                "x": 95.2543859636,
+                "y": 25.3025,
+                "min": 89,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 34.53375,
+                "goalCrossedZ": 2.533,
+                "expectedGoals": 0.412369072437286,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.858796296296295,
+                    "y": 0.67010582010582,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8563,
+                "awayTeamId": 885256,
+                "homeTeamName": "AEK Athens",
+                "awayTeamName": "NFC Volos",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4859027,
+                "matchDate": "2025-09-28T14:00:00Z",
+                "teamColor": "#de9d00",
+                "teamColorDark": "#F1C410"
+            },
+            {
+                "id": 2856625105,
+                "playerName": "Frantzdy Pierrot",
+                "eventType": "AttemptSaved",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 8563,
+                "playerId": 833641,
+                "x": 96.5087719289,
+                "y": 40.973809524,
+                "min": 45,
+                "minAdded": 2,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 98.0526315785,
+                "blockedY": 39.881190477,
+                "goalCrossedY": 35.6775,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0282303132116795,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.556216931216931,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 488099,
+                "awayTeamId": 8563,
+                "homeTeamName": "Kifisia FC",
+                "awayTeamName": "AEK Athens",
+                "homeScore": 2,
+                "awayScore": 3,
+                "matchId": 4859035,
+                "matchDate": "2025-10-05T15:00:00Z",
+                "teamColor": "#de9d00",
+                "teamColorDark": "#F1C410"
+            },
+            {
+                "id": 2856688061,
+                "playerName": "Frantzdy Pierrot",
+                "eventType": "Miss",
+                "shotType": "Header",
+                "situation": "SetPiece",
+                "teamId": 8563,
+                "playerId": 833641,
+                "x": 97.0877192975,
+                "y": 39.292857144,
+                "min": 85,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 101.0172413796,
+                "blockedY": 30.268,
+                "goalCrossedY": 16.9228025492,
+                "goalCrossedZ": 0.7127368386,
+                "expectedGoals": 0.0447209216654301,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.0417361713274921,
+                    "zoomRatio": 0.22134779496989
+                },
+                "box": "InsideBox",
+                "homeTeamId": 488099,
+                "awayTeamId": 8563,
+                "homeTeamName": "Kifisia FC",
+                "awayTeamName": "AEK Athens",
+                "homeScore": 2,
+                "awayScore": 3,
+                "matchId": 4859035,
+                "matchDate": "2025-10-05T15:00:00Z",
+                "teamColor": "#de9d00",
+                "teamColorDark": "#F1C410"
+            },
+            {
+                "id": 2861701057,
+                "playerName": "Frantzdy Pierrot",
+                "eventType": "Miss",
+                "shotType": "Header",
+                "situation": "FromCorner",
+                "teamId": 8563,
+                "playerId": 833641,
+                "x": 99.0175438595,
+                "y": 32.24625,
+                "min": 90,
+                "minAdded": 1,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 45.1918471296,
+                "goalCrossedZ": 0.9824210478,
+                "expectedGoals": 0.347652763128281,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.0877800631498719,
+                    "zoomRatio": 0.337745856982153
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8563,
+                "awayTeamId": 8619,
+                "homeTeamName": "AEK Athens",
+                "awayTeamName": "PAOK Thessaloniki",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4859041,
+                "matchDate": "2025-10-19T18:00:00Z",
+                "teamColor": "#de9d00",
+                "teamColorDark": "#F1C410"
+            },
+            {
+                "id": 2871765613,
+                "playerName": "Frantzdy Pierrot",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8563,
+                "playerId": 833641,
+                "x": 94.0964912264,
+                "y": 38.284285716,
+                "min": 69,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 101.8706896554,
+                "blockedY": 35.525,
+                "goalCrossedY": 32.78,
+                "goalCrossedZ": 0.2054736832,
+                "expectedGoals": 0.345233052968979,
+                "expectedGoalsOnTarget": 0.351108431816101,
+                "onGoalShot": {
+                    "x": 1.32275132275132,
+                    "y": 0.0543581172486773,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 7753,
+                "awayTeamId": 8563,
+                "homeTeamName": "OFI Crete",
+                "awayTeamName": "AEK Athens",
+                "homeScore": 0,
+                "awayScore": 1,
+                "matchId": 4859066,
+                "matchDate": "2025-11-09T15:30:00Z",
+                "teamColor": "#de9d00",
+                "teamColorDark": "#F1C410"
+            },
+            {
+                "id": 2871780845,
+                "playerName": "Frantzdy Pierrot",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8563,
+                "playerId": 833641,
+                "x": 97.6666666661,
+                "y": 32.6275,
+                "min": 83,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 33.5425,
+                "goalCrossedZ": 5.0626206976,
+                "expectedGoals": 0.311097055673599,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.0612017546541,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.505666956486312
+                },
+                "box": "InsideBox",
+                "homeTeamId": 7753,
+                "awayTeamId": 8563,
+                "homeTeamName": "OFI Crete",
+                "awayTeamName": "AEK Athens",
+                "homeScore": 0,
+                "awayScore": 1,
+                "matchId": 4859066,
+                "matchDate": "2025-11-09T15:30:00Z",
+                "teamColor": "#de9d00",
+                "teamColorDark": "#F1C410"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0.33582089552238803,
+                            "percentileRank": 45,
+                            "percentileRankPer90": 55.00000000000001,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.4763955100258785,
+                            "percentileRank": 70,
+                            "percentileRankPer90": 70,
+                            "statFormat": "fraction",
+                            "statValue": "2.84",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.1582723900453368,
+                            "percentileRank": 35,
+                            "percentileRankPer90": 20,
+                            "statFormat": "fraction",
+                            "statValue": "0.94",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.4763955100258785,
+                            "percentileRank": 75,
+                            "percentileRankPer90": 80,
+                            "statFormat": "fraction",
+                            "statValue": "2.84",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 3.0223880597014925,
+                            "percentileRank": 70,
+                            "percentileRankPer90": 80,
+                            "statFormat": "number",
+                            "statValue": "18",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.6716417910447761,
+                            "percentileRank": 50,
+                            "percentileRankPer90": 45,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0.16791044776119401,
+                            "percentileRank": 65,
+                            "percentileRankPer90": 82.5,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.04548599637711226,
+                            "percentileRank": 40,
+                            "percentileRankPer90": 42.5,
+                            "statFormat": "fraction",
+                            "statValue": "0.27",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 7.555970149253732,
+                            "percentileRank": 22.5,
+                            "percentileRankPer90": 7.5,
+                            "statFormat": "number",
+                            "statValue": "45",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 65.21739130434783,
+                            "percentileRank": 20,
+                            "percentileRankPer90": 20,
+                            "statFormat": "percent",
+                            "statValue": "65.2",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 0.16791044776119401,
+                            "percentileRank": 20,
+                            "percentileRankPer90": 22.5,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 100,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "percent",
+                            "statValue": "100.0",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 0.6716417910447761,
+                            "percentileRank": 37.5,
+                            "percentileRankPer90": 35,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 0.33582089552238803,
+                            "percentileRank": 70,
+                            "percentileRankPer90": 80,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 100,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "percent",
+                            "statValue": "100.0",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 0.8395522388059701,
+                            "percentileRank": 52.5,
+                            "percentileRankPer90": 47.5,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 55.55555555555556,
+                            "percentileRank": 67.5,
+                            "percentileRankPer90": 67.5,
+                            "statFormat": "percent",
+                            "statValue": "55.6",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 26.02611940298507,
+                            "percentileRank": 27.500000000000004,
+                            "percentileRankPer90": 20,
+                            "statFormat": "number",
+                            "statValue": "155",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 6.380597014925373,
+                            "percentileRank": 72.5,
+                            "percentileRankPer90": 85,
+                            "statFormat": "number",
+                            "statValue": "38",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 0.8395522388059701,
+                            "percentileRank": 52.5,
+                            "percentileRankPer90": 62.5,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 1.5111940298507462,
+                            "percentileRank": 40,
+                            "percentileRankPer90": 42.5,
+                            "statFormat": "number",
+                            "statValue": "9",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 0.33582089552238803,
+                            "percentileRank": 10,
+                            "percentileRankPer90": 17.5,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 6.548507462686567,
+                            "percentileRank": 57.49999999999999,
+                            "percentileRankPer90": 67.5,
+                            "statFormat": "number",
+                            "statValue": "39",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 44.827586206896555,
+                            "percentileRank": 57.49999999999999,
+                            "percentileRankPer90": 57.49999999999999,
+                            "statFormat": "percent",
+                            "statValue": "44.8",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 3.8619402985074625,
+                            "percentileRank": 85,
+                            "percentileRankPer90": 87.5,
+                            "statFormat": "number",
+                            "statValue": "23",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 47.916666666666664,
+                            "percentileRank": 82.5,
+                            "percentileRankPer90": 82.5,
+                            "statFormat": "percent",
+                            "statValue": "47.9",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 0.16791044776119401,
+                            "percentileRank": 45,
+                            "percentileRankPer90": 55.00000000000001,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 2.6865671641791042,
+                            "percentileRank": 65,
+                            "percentileRankPer90": 77.5,
+                            "statFormat": "number",
+                            "statValue": "16",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 1.5111940298507462,
+                            "percentileRank": 32.5,
+                            "percentileRankPer90": 30,
+                            "statFormat": "number",
+                            "statValue": "9",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 0.33582089552238803,
+                            "percentileRank": 37.5,
+                            "percentileRankPer90": 42.5,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Possession won final 3rd"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0.33582089552238803,
+                            "percentileRank": 27.500000000000004,
+                            "percentileRankPer90": 30,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0.33582089552238803,
+                    "percentileRank": 45,
+                    "percentileRankPer90": 55.00000000000001,
+                    "statFormat": "number",
+                    "statValue": "2",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0.16791044776119401,
+                    "percentileRank": 65,
+                    "percentileRankPer90": 82.5,
+                    "statFormat": "number",
+                    "statValue": "1",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.86,
+                    "percentileRank": 72.5,
+                    "percentileRankPer90": 72.5,
+                    "statFormat": "fraction",
+                    "statValue": "6.86",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 9,
+                    "percentileRank": 17.5,
+                    "percentileRankPer90": 17.5,
+                    "statFormat": "number",
+                    "statValue": "9",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 5,
+                    "percentileRank": 40,
+                    "percentileRankPer90": 22.5,
+                    "statFormat": "number",
+                    "statValue": "5",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 45,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "536",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

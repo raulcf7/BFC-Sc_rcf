@@ -1,0 +1,945 @@
+{
+    "id": 1599672,
+    "name": "Guilherme Siqueira",
+    "birthDate": {
+        "utcTime": "2004-12-06T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 10163,
+        "teamName": "Sheffield Wednesday",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#0033A0",
+            "colorAlternate": "#184ec3",
+            "colorAway": "#ECB442",
+            "colorAwayAlternate": "#ffffff"
+        }
+    },
+    "positionDescription": {
+        "primaryPosition": {
+            "label": "defender",
+            "key": null
+        },
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Right Back",
+                    "key": "rightback"
+                },
+                "strPosShort": {
+                    "label": "RB",
+                    "key": "rightback_short"
+                },
+                "occurences": 1,
+                "position": "32",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Right Midfielder",
+                    "key": "rightmidfielder"
+                },
+                "strPosShort": {
+                    "label": "RM",
+                    "key": "rightmidfielder_short"
+                },
+                "occurences": 1,
+                "position": "71",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            }
+        ]
+    },
+    "injuryInformation": {
+        "name": "Achilles tendon injury",
+        "key": "injury_73",
+        "expectedReturn": {
+            "expectedReturnKey": "expected_return_date_out_for_season",
+            "expectedReturnDateParam": null,
+            "expectedReturnFallback": "Out for season"
+        },
+        "lastUpdated": {
+            "utcTime": "2025-09-29T00:00:00.000Z",
+            "timezone": null
+        }
+    },
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 180,
+                "key": null,
+                "fallback": "180 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 23,
+                "options": {},
+                "key": null,
+                "fallback": 23
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 21,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "21"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Brazil"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "BRA"
+            },
+            "countryCode": "BRA"
+        },
+        {
+            "value": {
+                "numberValue": 100000,
+                "key": null,
+                "fallback": "€100K"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        }
+    ],
+    "mainLeague": {
+        "stats": null
+    },
+    "trophies": null,
+    "recentMatches": [
+        {
+            "teamId": 10163,
+            "teamName": "Sheffield Wednesday",
+            "opponentTeamId": 10003,
+            "opponentTeamName": "Swansea City",
+            "isHomeTeam": true,
+            "id": 4825078,
+            "matchDate": {
+                "utcTime": "2025-08-30T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/swansea-city-vs-sheffield-wednesday/3d2kyw#4825078",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10163,
+            "teamName": "Sheffield Wednesday",
+            "opponentTeamId": 8463,
+            "opponentTeamName": "Leeds United",
+            "isHomeTeam": true,
+            "id": 4927198,
+            "matchDate": {
+                "utcTime": "2025-08-26T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/leeds-united-vs-sheffield-wednesday/2vabci#4927198",
+            "leagueId": 133,
+            "leagueName": "EFL Cup",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 81,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10163,
+            "teamName": "Sheffield Wednesday",
+            "opponentTeamId": 8559,
+            "opponentTeamName": "Bolton Wanderers",
+            "isHomeTeam": false,
+            "id": 4828263,
+            "matchDate": {
+                "utcTime": "2025-08-13T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/bolton-wanderers-vs-sheffield-wednesday/2wcqpu#4828263",
+            "leagueId": 133,
+            "leagueName": "EFL Cup",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 3,
+            "minutesPlayed": 45,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10163,
+            "teamName": "Sheffield Wednesday",
+            "opponentTeamId": 8197,
+            "opponentTeamName": "Leicester City",
+            "isHomeTeam": false,
+            "id": 4825030,
+            "matchDate": {
+                "utcTime": "2025-08-10T17:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/leicester-city-vs-sheffield-wednesday/2scvep#4825030",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 1599672,
+                        "teamId": 10163,
+                        "team": "Sheffield Wednesday",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2023-12-24T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "5",
+                        "goals": "1",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "2",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "7.0"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 133,
+                                "leagueName": "EFL Cup",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27199,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            }
+                        ],
+                        "teamId": 10163,
+                        "team": "Sheffield Wednesday",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "5.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 132,
+                                "leagueName": "FA Cup",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 21876,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "5.8"
+                                }
+                            }
+                        ],
+                        "teamId": 10163,
+                        "team": "Sheffield Wednesday",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            },
+            "youth": {
+                "teamEntries": [
+                    {
+                        "participantId": 1599672,
+                        "teamId": -1,
+                        "team": "Queens Park Rangers Under 18 Academy",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2021-07-01T00:00:00",
+                        "endDate": "2023-07-19T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "FA Youth Cup",
+                                "seasonName": "2022/2023",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": -1,
+                        "team": "Queens Park Rangers Under 18 Academy",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": null,
+    "meta": {
+        "seopath": "guilherme-siqueira",
+        "pageurl": "/players/1599672/guilherme-siqueira",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Guilherme Siqueira?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Guilherme Siqueira is 21 years old. Born on Mon Dec 06 2004."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Guilherme Siqueira?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Guilherme Siqueira is 180 cm tall. Or 5 ft 10.9 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Guilherme Siqueira born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Guilherme Siqueira was born Mon Dec 06 2004 and is now 21 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Guilherme Siqueira's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Guilherme Siqueira's transfer value is estimated to be around €100K."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Guilherme Siqueira from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Guilherme Siqueira is from Brazil."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Guilherme Siqueira scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Guilherme Siqueira has scored undefined goals in the Championship."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Guilherme Siqueira",
+            "birthDate": "2004-12-06T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/1599672/guilherme-siqueira",
+            "nationality": {
+                "@type": "Country",
+                "name": "Brazil"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Sheffield Wednesday"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "180"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "79"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "undefined undefined",
+                    "item": "https://www.fotmob.com/leagues/undefined/overview/undefined-undefined"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Sheffield Wednesday",
+                    "item": "https://www.fotmob.com/teams/10163/overview/sheffield-wednesday"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Guilherme Siqueira",
+                    "item": "https://www.fotmob.com/leagues/1599672/overview/guilherme-siqueira"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025/2026",
+            "tournaments": [
+                {
+                    "name": "EFL Cup",
+                    "tournamentId": 133,
+                    "entryId": "0-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023/2024",
+            "tournaments": [
+                {
+                    "name": "FA Cup",
+                    "tournamentId": 132,
+                    "entryId": "1-0"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2834758031,
+                "playerName": "Guilherme Siqueira",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10163,
+                "playerId": 1599672,
+                "x": 79.3315533992,
+                "y": 20.5661146528,
+                "min": 8,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 35.90625,
+                "goalCrossedZ": 1.6245263078,
+                "expectedGoals": 0.0118527747690678,
+                "expectedGoalsOnTarget": 0.0953184813261032,
+                "onGoalShot": {
+                    "x": 0.495701058201058,
+                    "y": 0.429768864497354,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8559,
+                "awayTeamId": 10163,
+                "homeTeamName": "Bolton Wanderers",
+                "awayTeamName": "Sheffield Wednesday",
+                "homeScore": 3,
+                "awayScore": 3,
+                "matchId": 4828263,
+                "matchDate": "2025-08-13T18:45:00Z",
+                "teamColor": "#0033A0",
+                "teamColorDark": "#184ec3"
+            },
+            {
+                "id": 2840026333,
+                "playerName": "Guilherme Siqueira",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10163,
+                "playerId": 1599672,
+                "x": 80.6830097096,
+                "y": 16.5724840777,
+                "min": 34,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 95.2543859636,
+                "blockedY": 26.942142857,
+                "goalCrossedY": 34.53375,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0187928434461355,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.858796296296295,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10163,
+                "awayTeamId": 8463,
+                "homeTeamName": "Sheffield Wednesday",
+                "awayTeamName": "Leeds United",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4927198,
+                "matchDate": "2025-08-26T19:00:00Z",
+                "teamColor": "#0033A0",
+                "teamColorDark": "#184ec3"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0.7142857142857142,
+                            "percentileRank": 92.6829268292683,
+                            "percentileRankPer90": 95.60975609756098,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.021928571430700167,
+                            "percentileRank": 55.60975609756098,
+                            "percentileRankPer90": 55.60975609756098,
+                            "statFormat": "fraction",
+                            "statValue": "0.03",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.06807142602545875,
+                            "percentileRank": 83.90243902439025,
+                            "percentileRankPer90": 82.92682926829268,
+                            "statFormat": "fraction",
+                            "statValue": "0.10",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.021928571430700167,
+                            "percentileRank": 55.60975609756098,
+                            "percentileRankPer90": 55.60975609756098,
+                            "statFormat": "fraction",
+                            "statValue": "0.03",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 1.4285714285714284,
+                            "percentileRank": 72.6829268292683,
+                            "percentileRankPer90": 81.46341463414633,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.7142857142857142,
+                            "percentileRank": 75.1219512195122,
+                            "percentileRankPer90": 85.36585365853658,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.000935121372874294,
+                            "percentileRank": 2.9268292682926833,
+                            "percentileRankPer90": 1.4634146341463417,
+                            "statFormat": "fraction",
+                            "statValue": "0.00",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 14.285714285714285,
+                            "percentileRank": 18.536585365853657,
+                            "percentileRankPer90": 9.268292682926829,
+                            "statFormat": "number",
+                            "statValue": "20",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 74.07407407407408,
+                            "percentileRank": 24.390243902439025,
+                            "percentileRankPer90": 24.390243902439025,
+                            "statFormat": "percent",
+                            "statValue": "74.1",
+                            "title": "Pass accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 0.7142857142857142,
+                            "percentileRank": 49.75609756097561,
+                            "percentileRankPer90": 61.951219512195124,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 100,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "percent",
+                            "statValue": "100.0",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 45,
+                            "percentileRank": 32.6829268292683,
+                            "percentileRankPer90": 9.75609756097561,
+                            "statFormat": "number",
+                            "statValue": "63",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 0.7142857142857142,
+                            "percentileRank": 20.48780487804878,
+                            "percentileRankPer90": 37.5609756097561,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Dispossessed"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 2.8571428571428568,
+                            "percentileRank": 66.34146341463415,
+                            "percentileRankPer90": 73.17073170731707,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 4.285714285714286,
+                            "percentileRank": 45.85365853658537,
+                            "percentileRankPer90": 37.5609756097561,
+                            "statFormat": "number",
+                            "statValue": "6",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 60,
+                            "percentileRank": 59.02439024390244,
+                            "percentileRankPer90": 59.02439024390244,
+                            "statFormat": "percent",
+                            "statValue": "60.0",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 0.7142857142857142,
+                            "percentileRank": 25.365853658536587,
+                            "percentileRankPer90": 33.65853658536586,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 50,
+                            "percentileRank": 44.390243902439025,
+                            "percentileRankPer90": 44.390243902439025,
+                            "statFormat": "percent",
+                            "statValue": "50.0",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "blocked_shots",
+                            "per90": 2.142857142857143,
+                            "percentileRank": 96.09756097560975,
+                            "percentileRankPer90": 98.53658536585365,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Blocked scoring attempt"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 2.8571428571428568,
+                            "percentileRank": 33.65853658536586,
+                            "percentileRankPer90": 26.34146341463415,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 0.7142857142857142,
+                            "percentileRank": 73.65853658536585,
+                            "percentileRankPer90": 82.4390243902439,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Possession won final 3rd"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 1.4285714285714284,
+                            "percentileRank": 10.731707317073171,
+                            "percentileRankPer90": 17.560975609756095,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0.7142857142857142,
+                    "percentileRank": 92.6829268292683,
+                    "percentileRankPer90": 95.60975609756098,
+                    "statFormat": "number",
+                    "statValue": "1",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.985,
+                    "percentileRank": 54.146341463414636,
+                    "percentileRankPer90": 54.146341463414636,
+                    "statFormat": "fraction",
+                    "statValue": "6.98",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 2,
+                    "percentileRank": 53.170731707317074,
+                    "percentileRankPer90": 53.170731707317074,
+                    "statFormat": "number",
+                    "statValue": "2",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 2,
+                    "percentileRank": 64.8780487804878,
+                    "percentileRankPer90": 90.2439024390244,
+                    "statFormat": "number",
+                    "statValue": "2",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 62.926829268292686,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "126",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

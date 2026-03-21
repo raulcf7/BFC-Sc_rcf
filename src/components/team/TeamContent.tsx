@@ -10,15 +10,17 @@ import { TeamFixtures } from "./TeamFixtures";
 import { TeamStats } from "./TeamStats";
 import { TeamTransfers } from "./TeamTransfers";
 import { TeamHistory } from "./TeamHistory";
+import { TeamPlayingStyle } from "./TeamPlayingStyle";
 import { motion, AnimatePresence } from "framer-motion";
 
 interface TeamContentProps {
     teamData: any;
     leagueId: string;
-    teamColorMapping?: Record<number, any>; // Passed from server
+    teamColorMapping?: Record<number, any>;
+    styleKpis?: any;
 }
 
-export function TeamContent({ teamData, leagueId, teamColorMapping = {} }: TeamContentProps) {
+export function TeamContent({ teamData, leagueId, teamColorMapping = {}, styleKpis }: TeamContentProps) {
     const searchParams = useSearchParams();
     const router = useRouter();
     const pathname = usePathname();
@@ -47,6 +49,8 @@ export function TeamContent({ teamData, leagueId, teamColorMapping = {} }: TeamC
                 return <TeamTransfers team={teamData} teamColor={teamColor} leagueId={leagueId} />;
             case 'history':
                 return <TeamHistory team={teamData} teamColor={teamColor} />;
+            case 'style':
+                return <TeamPlayingStyle team={teamData} teamColor={teamColor} leagueId={leagueId} styleKpis={styleKpis} />;
             default:
                 return <TeamOverview team={teamData} leagueId={leagueId} teamColor={teamColor} />;
         }

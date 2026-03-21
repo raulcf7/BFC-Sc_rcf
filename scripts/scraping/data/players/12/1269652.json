@@ -1,0 +1,2696 @@
+{
+    "id": 1269652,
+    "name": "Paulo Victor",
+    "birthDate": {
+        "utcTime": "2001-04-13T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2029-06-30T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 1567,
+        "teamName": "Santa Clara",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#E10126",
+            "colorAlternate": "#E10126",
+            "colorAway": "#000000",
+            "colorAwayAlternate": "#ffffff"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Right Back",
+                    "key": "rightback"
+                },
+                "strPosShort": {
+                    "label": "RB",
+                    "key": "rightback_short"
+                },
+                "occurences": 2,
+                "position": "32",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.74,
+                    "ratio": 0.27692307692307694
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Center Back",
+                    "key": "centerback"
+                },
+                "strPosShort": {
+                    "label": "CB",
+                    "key": "centerback_short"
+                },
+                "occurences": 1,
+                "position": "37",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Left Back",
+                    "key": "leftback"
+                },
+                "strPosShort": {
+                    "label": "LB",
+                    "key": "leftback_short"
+                },
+                "occurences": 6,
+                "position": "38",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.17,
+                    "top": 0.74,
+                    "ratio": 0.4307692307692308
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Left Wing-Back",
+                    "key": "left_wing_back"
+                },
+                "strPosShort": {
+                    "label": "LWB",
+                    "key": "left_wing_back_short"
+                },
+                "occurences": 2,
+                "position": "59",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.17,
+                    "top": 0.58,
+                    "ratio": 0.27692307692307694
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Left Midfielder",
+                    "key": "leftmidfielder"
+                },
+                "strPosShort": {
+                    "label": "LM",
+                    "key": "leftmidfielder_short"
+                },
+                "occurences": 14,
+                "position": "78",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.17,
+                    "top": 0.42
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Left Winger",
+                    "key": "leftwinger"
+                },
+                "strPosShort": {
+                    "label": "LW",
+                    "key": "leftwinger_short"
+                },
+                "occurences": 1,
+                "position": "107",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            }
+        ],
+        "primaryPosition": {
+            "label": "Left Midfielder",
+            "key": "leftmidfielder"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Right Back",
+                "key": "rightback"
+            },
+            {
+                "label": "Left Back",
+                "key": "leftback"
+            },
+            {
+                "label": "Left Wing-Back",
+                "key": "left_wing_back"
+            }
+        ]
+    },
+    "injuryInformation": null,
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 64,
+                "options": {},
+                "key": null,
+                "fallback": 64
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 24,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "24"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "left",
+                "fallback": "Left"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Brazil"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "BRA"
+            },
+            "countryCode": "BRA"
+        },
+        {
+            "value": {
+                "numberValue": 1068579,
+                "key": null,
+                "fallback": "€1.1M"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1877472000000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2029-06-30T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 61,
+        "leagueName": "Liga Portugal",
+        "season": "2025/2026",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 0
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 0
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 10
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 13
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 839
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 6.78
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 4
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 1
+            }
+        ]
+    },
+    "trophies": {
+        "playerTrophies": [
+            {
+                "ccode": "BRA",
+                "teamId": 172341,
+                "teamName": "Ceara",
+                "tournaments": [
+                    {
+                        "ccode": "BRA",
+                        "leagueId": 8980,
+                        "leagueName": "Cearense 1",
+                        "seasonsWon": [
+                            "2024"
+                        ],
+                        "seasonsRunnerUp": []
+                    }
+                ]
+            }
+        ],
+        "coachTrophies": []
+    },
+    "recentMatches": [
+        {
+            "teamId": 1567,
+            "teamName": "Santa Clara",
+            "opponentTeamId": 9773,
+            "opponentTeamName": "FC Porto",
+            "isHomeTeam": true,
+            "id": 4844308,
+            "matchDate": {
+                "utcTime": "2026-01-04T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/santa-clara-vs-fc-porto/12agez#4844308",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 83,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1567,
+            "teamName": "Santa Clara",
+            "opponentTeamId": 9768,
+            "opponentTeamName": "Sporting CP",
+            "isHomeTeam": true,
+            "id": 5074280,
+            "matchDate": {
+                "utcTime": "2025-12-18T19:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/santa-clara-vs-sporting-cp/1298o4#5074280",
+            "leagueId": 186,
+            "leagueName": "Taca de Portugal",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 3,
+            "minutesPlayed": 61,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 1,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1567,
+            "teamName": "Santa Clara",
+            "opponentTeamId": 10264,
+            "opponentTeamName": "Braga",
+            "isHomeTeam": false,
+            "id": 4844280,
+            "matchDate": {
+                "utcTime": "2025-12-15T19:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/santa-clara-vs-braga/15o7j7#4844280",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 59,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1567,
+            "teamName": "Santa Clara",
+            "opponentTeamId": 212821,
+            "opponentTeamName": "Casa Pia AC",
+            "isHomeTeam": true,
+            "id": 4844272,
+            "matchDate": {
+                "utcTime": "2025-12-06T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/santa-clara-vs-casa-pia-ac/ak2jqs7#4844272",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 89,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1567,
+            "teamName": "Santa Clara",
+            "opponentTeamId": 7841,
+            "opponentTeamName": "Rio Ave",
+            "isHomeTeam": false,
+            "id": 4844267,
+            "matchDate": {
+                "utcTime": "2025-11-30T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/santa-clara-vs-rio-ave/qct8h#4844267",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 76,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1567,
+            "teamName": "Santa Clara",
+            "opponentTeamId": 1296839,
+            "opponentTeamName": "UF Comercio e Industria",
+            "isHomeTeam": true,
+            "id": 5020862,
+            "matchDate": {
+                "utcTime": "2025-11-23T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/santa-clara-vs-uf-comercio-e-industria/ar8ilbhg#5020862",
+            "leagueId": 186,
+            "leagueName": "Taca de Portugal",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1567,
+            "teamName": "Santa Clara",
+            "opponentTeamId": 9768,
+            "opponentTeamName": "Sporting CP",
+            "isHomeTeam": true,
+            "id": 4844255,
+            "matchDate": {
+                "utcTime": "2025-11-08T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/santa-clara-vs-sporting-cp/1298o4#4844255",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1567,
+            "teamName": "Santa Clara",
+            "opponentTeamId": 9764,
+            "opponentTeamName": "Gil Vicente",
+            "isHomeTeam": false,
+            "id": 4844248,
+            "matchDate": {
+                "utcTime": "2025-11-03T21:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/santa-clara-vs-gil-vicente/1289oq#4844248",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 89,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1567,
+            "teamName": "Santa Clara",
+            "opponentTeamId": 10264,
+            "opponentTeamName": "Braga",
+            "isHomeTeam": false,
+            "id": 4847932,
+            "matchDate": {
+                "utcTime": "2025-10-29T20:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/santa-clara-vs-braga/15o7j7#4847932",
+            "leagueId": 187,
+            "leagueName": "League Cup",
+            "stage": "1/4",
+            "homeScore": 5,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 1567,
+            "teamName": "Santa Clara",
+            "opponentTeamId": 1889,
+            "opponentTeamName": "AVS Futebol SAD",
+            "isHomeTeam": true,
+            "id": 4844239,
+            "matchDate": {
+                "utcTime": "2025-10-25T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/santa-clara-vs-avs-futebol-sad/3k2sh#4844239",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1567,
+            "teamName": "Santa Clara",
+            "opponentTeamId": 7844,
+            "opponentTeamName": "Vitoria de Guimaraes",
+            "isHomeTeam": false,
+            "id": 4844230,
+            "matchDate": {
+                "utcTime": "2025-10-04T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/santa-clara-vs-vitoria-de-guimaraes/qdf0q#4844230",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 31,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1567,
+            "teamName": "Santa Clara",
+            "opponentTeamId": 9772,
+            "opponentTeamName": "Benfica",
+            "isHomeTeam": false,
+            "id": 4844203,
+            "matchDate": {
+                "utcTime": "2025-09-12T21:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/santa-clara-vs-benfica/12a7ny#4844203",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 38,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 1,
+            "ratingProps": {
+                "rating": "5.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1567,
+            "teamName": "Santa Clara",
+            "opponentTeamId": 7842,
+            "opponentTeamName": "Estoril",
+            "isHomeTeam": false,
+            "id": 4844186,
+            "matchDate": {
+                "utcTime": "2025-09-06T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/santa-clara-vs-estoril/qd0hv#4844186",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 72,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1567,
+            "teamName": "Santa Clara",
+            "opponentTeamId": 1074320,
+            "opponentTeamName": "Estrela da Amadora",
+            "isHomeTeam": true,
+            "id": 4844192,
+            "matchDate": {
+                "utcTime": "2025-08-31T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/santa-clara-vs-estrela-da-amadora/7dvqwitj#4844192",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 60,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1567,
+            "teamName": "Santa Clara",
+            "opponentTeamId": 4131,
+            "opponentTeamName": "Shamrock Rovers",
+            "isHomeTeam": false,
+            "id": 4912676,
+            "matchDate": {
+                "utcTime": "2025-08-28T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/santa-clara-vs-shamrock-rovers/9o3ba#4912676",
+            "leagueId": 10615,
+            "leagueName": "Conference League Qualification",
+            "stage": "final",
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 61,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1567,
+            "teamName": "Santa Clara",
+            "opponentTeamId": 4131,
+            "opponentTeamName": "Shamrock Rovers",
+            "isHomeTeam": true,
+            "id": 4912652,
+            "matchDate": {
+                "utcTime": "2025-08-21T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/santa-clara-vs-shamrock-rovers/9o3ba#4912652",
+            "leagueId": 10615,
+            "leagueName": "Conference League Qualification",
+            "stage": "final",
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 85,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1567,
+            "teamName": "Santa Clara",
+            "opponentTeamId": 8348,
+            "opponentTeamName": "Moreirense",
+            "isHomeTeam": true,
+            "id": 4844173,
+            "matchDate": {
+                "utcTime": "2025-08-17T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/santa-clara-vs-moreirense/t9tfq#4844173",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 31,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1567,
+            "teamName": "Santa Clara",
+            "opponentTeamId": 2206,
+            "opponentTeamName": "Larne",
+            "isHomeTeam": true,
+            "id": 4885246,
+            "matchDate": {
+                "utcTime": "2025-08-14T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/santa-clara-vs-larne/48n9d#4885246",
+            "leagueId": 10615,
+            "leagueName": "Conference League Qualification",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1567,
+            "teamName": "Santa Clara",
+            "opponentTeamId": 1634,
+            "opponentTeamName": "Famalicao",
+            "isHomeTeam": false,
+            "id": 4844168,
+            "matchDate": {
+                "utcTime": "2025-08-10T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/santa-clara-vs-famalicao/31vkz#4844168",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 31,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1567,
+            "teamName": "Santa Clara",
+            "opponentTeamId": 2206,
+            "opponentTeamName": "Larne",
+            "isHomeTeam": false,
+            "id": 4885216,
+            "matchDate": {
+                "utcTime": "2025-08-07T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/santa-clara-vs-larne/48n9d#4885216",
+            "leagueId": 10615,
+            "leagueName": "Conference League Qualification",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 29,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1567,
+            "teamName": "Santa Clara",
+            "opponentTeamId": 10165,
+            "opponentTeamName": "NK Varazdin",
+            "isHomeTeam": true,
+            "id": 4814720,
+            "matchDate": {
+                "utcTime": "2025-07-31T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/santa-clara-vs-nk-varazdin/14z7ip#4814720",
+            "leagueId": 10615,
+            "leagueName": "Conference League Qualification",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 1567,
+            "teamName": "Santa Clara",
+            "opponentTeamId": 10165,
+            "opponentTeamName": "NK Varazdin",
+            "isHomeTeam": false,
+            "id": 4814719,
+            "matchDate": {
+                "utcTime": "2025-07-24T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/santa-clara-vs-nk-varazdin/14z7ip#4814719",
+            "leagueId": 10615,
+            "leagueName": "Conference League Qualification",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 1,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6004,
+            "teamName": "Farense",
+            "opponentTeamId": 1567,
+            "opponentTeamName": "Santa Clara",
+            "isHomeTeam": true,
+            "id": 4539371,
+            "matchDate": {
+                "utcTime": "2025-05-17T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/santa-clara-vs-farense/h2hrm#4539371",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6004,
+            "teamName": "Farense",
+            "opponentTeamId": 7844,
+            "opponentTeamName": "Vitoria de Guimaraes",
+            "isHomeTeam": false,
+            "id": 4539360,
+            "matchDate": {
+                "utcTime": "2025-05-11T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/farense-vs-vitoria-de-guimaraes/1l3fm8#4539360",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 87,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6004,
+            "teamName": "Farense",
+            "opponentTeamId": 1634,
+            "opponentTeamName": "Famalicao",
+            "isHomeTeam": true,
+            "id": 4539352,
+            "matchDate": {
+                "utcTime": "2025-05-03T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/famalicao-vs-farense/hdexd#4539352",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6004,
+            "teamName": "Farense",
+            "opponentTeamId": 9764,
+            "opponentTeamName": "Gil Vicente",
+            "isHomeTeam": false,
+            "id": 4539339,
+            "matchDate": {
+                "utcTime": "2025-04-26T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/farense-vs-gil-vicente/220vm8#4539339",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6004,
+            "teamName": "Farense",
+            "opponentTeamId": 8613,
+            "opponentTeamName": "Boavista",
+            "isHomeTeam": true,
+            "id": 4539330,
+            "matchDate": {
+                "utcTime": "2025-04-18T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/farense-vs-boavista/1rm1ka#4539330",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6004,
+            "teamName": "Farense",
+            "opponentTeamId": 1074320,
+            "opponentTeamName": "Estrela da Amadora",
+            "isHomeTeam": false,
+            "id": 4539326,
+            "matchDate": {
+                "utcTime": "2025-04-13T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/farense-vs-estrela-da-amadora/7g2uwtxa#4539326",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 85,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6004,
+            "teamName": "Farense",
+            "opponentTeamId": 212821,
+            "opponentTeamName": "Casa Pia AC",
+            "isHomeTeam": true,
+            "id": 4539313,
+            "matchDate": {
+                "utcTime": "2025-04-07T19:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/farense-vs-casa-pia-ac/azympc1#4539313",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6004,
+            "teamName": "Farense",
+            "opponentTeamId": 9772,
+            "opponentTeamName": "Benfica",
+            "isHomeTeam": false,
+            "id": 4539269,
+            "matchDate": {
+                "utcTime": "2025-04-02T21:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/farense-vs-benfica/223kzg#4539269",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 6004,
+            "teamName": "Farense",
+            "opponentTeamId": 158085,
+            "opponentTeamName": "Arouca",
+            "isHomeTeam": false,
+            "id": 4539197,
+            "matchDate": {
+                "utcTime": "2025-02-23T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/farense-vs-arouca/66nc4jt#4539197",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 18,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6004,
+            "teamName": "Farense",
+            "opponentTeamId": 9773,
+            "opponentTeamName": "FC Porto",
+            "isHomeTeam": true,
+            "id": 4539192,
+            "matchDate": {
+                "utcTime": "2025-02-16T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/farense-vs-fc-porto/223x5q#4539192",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 82,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6004,
+            "teamName": "Farense",
+            "opponentTeamId": 10214,
+            "opponentTeamName": "Nacional",
+            "isHomeTeam": true,
+            "id": 4539181,
+            "matchDate": {
+                "utcTime": "2025-02-09T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/farense-vs-nacional/26b20j#4539181",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 69,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6004,
+            "teamName": "Farense",
+            "opponentTeamId": 9768,
+            "opponentTeamName": "Sporting CP",
+            "isHomeTeam": false,
+            "id": 4539172,
+            "matchDate": {
+                "utcTime": "2025-02-02T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/farense-vs-sporting-cp/2228am#4539172",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6004,
+            "teamName": "Farense",
+            "opponentTeamId": 7841,
+            "opponentTeamName": "Rio Ave",
+            "isHomeTeam": true,
+            "id": 4539164,
+            "matchDate": {
+                "utcTime": "2025-01-25T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/farense-vs-rio-ave/1l2jk8#4539164",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6004,
+            "teamName": "Farense",
+            "opponentTeamId": 8348,
+            "opponentTeamName": "Moreirense",
+            "isHomeTeam": false,
+            "id": 4539151,
+            "matchDate": {
+                "utcTime": "2025-01-19T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/farense-vs-moreirense/1pbrj8#4539151",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 84,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6004,
+            "teamName": "Farense",
+            "opponentTeamId": 9772,
+            "opponentTeamName": "Benfica",
+            "isHomeTeam": true,
+            "id": 4666092,
+            "matchDate": {
+                "utcTime": "2025-01-14T21:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/farense-vs-benfica/223kzg#4666092",
+            "leagueId": 186,
+            "leagueName": "Taca de Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6004,
+            "teamName": "Farense",
+            "opponentTeamId": 1567,
+            "opponentTeamName": "Santa Clara",
+            "isHomeTeam": false,
+            "id": 4539434,
+            "matchDate": {
+                "utcTime": "2025-01-05T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/santa-clara-vs-farense/h2hrm#4539434",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 1269652,
+                        "teamId": 1567,
+                        "team": "Santa Clara",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2025-07-12T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "21",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1269652,
+                        "teamId": 6004,
+                        "team": "Farense",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        },
+                        "startDate": "2024-09-02T00:00:00",
+                        "endDate": "2025-07-12T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "26",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1269652,
+                        "teamId": 8702,
+                        "team": "Internacional",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        },
+                        "startDate": "2024-08-29T00:00:00",
+                        "endDate": "2024-09-02T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1269652,
+                        "teamId": 172341,
+                        "team": "Ceara",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2023-07-05T00:00:00",
+                        "endDate": "2024-08-29T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "37",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1269652,
+                        "teamId": 10276,
+                        "team": "Vasco da Gama",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2022-08-01T00:00:00",
+                        "endDate": "2023-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "15",
+                        "goals": "0",
+                        "assists": "1",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1269652,
+                        "teamId": 8702,
+                        "team": "Internacional",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2021-07-02T00:00:00",
+                        "endDate": "2022-08-01T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "27",
+                        "goals": "0",
+                        "assists": "1",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1269652,
+                        "teamId": 8517,
+                        "team": "Botafogo RJ",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2021-03-01T00:00:00",
+                        "endDate": "2021-07-01T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "18",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1269652,
+                        "teamId": 238505,
+                        "team": "Nova Iguacu",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2019-12-10T00:00:00",
+                        "endDate": "2020-11-18T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "21",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 61,
+                                "leagueName": "Liga Portugal",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27181,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "13",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10216,
+                                "leagueName": "Conference League",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 28191,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Taça de Portugal",
+                                "seasonName": "2025/2026",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 1567,
+                        "team": "Santa Clara",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "26",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "7.0"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 61,
+                                "leagueName": "Liga Portugal",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23826,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "24",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Taça de Portugal",
+                                "seasonName": "2024/2025",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 6004,
+                        "team": "Farense",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2024",
+                        "appearances": "22",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 8814,
+                                "leagueName": "Serie B",
+                                "seasonName": "2024",
+                                "tournamentId": 23001,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "12",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 8980,
+                                "leagueName": "Cearense 1",
+                                "seasonName": "2024",
+                                "tournamentId": 22359,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9429,
+                                "leagueName": "Copa do Nordeste",
+                                "seasonName": "2024",
+                                "tournamentId": 22319,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "7",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 172341,
+                        "team": "Ceara",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2023",
+                        "appearances": "15",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "7.0"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 8814,
+                                "leagueName": "Serie B",
+                                "seasonName": "2023",
+                                "tournamentId": 18983,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "15",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            }
+                        ],
+                        "teamId": 172341,
+                        "team": "Ceara",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2023",
+                        "appearances": "9",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.1"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2023",
+                                "tournamentId": 18982,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.0"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10272,
+                                "leagueName": "Carioca",
+                                "seasonName": "2023",
+                                "tournamentId": 18677,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "7",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9067,
+                                "leagueName": "Cup",
+                                "seasonName": "2023",
+                                "tournamentId": 18819,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.2"
+                                }
+                            }
+                        ],
+                        "teamId": 10276,
+                        "team": "Vasco da Gama",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2022",
+                        "appearances": "6",
+                        "goals": "0",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "7.0"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 8814,
+                                "leagueName": "Serie B",
+                                "seasonName": "2022",
+                                "tournamentId": 17417,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            }
+                        ],
+                        "teamId": 10276,
+                        "team": "Vasco da Gama",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2022",
+                        "appearances": "8",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.9"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10274,
+                                "leagueName": "Gaúcho",
+                                "seasonName": "2022",
+                                "tournamentId": 17374,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "8",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            }
+                        ],
+                        "teamId": 8702,
+                        "team": "Internacional",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2021",
+                        "appearances": "19",
+                        "goals": "0",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.7"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2021",
+                                "tournamentId": 16201,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "19",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            }
+                        ],
+                        "teamId": 8702,
+                        "team": "Internacional",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2021",
+                        "appearances": "18",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "7.1"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 8814,
+                                "leagueName": "Serie B",
+                                "seasonName": "2021",
+                                "tournamentId": 16202,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": "7.1"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10272,
+                                "leagueName": "Carioca",
+                                "seasonName": "2021",
+                                "tournamentId": 17376,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "12",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9067,
+                                "leagueName": "Cup",
+                                "seasonName": "2021",
+                                "tournamentId": 16155,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8517,
+                        "team": "Botafogo RJ",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2020",
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10272,
+                                "leagueName": "Carioca",
+                                "seasonName": "2020",
+                                "tournamentId": 17378,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 238505,
+                        "team": "Nova Iguacu",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_midfielders",
+        "title": "Stats compared to other midfielders",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.18
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.69
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.92
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.02
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.38
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "paulo-victor",
+        "pageurl": "/players/1269652/paulo-victor",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Paulo Victor?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Paulo Victor is 24 years old. Born on Fri Apr 13 2001."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Paulo Victor born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Paulo Victor was born Fri Apr 13 2001 and is now 24 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Paulo Victor's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Paulo Victor's preferred foot is left."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Paulo Victor's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Paulo Victor's transfer value is estimated to be around €1.1M."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Paulo Victor from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Paulo Victor is from Brazil."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Paulo Victor scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Paulo Victor has scored 0 goals in the Liga Portugal."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Paulo Victor",
+            "birthDate": "2001-04-13T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/1269652/paulo-victor",
+            "nationality": {
+                "@type": "Country",
+                "name": "Brazil"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Santa Clara"
+            },
+            "gender": "https://schema.org/Male",
+            "height": null,
+            "weight": null
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Liga Portugal 2025/2026",
+                    "item": "https://www.fotmob.com/leagues/61/overview/liga-portugal-20252026"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Santa Clara",
+                    "item": "https://www.fotmob.com/teams/1567/overview/santa-clara"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Paulo Victor",
+                    "item": "https://www.fotmob.com/leagues/1269652/overview/paulo-victor"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025/2026",
+            "tournaments": [
+                {
+                    "name": "Liga Portugal",
+                    "tournamentId": 61,
+                    "entryId": "0-0"
+                },
+                {
+                    "name": "Taca de Portugal",
+                    "tournamentId": 186,
+                    "entryId": "0-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024/2025",
+            "tournaments": [
+                {
+                    "name": "Liga Portugal",
+                    "tournamentId": 61,
+                    "entryId": "1-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024",
+            "tournaments": [
+                {
+                    "name": "Serie B",
+                    "tournamentId": 8814,
+                    "entryId": "2-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023",
+            "tournaments": [
+                {
+                    "name": "Serie A",
+                    "tournamentId": 268,
+                    "entryId": "3-0"
+                },
+                {
+                    "name": "Serie B",
+                    "tournamentId": 8814,
+                    "entryId": "3-1"
+                },
+                {
+                    "name": "Carioca Taca Guanabara",
+                    "tournamentId": 10272,
+                    "entryId": "3-2"
+                },
+                {
+                    "name": "Cup",
+                    "tournamentId": 9067,
+                    "entryId": "3-3"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022",
+            "tournaments": [
+                {
+                    "name": "Serie B",
+                    "tournamentId": 8814,
+                    "entryId": "4-0"
+                },
+                {
+                    "name": "Gaucho",
+                    "tournamentId": 10274,
+                    "entryId": "4-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2021",
+            "tournaments": [
+                {
+                    "name": "Serie A",
+                    "tournamentId": 268,
+                    "entryId": "5-0"
+                },
+                {
+                    "name": "Serie B",
+                    "tournamentId": 8814,
+                    "entryId": "5-1"
+                },
+                {
+                    "name": "Carioca Taca Rio Playoff",
+                    "tournamentId": 10272,
+                    "entryId": "5-2"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2864048493,
+                "playerName": "Paulo Victor",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "FreeKick",
+                "teamId": 1567,
+                "playerId": 1269652,
+                "x": 91.7,
+                "y": 11.2818957412,
+                "min": 24,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 95.3508771917,
+                "blockedY": 17.9036942694,
+                "goalCrossedY": 36.36375,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0422956943511963,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.374669312169311,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 1567,
+                "awayTeamId": 1889,
+                "homeTeamName": "Santa Clara",
+                "awayTeamName": "AVS Futebol SAD",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4844239,
+                "matchDate": "2025-10-25T17:00:00Z",
+                "teamColor": "#E10126",
+                "teamColorDark": "#E10126"
+            },
+            {
+                "id": 2864116369,
+                "playerName": "Paulo Victor",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "FromCorner",
+                "teamId": 1567,
+                "playerId": 1269652,
+                "x": 89.5,
+                "y": 42.813125,
+                "min": 69,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 93.6,
+                "blockedY": 41.5990625,
+                "goalCrossedY": 37.27875,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0380293279886246,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.13260582010582,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 1567,
+                "awayTeamId": 1889,
+                "homeTeamName": "Santa Clara",
+                "awayTeamName": "AVS Futebol SAD",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4844239,
+                "matchDate": "2025-10-25T17:00:00Z",
+                "teamColor": "#E10126",
+                "teamColorDark": "#E10126"
+            },
+            {
+                "id": 2887745303,
+                "playerName": "Paulo Victor",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "SetPiece",
+                "teamId": 1567,
+                "playerId": 1269652,
+                "x": 89.9,
+                "y": 43.044375,
+                "min": 80,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 34.61,
+                "goalCrossedZ": 3.7417931072,
+                "expectedGoals": 0.0366930775344372,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.889592588022368,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.684163962746636
+                },
+                "box": "InsideBox",
+                "homeTeamId": 1567,
+                "awayTeamId": 9773,
+                "homeTeamName": "Santa Clara",
+                "awayTeamName": "FC Porto",
+                "homeScore": 0,
+                "awayScore": 1,
+                "matchId": 4844308,
+                "matchDate": "2026-01-04T18:00:00Z",
+                "teamColor": "#E10126",
+                "teamColorDark": "#E10126"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.012550655401648157,
+                            "percentileRank": 28.31858407079646,
+                            "percentileRankPer90": 18.58407079646018,
+                            "statFormat": "fraction",
+                            "statValue": "0.12",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.012550655401648157,
+                            "percentileRank": 28.31858407079646,
+                            "percentileRankPer90": 18.58407079646018,
+                            "statFormat": "fraction",
+                            "statValue": "0.12",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 0.3218116805721096,
+                            "percentileRank": 33.6283185840708,
+                            "percentileRankPer90": 19.469026548672566,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Shots"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.04110212938436024,
+                            "percentileRank": 42.47787610619469,
+                            "percentileRankPer90": 34.51327433628318,
+                            "statFormat": "fraction",
+                            "statValue": "0.38",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 24.24314660309893,
+                            "percentileRank": 53.98230088495575,
+                            "percentileRankPer90": 26.548672566371685,
+                            "statFormat": "number",
+                            "statValue": "226",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 72.43589743589743,
+                            "percentileRank": 8.849557522123893,
+                            "percentileRankPer90": 8.849557522123893,
+                            "statFormat": "percent",
+                            "statValue": "72.4",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 1.5017878426698452,
+                            "percentileRank": 61.94690265486725,
+                            "percentileRankPer90": 45.13274336283185,
+                            "statFormat": "number",
+                            "statValue": "14",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 31.11111111111111,
+                            "percentileRank": 15.04424778761062,
+                            "percentileRankPer90": 15.04424778761062,
+                            "statFormat": "percent",
+                            "statValue": "31.1",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 0.6436233611442193,
+                            "percentileRank": 55.75221238938053,
+                            "percentileRankPer90": 43.36283185840708,
+                            "statFormat": "number",
+                            "statValue": "6",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 0.6436233611442193,
+                            "percentileRank": 82.30088495575221,
+                            "percentileRankPer90": 73.45132743362832,
+                            "statFormat": "number",
+                            "statValue": "6",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 17.142857142857142,
+                            "percentileRank": 48.67256637168141,
+                            "percentileRankPer90": 48.67256637168141,
+                            "statFormat": "percent",
+                            "statValue": "17.1",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 1.6090584028605484,
+                            "percentileRank": 91.1504424778761,
+                            "percentileRankPer90": 94.69026548672566,
+                            "statFormat": "number",
+                            "statValue": "15",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 71.42857142857143,
+                            "percentileRank": 92.03539823008849,
+                            "percentileRankPer90": 92.03539823008849,
+                            "statFormat": "percent",
+                            "statValue": "71.4",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 63.2896305125149,
+                            "percentileRank": 70.79646017699115,
+                            "percentileRankPer90": 76.10619469026548,
+                            "statFormat": "number",
+                            "statValue": "590",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 0.965435041716329,
+                            "percentileRank": 59.29203539823009,
+                            "percentileRankPer90": 46.017699115044245,
+                            "statFormat": "number",
+                            "statValue": "9",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 0.8581644815256257,
+                            "percentileRank": 18.58407079646018,
+                            "percentileRankPer90": 34.51327433628318,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 1.930870083432658,
+                            "percentileRank": 79.64601769911505,
+                            "percentileRankPer90": 76.10619469026548,
+                            "statFormat": "number",
+                            "statValue": "18",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 2.3599523241954707,
+                            "percentileRank": 77.87610619469027,
+                            "percentileRankPer90": 72.56637168141593,
+                            "statFormat": "number",
+                            "statValue": "22",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 6.865315852205006,
+                            "percentileRank": 78.76106194690266,
+                            "percentileRankPer90": 83.1858407079646,
+                            "statFormat": "number",
+                            "statValue": "64",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 58.71559633027523,
+                            "percentileRank": 84.070796460177,
+                            "percentileRankPer90": 84.070796460177,
+                            "statFormat": "percent",
+                            "statValue": "58.7",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 0.965435041716329,
+                            "percentileRank": 65.48672566371681,
+                            "percentileRankPer90": 55.75221238938053,
+                            "statFormat": "number",
+                            "statValue": "9",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 52.94117647058823,
+                            "percentileRank": 61.06194690265486,
+                            "percentileRankPer90": 61.06194690265486,
+                            "statFormat": "percent",
+                            "statValue": "52.9",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 1.3945172824791419,
+                            "percentileRank": 82.30088495575221,
+                            "percentileRankPer90": 76.10619469026548,
+                            "statFormat": "number",
+                            "statValue": "13",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "blocked_shots",
+                            "per90": 0.10727056019070322,
+                            "percentileRank": 36.283185840707965,
+                            "percentileRankPer90": 38.93805309734513,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Blocked scoring attempt"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 1.2872467222884385,
+                            "percentileRank": 53.09734513274337,
+                            "percentileRankPer90": 30.08849557522124,
+                            "statFormat": "number",
+                            "statValue": "12",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 3.861740166865316,
+                            "percentileRank": 59.29203539823009,
+                            "percentileRankPer90": 34.51327433628318,
+                            "statFormat": "number",
+                            "statValue": "36",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 0.10727056019070322,
+                            "percentileRank": 19.469026548672566,
+                            "percentileRankPer90": 22.123893805309734,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Possession won final 3rd"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 1.1799761620977354,
+                            "percentileRank": 17.699115044247787,
+                            "percentileRankPer90": 33.6283185840708,
+                            "statFormat": "number",
+                            "statValue": "11",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0.42908224076281287,
+                            "percentileRank": 7.964601769911504,
+                            "percentileRankPer90": 22.123893805309734,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0.10727056019070322,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 3.5398230088495577,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.776153846153846,
+                    "percentileRank": 61.06194690265486,
+                    "percentileRankPer90": 61.06194690265486,
+                    "statFormat": "fraction",
+                    "statValue": "6.78",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 13,
+                    "percentileRank": 54.86725663716814,
+                    "percentileRankPer90": 54.86725663716814,
+                    "statFormat": "number",
+                    "statValue": "13",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 10,
+                    "percentileRank": 65.48672566371681,
+                    "percentileRankPer90": 64.60176991150442,
+                    "statFormat": "number",
+                    "statValue": "10",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 65.48672566371681,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "839",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

@@ -1,0 +1,2455 @@
+{
+    "id": 525592,
+    "name": "Frederik Lauenborg",
+    "birthDate": {
+        "utcTime": "1997-05-18T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2026-06-30T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 8410,
+        "teamName": "Randers FC",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#73A8DC",
+            "colorAlternate": "#7eb2e7",
+            "colorAway": "#EE784D",
+            "colorAwayAlternate": "#EE784D"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Left Back",
+                    "key": "leftback"
+                },
+                "strPosShort": {
+                    "label": "LB",
+                    "key": "leftback_short"
+                },
+                "occurences": 1,
+                "position": "38",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Defensive Midfielder",
+                    "key": "centerdefensivemidfielder"
+                },
+                "strPosShort": {
+                    "label": "DM",
+                    "key": "centerdefensivemidfielder_short"
+                },
+                "occurences": 2,
+                "position": "64",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.58,
+                    "ratio": 0.5333333333333333
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Central Midfielder",
+                    "key": "centermidfielder"
+                },
+                "strPosShort": {
+                    "label": "CM",
+                    "key": "centermidfielder_short"
+                },
+                "occurences": 3,
+                "position": "76",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.42
+                }
+            }
+        ],
+        "primaryPosition": {
+            "label": "Central Midfielder",
+            "key": "centermidfielder"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Defensive Midfielder",
+                "key": "centerdefensivemidfielder"
+            }
+        ]
+    },
+    "injuryInformation": null,
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 181,
+                "key": null,
+                "fallback": "181 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 14,
+                "options": {},
+                "key": null,
+                "fallback": 14
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 28,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "28"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "right",
+                "fallback": "Right"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Denmark"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "DEN"
+            },
+            "countryCode": "DEN"
+        },
+        {
+            "value": {
+                "numberValue": 252955,
+                "key": null,
+                "fallback": "€253K"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1782777600000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2026-06-30T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 46,
+        "leagueName": "Superligaen",
+        "season": "2025/2026",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 0
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 0
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 3
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 12
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 356
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 6.73
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 0
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": {
+        "playerTrophies": [
+            {
+                "ccode": "DEN",
+                "teamId": 8410,
+                "teamName": "Randers FC",
+                "tournaments": [
+                    {
+                        "ccode": "DEN",
+                        "leagueId": 242,
+                        "leagueName": "DBU Pokalen",
+                        "seasonsWon": [
+                            "2020/2021"
+                        ],
+                        "seasonsRunnerUp": []
+                    }
+                ]
+            }
+        ],
+        "coachTrophies": []
+    },
+    "recentMatches": [
+        {
+            "teamId": 8410,
+            "teamName": "Randers FC",
+            "opponentTeamId": 8071,
+            "opponentTeamName": "AGF",
+            "isHomeTeam": true,
+            "id": 4802037,
+            "matchDate": {
+                "utcTime": "2025-12-07T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/agf-vs-randers-fc/28v9t7#4802037",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 5,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8410,
+            "teamName": "Randers FC",
+            "opponentTeamId": 8415,
+            "opponentTeamName": "Silkeborg",
+            "isHomeTeam": false,
+            "id": 4802033,
+            "matchDate": {
+                "utcTime": "2025-11-30T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/randers-fc-vs-silkeborg/2ca26s#4802033",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 32,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8410,
+            "teamName": "Randers FC",
+            "opponentTeamId": 8414,
+            "opponentTeamName": "OB",
+            "isHomeTeam": true,
+            "id": 4802026,
+            "matchDate": {
+                "utcTime": "2025-11-24T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/randers-fc-vs-ob/2c9p7e#4802026",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 65,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8410,
+            "teamName": "Randers FC",
+            "opponentTeamId": 8113,
+            "opponentTeamName": "FC Midtjylland",
+            "isHomeTeam": true,
+            "id": 4802021,
+            "matchDate": {
+                "utcTime": "2025-11-09T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-randers-fc/29a4m4#4802021",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 62,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8410,
+            "teamName": "Randers FC",
+            "opponentTeamId": 9939,
+            "opponentTeamName": "Viborg",
+            "isHomeTeam": false,
+            "id": 4802015,
+            "matchDate": {
+                "utcTime": "2025-11-02T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/randers-fc-vs-viborg/2s8kym#4802015",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 14,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8410,
+            "teamName": "Randers FC",
+            "opponentTeamId": 8285,
+            "opponentTeamName": "Esbjerg fB",
+            "isHomeTeam": false,
+            "id": 4982558,
+            "matchDate": {
+                "utcTime": "2025-10-29T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/esbjerg-fb-vs-randers-fc/2azcym#4982558",
+            "leagueId": 242,
+            "leagueName": "DBU Pokalen",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 75,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8410,
+            "teamName": "Randers FC",
+            "opponentTeamId": 8487,
+            "opponentTeamName": "Sønderjyske",
+            "isHomeTeam": true,
+            "id": 4802007,
+            "matchDate": {
+                "utcTime": "2025-10-26T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/randers-fc-vs-sonderjyske/2d02zs#4802007",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 2,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8410,
+            "teamName": "Randers FC",
+            "opponentTeamId": 10202,
+            "opponentTeamName": "Nordsjælland",
+            "isHomeTeam": false,
+            "id": 4801999,
+            "matchDate": {
+                "utcTime": "2025-10-19T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/randers-fc-vs-nordsjaelland/2v4q64#4801999",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8410,
+            "teamName": "Randers FC",
+            "opponentTeamId": 9939,
+            "opponentTeamName": "Viborg",
+            "isHomeTeam": true,
+            "id": 4801995,
+            "matchDate": {
+                "utcTime": "2025-10-05T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/randers-fc-vs-viborg/2s8kym#4801995",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 1,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8410,
+            "teamName": "Randers FC",
+            "opponentTeamId": 8113,
+            "opponentTeamName": "FC Midtjylland",
+            "isHomeTeam": false,
+            "id": 4801987,
+            "matchDate": {
+                "utcTime": "2025-09-29T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-randers-fc/29a4m4#4801987",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8410,
+            "teamName": "Randers FC",
+            "opponentTeamId": 10202,
+            "opponentTeamName": "Nordsjælland",
+            "isHomeTeam": true,
+            "id": 4801984,
+            "matchDate": {
+                "utcTime": "2025-09-22T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/randers-fc-vs-nordsjaelland/2v4q64#4801984",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8410,
+            "teamName": "Randers FC",
+            "opponentTeamId": 8454,
+            "opponentTeamName": "Fredericia",
+            "isHomeTeam": false,
+            "id": 4801963,
+            "matchDate": {
+                "utcTime": "2025-08-24T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/randers-fc-vs-fredericia/2co54m#4801963",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 68,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8410,
+            "teamName": "Randers FC",
+            "opponentTeamId": 8595,
+            "opponentTeamName": "Brøndby IF",
+            "isHomeTeam": true,
+            "id": 4801960,
+            "matchDate": {
+                "utcTime": "2025-08-17T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/randers-fc-vs-brondby-if/2e3bpa#4801960",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8410,
+            "teamName": "Randers FC",
+            "opponentTeamId": 8414,
+            "opponentTeamName": "OB",
+            "isHomeTeam": false,
+            "id": 4801955,
+            "matchDate": {
+                "utcTime": "2025-08-11T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/randers-fc-vs-ob/2c9p7e#4801955",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8410,
+            "teamName": "Randers FC",
+            "opponentTeamId": 8415,
+            "opponentTeamName": "Silkeborg",
+            "isHomeTeam": true,
+            "id": 4801946,
+            "matchDate": {
+                "utcTime": "2025-08-03T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/randers-fc-vs-silkeborg/2ca26s#4801946",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 29,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8410,
+            "teamName": "Randers FC",
+            "opponentTeamId": 8071,
+            "opponentTeamName": "AGF",
+            "isHomeTeam": false,
+            "id": 4801938,
+            "matchDate": {
+                "utcTime": "2025-07-25T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/agf-vs-randers-fc/28v9t7#4801938",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 9,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8410,
+            "teamName": "Randers FC",
+            "opponentTeamId": 8231,
+            "opponentTeamName": "Vejle Boldklub",
+            "isHomeTeam": false,
+            "id": 4801934,
+            "matchDate": {
+                "utcTime": "2025-07-20T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/vejle-boldklub-vs-randers-fc/2ag2fv#4801934",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 24,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8410,
+            "teamName": "Randers FC",
+            "opponentTeamId": 8415,
+            "opponentTeamName": "Silkeborg",
+            "isHomeTeam": true,
+            "id": 4797417,
+            "matchDate": {
+                "utcTime": "2025-06-01T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/randers-fc-vs-silkeborg/2ca26s#4797417",
+            "leagueId": 46,
+            "leagueName": "Superligaen ECL Playoff",
+            "stage": "final",
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 2,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8410,
+            "teamName": "Randers FC",
+            "opponentTeamId": 8113,
+            "opponentTeamName": "FC Midtjylland",
+            "isHomeTeam": false,
+            "id": 4757639,
+            "matchDate": {
+                "utcTime": "2025-05-25T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-randers-fc/29a4m4#4757639",
+            "leagueId": 46,
+            "leagueName": "Superligaen Championship Playoff",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8410,
+            "teamName": "Randers FC",
+            "opponentTeamId": 8391,
+            "opponentTeamName": "FC København",
+            "isHomeTeam": true,
+            "id": 4757637,
+            "matchDate": {
+                "utcTime": "2025-05-18T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-kobenhavn-vs-randers-fc/2c1etn#4757637",
+            "leagueId": 46,
+            "leagueName": "Superligaen Championship Playoff",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 4,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8410,
+            "teamName": "Randers FC",
+            "opponentTeamId": 10202,
+            "opponentTeamName": "Nordsjælland",
+            "isHomeTeam": true,
+            "id": 4757630,
+            "matchDate": {
+                "utcTime": "2025-05-02T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/randers-fc-vs-nordsjaelland/2v4q64#4757630",
+            "leagueId": 46,
+            "leagueName": "Superligaen Championship Playoff",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 12,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8410,
+            "teamName": "Randers FC",
+            "opponentTeamId": 8595,
+            "opponentTeamName": "Brøndby IF",
+            "isHomeTeam": true,
+            "id": 4757629,
+            "matchDate": {
+                "utcTime": "2025-04-25T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/randers-fc-vs-brondby-if/2e3bpa#4757629",
+            "leagueId": 46,
+            "leagueName": "Superligaen Championship Playoff",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 1,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8410,
+            "teamName": "Randers FC",
+            "opponentTeamId": 8595,
+            "opponentTeamName": "Brøndby IF",
+            "isHomeTeam": false,
+            "id": 4757624,
+            "matchDate": {
+                "utcTime": "2025-04-21T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/randers-fc-vs-brondby-if/2e3bpa#4757624",
+            "leagueId": 46,
+            "leagueName": "Superligaen Championship Playoff",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 3,
+            "minutesPlayed": 19,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8410,
+            "teamName": "Randers FC",
+            "opponentTeamId": 8071,
+            "opponentTeamName": "AGF",
+            "isHomeTeam": true,
+            "id": 4757621,
+            "matchDate": {
+                "utcTime": "2025-04-17T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/agf-vs-randers-fc/28v9t7#4757621",
+            "leagueId": 46,
+            "leagueName": "Superligaen Championship Playoff",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 21,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8410,
+            "teamName": "Randers FC",
+            "opponentTeamId": 10202,
+            "opponentTeamName": "Nordsjælland",
+            "isHomeTeam": false,
+            "id": 4757619,
+            "matchDate": {
+                "utcTime": "2025-04-13T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/randers-fc-vs-nordsjaelland/2v4q64#4757619",
+            "leagueId": 46,
+            "leagueName": "Superligaen Championship Playoff",
+            "stage": null,
+            "homeScore": 5,
+            "awayScore": 2,
+            "minutesPlayed": 65,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8410,
+            "teamName": "Randers FC",
+            "opponentTeamId": 8113,
+            "opponentTeamName": "FC Midtjylland",
+            "isHomeTeam": true,
+            "id": 4757609,
+            "matchDate": {
+                "utcTime": "2025-04-04T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-randers-fc/29a4m4#4757609",
+            "leagueId": 46,
+            "leagueName": "Superligaen Championship Playoff",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 7,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8410,
+            "teamName": "Randers FC",
+            "opponentTeamId": 8391,
+            "opponentTeamName": "FC København",
+            "isHomeTeam": false,
+            "id": 4757608,
+            "matchDate": {
+                "utcTime": "2025-03-31T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-kobenhavn-vs-randers-fc/2c1etn#4757608",
+            "leagueId": 46,
+            "leagueName": "Superligaen Championship Playoff",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 69,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8410,
+            "teamName": "Randers FC",
+            "opponentTeamId": 8113,
+            "opponentTeamName": "FC Midtjylland",
+            "isHomeTeam": false,
+            "id": 4494996,
+            "matchDate": {
+                "utcTime": "2025-03-16T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-randers-fc/29a4m4#4494996",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 2,
+            "minutesPlayed": 45,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8410,
+            "teamName": "Randers FC",
+            "opponentTeamId": 8595,
+            "opponentTeamName": "Brøndby IF",
+            "isHomeTeam": true,
+            "id": 4494993,
+            "matchDate": {
+                "utcTime": "2025-03-10T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/randers-fc-vs-brondby-if/2e3bpa#4494993",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 2,
+            "minutesPlayed": 11,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8410,
+            "teamName": "Randers FC",
+            "opponentTeamId": 8071,
+            "opponentTeamName": "AGF",
+            "isHomeTeam": true,
+            "id": 4494986,
+            "matchDate": {
+                "utcTime": "2025-02-28T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/agf-vs-randers-fc/28v9t7#4494986",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 9,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8410,
+            "teamName": "Randers FC",
+            "opponentTeamId": 9907,
+            "opponentTeamName": "Lyngby",
+            "isHomeTeam": false,
+            "id": 4494979,
+            "matchDate": {
+                "utcTime": "2025-02-21T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/randers-fc-vs-lyngby/2rw09a#4494979",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 10,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8410,
+            "teamName": "Randers FC",
+            "opponentTeamId": 8391,
+            "opponentTeamName": "FC København",
+            "isHomeTeam": true,
+            "id": 4494975,
+            "matchDate": {
+                "utcTime": "2025-02-17T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-kobenhavn-vs-randers-fc/2c1etn#4494975",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 525592,
+                        "teamId": 8410,
+                        "team": "Randers FC",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2015-07-01T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "189",
+                        "goals": "5",
+                        "assists": "5",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "13",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.7"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 46,
+                                "leagueName": "Superligaen",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27018,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "12",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 242,
+                                "leagueName": "DBU Pokalen",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27306,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            }
+                        ],
+                        "teamId": 8410,
+                        "team": "Randers FC",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "15",
+                        "goals": "2",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 46,
+                                "leagueName": "Superligaen",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23624,
+                                "goals": "2",
+                                "assists": "0",
+                                "appearances": "15",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            }
+                        ],
+                        "teamId": 8410,
+                        "team": "Randers FC",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "5",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.6"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 46,
+                                "leagueName": "Superligaen",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 20962,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": "6.6"
+                                }
+                            }
+                        ],
+                        "teamId": 8410,
+                        "team": "Randers FC",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "16",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "7.3"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 46,
+                                "leagueName": "Superligaen",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 17703,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "16",
+                                "rating": {
+                                    "rating": "7.3"
+                                }
+                            }
+                        ],
+                        "teamId": 8410,
+                        "team": "Randers FC",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2021/2022",
+                        "appearances": "37",
+                        "goals": "1",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.9"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 46,
+                                "leagueName": "Superligaen",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16387,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "27",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 242,
+                                "leagueName": "DBU Pokalen",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16603,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 73,
+                                "leagueName": "Europa League",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16640,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10216,
+                                "leagueName": "Conference League",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16432,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "7",
+                                "rating": {
+                                    "rating": "6.6"
+                                }
+                            }
+                        ],
+                        "teamId": 8410,
+                        "team": "Randers FC",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2020/2021",
+                        "appearances": "33",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.7"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 46,
+                                "leagueName": "Superligaen",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15429,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "28",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 242,
+                                "leagueName": "DBU Pokalen",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15549,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8410,
+                        "team": "Randers FC",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2019/2020",
+                        "appearances": "32",
+                        "goals": "0",
+                        "assists": "3",
+                        "rating": {
+                            "rating": "6.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 46,
+                                "leagueName": "Superligaen",
+                                "seasonName": "2019/2020",
+                                "tournamentId": 13958,
+                                "goals": "0",
+                                "assists": "3",
+                                "appearances": "31",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 242,
+                                "leagueName": "DBU Pokalen",
+                                "seasonName": "2019/2020",
+                                "tournamentId": 14165,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8410,
+                        "team": "Randers FC",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2018/2019",
+                        "appearances": "20",
+                        "goals": "0",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.1"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 46,
+                                "leagueName": "Superligaen",
+                                "seasonName": "2018/2019",
+                                "tournamentId": 12725,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "20",
+                                "rating": {
+                                    "rating": "6.1"
+                                }
+                            }
+                        ],
+                        "teamId": 8410,
+                        "team": "Randers FC",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2017/2018",
+                        "appearances": "18",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "7.1"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 46,
+                                "leagueName": "Superligaen",
+                                "seasonName": "2017/2018",
+                                "tournamentId": 11488,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "14",
+                                "rating": {
+                                    "rating": "7.1"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Play-offs 1/2",
+                                "seasonName": "2017/2018",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8410,
+                        "team": "Randers FC",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            },
+            "national team": {
+                "teamEntries": [
+                    {
+                        "participantId": 525592,
+                        "teamId": 8494,
+                        "team": "Denmark U21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2017-11-13T00:00:00",
+                        "endDate": "2018-03-12T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": null
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_midfielders",
+        "title": "Stats compared to other midfielders",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.75
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.48
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.85
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.73
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.53
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.75
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "frederik-lauenborg",
+        "pageurl": "/players/525592/frederik-lauenborg",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Frederik Lauenborg?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Frederik Lauenborg is 28 years old. Born on Sun May 18 1997."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Frederik Lauenborg?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Frederik Lauenborg is 181 cm tall. Or 5 ft 11.3 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Frederik Lauenborg born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Frederik Lauenborg was born Sun May 18 1997 and is now 28 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Frederik Lauenborg's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Frederik Lauenborg's preferred foot is right."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Frederik Lauenborg's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Frederik Lauenborg's transfer value is estimated to be around €253K."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Frederik Lauenborg from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Frederik Lauenborg is from Denmark."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Frederik Lauenborg scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Frederik Lauenborg has scored 0 goals in the Superligaen."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Frederik Lauenborg",
+            "birthDate": "1997-05-18T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/525592/frederik-lauenborg",
+            "nationality": {
+                "@type": "Country",
+                "name": "Denmark"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Randers FC"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "181"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "74"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Superligaen 2025/2026",
+                    "item": "https://www.fotmob.com/leagues/46/overview/superligaen-20252026"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Randers FC",
+                    "item": "https://www.fotmob.com/teams/8410/overview/randers-fc"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Frederik Lauenborg",
+                    "item": "https://www.fotmob.com/leagues/525592/overview/frederik-lauenborg"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025/2026",
+            "tournaments": [
+                {
+                    "name": "Superligaen",
+                    "tournamentId": 46,
+                    "entryId": "0-0"
+                },
+                {
+                    "name": "DBU Pokalen",
+                    "tournamentId": 242,
+                    "entryId": "0-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024/2025",
+            "tournaments": [
+                {
+                    "name": "Superligaen",
+                    "tournamentId": 46,
+                    "entryId": "1-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023/2024",
+            "tournaments": [
+                {
+                    "name": "Superligaen Relegation Group",
+                    "tournamentId": 46,
+                    "entryId": "2-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022/2023",
+            "tournaments": [
+                {
+                    "name": "Superligaen",
+                    "tournamentId": 46,
+                    "entryId": "3-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2021/2022",
+            "tournaments": [
+                {
+                    "name": "Superligaen",
+                    "tournamentId": 46,
+                    "entryId": "4-0"
+                },
+                {
+                    "name": "Europa League Qualification qualification",
+                    "tournamentId": 10613,
+                    "entryId": "4-1"
+                },
+                {
+                    "name": "Conference League",
+                    "tournamentId": 10216,
+                    "entryId": "4-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2020/2021",
+            "tournaments": [
+                {
+                    "name": "Superligaen",
+                    "tournamentId": 46,
+                    "entryId": "5-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2019/2020",
+            "tournaments": [
+                {
+                    "name": "Superligaen",
+                    "tournamentId": 46,
+                    "entryId": "6-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2018/2019",
+            "tournaments": [
+                {
+                    "name": "Superligaen",
+                    "tournamentId": 46,
+                    "entryId": "7-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2017/2018",
+            "tournaments": [
+                {
+                    "name": "Superligaen",
+                    "tournamentId": 46,
+                    "entryId": "8-0"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2831674331,
+                "playerName": "Frederik Lauenborg",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "FastBreak",
+                "teamId": 8410,
+                "playerId": 525592,
+                "x": 80.4577669912,
+                "y": 41.656875,
+                "min": 90,
+                "minAdded": 1,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 27.782619047,
+                "goalCrossedZ": 0.2696842092,
+                "expectedGoals": 0.0457092076539993,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.0433758541158512,
+                    "zoomRatio": 0.607973040187618
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8410,
+                "awayTeamId": 8415,
+                "homeTeamName": "Randers FC",
+                "awayTeamName": "Silkeborg",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4801946,
+                "matchDate": "2025-08-03T12:00:00Z",
+                "teamColor": "#73A8DC",
+                "teamColorDark": "#7eb2e7"
+            },
+            {
+                "id": 2871598623,
+                "playerName": "Frederik Lauenborg",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "FastBreak",
+                "teamId": 8410,
+                "playerId": 525592,
+                "x": 78.3179611664,
+                "y": 33.16125,
+                "min": 8,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.6724137932,
+                "blockedY": 34.1525,
+                "goalCrossedY": 34.305,
+                "goalCrossedZ": 0.8925263114,
+                "expectedGoals": 0.021053871139884,
+                "expectedGoalsOnTarget": 0.0088993301615119,
+                "onGoalShot": {
+                    "x": 0.919312169312169,
+                    "y": 0.236118071798942,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8410,
+                "awayTeamId": 8113,
+                "homeTeamName": "Randers FC",
+                "awayTeamName": "FC Midtjylland",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4802021,
+                "matchDate": "2025-11-09T15:00:00Z",
+                "teamColor": "#73A8DC",
+                "teamColorDark": "#7eb2e7"
+            },
+            {
+                "id": 2871634061,
+                "playerName": "Frederik Lauenborg",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8410,
+                "playerId": 525592,
+                "x": 84.286893204,
+                "y": 26.1696875,
+                "min": 28,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 105,
+                "blockedY": 33.46625,
+                "goalCrossedY": 33.8475,
+                "goalCrossedZ": 0.9759999952,
+                "expectedGoals": 0.0406542718410492,
+                "expectedGoalsOnTarget": 0.0121182976290584,
+                "onGoalShot": {
+                    "x": 1.04034391534392,
+                    "y": 0.258201056931217,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8410,
+                "awayTeamId": 8113,
+                "homeTeamName": "Randers FC",
+                "awayTeamName": "FC Midtjylland",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4802021,
+                "matchDate": "2025-11-09T15:00:00Z",
+                "teamColor": "#73A8DC",
+                "teamColorDark": "#7eb2e7"
+            },
+            {
+                "id": 2876332085,
+                "playerName": "Frederik Lauenborg",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "IndividualPlay",
+                "teamId": 8410,
+                "playerId": 525592,
+                "x": 82.8228155344,
+                "y": 43.044375,
+                "min": 21,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 32.6275,
+                "goalCrossedZ": 4.8280000072,
+                "expectedGoals": 0.0419116131961346,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.19252771502436,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.530240264329385
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8410,
+                "awayTeamId": 8414,
+                "homeTeamName": "Randers FC",
+                "awayTeamName": "OB",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4802026,
+                "matchDate": "2025-11-24T18:00:00Z",
+                "teamColor": "#73A8DC",
+                "teamColorDark": "#7eb2e7"
+            },
+            {
+                "id": 2876340735,
+                "playerName": "Frederik Lauenborg",
+                "eventType": "AttemptSaved",
+                "shotType": "Header",
+                "situation": "FromCorner",
+                "teamId": 8410,
+                "playerId": 525592,
+                "x": 99.0175438595,
+                "y": 30.7975,
+                "min": 40,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 100.3534482762,
+                "blockedY": 31.78875,
+                "goalCrossedY": 35.22,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.119621612131596,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.677248677248676,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8410,
+                "awayTeamId": 8414,
+                "homeTeamName": "Randers FC",
+                "awayTeamName": "OB",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4802026,
+                "matchDate": "2025-11-24T18:00:00Z",
+                "teamColor": "#73A8DC",
+                "teamColorDark": "#7eb2e7"
+            },
+            {
+                "id": 2876341093,
+                "playerName": "Frederik Lauenborg",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 8410,
+                "playerId": 525592,
+                "x": 94.1929824545,
+                "y": 32.70375,
+                "min": 40,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 95.2543859636,
+                "blockedY": 33.16125,
+                "goalCrossedY": 35.83,
+                "goalCrossedZ": 1.3355789408,
+                "expectedGoals": 0.0554743111133575,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.515873015873016,
+                    "y": 0.353327762116402,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8410,
+                "awayTeamId": 8414,
+                "homeTeamName": "Randers FC",
+                "awayTeamName": "OB",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4802026,
+                "matchDate": "2025-11-24T18:00:00Z",
+                "teamColor": "#73A8DC",
+                "teamColorDark": "#7eb2e7"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.07778932036978475,
+                            "percentileRank": 34.32835820895522,
+                            "percentileRankPer90": 52.23880597014925,
+                            "statFormat": "fraction",
+                            "statValue": "0.31",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.005308988692469142,
+                            "percentileRank": 25.37313432835821,
+                            "percentileRankPer90": 25.37313432835821,
+                            "statFormat": "fraction",
+                            "statValue": "0.02",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.07778932036978475,
+                            "percentileRank": 34.32835820895522,
+                            "percentileRankPer90": 55.223880597014926,
+                            "statFormat": "fraction",
+                            "statValue": "0.31",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 1.5168539325842696,
+                            "percentileRank": 41.7910447761194,
+                            "percentileRankPer90": 70.1492537313433,
+                            "statFormat": "number",
+                            "statValue": "6",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.5056179775280899,
+                            "percentileRank": 41.7910447761194,
+                            "percentileRankPer90": 70.1492537313433,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.1228504092170951,
+                            "percentileRank": 38.80597014925373,
+                            "percentileRankPer90": 59.70149253731343,
+                            "statFormat": "fraction",
+                            "statValue": "0.49",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 41.966292134831455,
+                            "percentileRank": 22.388059701492537,
+                            "percentileRankPer90": 55.223880597014926,
+                            "statFormat": "number",
+                            "statValue": "166",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 83,
+                            "percentileRank": 34.32835820895522,
+                            "percentileRankPer90": 34.32835820895522,
+                            "statFormat": "percent",
+                            "statValue": "83.0",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 3.792134831460674,
+                            "percentileRank": 50.74626865671642,
+                            "percentileRankPer90": 88.05970149253731,
+                            "statFormat": "number",
+                            "statValue": "15",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 68.18181818181819,
+                            "percentileRank": 85.07462686567165,
+                            "percentileRankPer90": 85.07462686567165,
+                            "statFormat": "percent",
+                            "statValue": "68.2",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 1.5168539325842696,
+                            "percentileRank": 38.80597014925373,
+                            "percentileRankPer90": 80.59701492537313,
+                            "statFormat": "number",
+                            "statValue": "6",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 0.25280898876404495,
+                            "percentileRank": 22.388059701492537,
+                            "percentileRankPer90": 55.223880597014926,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 50,
+                            "percentileRank": 89.55223880597015,
+                            "percentileRankPer90": 89.55223880597015,
+                            "statFormat": "percent",
+                            "statValue": "50.0",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 0.5056179775280899,
+                            "percentileRank": 25.37313432835821,
+                            "percentileRankPer90": 46.26865671641791,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 100,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "percent",
+                            "statValue": "100.0",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 65.2247191011236,
+                            "percentileRank": 20.8955223880597,
+                            "percentileRankPer90": 46.26865671641791,
+                            "statFormat": "number",
+                            "statValue": "258",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 1.2640449438202246,
+                            "percentileRank": 26.865671641791046,
+                            "percentileRankPer90": 47.76119402985074,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 0.25280898876404495,
+                            "percentileRank": 88.05970149253731,
+                            "percentileRankPer90": 88.05970149253731,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 1.5168539325842696,
+                            "percentileRank": 35.82089552238806,
+                            "percentileRankPer90": 73.13432835820896,
+                            "statFormat": "number",
+                            "statValue": "6",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 2.7808988764044944,
+                            "percentileRank": 29.850746268656714,
+                            "percentileRankPer90": 76.11940298507463,
+                            "statFormat": "number",
+                            "statValue": "11",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 5.056179775280898,
+                            "percentileRank": 23.88059701492537,
+                            "percentileRankPer90": 49.25373134328358,
+                            "statFormat": "number",
+                            "statValue": "20",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 57.142857142857146,
+                            "percentileRank": 83.5820895522388,
+                            "percentileRankPer90": 83.5820895522388,
+                            "statFormat": "percent",
+                            "statValue": "57.1",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 0.25280898876404495,
+                            "percentileRank": 4.477611940298507,
+                            "percentileRankPer90": 8.955223880597014,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 14.285714285714286,
+                            "percentileRank": 5.970149253731343,
+                            "percentileRankPer90": 5.970149253731343,
+                            "statFormat": "percent",
+                            "statValue": "14.3",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 2.2752808988764044,
+                            "percentileRank": 46.26865671641791,
+                            "percentileRankPer90": 95.52238805970148,
+                            "statFormat": "number",
+                            "statValue": "9",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 1.0112359550561798,
+                            "percentileRank": 16.417910447761194,
+                            "percentileRankPer90": 34.32835820895522,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 8.595505617977528,
+                            "percentileRank": 40.298507462686565,
+                            "percentileRankPer90": 97.01492537313433,
+                            "statFormat": "number",
+                            "statValue": "34",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 0.25280898876404495,
+                            "percentileRank": 8.955223880597014,
+                            "percentileRankPer90": 16.417910447761194,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Possession won final 3rd"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 1.0112359550561798,
+                            "percentileRank": 67.16417910447761,
+                            "percentileRankPer90": 46.26865671641791,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.72625,
+                    "percentileRank": 32.83582089552239,
+                    "percentileRankPer90": 32.83582089552239,
+                    "statFormat": "fraction",
+                    "statValue": "6.73",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 12,
+                    "percentileRank": 29.850746268656714,
+                    "percentileRankPer90": 29.850746268656714,
+                    "statFormat": "number",
+                    "statValue": "12",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 3,
+                    "percentileRank": 17.91044776119403,
+                    "percentileRankPer90": 13.432835820895523,
+                    "statFormat": "number",
+                    "statValue": "3",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 16.417910447761194,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "356",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

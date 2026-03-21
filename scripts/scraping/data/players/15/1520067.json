@@ -1,0 +1,2832 @@
+{
+    "id": 1520067,
+    "name": "Tristan Degreef",
+    "birthDate": {
+        "utcTime": "2005-01-19T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2028-06-30T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 8635,
+        "teamName": "Anderlecht",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#3F2B72",
+            "colorAlternate": "#524d9d",
+            "colorAway": "#000000",
+            "colorAwayAlternate": "#ffffff"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Right Back",
+                    "key": "rightback"
+                },
+                "strPosShort": {
+                    "label": "RB",
+                    "key": "rightback_short"
+                },
+                "occurences": 2,
+                "position": "32",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.74,
+                    "ratio": 0.3176470588235294
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Right Midfielder",
+                    "key": "rightmidfielder"
+                },
+                "strPosShort": {
+                    "label": "RM",
+                    "key": "rightmidfielder_short"
+                },
+                "occurences": 2,
+                "position": "71",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.42,
+                    "ratio": 0.3176470588235294
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Central Midfielder",
+                    "key": "centermidfielder"
+                },
+                "strPosShort": {
+                    "label": "CM",
+                    "key": "centermidfielder_short"
+                },
+                "occurences": 1,
+                "position": "76",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Left Midfielder",
+                    "key": "leftmidfielder"
+                },
+                "strPosShort": {
+                    "label": "LM",
+                    "key": "leftmidfielder_short"
+                },
+                "occurences": 1,
+                "position": "79",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Right Winger",
+                    "key": "rightwinger"
+                },
+                "strPosShort": {
+                    "label": "RW",
+                    "key": "rightwinger_short"
+                },
+                "occurences": 4,
+                "position": "83",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.26
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Attacking Midfielder",
+                    "key": "centerattackingmidfielder"
+                },
+                "strPosShort": {
+                    "label": "AM",
+                    "key": "centerattackingmidfielder_short"
+                },
+                "occurences": 3,
+                "position": "85",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.26,
+                    "ratio": 0.3764705882352941
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Left Winger",
+                    "key": "leftwinger"
+                },
+                "strPosShort": {
+                    "label": "LW",
+                    "key": "leftwinger_short"
+                },
+                "occurences": 3,
+                "position": "87",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.17,
+                    "top": 0.26,
+                    "ratio": 0.3764705882352941
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Striker",
+                    "key": "striker"
+                },
+                "strPosShort": {
+                    "label": "ST",
+                    "key": "striker_short"
+                },
+                "occurences": 1,
+                "position": "115",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            }
+        ],
+        "primaryPosition": {
+            "label": "Right Winger",
+            "key": "rightwinger"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Right Back",
+                "key": "rightback"
+            },
+            {
+                "label": "Right Midfielder",
+                "key": "rightmidfielder"
+            },
+            {
+                "label": "Attacking Midfielder",
+                "key": "centerattackingmidfielder"
+            },
+            {
+                "label": "Left Winger",
+                "key": "leftwinger"
+            }
+        ]
+    },
+    "injuryInformation": null,
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 83,
+                "options": {},
+                "key": null,
+                "fallback": 83
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 20,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "20"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "right",
+                "fallback": "Right"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Belgium"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "BEL"
+            },
+            "countryCode": "BEL"
+        },
+        {
+            "value": {
+                "numberValue": 2240443,
+                "key": null,
+                "fallback": "€2.2M"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1845936000000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2028-06-30T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 40,
+        "leagueName": "Belgian Pro League",
+        "season": "2025/2026",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 2
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 0
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 4
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 15
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 433
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 6.62
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 2
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 1
+            }
+        ]
+    },
+    "trophies": null,
+    "recentMatches": [
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 9986,
+            "opponentTeamName": "Sporting Charleroi",
+            "isHomeTeam": true,
+            "id": 4818469,
+            "matchDate": {
+                "utcTime": "2025-12-26T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/anderlecht-vs-sporting-charleroi/2v8co5#4818469",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 26,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 9988,
+            "opponentTeamName": "Royal Antwerp",
+            "isHomeTeam": false,
+            "id": 4818461,
+            "matchDate": {
+                "utcTime": "2025-12-21T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/anderlecht-vs-royal-antwerp/2v95es#4818461",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 17,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 9997,
+            "opponentTeamName": "St.Truiden",
+            "isHomeTeam": true,
+            "id": 4818453,
+            "matchDate": {
+                "utcTime": "2025-12-13T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/anderlecht-vs-sttruiden/2vcqs1#4818453",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 9,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 10001,
+            "opponentTeamName": "Westerlo",
+            "isHomeTeam": false,
+            "id": 4818452,
+            "matchDate": {
+                "utcTime": "2025-12-07T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/anderlecht-vs-westerlo/2veb8p#4818452",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 0,
+            "minutesPlayed": 21,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 9987,
+            "opponentTeamName": "Genk",
+            "isHomeTeam": false,
+            "id": 5035736,
+            "matchDate": {
+                "utcTime": "2025-12-04T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/anderlecht-vs-genk/2v8r1g#5035736",
+            "leagueId": 149,
+            "leagueName": "Cup",
+            "stage": "1/8",
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 7978,
+            "opponentTeamName": "Union St.Gilloise",
+            "isHomeTeam": true,
+            "id": 4818437,
+            "matchDate": {
+                "utcTime": "2025-11-30T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/union-stgilloise-vs-anderlecht/2a63dm#4818437",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 1218969,
+            "opponentTeamName": "RAAL La Louviere",
+            "isHomeTeam": false,
+            "id": 4818433,
+            "matchDate": {
+                "utcTime": "2025-11-23T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/anderlecht-vs-raal-la-louviere/9m5m9h65#4818433",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 1,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 8342,
+            "opponentTeamName": "Club Brugge",
+            "isHomeTeam": true,
+            "id": 4818421,
+            "matchDate": {
+                "utcTime": "2025-11-09T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/club-brugge-vs-anderlecht/2dt4ms#4818421",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 2,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 8203,
+            "opponentTeamName": "KV Mechelen",
+            "isHomeTeam": true,
+            "id": 4818413,
+            "matchDate": {
+                "utcTime": "2025-11-01T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/kv-mechelen-vs-anderlecht/2cer74#4818413",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 19,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 1379189,
+            "opponentTeamName": "Ninove",
+            "isHomeTeam": true,
+            "id": 4995794,
+            "matchDate": {
+                "utcTime": "2025-10-28T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/anderlecht-vs-ninove/caeq9gb7#4995794",
+            "leagueId": 149,
+            "leagueName": "Cup",
+            "stage": "1/16",
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 9986,
+            "opponentTeamName": "Sporting Charleroi",
+            "isHomeTeam": false,
+            "id": 4818407,
+            "matchDate": {
+                "utcTime": "2025-10-24T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/anderlecht-vs-sporting-charleroi/2v8co5#4818407",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 16,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8506,
+            "teamName": "Belgium U21",
+            "opponentTeamId": 8494,
+            "opponentTeamName": "Denmark U21",
+            "isHomeTeam": true,
+            "id": 4785804,
+            "matchDate": {
+                "utcTime": "2025-10-14T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/denmark-u21-vs-belgium-u21/2e1i1a#4785804",
+            "leagueId": 10437,
+            "leagueName": "EURO U21 Qualification Grp. I",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 9985,
+            "opponentTeamName": "Standard Liege",
+            "isHomeTeam": true,
+            "id": 4818389,
+            "matchDate": {
+                "utcTime": "2025-10-05T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/anderlecht-vs-standard-liege/2v7yav#4818389",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 1773,
+            "opponentTeamName": "OH Leuven",
+            "isHomeTeam": false,
+            "id": 4818384,
+            "matchDate": {
+                "utcTime": "2025-09-26T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/oh-leuven-vs-anderlecht/w97an#4818384",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 81,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 9987,
+            "opponentTeamName": "Genk",
+            "isHomeTeam": true,
+            "id": 4818371,
+            "matchDate": {
+                "utcTime": "2025-09-14T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/anderlecht-vs-genk/2v8r1g#4818371",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 30,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 1,
+            "ratingProps": {
+                "rating": "5.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8506,
+            "teamName": "Belgium U21",
+            "opponentTeamId": 5835,
+            "opponentTeamName": "Belarus U21",
+            "isHomeTeam": false,
+            "id": 4785798,
+            "matchDate": {
+                "utcTime": "2025-09-04T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/belarus-u21-vs-belgium-u21/1p8dvt#4785798",
+            "leagueId": 10437,
+            "leagueName": "EURO U21 Qualification Grp. I",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 7978,
+            "opponentTeamName": "Union St.Gilloise",
+            "isHomeTeam": false,
+            "id": 4818363,
+            "matchDate": {
+                "utcTime": "2025-08-31T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/union-stgilloise-vs-anderlecht/2a63dm#4818363",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 84,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 8563,
+            "opponentTeamName": "AEK Athens",
+            "isHomeTeam": false,
+            "id": 4912665,
+            "matchDate": {
+                "utcTime": "2025-08-28T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/aek-athens-vs-anderlecht/2g22k4#4912665",
+            "leagueId": 10615,
+            "leagueName": "Conference League Qualification",
+            "stage": "final",
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 21,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 7947,
+            "opponentTeamName": "FCV Dender EH",
+            "isHomeTeam": false,
+            "id": 4818345,
+            "matchDate": {
+                "utcTime": "2025-08-17T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fcv-dender-eh-vs-anderlecht/29v2cw#4818345",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 2,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 9729,
+            "opponentTeamName": "FC Sheriff",
+            "isHomeTeam": false,
+            "id": 4885244,
+            "matchDate": {
+                "utcTime": "2025-08-14T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/anderlecht-vs-fc-sheriff/2seh9j#4885244",
+            "leagueId": 10615,
+            "leagueName": "Conference League Qualification",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 81,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 10000,
+            "opponentTeamName": "Zulte Waregem",
+            "isHomeTeam": true,
+            "id": 4818338,
+            "matchDate": {
+                "utcTime": "2025-08-10T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/anderlecht-vs-zulte-waregem/2vdwv1#4818338",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 3,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 9729,
+            "opponentTeamName": "FC Sheriff",
+            "isHomeTeam": true,
+            "id": 4885214,
+            "matchDate": {
+                "utcTime": "2025-08-07T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/anderlecht-vs-fc-sheriff/2seh9j#4885214",
+            "leagueId": 10615,
+            "leagueName": "Conference League Qualification",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 61,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 9984,
+            "opponentTeamName": "Cercle Brugge",
+            "isHomeTeam": false,
+            "id": 4818330,
+            "matchDate": {
+                "utcTime": "2025-08-03T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/anderlecht-vs-cercle-brugge/2v7jxm#4818330",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 3,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 8428,
+            "opponentTeamName": "Häcken",
+            "isHomeTeam": false,
+            "id": 4814317,
+            "matchDate": {
+                "utcTime": "2025-07-31T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/hacken-vs-anderlecht/2eoi2v#4814317",
+            "leagueId": 10613,
+            "leagueName": "Europa League Qualification",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 89,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 10001,
+            "opponentTeamName": "Westerlo",
+            "isHomeTeam": true,
+            "id": 4818044,
+            "matchDate": {
+                "utcTime": "2025-07-27T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/anderlecht-vs-westerlo/2veb8p#4818044",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 5,
+            "awayScore": 2,
+            "minutesPlayed": 77,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 8428,
+            "opponentTeamName": "Häcken",
+            "isHomeTeam": true,
+            "id": 4814309,
+            "matchDate": {
+                "utcTime": "2025-07-24T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/hacken-vs-anderlecht/2eoi2v#4814309",
+            "leagueId": 10613,
+            "leagueName": "Europa League Qualification",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 89,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 9987,
+            "opponentTeamName": "Genk",
+            "isHomeTeam": false,
+            "id": 4756438,
+            "matchDate": {
+                "utcTime": "2025-05-25T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/anderlecht-vs-genk/2v8r1g#4756438",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League Playoff Championship Group",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 59,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 8342,
+            "opponentTeamName": "Club Brugge",
+            "isHomeTeam": true,
+            "id": 4756435,
+            "matchDate": {
+                "utcTime": "2025-05-18T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/club-brugge-vs-anderlecht/2dt4ms#4756435",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League Playoff Championship Group",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 70,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 7978,
+            "opponentTeamName": "Union St.Gilloise",
+            "isHomeTeam": true,
+            "id": 4756431,
+            "matchDate": {
+                "utcTime": "2025-05-10T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/union-stgilloise-vs-anderlecht/2a63dm#4756431",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League Playoff Championship Group",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 18,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 9986,
+            "opponentTeamName": "Sporting Charleroi",
+            "isHomeTeam": false,
+            "id": 4499826,
+            "matchDate": {
+                "utcTime": "2025-02-16T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/anderlecht-vs-sporting-charleroi/2v8co5#4499826",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 8695,
+            "opponentTeamName": "Fenerbahçe",
+            "isHomeTeam": false,
+            "id": 4723938,
+            "matchDate": {
+                "utcTime": "2025-02-13T18:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/anderlecht-vs-fenerbahce/2hex0y#4723938",
+            "leagueId": 73,
+            "leagueName": "Europa League Final Stage",
+            "stage": "1/16",
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 86,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 9988,
+            "opponentTeamName": "Royal Antwerp",
+            "isHomeTeam": false,
+            "id": 4685706,
+            "matchDate": {
+                "utcTime": "2025-02-06T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/anderlecht-vs-royal-antwerp/2v95es#4685706",
+            "leagueId": 149,
+            "leagueName": "Cup",
+            "stage": "1/2",
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 9991,
+            "opponentTeamName": "Gent",
+            "isHomeTeam": false,
+            "id": 4499765,
+            "matchDate": {
+                "utcTime": "2025-02-02T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/anderlecht-vs-gent/2vaciy#4499765",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 8226,
+            "opponentTeamName": "Hoffenheim",
+            "isHomeTeam": true,
+            "id": 4622149,
+            "matchDate": {
+                "utcTime": "2025-01-30T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/hoffenheim-vs-anderlecht/2cn28e#4622149",
+            "leagueId": 73,
+            "leagueName": "Europa League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 4,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 8203,
+            "opponentTeamName": "KV Mechelen",
+            "isHomeTeam": true,
+            "id": 4499774,
+            "matchDate": {
+                "utcTime": "2025-01-26T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/kv-mechelen-vs-anderlecht/2cer74#4499774",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 6033,
+            "opponentTeamName": "Viktoria Plzen",
+            "isHomeTeam": false,
+            "id": 4622123,
+            "matchDate": {
+                "utcTime": "2025-01-23T18:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/viktoria-plzen-vs-anderlecht/1s21t5#4622123",
+            "leagueId": 73,
+            "leagueName": "Europa League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 61,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 8571,
+            "opponentTeamName": "Kortrijk",
+            "isHomeTeam": false,
+            "id": 4499779,
+            "matchDate": {
+                "utcTime": "2025-01-19T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/kortrijk-vs-anderlecht/2g50qw#4499779",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 89,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 9988,
+            "opponentTeamName": "Royal Antwerp",
+            "isHomeTeam": true,
+            "id": 4685704,
+            "matchDate": {
+                "utcTime": "2025-01-16T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/anderlecht-vs-royal-antwerp/2v95es#4685704",
+            "leagueId": 149,
+            "leagueName": "Cup",
+            "stage": "1/2",
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 8342,
+            "opponentTeamName": "Club Brugge",
+            "isHomeTeam": true,
+            "id": 4499760,
+            "matchDate": {
+                "utcTime": "2025-01-12T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/club-brugge-vs-anderlecht/2dt4ms#4499760",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 10,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8635,
+            "teamName": "Anderlecht",
+            "opponentTeamId": 583877,
+            "opponentTeamName": "Beerschot",
+            "isHomeTeam": false,
+            "id": 4685701,
+            "matchDate": {
+                "utcTime": "2025-01-09T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/anderlecht-vs-beerschot/28n1bth7#4685701",
+            "leagueId": 149,
+            "leagueName": "Cup",
+            "stage": "1/4",
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 70,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 1520067,
+                        "teamId": 8635,
+                        "team": "Anderlecht",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2023-07-01T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "50",
+                        "goals": "4",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1520067,
+                        "teamId": 1378461,
+                        "team": "Anderlecht Futures",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2022-11-19T00:00:00",
+                        "endDate": "2025-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "32",
+                        "goals": "4",
+                        "assists": "6",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "21",
+                        "goals": "2",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.6"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 40,
+                                "leagueName": "First Division A",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27152,
+                                "goals": "2",
+                                "assists": "0",
+                                "appearances": "15",
+                                "rating": {
+                                    "rating": "6.6"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 149,
+                                "leagueName": "Cup",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 28666,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 73,
+                                "leagueName": "Europa League",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 28190,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10216,
+                                "leagueName": "Conference League",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 28191,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8635,
+                        "team": "Anderlecht",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "25",
+                        "goals": "2",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 40,
+                                "leagueName": "First Division A",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23650,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "13",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 149,
+                                "leagueName": "Cup",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 24183,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 73,
+                                "leagueName": "Europa League",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 24112,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "8",
+                                "rating": {
+                                    "rating": "6.6"
+                                }
+                            }
+                        ],
+                        "teamId": 8635,
+                        "team": "Anderlecht",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "4",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 40,
+                                "leagueName": "First Division A",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 20957,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 149,
+                                "leagueName": "Cup",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 22004,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8635,
+                        "team": "Anderlecht",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "4",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 264,
+                                "leagueName": "First Division B",
+                                "seasonName": "2024/2025",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 1378461,
+                        "team": "Anderlecht Futures",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "20",
+                        "goals": "3",
+                        "assists": "5",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 264,
+                                "leagueName": "First Division B",
+                                "seasonName": "2023/2024",
+                                "tournamentId": -1,
+                                "goals": "3",
+                                "assists": "5",
+                                "appearances": "20",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 1378461,
+                        "team": "Anderlecht Futures",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "8",
+                        "goals": "0",
+                        "assists": "1",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 264,
+                                "leagueName": "First Division B",
+                                "seasonName": "2022/2023",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "8",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 1378461,
+                        "team": "Anderlecht Futures",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            },
+            "national team": {
+                "teamEntries": [
+                    {
+                        "participantId": 1520067,
+                        "teamId": 8506,
+                        "team": "Belgium U21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2025-08-29T00:00:00",
+                        "endDate": "2025-11-07T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1520067,
+                        "teamId": 5928,
+                        "team": "Belgium U19",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2023-10-01T00:00:00",
+                        "endDate": "2024-03-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "7",
+                        "goals": "1",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2027",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "UEFA U21 Championship Qualificat",
+                                "seasonName": "2027",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8506,
+                        "team": "Belgium U21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023",
+                        "appearances": "7",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueName": "U19 National Team Friendlies",
+                                "seasonName": "2023",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "UEFA U19 Championship Qualificat",
+                                "seasonName": "2023/2024",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "undefined",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5928,
+                        "team": "Belgium U19",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_att_mid_wingers",
+        "title": "Stats compared to other attacking midfielders/wingers",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.07
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.09
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.77
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.24
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.09
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.43
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "tristan-degreef",
+        "pageurl": "/players/1520067/tristan-degreef",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Tristan Degreef?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tristan Degreef is 20 years old. Born on Wed Jan 19 2005."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Tristan Degreef born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tristan Degreef was born Wed Jan 19 2005 and is now 20 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Tristan Degreef's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tristan Degreef's preferred foot is right."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Tristan Degreef's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tristan Degreef's transfer value is estimated to be around €2.2M."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Tristan Degreef from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tristan Degreef is from Belgium."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Tristan Degreef scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tristan Degreef has scored 2 goals in the Belgian Pro League."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Tristan Degreef",
+            "birthDate": "2005-01-19T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/1520067/tristan-degreef",
+            "nationality": {
+                "@type": "Country",
+                "name": "Belgium"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Anderlecht"
+            },
+            "gender": "https://schema.org/Male",
+            "height": null,
+            "weight": null
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Belgian Pro League 2025/2026",
+                    "item": "https://www.fotmob.com/leagues/40/overview/belgian-pro-league-20252026"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Anderlecht",
+                    "item": "https://www.fotmob.com/teams/8635/overview/anderlecht"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Tristan Degreef",
+                    "item": "https://www.fotmob.com/leagues/1520067/overview/tristan-degreef"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025/2026",
+            "tournaments": [
+                {
+                    "name": "Belgian Pro League",
+                    "tournamentId": 40,
+                    "entryId": "0-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024/2025",
+            "tournaments": [
+                {
+                    "name": "Belgian Pro League",
+                    "tournamentId": 40,
+                    "entryId": "1-0"
+                },
+                {
+                    "name": "Challenger Pro League",
+                    "tournamentId": 264,
+                    "entryId": "1-1"
+                },
+                {
+                    "name": "Europa League",
+                    "tournamentId": 73,
+                    "entryId": "1-2"
+                },
+                {
+                    "name": "Europa League Qualification qualification",
+                    "tournamentId": 10613,
+                    "entryId": "1-3"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023/2024",
+            "tournaments": [
+                {
+                    "name": "Belgian Pro League",
+                    "tournamentId": 40,
+                    "entryId": "2-0"
+                },
+                {
+                    "name": "Challenger Pro League",
+                    "tournamentId": 264,
+                    "entryId": "2-1"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2829869875,
+                "playerName": "Tristan Degreef",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8635,
+                "playerId": 1520067,
+                "x": 98.3421052628,
+                "y": 45.6122292954,
+                "min": 37,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 33.8475,
+                "goalCrossedZ": 1.3419999934,
+                "expectedGoals": 0.0854190513491631,
+                "expectedGoalsOnTarget": 0.19564788043499,
+                "onGoalShot": {
+                    "x": 1.04034391534392,
+                    "y": 0.355026453280423,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8635,
+                "awayTeamId": 10001,
+                "homeTeamName": "Anderlecht",
+                "awayTeamName": "Westerlo",
+                "homeScore": 5,
+                "awayScore": 2,
+                "matchId": 4818044,
+                "matchDate": "2025-07-27T11:30:00Z",
+                "teamColor": "#3F2B72",
+                "teamColorDark": "#524d9d"
+            },
+            {
+                "id": 2829889357,
+                "playerName": "Tristan Degreef",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8635,
+                "playerId": 1520067,
+                "x": 95.1578947355,
+                "y": 27.53047619,
+                "min": 56,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.9568965518,
+                "blockedY": 33.46625,
+                "goalCrossedY": 33.77125,
+                "goalCrossedZ": 0.449473682,
+                "expectedGoals": 0.209542006254196,
+                "expectedGoalsOnTarget": 0.0979551076889038,
+                "onGoalShot": {
+                    "x": 1.06051587301587,
+                    "y": 0.118908381481481,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8635,
+                "awayTeamId": 10001,
+                "homeTeamName": "Anderlecht",
+                "awayTeamName": "Westerlo",
+                "homeScore": 5,
+                "awayScore": 2,
+                "matchId": 4818044,
+                "matchDate": "2025-07-27T11:30:00Z",
+                "teamColor": "#3F2B72",
+                "teamColorDark": "#524d9d"
+            },
+            {
+                "id": 2842121613,
+                "playerName": "Tristan Degreef",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8635,
+                "playerId": 1520067,
+                "x": 92.9,
+                "y": 40.385476191,
+                "min": 44,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": true,
+                "isFromInsideBox": true,
+                "blockedX": 103.9568965518,
+                "blockedY": 34,
+                "goalCrossedY": 33.31375,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.162174597382545,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.18154761904762,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 7978,
+                "awayTeamId": 8635,
+                "homeTeamName": "Union St.Gilloise",
+                "awayTeamName": "Anderlecht",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4818363,
+                "matchDate": "2025-08-31T16:30:00Z",
+                "teamColor": "#3F2B72",
+                "teamColorDark": "#524d9d"
+            },
+            {
+                "id": 2842153983,
+                "playerName": "Tristan Degreef",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8635,
+                "playerId": 1520067,
+                "x": 90.2,
+                "y": 46.7332484042,
+                "min": 60,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 94.8684210512,
+                "blockedY": 42.92875,
+                "goalCrossedY": 34.38125,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0344235114753246,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.899140211640211,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 7978,
+                "awayTeamId": 8635,
+                "homeTeamName": "Union St.Gilloise",
+                "awayTeamName": "Anderlecht",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4818363,
+                "matchDate": "2025-08-31T16:30:00Z",
+                "teamColor": "#3F2B72",
+                "teamColorDark": "#524d9d"
+            },
+            {
+                "id": 2846489791,
+                "playerName": "Tristan Degreef",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8635,
+                "playerId": 1520067,
+                "x": 84.6247572816,
+                "y": 43.7905732436,
+                "min": 10,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 97.7631578942,
+                "blockedY": 31.94125,
+                "goalCrossedY": 24.2794904507,
+                "goalCrossedZ": 1.5153684136,
+                "expectedGoals": 0.0136933345347643,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.15589392777348,
+                    "zoomRatio": 0.388868503325755
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8635,
+                "awayTeamId": 9987,
+                "homeTeamName": "Anderlecht",
+                "awayTeamName": "Genk",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4818371,
+                "matchDate": "2025-09-14T16:30:00Z",
+                "teamColor": "#3F2B72",
+                "teamColorDark": "#524d9d"
+            },
+            {
+                "id": 2846494085,
+                "playerName": "Tristan Degreef",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8635,
+                "playerId": 1520067,
+                "x": 93.8,
+                "y": 44.351082798,
+                "min": 14,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 98.9210526314,
+                "blockedY": 39.292857144,
+                "goalCrossedY": 32.9325,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0977470576763153,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.28240740740741,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8635,
+                "awayTeamId": 9987,
+                "homeTeamName": "Anderlecht",
+                "awayTeamName": "Genk",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4818371,
+                "matchDate": "2025-09-14T16:30:00Z",
+                "teamColor": "#3F2B72",
+                "teamColorDark": "#524d9d"
+            },
+            {
+                "id": 2851557333,
+                "playerName": "Tristan Degreef",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8635,
+                "playerId": 1520067,
+                "x": 91.6,
+                "y": 45.8924840726,
+                "min": 30,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 94.7719298231,
+                "blockedY": 43.3701910778,
+                "goalCrossedY": 35.14375,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0401934124529362,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.697420634920634,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 1773,
+                "awayTeamId": 8635,
+                "homeTeamName": "OH Leuven",
+                "awayTeamName": "Anderlecht",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4818384,
+                "matchDate": "2025-09-26T18:45:00Z",
+                "teamColor": "#3F2B72",
+                "teamColorDark": "#524d9d"
+            },
+            {
+                "id": 2851613515,
+                "playerName": "Tristan Degreef",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8635,
+                "playerId": 1520067,
+                "x": 82.8228155344,
+                "y": 21.547006373,
+                "min": 68,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 91.5,
+                "blockedY": 26.111875,
+                "goalCrossedY": 34.53375,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0212547704577446,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.858796296296295,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 1773,
+                "awayTeamId": 8635,
+                "homeTeamName": "OH Leuven",
+                "awayTeamName": "Anderlecht",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4818384,
+                "matchDate": "2025-09-26T18:45:00Z",
+                "teamColor": "#3F2B72",
+                "teamColorDark": "#524d9d"
+            },
+            {
+                "id": 2883091015,
+                "playerName": "Tristan Degreef",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8635,
+                "playerId": 1520067,
+                "x": 96.9912280694,
+                "y": 48.1345222902,
+                "min": 86,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 26.942142857,
+                "goalCrossedZ": 0.4430526294,
+                "expectedGoals": 0.0642570033669472,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.0627743832757257,
+                    "zoomRatio": 0.535573322527364
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8635,
+                "awayTeamId": 9997,
+                "homeTeamName": "Anderlecht",
+                "awayTeamName": "St.Truiden",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4818453,
+                "matchDate": "2025-12-13T19:45:00Z",
+                "teamColor": "#3F2B72",
+                "teamColorDark": "#524d9d"
+            },
+            {
+                "id": 2885541775,
+                "playerName": "Tristan Degreef",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8635,
+                "playerId": 1520067,
+                "x": 84.6247572816,
+                "y": 39.545000001,
+                "min": 87,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 36.97375,
+                "goalCrossedZ": 0.2825263144,
+                "expectedGoals": 0.0572896376252174,
+                "expectedGoalsOnTarget": 0.156779184937477,
+                "onGoalShot": {
+                    "x": 0.21329365079365,
+                    "y": 0.0747424112169312,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9988,
+                "awayTeamId": 8635,
+                "homeTeamName": "Royal Antwerp",
+                "awayTeamName": "Anderlecht",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4818461,
+                "matchDate": "2025-12-21T17:30:00Z",
+                "teamColor": "#3F2B72",
+                "teamColorDark": "#524d9d"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0.4157043879907621,
+                            "percentileRank": 53.96825396825397,
+                            "percentileRankPer90": 90.47619047619048,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.15054733731179534,
+                            "percentileRank": 28.57142857142857,
+                            "percentileRankPer90": 36.507936507936506,
+                            "statFormat": "fraction",
+                            "statValue": "0.72",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.09361662710511381,
+                            "percentileRank": 20.634920634920633,
+                            "percentileRankPer90": 25.396825396825395,
+                            "statFormat": "fraction",
+                            "statValue": "0.45",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.15054733731179534,
+                            "percentileRank": 28.57142857142857,
+                            "percentileRankPer90": 39.682539682539684,
+                            "statFormat": "fraction",
+                            "statValue": "0.72",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 2.0785219399538106,
+                            "percentileRank": 30.158730158730158,
+                            "percentileRankPer90": 57.14285714285714,
+                            "statFormat": "number",
+                            "statValue": "10",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.8314087759815242,
+                            "percentileRank": 33.33333333333333,
+                            "percentileRankPer90": 66.66666666666666,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.10588059111500447,
+                            "percentileRank": 22.22222222222222,
+                            "percentileRankPer90": 28.57142857142857,
+                            "statFormat": "fraction",
+                            "statValue": "0.51",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 29.30715935334873,
+                            "percentileRank": 39.682539682539684,
+                            "percentileRankPer90": 66.66666666666666,
+                            "statFormat": "number",
+                            "statValue": "141",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 80.11363636363636,
+                            "percentileRank": 57.14285714285714,
+                            "percentileRankPer90": 57.14285714285714,
+                            "statFormat": "percent",
+                            "statValue": "80.1",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 1.4549653579676676,
+                            "percentileRank": 42.857142857142854,
+                            "percentileRankPer90": 68.25396825396825,
+                            "statFormat": "number",
+                            "statValue": "7",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 70,
+                            "percentileRank": 79.36507936507937,
+                            "percentileRankPer90": 79.36507936507937,
+                            "statFormat": "percent",
+                            "statValue": "70.0",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 1.2471131639722863,
+                            "percentileRank": 23.809523809523807,
+                            "percentileRankPer90": 44.44444444444444,
+                            "statFormat": "number",
+                            "statValue": "6",
+                            "title": "Chances created"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 0.8314087759815242,
+                            "percentileRank": 23.809523809523807,
+                            "percentileRankPer90": 34.92063492063492,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 36.36363636363637,
+                            "percentileRank": 15.873015873015872,
+                            "percentileRankPer90": 15.873015873015872,
+                            "statFormat": "percent",
+                            "statValue": "36.4",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 61.10854503464203,
+                            "percentileRank": 36.507936507936506,
+                            "percentileRankPer90": 74.60317460317461,
+                            "statFormat": "number",
+                            "statValue": "294",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 6.027713625866051,
+                            "percentileRank": 49.2063492063492,
+                            "percentileRankPer90": 85.71428571428571,
+                            "statFormat": "number",
+                            "statValue": "29",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 1.0392609699769053,
+                            "percentileRank": 71.42857142857143,
+                            "percentileRankPer90": 66.66666666666666,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 3.1177829099307157,
+                            "percentileRank": 74.60317460317461,
+                            "percentileRankPer90": 88.88888888888889,
+                            "statFormat": "number",
+                            "statValue": "15",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "penalty_conceded_title",
+                            "per90": 0.20785219399538105,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Penalties conceded"
+                        },
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 2.7020785219399537,
+                            "percentileRank": 58.730158730158735,
+                            "percentileRankPer90": 95.23809523809523,
+                            "statFormat": "number",
+                            "statValue": "13",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 7.066974595842956,
+                            "percentileRank": 50.79365079365079,
+                            "percentileRankPer90": 87.3015873015873,
+                            "statFormat": "number",
+                            "statValue": "34",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 54.83870967741935,
+                            "percentileRank": 87.3015873015873,
+                            "percentileRankPer90": 87.3015873015873,
+                            "statFormat": "percent",
+                            "statValue": "54.8",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 0.4157043879907621,
+                            "percentileRank": 14.285714285714285,
+                            "percentileRankPer90": 41.269841269841265,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 28.571428571428573,
+                            "percentileRank": 33.33333333333333,
+                            "percentileRankPer90": 33.33333333333333,
+                            "statFormat": "percent",
+                            "statValue": "28.6",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 0.20785219399538105,
+                            "percentileRank": 11.11111111111111,
+                            "percentileRankPer90": 17.46031746031746,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "blocked_shots",
+                            "per90": 0.4157043879907621,
+                            "percentileRank": 80.95238095238095,
+                            "percentileRankPer90": 92.06349206349206,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Blocked scoring attempt"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 1.4549653579676676,
+                            "percentileRank": 38.095238095238095,
+                            "percentileRankPer90": 71.42857142857143,
+                            "statFormat": "number",
+                            "statValue": "7",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 6.6512702078521935,
+                            "percentileRank": 52.38095238095239,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "32",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 1.2471131639722863,
+                            "percentileRank": 57.14285714285714,
+                            "percentileRankPer90": 96.82539682539682,
+                            "statFormat": "number",
+                            "statValue": "6",
+                            "title": "Possession won final 3rd"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 0.8314087759815242,
+                            "percentileRank": 58.730158730158735,
+                            "percentileRankPer90": 38.095238095238095,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0.4157043879907621,
+                            "percentileRank": 20.634920634920633,
+                            "percentileRankPer90": 12.698412698412698,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0.20785219399538105,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 1.5873015873015872,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0.4157043879907621,
+                    "percentileRank": 53.96825396825397,
+                    "percentileRankPer90": 90.47619047619048,
+                    "statFormat": "number",
+                    "statValue": "2",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.622,
+                    "percentileRank": 34.92063492063492,
+                    "percentileRankPer90": 34.92063492063492,
+                    "statFormat": "fraction",
+                    "statValue": "6.62",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 15,
+                    "percentileRank": 49.2063492063492,
+                    "percentileRankPer90": 49.2063492063492,
+                    "statFormat": "number",
+                    "statValue": "15",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 4,
+                    "percentileRank": 23.809523809523807,
+                    "percentileRankPer90": 19.047619047619047,
+                    "statFormat": "number",
+                    "statValue": "4",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 30.158730158730158,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "433",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

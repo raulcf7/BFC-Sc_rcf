@@ -1,0 +1,2768 @@
+{
+    "id": 924320,
+    "name": "Shusuke Ota",
+    "birthDate": {
+        "utcTime": "1996-02-23T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2027-06-30T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 6180,
+        "teamName": "Shonan Bellmare",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#63B526",
+            "colorAlternate": "#63B526",
+            "colorAway": "#005DA3",
+            "colorAwayAlternate": "#005DA3"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Left Wing-Back",
+                    "key": "left_wing_back"
+                },
+                "strPosShort": {
+                    "label": "LWB",
+                    "key": "left_wing_back_short"
+                },
+                "occurences": 4,
+                "position": "68",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.17,
+                    "top": 0.58,
+                    "ratio": 0.4105263157894737
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Right Midfielder",
+                    "key": "rightmidfielder"
+                },
+                "strPosShort": {
+                    "label": "RM",
+                    "key": "rightmidfielder_short"
+                },
+                "occurences": 6,
+                "position": "72",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.42
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Right Winger",
+                    "key": "rightwinger"
+                },
+                "strPosShort": {
+                    "label": "RW",
+                    "key": "rightwinger_short"
+                },
+                "occurences": 3,
+                "position": "82",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.26,
+                    "ratio": 0.35789473684210527
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Attacking Midfielder",
+                    "key": "centerattackingmidfielder"
+                },
+                "strPosShort": {
+                    "label": "AM",
+                    "key": "centerattackingmidfielder_short"
+                },
+                "occurences": 2,
+                "position": "84",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.26,
+                    "ratio": 0.30526315789473685
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Left Winger",
+                    "key": "leftwinger"
+                },
+                "strPosShort": {
+                    "label": "LW",
+                    "key": "leftwinger_short"
+                },
+                "occurences": 2,
+                "position": "88",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.17,
+                    "top": 0.26,
+                    "ratio": 0.30526315789473685
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Striker",
+                    "key": "striker"
+                },
+                "strPosShort": {
+                    "label": "ST",
+                    "key": "striker_short"
+                },
+                "occurences": 2,
+                "position": "105",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.1,
+                    "ratio": 0.30526315789473685
+                }
+            }
+        ],
+        "primaryPosition": {
+            "label": "Right Midfielder",
+            "key": "rightmidfielder"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Left Wing-Back",
+                "key": "left_wing_back"
+            },
+            {
+                "label": "Right Winger",
+                "key": "rightwinger"
+            },
+            {
+                "label": "Attacking Midfielder",
+                "key": "centerattackingmidfielder"
+            },
+            {
+                "label": "Left Winger",
+                "key": "leftwinger"
+            },
+            {
+                "label": "Striker",
+                "key": "striker"
+            }
+        ]
+    },
+    "injuryInformation": null,
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 176,
+                "key": null,
+                "fallback": "176 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 28,
+                "options": {},
+                "key": null,
+                "fallback": 28
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 29,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "29"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "right",
+                "fallback": "Right"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Japan"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "JPN"
+            },
+            "countryCode": "JPN"
+        },
+        {
+            "value": {
+                "numberValue": 319136,
+                "key": null,
+                "fallback": "€319.1K"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1814313600000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2027-06-30T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 223,
+        "leagueName": "J. League",
+        "season": "2025",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 2
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 1
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 17
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 21
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 1263
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 6.5
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 1
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": {
+        "playerTrophies": [],
+        "coachTrophies": []
+    },
+    "recentMatches": [
+        {
+            "teamId": 6180,
+            "teamName": "Shonan Bellmare",
+            "opponentTeamId": 6224,
+            "opponentTeamName": "Sanfrecce Hiroshima",
+            "isHomeTeam": false,
+            "id": 4691303,
+            "matchDate": {
+                "utcTime": "2025-12-06T06:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/shonan-bellmare-vs-sanfrecce-hiroshima/19t4uq#4691303",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 69,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6180,
+            "teamName": "Shonan Bellmare",
+            "opponentTeamId": 4426,
+            "opponentTeamName": "Shimizu S-Pulse",
+            "isHomeTeam": true,
+            "id": 4691323,
+            "matchDate": {
+                "utcTime": "2025-11-30T06:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/shimizu-s-pulse-vs-shonan-bellmare/xhqpp#4691323",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 88,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6180,
+            "teamName": "Shonan Bellmare",
+            "opponentTeamId": 4425,
+            "opponentTeamName": "Albirex Niigata",
+            "isHomeTeam": true,
+            "id": 4691322,
+            "matchDate": {
+                "utcTime": "2025-11-08T07:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/albirex-niigata-vs-shonan-bellmare/xhij3#4691322",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 5,
+            "awayScore": 2,
+            "minutesPlayed": 79,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6180,
+            "teamName": "Shonan Bellmare",
+            "opponentTeamId": 49615,
+            "opponentTeamName": "Yokohama FC",
+            "isHomeTeam": false,
+            "id": 4691237,
+            "matchDate": {
+                "utcTime": "2025-09-28T10:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/shonan-bellmare-vs-yokohama-fc/pqqt0y#4691237",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6180,
+            "teamName": "Shonan Bellmare",
+            "opponentTeamId": 6304,
+            "opponentTeamName": "Kawasaki Frontale",
+            "isHomeTeam": true,
+            "id": 4691226,
+            "matchDate": {
+                "utcTime": "2025-09-23T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/shonan-bellmare-vs-kawasaki-frontale/1aeh3e#4691226",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 6180,
+            "teamName": "Shonan Bellmare",
+            "opponentTeamId": 8006,
+            "opponentTeamName": "Nagoya Grampus",
+            "isHomeTeam": false,
+            "id": 4691254,
+            "matchDate": {
+                "utcTime": "2025-09-20T10:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/shonan-bellmare-vs-nagoya-grampus/1nwzjh#4691254",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6180,
+            "teamName": "Shonan Bellmare",
+            "opponentTeamId": 4397,
+            "opponentTeamName": "Kashima Antlers",
+            "isHomeTeam": false,
+            "id": 4691203,
+            "matchDate": {
+                "utcTime": "2025-09-13T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/kashima-antlers-vs-shonan-bellmare/xb5p9#4691203",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 63,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6180,
+            "teamName": "Shonan Bellmare",
+            "opponentTeamId": 6224,
+            "opponentTeamName": "Sanfrecce Hiroshima",
+            "isHomeTeam": false,
+            "id": 4811137,
+            "matchDate": {
+                "utcTime": "2025-09-07T11:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/shonan-bellmare-vs-sanfrecce-hiroshima/19t4uq#4811137",
+            "leagueId": 224,
+            "leagueName": "League Cup",
+            "stage": "1/4",
+            "homeScore": 4,
+            "awayScore": 1,
+            "minutesPlayed": 85,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6180,
+            "teamName": "Shonan Bellmare",
+            "opponentTeamId": 6224,
+            "opponentTeamName": "Sanfrecce Hiroshima",
+            "isHomeTeam": true,
+            "id": 4811136,
+            "matchDate": {
+                "utcTime": "2025-09-03T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/shonan-bellmare-vs-sanfrecce-hiroshima/19t4uq#4811136",
+            "leagueId": 224,
+            "leagueName": "League Cup",
+            "stage": "1/4",
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6180,
+            "teamName": "Shonan Bellmare",
+            "opponentTeamId": 4399,
+            "opponentTeamName": "FC Tokyo",
+            "isHomeTeam": true,
+            "id": 4691212,
+            "matchDate": {
+                "utcTime": "2025-08-16T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-tokyo-vs-shonan-bellmare/xbm0y#4691212",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 64,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6180,
+            "teamName": "Shonan Bellmare",
+            "opponentTeamId": 8699,
+            "opponentTeamName": "Kashiwa Reysol",
+            "isHomeTeam": false,
+            "id": 4691167,
+            "matchDate": {
+                "utcTime": "2025-08-10T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/shonan-bellmare-vs-kashiwa-reysol/1twv6z#4691167",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 65,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6180,
+            "teamName": "Shonan Bellmare",
+            "opponentTeamId": 6244,
+            "opponentTeamName": "Urawa Red Diamonds",
+            "isHomeTeam": false,
+            "id": 4691304,
+            "matchDate": {
+                "utcTime": "2025-07-23T12:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/shonan-bellmare-vs-urawa-red-diamonds/19ygg8#4691304",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6180,
+            "teamName": "Shonan Bellmare",
+            "opponentTeamId": 4692,
+            "opponentTeamName": "Cerezo Osaka",
+            "isHomeTeam": true,
+            "id": 4691173,
+            "matchDate": {
+                "utcTime": "2025-07-19T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/cerezo-osaka-vs-shonan-bellmare/z6yyo#4691173",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 3,
+            "minutesPlayed": 79,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 4425,
+            "teamName": "Albirex Niigata",
+            "opponentTeamId": 8542,
+            "opponentTeamName": "Kyoto Sanga FC",
+            "isHomeTeam": false,
+            "id": 4691182,
+            "matchDate": {
+                "utcTime": "2025-07-05T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/albirex-niigata-vs-kyoto-sanga-fc/1e29m2#4691182",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 4425,
+            "teamName": "Albirex Niigata",
+            "opponentTeamId": 194011,
+            "opponentTeamName": "Machida Zelvia",
+            "isHomeTeam": true,
+            "id": 4691156,
+            "matchDate": {
+                "utcTime": "2025-06-29T11:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/albirex-niigata-vs-machida-zelvia/91m1gf7#4691156",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 4,
+            "minutesPlayed": 69,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 4425,
+            "teamName": "Albirex Niigata",
+            "opponentTeamId": 6304,
+            "opponentTeamName": "Kawasaki Frontale",
+            "isHomeTeam": false,
+            "id": 4691089,
+            "matchDate": {
+                "utcTime": "2025-06-25T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/albirex-niigata-vs-kawasaki-frontale/y9va5#4691089",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 5,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 4425,
+            "teamName": "Albirex Niigata",
+            "opponentTeamId": 8270,
+            "opponentTeamName": "Avispa Fukuoka",
+            "isHomeTeam": false,
+            "id": 4691133,
+            "matchDate": {
+                "utcTime": "2025-06-21T09:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/albirex-niigata-vs-avispa-fukuoka/1bzgde#4691133",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 14,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 4425,
+            "teamName": "Albirex Niigata",
+            "opponentTeamId": 6581,
+            "opponentTeamName": "Yokohama F.Marinos",
+            "isHomeTeam": true,
+            "id": 4691120,
+            "matchDate": {
+                "utcTime": "2025-06-15T07:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/albirex-niigata-vs-yokohama-fmarinos/102ed2#4691120",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 4425,
+            "teamName": "Albirex Niigata",
+            "opponentTeamId": 164739,
+            "opponentTeamName": "Fagiano Okayama FC",
+            "isHomeTeam": false,
+            "id": 4691105,
+            "matchDate": {
+                "utcTime": "2025-05-18T08:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/albirex-niigata-vs-fagiano-okayama-fc/6kmsx6f#4691105",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 12,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 4425,
+            "teamName": "Albirex Niigata",
+            "opponentTeamId": 194011,
+            "opponentTeamName": "Machida Zelvia",
+            "isHomeTeam": false,
+            "id": 4690977,
+            "matchDate": {
+                "utcTime": "2025-03-15T06:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/albirex-niigata-vs-machida-zelvia/91m1gf7#4690977",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 77,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 4425,
+            "teamName": "Albirex Niigata",
+            "opponentTeamId": 6223,
+            "opponentTeamName": "Tokyo Verdy",
+            "isHomeTeam": true,
+            "id": 4691005,
+            "matchDate": {
+                "utcTime": "2025-03-08T06:05:00.000Z"
+            },
+            "matchPageUrl": "/matches/albirex-niigata-vs-tokyo-verdy/xrb5n#4691005",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 83,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 4425,
+            "teamName": "Albirex Niigata",
+            "opponentTeamId": 4692,
+            "opponentTeamName": "Cerezo Osaka",
+            "isHomeTeam": true,
+            "id": 4690996,
+            "matchDate": {
+                "utcTime": "2025-03-02T06:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/albirex-niigata-vs-cerezo-osaka/oqyx3#4690996",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 64,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 4425,
+            "teamName": "Albirex Niigata",
+            "opponentTeamId": 4397,
+            "opponentTeamName": "Kashima Antlers",
+            "isHomeTeam": false,
+            "id": 4690936,
+            "matchDate": {
+                "utcTime": "2025-02-26T11:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/kashima-antlers-vs-albirex-niigata/n68xi#4690936",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 73,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 4425,
+            "teamName": "Albirex Niigata",
+            "opponentTeamId": 4426,
+            "opponentTeamName": "Shimizu S-Pulse",
+            "isHomeTeam": false,
+            "id": 4690939,
+            "matchDate": {
+                "utcTime": "2025-02-22T06:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/albirex-niigata-vs-shimizu-s-pulse/nbqo8#4690939",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 66,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 4425,
+            "teamName": "Albirex Niigata",
+            "opponentTeamId": 6581,
+            "opponentTeamName": "Yokohama F.Marinos",
+            "isHomeTeam": false,
+            "id": 4690965,
+            "matchDate": {
+                "utcTime": "2025-02-15T06:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/albirex-niigata-vs-yokohama-fmarinos/102ed2#4690965",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 68,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 924320,
+                        "teamId": 6180,
+                        "team": "Shonan Bellmare",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2025-07-09T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "12",
+                        "goals": "1",
+                        "assists": "1",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 924320,
+                        "teamId": 4425,
+                        "team": "Albirex Niigata",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2023-01-09T00:00:00",
+                        "endDate": "2025-07-09T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "60",
+                        "goals": "12",
+                        "assists": "2",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 924320,
+                        "teamId": 194011,
+                        "team": "Machida Zelvia",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2021-01-01T00:00:00",
+                        "endDate": "2022-12-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "79",
+                        "goals": "20",
+                        "assists": "7",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 924320,
+                        "teamId": 8539,
+                        "team": "Ventforet Kofu",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2018-01-01T00:00:00",
+                        "endDate": "2020-12-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "45",
+                        "goals": "7",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025",
+                        "appearances": "12",
+                        "goals": "1",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 223,
+                                "leagueName": "J. League",
+                                "seasonName": "2025",
+                                "tournamentId": 24506,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "10",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 224,
+                                "leagueName": "J. League Cup",
+                                "seasonName": "2025",
+                                "tournamentId": 24613,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 6180,
+                        "team": "Shonan Bellmare",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2025",
+                        "appearances": "14",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 223,
+                                "leagueName": "J. League",
+                                "seasonName": "2025",
+                                "tournamentId": 24506,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "11",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 224,
+                                "leagueName": "J. League Cup",
+                                "seasonName": "2025",
+                                "tournamentId": 24613,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Emperor Cup",
+                                "seasonName": "2025",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 4425,
+                        "team": "Albirex Niigata",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024",
+                        "appearances": "21",
+                        "goals": "4",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.4"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 223,
+                                "leagueName": "J. League",
+                                "seasonName": "2024",
+                                "tournamentId": 22617,
+                                "goals": "2",
+                                "assists": "0",
+                                "appearances": "17",
+                                "rating": {
+                                    "rating": "6.4"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 224,
+                                "leagueName": "J. League Cup",
+                                "seasonName": "2024",
+                                "tournamentId": 22828,
+                                "goals": "2",
+                                "assists": "undefined",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 4425,
+                        "team": "Albirex Niigata",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023",
+                        "appearances": "25",
+                        "goals": "7",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.7"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 223,
+                                "leagueName": "J. League",
+                                "seasonName": "2023",
+                                "tournamentId": 18576,
+                                "goals": "5",
+                                "assists": "2",
+                                "appearances": "19",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 224,
+                                "leagueName": "J. League Cup",
+                                "seasonName": "2023",
+                                "tournamentId": 18588,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Emperor Cup",
+                                "seasonName": "2023",
+                                "tournamentId": -1,
+                                "goals": "2",
+                                "assists": "undefined",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 4425,
+                        "team": "Albirex Niigata",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022",
+                        "appearances": "41",
+                        "goals": "11",
+                        "assists": "7",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "J2 League",
+                                "seasonName": "2022",
+                                "tournamentId": -1,
+                                "goals": "11",
+                                "assists": "7",
+                                "appearances": "40",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Emperor Cup",
+                                "seasonName": "2022",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 194011,
+                        "team": "Machida Zelvia",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2021",
+                        "appearances": "38",
+                        "goals": "9",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "J2 League",
+                                "seasonName": "2021",
+                                "tournamentId": -1,
+                                "goals": "9",
+                                "assists": "undefined",
+                                "appearances": "37",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Emperor Cup",
+                                "seasonName": "2021",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 194011,
+                        "team": "Machida Zelvia",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2020",
+                        "appearances": "31",
+                        "goals": "6",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "J2 League",
+                                "seasonName": "2020",
+                                "tournamentId": -1,
+                                "goals": "6",
+                                "assists": "undefined",
+                                "appearances": "31",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8539,
+                        "team": "Ventforet Kofu",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2019",
+                        "appearances": "3",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "J2 League",
+                                "seasonName": "2019",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Emperor Cup",
+                                "seasonName": "2019",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "undefined",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8539,
+                        "team": "Ventforet Kofu",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2018",
+                        "appearances": "11",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 224,
+                                "leagueName": "J. League Cup",
+                                "seasonName": "2018",
+                                "tournamentId": 12474,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "J2 League",
+                                "seasonName": "2018",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Emperor Cup",
+                                "seasonName": "2018",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8539,
+                        "team": "Ventforet Kofu",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_midfielders",
+        "title": "Stats compared to other midfielders",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.05
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.18
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.37
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.73
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.57
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.06
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "shusuke-ota",
+        "pageurl": "/players/924320/shusuke-ota",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Shusuke Ota?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Shusuke Ota is 29 years old. Born on Fri Feb 23 1996."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Shusuke Ota?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Shusuke Ota is 176 cm tall. Or 5 ft 9.3 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Shusuke Ota born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Shusuke Ota was born Fri Feb 23 1996 and is now 29 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Shusuke Ota's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Shusuke Ota's preferred foot is right."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Shusuke Ota's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Shusuke Ota's transfer value is estimated to be around €319.1K."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Shusuke Ota from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Shusuke Ota is from Japan."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Shusuke Ota scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Shusuke Ota has scored 2 goals in the J. League."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Shusuke Ota",
+            "birthDate": "1996-02-23T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/924320/shusuke-ota",
+            "nationality": {
+                "@type": "Country",
+                "name": "Japan"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Shonan Bellmare"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "176"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "73"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "J. League 2025",
+                    "item": "https://www.fotmob.com/leagues/223/overview/j-league-2025"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Shonan Bellmare",
+                    "item": "https://www.fotmob.com/teams/6180/overview/shonan-bellmare"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Shusuke Ota",
+                    "item": "https://www.fotmob.com/leagues/924320/overview/shusuke-ota"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025",
+            "tournaments": [
+                {
+                    "name": "J. League",
+                    "tournamentId": 223,
+                    "entryId": "0-0"
+                },
+                {
+                    "name": "League Cup",
+                    "tournamentId": 224,
+                    "entryId": "0-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024",
+            "tournaments": [
+                {
+                    "name": "J. League",
+                    "tournamentId": 223,
+                    "entryId": "1-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023",
+            "tournaments": [
+                {
+                    "name": "J. League",
+                    "tournamentId": 223,
+                    "entryId": "2-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022",
+            "tournaments": [
+                {
+                    "name": "J. League 2",
+                    "tournamentId": 8974,
+                    "entryId": "3-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2021",
+            "tournaments": [
+                {
+                    "name": "J. League 2",
+                    "tournamentId": 8974,
+                    "entryId": "4-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2020",
+            "tournaments": [
+                {
+                    "name": "J. League 2",
+                    "tournamentId": 8974,
+                    "entryId": "5-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2019",
+            "tournaments": [
+                {
+                    "name": "J. League 2",
+                    "tournamentId": 8974,
+                    "entryId": "6-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2018",
+            "tournaments": [
+                {
+                    "name": "J. League 2",
+                    "tournamentId": 8974,
+                    "entryId": "7-0"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2776138381,
+                "playerName": "Shusuke Ota",
+                "eventType": "Goal",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 4425,
+                "playerId": 924320,
+                "x": 92.7,
+                "y": 42.5240625,
+                "min": 26,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 32.0175,
+                "goalCrossedZ": 0.2825263144,
+                "expectedGoals": 0.11706979572773,
+                "expectedGoalsOnTarget": 0.153576523065567,
+                "onGoalShot": {
+                    "x": 1.5244708994709,
+                    "y": 0.0747424112169312,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6581,
+                "awayTeamId": 4425,
+                "homeTeamName": "Yokohama F.Marinos",
+                "awayTeamName": "Albirex Niigata",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4690965,
+                "matchDate": "2025-02-15T05:00:00Z",
+                "teamColor": "#EA5404",
+                "teamColorDark": "#EA5404"
+            },
+            {
+                "id": 2776140217,
+                "playerName": "Shusuke Ota",
+                "eventType": "AttemptSaved",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 4425,
+                "playerId": 924320,
+                "x": 102.2500000002,
+                "y": 36.745,
+                "min": 33,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.103448276,
+                "blockedY": 35.3725,
+                "goalCrossedY": 32.24625,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.27002876996994,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.46395502645503,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6581,
+                "awayTeamId": 4425,
+                "homeTeamName": "Yokohama F.Marinos",
+                "awayTeamName": "Albirex Niigata",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4690965,
+                "matchDate": "2025-02-15T05:00:00Z",
+                "teamColor": "#EA5404",
+                "teamColorDark": "#EA5404"
+            },
+            {
+                "id": 2776140329,
+                "playerName": "Shusuke Ota",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 4425,
+                "playerId": 924320,
+                "x": 94,
+                "y": 23.0884076476,
+                "min": 34,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 41.5990625,
+                "goalCrossedZ": 2.2281052522,
+                "expectedGoals": 0.0996321216225624,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.293207912449726,
+                    "zoomRatio": 0.497429781634248
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6581,
+                "awayTeamId": 4425,
+                "homeTeamName": "Yokohama F.Marinos",
+                "awayTeamName": "Albirex Niigata",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4690965,
+                "matchDate": "2025-02-15T05:00:00Z",
+                "teamColor": "#EA5404",
+                "teamColorDark": "#EA5404"
+            },
+            {
+                "id": 2776149077,
+                "playerName": "Shusuke Ota",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 4425,
+                "playerId": 924320,
+                "x": 85.1720588228,
+                "y": 20.0056050984,
+                "min": 55,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 101.8706896554,
+                "blockedY": 31.94125,
+                "goalCrossedY": 35.22,
+                "goalCrossedZ": 1.3419999934,
+                "expectedGoals": 0.0146586196497083,
+                "expectedGoalsOnTarget": 0.0375063829123974,
+                "onGoalShot": {
+                    "x": 0.677248677248676,
+                    "y": 0.355026453280423,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 6581,
+                "awayTeamId": 4425,
+                "homeTeamName": "Yokohama F.Marinos",
+                "awayTeamName": "Albirex Niigata",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4690965,
+                "matchDate": "2025-02-15T05:00:00Z",
+                "teamColor": "#EA5404",
+                "teamColorDark": "#EA5404"
+            },
+            {
+                "id": 2824245785,
+                "playerName": "Shusuke Ota",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 4425,
+                "playerId": 924320,
+                "x": 92,
+                "y": 37.5075,
+                "min": 86,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.4827586208,
+                "blockedY": 35.90625,
+                "goalCrossedY": 32.55125,
+                "goalCrossedZ": 0.2054736832,
+                "expectedGoals": 0.124218754470348,
+                "expectedGoalsOnTarget": 0.433661699295044,
+                "onGoalShot": {
+                    "x": 1.3832671957672,
+                    "y": 0.0543581172486773,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6304,
+                "awayTeamId": 4425,
+                "homeTeamName": "Kawasaki Frontale",
+                "awayTeamName": "Albirex Niigata",
+                "homeScore": 3,
+                "awayScore": 1,
+                "matchId": 4691089,
+                "matchDate": "2025-06-25T10:00:00Z",
+                "teamColor": "#EA5404",
+                "teamColorDark": "#EA5404"
+            },
+            {
+                "id": 2827809581,
+                "playerName": "Shusuke Ota",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6180,
+                "playerId": 924320,
+                "x": 86.9970588232,
+                "y": 47.2937579586,
+                "min": 24,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 104.051724138,
+                "blockedY": 36.5925,
+                "goalCrossedY": 37.27875,
+                "goalCrossedZ": 0.3274736826,
+                "expectedGoals": 0.0394413098692894,
+                "expectedGoalsOnTarget": 0.103561088442802,
+                "onGoalShot": {
+                    "x": 0.13260582010582,
+                    "y": 0.0866332493650794,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 6180,
+                "awayTeamId": 4692,
+                "homeTeamName": "Shonan Bellmare",
+                "awayTeamName": "Cerezo Osaka",
+                "homeScore": 3,
+                "awayScore": 3,
+                "matchId": 4691173,
+                "matchDate": "2025-07-19T10:00:00Z",
+                "teamColor": "#63B526",
+                "teamColorDark": "#63B526"
+            },
+            {
+                "id": 2827817309,
+                "playerName": "Shusuke Ota",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6180,
+                "playerId": 924320,
+                "x": 96.605263157,
+                "y": 49.3256050933,
+                "min": 50,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 105,
+                "blockedY": 36.745,
+                "goalCrossedY": 35.9825,
+                "goalCrossedZ": 0.3274736826,
+                "expectedGoals": 0.0309144947677851,
+                "expectedGoalsOnTarget": 0.0441712327301502,
+                "onGoalShot": {
+                    "x": 0.4755291005291,
+                    "y": 0.0866332493650794,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6180,
+                "awayTeamId": 4692,
+                "homeTeamName": "Shonan Bellmare",
+                "awayTeamName": "Cerezo Osaka",
+                "homeScore": 3,
+                "awayScore": 3,
+                "matchId": 4691173,
+                "matchDate": "2025-07-19T10:00:00Z",
+                "teamColor": "#63B526",
+                "teamColorDark": "#63B526"
+            },
+            {
+                "id": 2828832365,
+                "playerName": "Shusuke Ota",
+                "eventType": "Post",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 6180,
+                "playerId": 924320,
+                "x": 96.5087719289,
+                "y": 37.5075,
+                "min": 56,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 33.31375,
+                "goalCrossedZ": 2.497,
+                "expectedGoals": 0.0586406514048576,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.18154761904762,
+                    "y": 0.66058201058201,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6244,
+                "awayTeamId": 6180,
+                "homeTeamName": "Urawa Red Diamonds",
+                "awayTeamName": "Shonan Bellmare",
+                "homeScore": 4,
+                "awayScore": 1,
+                "matchId": 4691304,
+                "matchDate": "2025-07-23T10:30:00Z",
+                "teamColor": "#63B526",
+                "teamColorDark": "#63B526"
+            },
+            {
+                "id": 2828834723,
+                "playerName": "Shusuke Ota",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6180,
+                "playerId": 924320,
+                "x": 95.9298245603,
+                "y": 44.5612738809,
+                "min": 77,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 36.44,
+                "goalCrossedZ": 0.4879999976,
+                "expectedGoals": 0.132334172725677,
+                "expectedGoalsOnTarget": 0.678934991359711,
+                "onGoalShot": {
+                    "x": 0.354497354497353,
+                    "y": 0.129100528465608,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6244,
+                "awayTeamId": 6180,
+                "homeTeamName": "Urawa Red Diamonds",
+                "awayTeamName": "Shonan Bellmare",
+                "homeScore": 4,
+                "awayScore": 1,
+                "matchId": 4691304,
+                "matchDate": "2025-07-23T10:30:00Z",
+                "teamColor": "#63B526",
+                "teamColorDark": "#63B526"
+            },
+            {
+                "id": 2828837365,
+                "playerName": "Shusuke Ota",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 6180,
+                "playerId": 924320,
+                "x": 90.1,
+                "y": 44.9816560467,
+                "min": 90,
+                "minAdded": 6,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 97.2807017537,
+                "blockedY": 39.545000001,
+                "goalCrossedY": 34,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0334552004933357,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6244,
+                "awayTeamId": 6180,
+                "homeTeamName": "Urawa Red Diamonds",
+                "awayTeamName": "Shonan Bellmare",
+                "homeScore": 4,
+                "awayScore": 1,
+                "matchId": 4691304,
+                "matchDate": "2025-07-23T10:30:00Z",
+                "teamColor": "#63B526",
+                "teamColorDark": "#63B526"
+            },
+            {
+                "id": 2835350703,
+                "playerName": "Shusuke Ota",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6180,
+                "playerId": 924320,
+                "x": 79.21893204,
+                "y": 52.1281528653,
+                "min": 47,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 32.17,
+                "goalCrossedZ": 4.5846896616,
+                "expectedGoals": 0.0171659253537655,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.27032692959474,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.558380215228481
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 6180,
+                "awayTeamId": 4399,
+                "homeTeamName": "Shonan Bellmare",
+                "awayTeamName": "FC Tokyo",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4691212,
+                "matchDate": "2025-08-16T10:00:00Z",
+                "teamColor": "#63B526",
+                "teamColorDark": "#63B526"
+            },
+            {
+                "id": 2835351119,
+                "playerName": "Shusuke Ota",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6180,
+                "playerId": 924320,
+                "x": 91.6,
+                "y": 37.732,
+                "min": 48,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 96.4122807008,
+                "blockedY": 36.05875,
+                "goalCrossedY": 32.24625,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.182655274868011,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.46395502645503,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6180,
+                "awayTeamId": 4399,
+                "homeTeamName": "Shonan Bellmare",
+                "awayTeamName": "FC Tokyo",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4691212,
+                "matchDate": "2025-08-16T10:00:00Z",
+                "teamColor": "#63B526",
+                "teamColorDark": "#63B526"
+            },
+            {
+                "id": 2848296127,
+                "playerName": "Shusuke Ota",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6180,
+                "playerId": 924320,
+                "x": 87.3191176468,
+                "y": 54.6847393287,
+                "min": 24,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 104.051724138,
+                "blockedY": 35.75375,
+                "goalCrossedY": 31.7125,
+                "goalCrossedZ": 0.4879999976,
+                "expectedGoals": 0.0168555788695812,
+                "expectedGoalsOnTarget": 0.0498191229999065,
+                "onGoalShot": {
+                    "x": 1.60515873015873,
+                    "y": 0.129100528465608,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8006,
+                "awayTeamId": 6180,
+                "homeTeamName": "Nagoya Grampus",
+                "awayTeamName": "Shonan Bellmare",
+                "homeScore": 3,
+                "awayScore": 1,
+                "matchId": 4691254,
+                "matchDate": "2025-09-20T08:00:00Z",
+                "teamColor": "#63B526",
+                "teamColorDark": "#63B526"
+            },
+            {
+                "id": 2870368909,
+                "playerName": "Shusuke Ota",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FastBreak",
+                "teamId": 6180,
+                "playerId": 924320,
+                "x": 91.4,
+                "y": 26.5165625,
+                "min": 79,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 104.051724138,
+                "blockedY": 32.24625,
+                "goalCrossedY": 32.55125,
+                "goalCrossedZ": 0.9759999952,
+                "expectedGoals": 0.1338951587677,
+                "expectedGoalsOnTarget": 0.0747378170490265,
+                "onGoalShot": {
+                    "x": 1.3832671957672,
+                    "y": 0.258201056931217,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6180,
+                "awayTeamId": 4425,
+                "homeTeamName": "Shonan Bellmare",
+                "awayTeamName": "Albirex Niigata",
+                "homeScore": 5,
+                "awayScore": 2,
+                "matchId": 4691322,
+                "matchDate": "2025-11-08T06:00:00Z",
+                "teamColor": "#63B526",
+                "teamColorDark": "#63B526"
+            },
+            {
+                "id": 2880142657,
+                "playerName": "Shusuke Ota",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 6180,
+                "playerId": 924320,
+                "x": 95.5438596479,
+                "y": 24.955625,
+                "min": 37,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 102.4396551726,
+                "blockedY": 30.328,
+                "goalCrossedY": 33.00875,
+                "goalCrossedZ": 1.2585263096,
+                "expectedGoals": 0.149689808487892,
+                "expectedGoalsOnTarget": 0.144422098994255,
+                "onGoalShot": {
+                    "x": 1.26223544973545,
+                    "y": 0.332943468148148,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6224,
+                "awayTeamId": 6180,
+                "homeTeamName": "Sanfrecce Hiroshima",
+                "awayTeamName": "Shonan Bellmare",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4691303,
+                "matchDate": "2025-12-06T05:00:00Z",
+                "teamColor": "#63B526",
+                "teamColorDark": "#63B526"
+            },
+            {
+                "id": 2880156349,
+                "playerName": "Shusuke Ota",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6180,
+                "playerId": 924320,
+                "x": 78.655825244,
+                "y": 20.145732487,
+                "min": 65,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.8620689656,
+                "blockedY": 33.695,
+                "goalCrossedY": 36.21125,
+                "goalCrossedZ": 0.3659999982,
+                "expectedGoals": 0.0202918965369463,
+                "expectedGoalsOnTarget": 0.03409343957901,
+                "onGoalShot": {
+                    "x": 0.415013227513228,
+                    "y": 0.0968253963492064,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 6224,
+                "awayTeamId": 6180,
+                "homeTeamName": "Sanfrecce Hiroshima",
+                "awayTeamName": "Shonan Bellmare",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4691303,
+                "matchDate": "2025-12-06T05:00:00Z",
+                "teamColor": "#63B526",
+                "teamColorDark": "#63B526"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0.14251781472684086,
+                            "percentileRank": 66.98113207547169,
+                            "percentileRankPer90": 80.18867924528303,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.1026840844233642,
+                            "percentileRank": 66.98113207547169,
+                            "percentileRankPer90": 70.75471698113208,
+                            "statFormat": "fraction",
+                            "statValue": "1.44",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.12501662813852632,
+                            "percentileRank": 80.18867924528303,
+                            "percentileRankPer90": 81.13207547169812,
+                            "statFormat": "fraction",
+                            "statValue": "1.75",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.1026840844233642,
+                            "percentileRank": 66.98113207547169,
+                            "percentileRankPer90": 71.69811320754717,
+                            "statFormat": "fraction",
+                            "statValue": "1.44",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 1.1401425178147269,
+                            "percentileRank": 55.660377358490564,
+                            "percentileRankPer90": 64.15094339622641,
+                            "statFormat": "number",
+                            "statValue": "16",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.7125890736342042,
+                            "percentileRank": 87.73584905660378,
+                            "percentileRankPer90": 91.50943396226415,
+                            "statFormat": "number",
+                            "statValue": "10",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.045046347620368285,
+                            "percentileRank": 28.30188679245283,
+                            "percentileRankPer90": 21.69811320754717,
+                            "statFormat": "fraction",
+                            "statValue": "0.63",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 19.95249406175772,
+                            "percentileRank": 32.075471698113205,
+                            "percentileRankPer90": 7.547169811320755,
+                            "statFormat": "number",
+                            "statValue": "280",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 78.87323943661971,
+                            "percentileRank": 29.245283018867923,
+                            "percentileRankPer90": 29.245283018867923,
+                            "statFormat": "percent",
+                            "statValue": "78.9",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 0.498812351543943,
+                            "percentileRank": 20.754716981132077,
+                            "percentileRankPer90": 11.320754716981133,
+                            "statFormat": "number",
+                            "statValue": "7",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 30.434782608695652,
+                            "percentileRank": 13.20754716981132,
+                            "percentileRankPer90": 13.20754716981132,
+                            "statFormat": "percent",
+                            "statValue": "30.4",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 0.3562945368171021,
+                            "percentileRank": 19.81132075471698,
+                            "percentileRankPer90": 6.60377358490566,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 0.14251781472684086,
+                            "percentileRank": 32.075471698113205,
+                            "percentileRankPer90": 37.735849056603776,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 5.128205128205129,
+                            "percentileRank": 20.754716981132077,
+                            "percentileRankPer90": 20.754716981132077,
+                            "statFormat": "percent",
+                            "statValue": "5.1",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 0.8551068883610452,
+                            "percentileRank": 71.69811320754717,
+                            "percentileRankPer90": 77.35849056603774,
+                            "statFormat": "number",
+                            "statValue": "12",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 50,
+                            "percentileRank": 47.16981132075472,
+                            "percentileRankPer90": 47.16981132075472,
+                            "statFormat": "percent",
+                            "statValue": "50.0",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 43.111638954869356,
+                            "percentileRank": 34.90566037735849,
+                            "percentileRankPer90": 3.7735849056603774,
+                            "statFormat": "number",
+                            "statValue": "605",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 2.6365795724465557,
+                            "percentileRank": 81.13207547169812,
+                            "percentileRankPer90": 82.0754716981132,
+                            "statFormat": "number",
+                            "statValue": "37",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 0.5700712589073634,
+                            "percentileRank": 60.37735849056604,
+                            "percentileRankPer90": 66.98113207547169,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 0.4275534441805226,
+                            "percentileRank": 22.641509433962266,
+                            "percentileRankPer90": 3.7735849056603774,
+                            "statFormat": "number",
+                            "statValue": "6",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 1.496437054631829,
+                            "percentileRank": 40.56603773584906,
+                            "percentileRankPer90": 37.735849056603776,
+                            "statFormat": "number",
+                            "statValue": "21",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 3.2779097387173395,
+                            "percentileRank": 33.9622641509434,
+                            "percentileRankPer90": 14.150943396226415,
+                            "statFormat": "number",
+                            "statValue": "46",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 42.99065420560748,
+                            "percentileRank": 15.09433962264151,
+                            "percentileRankPer90": 15.09433962264151,
+                            "statFormat": "percent",
+                            "statValue": "43.0",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 0.498812351543943,
+                            "percentileRank": 21.69811320754717,
+                            "percentileRankPer90": 10.377358490566039,
+                            "statFormat": "number",
+                            "statValue": "7",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 41.1764705882353,
+                            "percentileRank": 36.79245283018868,
+                            "percentileRankPer90": 36.79245283018868,
+                            "statFormat": "percent",
+                            "statValue": "41.2",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 0.4275534441805226,
+                            "percentileRank": 25.471698113207548,
+                            "percentileRankPer90": 12.264150943396226,
+                            "statFormat": "number",
+                            "statValue": "6",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "blocked_shots",
+                            "per90": 0.07125890736342043,
+                            "percentileRank": 12.264150943396226,
+                            "percentileRankPer90": 17.92452830188679,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Blocked scoring attempt"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 1.3539192399049882,
+                            "percentileRank": 58.490566037735846,
+                            "percentileRankPer90": 63.20754716981132,
+                            "statFormat": "number",
+                            "statValue": "19",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 2.7790973871733966,
+                            "percentileRank": 32.075471698113205,
+                            "percentileRankPer90": 3.7735849056603774,
+                            "statFormat": "number",
+                            "statValue": "39",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 0.14251781472684086,
+                            "percentileRank": 14.150943396226415,
+                            "percentileRankPer90": 11.320754716981133,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Possession won final 3rd"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 0.9263657957244655,
+                            "percentileRank": 35.84905660377358,
+                            "percentileRankPer90": 21.69811320754717,
+                            "statFormat": "number",
+                            "statValue": "13",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0.07125890736342043,
+                            "percentileRank": 59.43396226415094,
+                            "percentileRankPer90": 68.86792452830188,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0.14251781472684086,
+                    "percentileRank": 66.98113207547169,
+                    "percentileRankPer90": 80.18867924528303,
+                    "statFormat": "number",
+                    "statValue": "2",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.5005,
+                    "percentileRank": 20.754716981132077,
+                    "percentileRankPer90": 20.754716981132077,
+                    "statFormat": "fraction",
+                    "statValue": "6.50",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 21,
+                    "percentileRank": 36.79245283018868,
+                    "percentileRankPer90": 36.79245283018868,
+                    "statFormat": "number",
+                    "statValue": "21",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 17,
+                    "percentileRank": 50,
+                    "percentileRankPer90": 96.22641509433963,
+                    "statFormat": "number",
+                    "statValue": "17",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 44.339622641509436,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "1263",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

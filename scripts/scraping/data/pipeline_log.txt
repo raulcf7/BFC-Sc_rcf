@@ -1,0 +1,24 @@
+[2026-03-03 23:41:27] ============================================================
+[2026-03-03 23:41:27] SCORESWAY EVENTING PIPELINE
+[2026-03-03 23:41:27] ============================================================
+[2026-03-03 23:41:27] 
+============================================================
+[2026-03-03 23:41:27] STEP 1: Discovering Scoresway League IDs
+[2026-03-03 23:41:27] ============================================================
+[2026-03-03 23:41:27] Running: C:\Users\raulc\AppData\Local\Programs\Python\Python311\python.exe C:\Users\raulc\OneDrive\Escritorio\BrentfordScouting\scripts\scraping\discover_scoresway_ids.py
+[2026-03-03 23:42:04] ✓ discover_scoresway_ids.py completed successfully
+[2026-03-03 23:42:04] 
+Config status: 47/48 league/season combos discovered
+[2026-03-03 23:42:04] Missing:
+  - J1 League (2025-2026)
+[2026-03-03 23:42:04] 
+============================================================
+[2026-03-03 23:42:04] STEP 2: Fetching Fixtures
+[2026-03-03 23:42:04] ============================================================
+[2026-03-03 23:42:04] Running: C:\Users\raulc\AppData\Local\Programs\Python\Python311\python.exe C:\Users\raulc\OneDrive\Escritorio\BrentfordScouting\scripts\scraping\fetch_scoresway_fixtures.py
+[2026-03-04 14:14:07] ✓ fetch_scoresway_fixtures.py completed successfully
+[2026-03-04 14:14:07] 
+============================================================
+[2026-03-04 14:14:07] STEP 3: Fetching & Mapping Eventing Data
+[2026-03-04 14:14:07] ============================================================
+[2026-03-04 14:14:07] Running: C:\Users\raulc\AppData\Local\Programs\Python\Python311\python.exe C:\Users\raulc\OneDrive\Escritorio\BrentfordScouting\scripts\scraping\fetch_eventing_data.py

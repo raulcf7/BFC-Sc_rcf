@@ -1,0 +1,3016 @@
+{
+    "id": 1426704,
+    "name": "Tygo Land",
+    "birthDate": {
+        "utcTime": "2006-01-11T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2029-06-30T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 8674,
+        "teamName": "FC Groningen",
+        "onLoan": true,
+        "teamColors": {
+            "color": "#008850",
+            "colorAlternate": "#008850",
+            "colorAway": "#5840B2",
+            "colorAwayAlternate": "#ffffff"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Defensive Midfielder",
+                    "key": "centerdefensivemidfielder"
+                },
+                "strPosShort": {
+                    "label": "DM",
+                    "key": "centerdefensivemidfielder_short"
+                },
+                "occurences": 5,
+                "position": "64",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.58,
+                    "ratio": 0.5571428571428572
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Central Midfielder",
+                    "key": "centermidfielder"
+                },
+                "strPosShort": {
+                    "label": "CM",
+                    "key": "centermidfielder_short"
+                },
+                "occurences": 8,
+                "position": "73",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.42
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Attacking Midfielder",
+                    "key": "centerattackingmidfielder"
+                },
+                "strPosShort": {
+                    "label": "AM",
+                    "key": "centerattackingmidfielder_short"
+                },
+                "occurences": 1,
+                "position": "85",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            }
+        ],
+        "primaryPosition": {
+            "label": "Central Midfielder",
+            "key": "centermidfielder"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Defensive Midfielder",
+                "key": "centerdefensivemidfielder"
+            }
+        ]
+    },
+    "injuryInformation": null,
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 168,
+                "key": null,
+                "fallback": "168 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 18,
+                "options": {},
+                "key": null,
+                "fallback": 18
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 19,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "19"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "right",
+                "fallback": "Right"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Netherlands"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "NED"
+            },
+            "countryCode": "NED"
+        },
+        {
+            "value": {
+                "numberValue": 2301889,
+                "key": null,
+                "fallback": "€2.3M"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1877472000000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2029-06-30T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 57,
+        "leagueName": "Eredivisie",
+        "season": "2025/2026",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 0
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 0
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 0
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 12
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 229
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 6.2
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 1
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 1
+            }
+        ]
+    },
+    "trophies": {
+        "playerTrophies": [
+            {
+                "ccode": "INT",
+                "teamId": 204262,
+                "teamName": "Netherlands U19",
+                "tournaments": [
+                    {
+                        "ccode": "INT",
+                        "leagueId": -1,
+                        "leagueName": "UEFA U19 Championship",
+                        "seasonsWon": [
+                            "2025 Romania"
+                        ],
+                        "seasonsRunnerUp": []
+                    }
+                ]
+            },
+            {
+                "ccode": "NED",
+                "teamId": 8640,
+                "teamName": "PSV Eindhoven",
+                "tournaments": [
+                    {
+                        "ccode": "NED",
+                        "leagueId": 237,
+                        "leagueName": "Super Cup",
+                        "seasonsWon": [
+                            "2025/2026",
+                            "2023/2024"
+                        ],
+                        "seasonsRunnerUp": [
+                            "2024/2025"
+                        ]
+                    },
+                    {
+                        "ccode": "NED",
+                        "leagueId": 57,
+                        "leagueName": "Eredivisie",
+                        "seasonsWon": [
+                            "2024/2025",
+                            "2023/2024"
+                        ],
+                        "seasonsRunnerUp": [
+                            "2022/2023"
+                        ]
+                    }
+                ]
+            },
+            {
+                "ccode": "NED",
+                "teamId": 0,
+                "teamName": "PSV Eindhoven Under 21",
+                "tournaments": [
+                    {
+                        "ccode": "INT",
+                        "leagueId": -1,
+                        "leagueName": "Premier League International Cup",
+                        "seasonsWon": [
+                            "2022/2023"
+                        ],
+                        "seasonsRunnerUp": [
+                            "2023/2024"
+                        ]
+                    }
+                ]
+            }
+        ],
+        "coachTrophies": []
+    },
+    "recentMatches": [
+        {
+            "teamId": 8674,
+            "teamName": "FC Groningen",
+            "opponentTeamId": 6433,
+            "opponentTeamName": "Go Ahead Eagles",
+            "isHomeTeam": false,
+            "id": 4815371,
+            "matchDate": {
+                "utcTime": "2025-12-21T14:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/go-ahead-eagles-vs-fc-groningen/1vy4x4#4815371",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 21,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8674,
+            "teamName": "FC Groningen",
+            "opponentTeamId": 6601,
+            "opponentTeamName": "FC Volendam",
+            "isHomeTeam": true,
+            "id": 4815359,
+            "matchDate": {
+                "utcTime": "2025-12-13T18:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-volendam-vs-fc-groningen/1xgu6s#4815359",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 21,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8674,
+            "teamName": "FC Groningen",
+            "opponentTeamId": 10218,
+            "opponentTeamName": "Excelsior",
+            "isHomeTeam": false,
+            "id": 4815348,
+            "matchDate": {
+                "utcTime": "2025-12-05T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-groningen-vs-excelsior/2y99u8#4815348",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 18,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8674,
+            "teamName": "FC Groningen",
+            "opponentTeamId": 8593,
+            "opponentTeamName": "Ajax",
+            "isHomeTeam": false,
+            "id": 4815336,
+            "matchDate": {
+                "utcTime": "2025-12-02T14:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/ajax-vs-fc-groningen/2grk34#4815336",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8674,
+            "teamName": "FC Groningen",
+            "opponentTeamId": 6413,
+            "opponentTeamName": "PEC Zwolle",
+            "isHomeTeam": true,
+            "id": 4815328,
+            "matchDate": {
+                "utcTime": "2025-11-23T16:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/pec-zwolle-vs-fc-groningen/1vrnxm#4815328",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 8,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8674,
+            "teamName": "FC Groningen",
+            "opponentTeamId": 8464,
+            "opponentTeamName": "NEC Nijmegen",
+            "isHomeTeam": false,
+            "id": 4815322,
+            "matchDate": {
+                "utcTime": "2025-11-09T14:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/nec-nijmegen-vs-fc-groningen/2ffzr1#4815322",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 21,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8674,
+            "teamName": "FC Groningen",
+            "opponentTeamId": 8611,
+            "opponentTeamName": "FC Twente",
+            "isHomeTeam": true,
+            "id": 4815310,
+            "matchDate": {
+                "utcTime": "2025-11-02T14:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-twente-vs-fc-groningen/2gy81d#4815310",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8674,
+            "teamName": "FC Groningen",
+            "opponentTeamId": 8614,
+            "opponentTeamName": "Sparta Rotterdam",
+            "isHomeTeam": false,
+            "id": 4980811,
+            "matchDate": {
+                "utcTime": "2025-10-30T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sparta-rotterdam-vs-fc-groningen/2gzc1y#4980811",
+            "leagueId": 235,
+            "leagueName": "KNVB Cup",
+            "stage": null,
+            "homeScore": 5,
+            "awayScore": 2,
+            "minutesPlayed": 19,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8674,
+            "teamName": "FC Groningen",
+            "opponentTeamId": 6422,
+            "opponentTeamName": "Fortuna Sittard",
+            "isHomeTeam": false,
+            "id": 4815293,
+            "matchDate": {
+                "utcTime": "2025-10-25T16:40:00.000Z"
+            },
+            "matchPageUrl": "/matches/fortuna-sittard-vs-fc-groningen/1vukqm#4815293",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8674,
+            "teamName": "FC Groningen",
+            "opponentTeamId": 8614,
+            "opponentTeamName": "Sparta Rotterdam",
+            "isHomeTeam": true,
+            "id": 4815287,
+            "matchDate": {
+                "utcTime": "2025-10-19T14:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/sparta-rotterdam-vs-fc-groningen/2gzc1y#4815287",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 13,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8674,
+            "teamName": "FC Groningen",
+            "opponentTeamId": 10235,
+            "opponentTeamName": "Feyenoord",
+            "isHomeTeam": true,
+            "id": 4815261,
+            "matchDate": {
+                "utcTime": "2025-09-28T14:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-groningen-vs-feyenoord/2yg5rp#4815261",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 21,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 1,
+            "ratingProps": {
+                "rating": "5.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8674,
+            "teamName": "FC Groningen",
+            "opponentTeamId": 6414,
+            "opponentTeamName": "Telstar",
+            "isHomeTeam": true,
+            "id": 4815251,
+            "matchDate": {
+                "utcTime": "2025-09-20T18:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/telstar-vs-fc-groningen/1vrzkq#4815251",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 25,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8674,
+            "teamName": "FC Groningen",
+            "opponentTeamId": 9908,
+            "opponentTeamName": "FC Utrecht",
+            "isHomeTeam": false,
+            "id": 4815246,
+            "matchDate": {
+                "utcTime": "2025-09-14T14:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-groningen-vs-fc-utrecht/2usstt#4815246",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 12,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8674,
+            "teamName": "FC Groningen",
+            "opponentTeamId": 9791,
+            "opponentTeamName": "Heracles",
+            "isHomeTeam": true,
+            "id": 4815230,
+            "matchDate": {
+                "utcTime": "2025-08-29T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-groningen-vs-heracles/2ticfk#4815230",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 0,
+            "minutesPlayed": 16,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8640,
+            "teamName": "PSV Eindhoven",
+            "opponentTeamId": 8674,
+            "opponentTeamName": "FC Groningen",
+            "isHomeTeam": true,
+            "id": 4815223,
+            "matchDate": {
+                "utcTime": "2025-08-23T18:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/psv-eindhoven-vs-fc-groningen/2h8z5h#4815223",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8640,
+            "teamName": "PSV Eindhoven",
+            "opponentTeamId": 8611,
+            "opponentTeamName": "FC Twente",
+            "isHomeTeam": false,
+            "id": 4815219,
+            "matchDate": {
+                "utcTime": "2025-08-17T14:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-twente-vs-psv-eindhoven/2glmza#4815219",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 455494,
+            "teamName": "Jong PSV",
+            "opponentTeamId": 6660,
+            "opponentTeamName": "FC Emmen",
+            "isHomeTeam": true,
+            "id": 4827870,
+            "matchDate": {
+                "utcTime": "2025-08-11T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-emmen-vs-jong-psv/1d2614yj#4827870",
+            "leagueId": 111,
+            "leagueName": "Eerste Divisie",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 80,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8640,
+            "teamName": "PSV Eindhoven",
+            "opponentTeamId": 8614,
+            "opponentTeamName": "Sparta Rotterdam",
+            "isHomeTeam": true,
+            "id": 4815208,
+            "matchDate": {
+                "utcTime": "2025-08-09T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sparta-rotterdam-vs-psv-eindhoven/2gmqx1#4815208",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 6,
+            "awayScore": 1,
+            "minutesPlayed": 8,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8640,
+            "teamName": "PSV Eindhoven",
+            "opponentTeamId": 6433,
+            "opponentTeamName": "Go Ahead Eagles",
+            "isHomeTeam": true,
+            "id": 4822738,
+            "matchDate": {
+                "utcTime": "2025-08-03T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/go-ahead-eagles-vs-psv-eindhoven/1vn501#4822738",
+            "leagueId": 237,
+            "leagueName": "Super Cup",
+            "stage": "final",
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8640,
+            "teamName": "PSV Eindhoven",
+            "opponentTeamId": 6416,
+            "opponentTeamName": "FC Eindhoven",
+            "isHomeTeam": true,
+            "id": 4892797,
+            "matchDate": {
+                "utcTime": "2025-07-30T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-eindhoven-vs-psv-eindhoven/1vhne0#4892797",
+            "leagueId": 489,
+            "leagueName": "Club Friendlies",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 2,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8640,
+            "teamName": "PSV Eindhoven",
+            "opponentTeamId": 8315,
+            "opponentTeamName": "Athletic Club",
+            "isHomeTeam": true,
+            "id": 4797491,
+            "matchDate": {
+                "utcTime": "2025-07-26T17:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/athletic-club-vs-psv-eindhoven/2dl4mi#4797491",
+            "leagueId": 489,
+            "leagueName": "Club Friendlies",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8640,
+            "teamName": "PSV Eindhoven",
+            "opponentTeamId": 8614,
+            "opponentTeamName": "Sparta Rotterdam",
+            "isHomeTeam": false,
+            "id": 4509017,
+            "matchDate": {
+                "utcTime": "2025-05-18T14:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/sparta-rotterdam-vs-psv-eindhoven/2gmqx1#4509017",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8640,
+            "teamName": "PSV Eindhoven",
+            "opponentTeamId": 9791,
+            "opponentTeamName": "Heracles",
+            "isHomeTeam": true,
+            "id": 4509007,
+            "matchDate": {
+                "utcTime": "2025-05-14T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/psv-eindhoven-vs-heracles/2t4wfz#4509007",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 455494,
+            "teamName": "Jong PSV",
+            "opponentTeamId": 278960,
+            "opponentTeamName": "Jong FC Utrecht",
+            "isHomeTeam": true,
+            "id": 4509487,
+            "matchDate": {
+                "utcTime": "2025-05-09T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/jong-fc-utrecht-vs-jong-psv/3fwjnnxv#4509487",
+            "leagueId": 111,
+            "leagueName": "Eerste Divisie",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8640,
+            "teamName": "PSV Eindhoven",
+            "opponentTeamId": 6422,
+            "opponentTeamName": "Fortuna Sittard",
+            "isHomeTeam": true,
+            "id": 4508988,
+            "matchDate": {
+                "utcTime": "2025-05-03T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fortuna-sittard-vs-psv-eindhoven/1vjl3x#4508988",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 1,
+            "minutesPlayed": 1,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 455494,
+            "teamName": "Jong PSV",
+            "opponentTeamId": 6416,
+            "opponentTeamName": "FC Eindhoven",
+            "isHomeTeam": true,
+            "id": 4509464,
+            "matchDate": {
+                "utcTime": "2025-04-28T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-eindhoven-vs-jong-psv/1d0awt65#4509464",
+            "leagueId": 111,
+            "leagueName": "Eerste Divisie",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8640,
+            "teamName": "PSV Eindhoven",
+            "opponentTeamId": 8611,
+            "opponentTeamName": "FC Twente",
+            "isHomeTeam": false,
+            "id": 4508977,
+            "matchDate": {
+                "utcTime": "2025-04-24T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-twente-vs-psv-eindhoven/2glmza#4508977",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 455494,
+            "teamName": "Jong PSV",
+            "opponentTeamId": 10217,
+            "opponentTeamName": "ADO Den Haag",
+            "isHomeTeam": false,
+            "id": 4509475,
+            "matchDate": {
+                "utcTime": "2025-04-20T14:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/ado-den-haag-vs-jong-psv/1dtgsh7y#4509475",
+            "leagueId": 111,
+            "leagueName": "Eerste Divisie",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 60,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 455494,
+            "teamName": "Jong PSV",
+            "opponentTeamId": 9838,
+            "opponentTeamName": "MVV Maastricht",
+            "isHomeTeam": true,
+            "id": 4509439,
+            "matchDate": {
+                "utcTime": "2025-04-14T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/mvv-maastricht-vs-jong-psv/1dqjhcwg#4509439",
+            "leagueId": 111,
+            "leagueName": "Eerste Divisie",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8640,
+            "teamName": "PSV Eindhoven",
+            "opponentTeamId": 4116,
+            "opponentTeamName": "Almere City FC",
+            "isHomeTeam": true,
+            "id": 4508970,
+            "matchDate": {
+                "utcTime": "2025-04-12T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/almere-city-fc-vs-psv-eindhoven/1cg3n6#4508970",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 5,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 455494,
+            "teamName": "Jong PSV",
+            "opponentTeamId": 681217,
+            "opponentTeamName": "Jong AZ Alkmaar",
+            "isHomeTeam": false,
+            "id": 4509374,
+            "matchDate": {
+                "utcTime": "2025-04-07T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/jong-psv-vs-jong-az-alkmaar/88slrwn1#4509374",
+            "leagueId": 111,
+            "leagueName": "Eerste Divisie",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 455494,
+            "teamName": "Jong PSV",
+            "opponentTeamId": 6601,
+            "opponentTeamName": "FC Volendam",
+            "isHomeTeam": false,
+            "id": 4509433,
+            "matchDate": {
+                "utcTime": "2025-04-04T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-volendam-vs-jong-psv/1d1psqtd#4509433",
+            "leagueId": 111,
+            "leagueName": "Eerste Divisie",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 0,
+            "minutesPlayed": 81,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 455494,
+            "teamName": "Jong PSV",
+            "opponentTeamId": 9835,
+            "opponentTeamName": "FC Den Bosch",
+            "isHomeTeam": true,
+            "id": 4509457,
+            "matchDate": {
+                "utcTime": "2025-03-31T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-den-bosch-vs-jong-psv/1dqinfqs#4509457",
+            "leagueId": 111,
+            "leagueName": "Eerste Divisie",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 4,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8640,
+            "teamName": "PSV Eindhoven",
+            "opponentTeamId": 8593,
+            "opponentTeamName": "Ajax",
+            "isHomeTeam": true,
+            "id": 4508953,
+            "matchDate": {
+                "utcTime": "2025-03-30T14:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/ajax-vs-psv-eindhoven/2gezi1#4508953",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 4,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8640,
+            "teamName": "PSV Eindhoven",
+            "opponentTeamId": 10219,
+            "opponentTeamName": "RKC Waalwijk",
+            "isHomeTeam": false,
+            "id": 4508943,
+            "matchDate": {
+                "utcTime": "2025-03-15T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/psv-eindhoven-vs-rkc-waalwijk/2xvx6a#4508943",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8640,
+            "teamName": "PSV Eindhoven",
+            "opponentTeamId": 9825,
+            "opponentTeamName": "Arsenal",
+            "isHomeTeam": false,
+            "id": 4737560,
+            "matchDate": {
+                "utcTime": "2025-03-12T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/psv-eindhoven-vs-arsenal/2ticgi#4737560",
+            "leagueId": 42,
+            "leagueName": "Champions League Final Stage",
+            "stage": "1/8",
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 455494,
+            "teamName": "Jong PSV",
+            "opponentTeamId": 7781,
+            "opponentTeamName": "TOP Oss",
+            "isHomeTeam": true,
+            "id": 4509385,
+            "matchDate": {
+                "utcTime": "2025-03-10T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/top-oss-vs-jong-psv/1daqus0n#4509385",
+            "leagueId": 111,
+            "leagueName": "Eerste Divisie",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 61,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8640,
+            "teamName": "PSV Eindhoven",
+            "opponentTeamId": 10228,
+            "opponentTeamName": "SC Heerenveen",
+            "isHomeTeam": true,
+            "id": 4508935,
+            "matchDate": {
+                "utcTime": "2025-03-08T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/psv-eindhoven-vs-sc-heerenveen/2xzk6a#4508935",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8640,
+            "teamName": "PSV Eindhoven",
+            "opponentTeamId": 9825,
+            "opponentTeamName": "Arsenal",
+            "isHomeTeam": true,
+            "id": 4737552,
+            "matchDate": {
+                "utcTime": "2025-03-04T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/psv-eindhoven-vs-arsenal/2ticgi#4737552",
+            "leagueId": 42,
+            "leagueName": "Champions League Final Stage",
+            "stage": "1/8",
+            "homeScore": 1,
+            "awayScore": 7,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 455494,
+            "teamName": "Jong PSV",
+            "opponentTeamId": 8526,
+            "opponentTeamName": "De Graafschap",
+            "isHomeTeam": true,
+            "id": 4509410,
+            "matchDate": {
+                "utcTime": "2025-02-28T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/de-graafschap-vs-jong-psv/1dggian4#4509410",
+            "leagueId": 111,
+            "leagueName": "Eerste Divisie",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 66,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8640,
+            "teamName": "PSV Eindhoven",
+            "opponentTeamId": 6433,
+            "opponentTeamName": "Go Ahead Eagles",
+            "isHomeTeam": true,
+            "id": 4728819,
+            "matchDate": {
+                "utcTime": "2025-02-26T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/go-ahead-eagles-vs-psv-eindhoven/1vn501#4728819",
+            "leagueId": 235,
+            "leagueName": "KNVB Cup",
+            "stage": "1/2",
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 455494,
+            "teamName": "Jong PSV",
+            "opponentTeamId": 6631,
+            "opponentTeamName": "FC Dordrecht",
+            "isHomeTeam": true,
+            "id": 4509407,
+            "matchDate": {
+                "utcTime": "2025-02-24T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-dordrecht-vs-jong-psv/1d1y1vua#4509407",
+            "leagueId": 111,
+            "leagueName": "Eerste Divisie",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8640,
+            "teamName": "PSV Eindhoven",
+            "opponentTeamId": 9885,
+            "opponentTeamName": "Juventus",
+            "isHomeTeam": true,
+            "id": 4723905,
+            "matchDate": {
+                "utcTime": "2025-02-19T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/psv-eindhoven-vs-juventus/2u64s0#4723905",
+            "leagueId": 42,
+            "leagueName": "Champions League Final Stage",
+            "stage": "1/16",
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8640,
+            "teamName": "PSV Eindhoven",
+            "opponentTeamId": 9908,
+            "opponentTeamName": "FC Utrecht",
+            "isHomeTeam": true,
+            "id": 4508917,
+            "matchDate": {
+                "utcTime": "2025-02-15T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/psv-eindhoven-vs-fc-utrecht/2uf9rq#4508917",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8640,
+            "teamName": "PSV Eindhoven",
+            "opponentTeamId": 9885,
+            "opponentTeamName": "Juventus",
+            "isHomeTeam": false,
+            "id": 4723904,
+            "matchDate": {
+                "utcTime": "2025-02-11T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/psv-eindhoven-vs-juventus/2u64s0#4723904",
+            "leagueId": 42,
+            "leagueName": "Champions League Final Stage",
+            "stage": "1/16",
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8640,
+            "teamName": "PSV Eindhoven",
+            "opponentTeamId": 8525,
+            "opponentTeamName": "Willem II",
+            "isHomeTeam": true,
+            "id": 4508907,
+            "matchDate": {
+                "utcTime": "2025-02-08T18:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/willem-ii-vs-psv-eindhoven/2fpx23#4508907",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8640,
+            "teamName": "PSV Eindhoven",
+            "opponentTeamId": 10235,
+            "opponentTeamName": "Feyenoord",
+            "isHomeTeam": true,
+            "id": 4715692,
+            "matchDate": {
+                "utcTime": "2025-02-05T18:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/psv-eindhoven-vs-feyenoord/2y2e3u#4715692",
+            "leagueId": 235,
+            "leagueName": "KNVB Cup",
+            "stage": "1/4",
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8640,
+            "teamName": "PSV Eindhoven",
+            "opponentTeamId": 8464,
+            "opponentTeamName": "NEC Nijmegen",
+            "isHomeTeam": false,
+            "id": 4508895,
+            "matchDate": {
+                "utcTime": "2025-02-01T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/nec-nijmegen-vs-psv-eindhoven/2f3ijs#4508895",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 3,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8640,
+            "teamName": "PSV Eindhoven",
+            "opponentTeamId": 8650,
+            "opponentTeamName": "Liverpool",
+            "isHomeTeam": true,
+            "id": 4621554,
+            "matchDate": {
+                "utcTime": "2025-01-29T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/psv-eindhoven-vs-liverpool/2h02pt#4621554",
+            "leagueId": 42,
+            "leagueName": "Champions League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8640,
+            "teamName": "PSV Eindhoven",
+            "opponentTeamId": 9761,
+            "opponentTeamName": "NAC Breda",
+            "isHomeTeam": true,
+            "id": 4508661,
+            "matchDate": {
+                "utcTime": "2025-01-25T18:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/psv-eindhoven-vs-nac-breda/2st242#4508661",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8640,
+            "teamName": "PSV Eindhoven",
+            "opponentTeamId": 8687,
+            "opponentTeamName": "FK Crvena Zvezda",
+            "isHomeTeam": false,
+            "id": 4621632,
+            "matchDate": {
+                "utcTime": "2025-01-21T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/psv-eindhoven-vs-fk-crvena-zvezda/2hdswn#4621632",
+            "leagueId": 42,
+            "leagueName": "Champions League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 3,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8640,
+            "teamName": "PSV Eindhoven",
+            "opponentTeamId": 6413,
+            "opponentTeamName": "PEC Zwolle",
+            "isHomeTeam": false,
+            "id": 4508650,
+            "matchDate": {
+                "utcTime": "2025-01-18T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/pec-zwolle-vs-psv-eindhoven/1vgojf#4508650",
+            "leagueId": 57,
+            "leagueName": "Eredivisie",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8640,
+            "teamName": "PSV Eindhoven",
+            "opponentTeamId": 10218,
+            "opponentTeamName": "Excelsior",
+            "isHomeTeam": true,
+            "id": 4696030,
+            "matchDate": {
+                "utcTime": "2025-01-14T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/psv-eindhoven-vs-excelsior/2xvimf#4696030",
+            "leagueId": 235,
+            "leagueName": "KNVB Cup",
+            "stage": "1/8",
+            "homeScore": 5,
+            "awayScore": 4,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 455494,
+            "teamName": "Jong PSV",
+            "opponentTeamId": 6414,
+            "opponentTeamName": "Telstar",
+            "isHomeTeam": false,
+            "id": 4509343,
+            "matchDate": {
+                "utcTime": "2025-01-12T12:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/telstar-vs-jong-psv/1d0ad0cg#4509343",
+            "leagueId": 111,
+            "leagueName": "Eerste Divisie",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 62,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 1426704,
+                        "teamId": 8640,
+                        "team": "PSV Eindhoven",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        },
+                        "startDate": "2026-07-01T00:00:00",
+                        "endDate": null,
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1426704,
+                        "teamId": 8674,
+                        "team": "FC Groningen",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2025-08-28T00:00:00",
+                        "endDate": "2026-06-30T00:00:00",
+                        "active": true,
+                        "role": null,
+                        "appearances": "12",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1426704,
+                        "teamId": 8640,
+                        "team": "PSV Eindhoven",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2023-05-05T00:00:00",
+                        "endDate": "2025-08-28T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "11",
+                        "goals": "0",
+                        "assists": "2",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1426704,
+                        "teamId": 455494,
+                        "team": "Jong PSV",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2022-12-14T00:00:00",
+                        "endDate": "2025-08-28T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "48",
+                        "goals": "5",
+                        "assists": "9",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "12",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.2"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 57,
+                                "leagueName": "Eredivisie",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27131,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "11",
+                                "rating": {
+                                    "rating": "6.2"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 235,
+                                "leagueName": "KNVB Cup",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 28512,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.2"
+                                }
+                            }
+                        ],
+                        "teamId": 8674,
+                        "team": "FC Groningen",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.2"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 57,
+                                "leagueName": "Eredivisie",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27131,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.2"
+                                }
+                            }
+                        ],
+                        "teamId": 8640,
+                        "team": "PSV Eindhoven",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "7",
+                        "goals": "0",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 57,
+                                "leagueName": "Eredivisie",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23691,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 235,
+                                "leagueName": "KNVB Cup",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 24234,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "7.3"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 42,
+                                "leagueName": "Champions League",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 24110,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            }
+                        ],
+                        "teamId": 8640,
+                        "team": "PSV Eindhoven",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "7.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 57,
+                                "leagueName": "Eredivisie",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 21111,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "7.5"
+                                }
+                            }
+                        ],
+                        "teamId": 8640,
+                        "team": "PSV Eindhoven",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "8.0"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 111,
+                                "leagueName": "Eerste Divisie",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27206,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "8.0"
+                                }
+                            }
+                        ],
+                        "teamId": 455494,
+                        "team": "Jong PSV",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "21",
+                        "goals": "1",
+                        "assists": "3",
+                        "rating": {
+                            "rating": "7.0"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 111,
+                                "leagueName": "Eerste Divisie",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23696,
+                                "goals": "1",
+                                "assists": "3",
+                                "appearances": "21",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            }
+                        ],
+                        "teamId": 455494,
+                        "team": "Jong PSV",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "26",
+                        "goals": "4",
+                        "assists": "5",
+                        "rating": {
+                            "rating": "7.2"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 111,
+                                "leagueName": "Eerste Divisie",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 21112,
+                                "goals": "4",
+                                "assists": "5",
+                                "appearances": "26",
+                                "rating": {
+                                    "rating": "7.2"
+                                }
+                            }
+                        ],
+                        "teamId": 455494,
+                        "team": "Jong PSV",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            },
+            "youth": {
+                "teamEntries": [
+                    {
+                        "participantId": 1426704,
+                        "teamId": -1,
+                        "team": "PSV Eindhoven Under 21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2022-12-04T00:00:00",
+                        "endDate": "2025-08-28T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "8",
+                        "goals": "0",
+                        "assists": "1",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1426704,
+                        "teamId": 394208,
+                        "team": "PSV Eindhoven U19",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2023-09-19T00:00:00",
+                        "endDate": "2024-01-11T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "4",
+                        "goals": "0",
+                        "assists": "1",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "4",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Premier League International Cup",
+                                "seasonName": "2024/2025",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": -1,
+                        "team": "PSV Eindhoven Under 21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Premier League International Cup",
+                                "seasonName": "2023/2024",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": -1,
+                        "team": "PSV Eindhoven Under 21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "1",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Premier League International Cup",
+                                "seasonName": "2022/2023",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": -1,
+                        "team": "PSV Eindhoven Under 21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "4",
+                        "goals": "0",
+                        "assists": "1",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9741,
+                                "leagueName": "UEFA Youth League",
+                                "seasonName": "2023/2024",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 394208,
+                        "team": "PSV Eindhoven U19",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            },
+            "national team": {
+                "teamEntries": [
+                    {
+                        "participantId": 1426704,
+                        "teamId": 6635,
+                        "team": "Netherlands U21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2025-09-01T00:00:00",
+                        "endDate": "2025-10-03T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1426704,
+                        "teamId": 204262,
+                        "team": "Netherlands U19",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2023-09-10T00:00:00",
+                        "endDate": "2025-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "23",
+                        "goals": "2",
+                        "assists": "1",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1426704,
+                        "teamId": 5940,
+                        "team": "Netherlands U17",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2022-10-18T00:00:00",
+                        "endDate": "2023-10-18T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "7",
+                        "goals": "2",
+                        "assists": "2",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1426704,
+                        "teamId": -1,
+                        "team": "Netherlands Under 16",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2022-04-04T00:00:00",
+                        "endDate": "2023-05-19T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025",
+                        "appearances": "10",
+                        "goals": "0",
+                        "assists": "1",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 287,
+                                "leagueName": "UEFA U19 Championship",
+                                "seasonName": "2025",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "UEFA U19 Championship Qualificat",
+                                "seasonName": "2025",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 204262,
+                        "team": "Netherlands U19",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024",
+                        "appearances": "4",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueName": "U19 National Team Friendlies",
+                                "seasonName": "2024",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 204262,
+                        "team": "Netherlands U19",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023",
+                        "appearances": "9",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueName": "U19 National Team Friendlies",
+                                "seasonName": "2023",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "UEFA U19 Championship Qualificat",
+                                "seasonName": "2023/2024",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "undefined",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 204262,
+                        "team": "Netherlands U19",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023",
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 301,
+                                "leagueName": "UEFA U17 Championship",
+                                "seasonName": "2023",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5940,
+                        "team": "Netherlands U17",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022",
+                        "appearances": "4",
+                        "goals": "2",
+                        "assists": "2",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueName": "U17 National Team Friendlies",
+                                "seasonName": "2022",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "2",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "UEFA U17 Championship Qualificat",
+                                "seasonName": "2022/2023",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "undefined",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5940,
+                        "team": "Netherlands U17",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueName": "U16 National Team Friendlies",
+                                "seasonName": "2022",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": -1,
+                        "team": "Netherlands Under 16",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_midfielders",
+        "title": "Stats compared to other midfielders",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.97
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.02
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.38
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.42
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.96
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "tygo-land",
+        "pageurl": "/players/1426704/tygo-land",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Tygo Land?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tygo Land is 19 years old. Born on Wed Jan 11 2006."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Tygo Land?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tygo Land is 168 cm tall. Or 5 ft 6.1 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Tygo Land born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tygo Land was born Wed Jan 11 2006 and is now 19 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Tygo Land's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tygo Land's preferred foot is right."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Tygo Land's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tygo Land's transfer value is estimated to be around €2.3M."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Tygo Land from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tygo Land is from Netherlands."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Tygo Land scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tygo Land has scored 0 goals in the Eredivisie."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Tygo Land",
+            "birthDate": "2006-01-11T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/1426704/tygo-land",
+            "nationality": {
+                "@type": "Country",
+                "name": "Netherlands"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "FC Groningen (on loan)"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "168"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "65"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Eredivisie 2025/2026",
+                    "item": "https://www.fotmob.com/leagues/57/overview/eredivisie-20252026"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "FC Groningen (on loan)",
+                    "item": "https://www.fotmob.com/teams/8674/overview/fc-groningen-loan"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Tygo Land",
+                    "item": "https://www.fotmob.com/leagues/1426704/overview/tygo-land"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025/2026",
+            "tournaments": [
+                {
+                    "name": "Eredivisie",
+                    "tournamentId": 57,
+                    "entryId": "0-0"
+                },
+                {
+                    "name": "Eerste Divisie",
+                    "tournamentId": 111,
+                    "entryId": "0-1"
+                },
+                {
+                    "name": "KNVB Cup",
+                    "tournamentId": 235,
+                    "entryId": "0-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024/2025",
+            "tournaments": [
+                {
+                    "name": "Eredivisie",
+                    "tournamentId": 57,
+                    "entryId": "1-0"
+                },
+                {
+                    "name": "Eerste Divisie",
+                    "tournamentId": 111,
+                    "entryId": "1-1"
+                },
+                {
+                    "name": "KNVB Cup",
+                    "tournamentId": 235,
+                    "entryId": "1-2"
+                },
+                {
+                    "name": "Champions League",
+                    "tournamentId": 42,
+                    "entryId": "1-3"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023/2024",
+            "tournaments": [
+                {
+                    "name": "Eredivisie",
+                    "tournamentId": 57,
+                    "entryId": "2-0"
+                },
+                {
+                    "name": "Eerste Divisie",
+                    "tournamentId": 111,
+                    "entryId": "2-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022/2023",
+            "tournaments": [
+                {
+                    "name": "Eredivisie",
+                    "tournamentId": 57,
+                    "entryId": "3-0"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2848902133,
+                "playerName": "Tygo Land",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8674,
+                "playerId": 1426704,
+                "x": 84.6247572816,
+                "y": 35.75375,
+                "min": 90,
+                "minAdded": 3,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 29.21142857,
+                "goalCrossedZ": 6.8787586344,
+                "expectedGoals": 0.0579266101121902,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.47145914535511,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.372160172505209
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8674,
+                "awayTeamId": 6414,
+                "homeTeamName": "FC Groningen",
+                "awayTeamName": "Telstar",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4815251,
+                "matchDate": "2025-09-20T16:45:00Z",
+                "teamColor": "#008850",
+                "teamColorDark": "#008850"
+            },
+            {
+                "id": 2852978147,
+                "playerName": "Tygo Land",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8674,
+                "playerId": 1426704,
+                "x": 82.03446602,
+                "y": 31.56,
+                "min": 72,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 92.3,
+                "blockedY": 32.78,
+                "goalCrossedY": 34.38125,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0410184152424336,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.899140211640211,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8674,
+                "awayTeamId": 10235,
+                "homeTeamName": "FC Groningen",
+                "awayTeamName": "Feyenoord",
+                "homeScore": 0,
+                "awayScore": 1,
+                "matchId": 4815261,
+                "matchDate": "2025-09-28T12:30:00Z",
+                "teamColor": "#008850",
+                "teamColorDark": "#008850"
+            },
+            {
+                "id": 2875969327,
+                "playerName": "Tygo Land",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8674,
+                "playerId": 1426704,
+                "x": 94.2894736826,
+                "y": 30.28,
+                "min": 87,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 98.9210526314,
+                "blockedY": 31.4075,
+                "goalCrossedY": 33.31375,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.204556867480278,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.18154761904762,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8674,
+                "awayTeamId": 6413,
+                "homeTeamName": "FC Groningen",
+                "awayTeamName": "PEC Zwolle",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4815328,
+                "matchDate": "2025-11-23T15:45:00Z",
+                "teamColor": "#008850",
+                "teamColorDark": "#008850"
+            },
+            {
+                "id": 2883030443,
+                "playerName": "Tygo Land",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8674,
+                "playerId": 1426704,
+                "x": 79.782038836,
+                "y": 26.69,
+                "min": 86,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 84.0616504856,
+                "blockedY": 31.255,
+                "goalCrossedY": 39.881190477,
+                "goalCrossedZ": 1.9648420956,
+                "expectedGoals": 0.0254281293600798,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.110223024625e-16,
+                    "y": 0.334089178591316,
+                    "zoomRatio": 0.642727015012135
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8674,
+                "awayTeamId": 6601,
+                "homeTeamName": "FC Groningen",
+                "awayTeamName": "FC Volendam",
+                "homeScore": 3,
+                "awayScore": 0,
+                "matchId": 4815359,
+                "matchDate": "2025-12-13T17:45:00Z",
+                "teamColor": "#008850",
+                "teamColorDark": "#008850"
+            }
+        ],
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.196,
+                    "percentileRank": 16.02708803611738,
+                    "percentileRankPer90": 16.02708803611738,
+                    "statFormat": "fraction",
+                    "statValue": "6.20",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 12,
+                    "percentileRank": 47.855530474040634,
+                    "percentileRankPer90": 47.855530474040634,
+                    "statFormat": "number",
+                    "statValue": "12",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 28.66817155756208,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "229",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

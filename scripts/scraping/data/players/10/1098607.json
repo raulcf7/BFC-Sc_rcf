@@ -1,0 +1,3620 @@
+{
+    "id": 1098607,
+    "name": "Jake O'Brien",
+    "birthDate": {
+        "utcTime": "2001-05-15T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2028-06-30T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 8668,
+        "teamName": "Everton",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#0035b8",
+            "colorAlternate": "#0051d6",
+            "colorAway": "#dbcb98",
+            "colorAwayAlternate": "#FEEDB8"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Right Back",
+                    "key": "rightback"
+                },
+                "strPosShort": {
+                    "label": "RB",
+                    "key": "rightback_short"
+                },
+                "occurences": 35,
+                "position": "32",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.74
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Center Back",
+                    "key": "centerback"
+                },
+                "strPosShort": {
+                    "label": "CB",
+                    "key": "centerback_short"
+                },
+                "occurences": 15,
+                "position": "33",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.74,
+                    "ratio": 0.49411764705882355
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Central Midfielder",
+                    "key": "centermidfielder"
+                },
+                "strPosShort": {
+                    "label": "CM",
+                    "key": "centermidfielder_short"
+                },
+                "occurences": 1,
+                "position": "74",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            }
+        ],
+        "primaryPosition": {
+            "label": "Right Back",
+            "key": "rightback"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Center Back",
+                "key": "centerback"
+            }
+        ]
+    },
+    "injuryInformation": null,
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 197,
+                "key": null,
+                "fallback": "197 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 15,
+                "options": {},
+                "key": null,
+                "fallback": 15
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 24,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "24"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "right",
+                "fallback": "Right"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Ireland"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "IRL"
+            },
+            "countryCode": "IRL"
+        },
+        {
+            "value": {
+                "numberValue": 24025629,
+                "key": null,
+                "fallback": "€24M"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1845936000000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2028-06-30T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 47,
+        "leagueName": "Premier League",
+        "season": "2025/2026",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 0
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 1
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 18
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 20
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 1670
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 6.73
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 1
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": {
+        "playerTrophies": [
+            {
+                "ccode": "BEL",
+                "teamId": 9992,
+                "teamName": "RWDM Brussels",
+                "tournaments": [
+                    {
+                        "ccode": "BEL",
+                        "leagueId": -1,
+                        "leagueName": "Challenger Pro League",
+                        "seasonsWon": [
+                            "2022/2023"
+                        ],
+                        "seasonsRunnerUp": []
+                    }
+                ]
+            }
+        ],
+        "coachTrophies": []
+    },
+    "recentMatches": [
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 9937,
+            "opponentTeamName": "Brentford",
+            "isHomeTeam": true,
+            "id": 4813568,
+            "matchDate": {
+                "utcTime": "2026-01-04T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/everton-vs-brentford/2v1yu4#4813568",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 4,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 10203,
+            "opponentTeamName": "Nottingham Forest",
+            "isHomeTeam": false,
+            "id": 4813562,
+            "matchDate": {
+                "utcTime": "2025-12-30T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/everton-vs-nottingham-forest/2y0rvk#4813562",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 8191,
+            "opponentTeamName": "Burnley",
+            "isHomeTeam": false,
+            "id": 4813547,
+            "matchDate": {
+                "utcTime": "2025-12-27T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/burnley-vs-everton/2cmc8m#4813547",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 9825,
+            "opponentTeamName": "Arsenal",
+            "isHomeTeam": true,
+            "id": 4813538,
+            "matchDate": {
+                "utcTime": "2025-12-20T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/everton-vs-arsenal/2ttfpg#4813538",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 8455,
+            "opponentTeamName": "Chelsea",
+            "isHomeTeam": false,
+            "id": 4813528,
+            "matchDate": {
+                "utcTime": "2025-12-13T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/chelsea-vs-everton/2fahgy#4813528",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 10203,
+            "opponentTeamName": "Nottingham Forest",
+            "isHomeTeam": true,
+            "id": 4813518,
+            "matchDate": {
+                "utcTime": "2025-12-06T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/everton-vs-nottingham-forest/2y0rvk#4813518",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 8678,
+            "opponentTeamName": "AFC Bournemouth",
+            "isHomeTeam": false,
+            "id": 4813505,
+            "matchDate": {
+                "utcTime": "2025-12-02T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/everton-vs-afc-bournemouth/2hkv2h#4813505",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 10261,
+            "opponentTeamName": "Newcastle United",
+            "isHomeTeam": true,
+            "id": 4813499,
+            "matchDate": {
+                "utcTime": "2025-11-29T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/everton-vs-newcastle-united/2yo9qd#4813499",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 4,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 10260,
+            "opponentTeamName": "Manchester United",
+            "isHomeTeam": false,
+            "id": 4813492,
+            "matchDate": {
+                "utcTime": "2025-11-24T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/everton-vs-manchester-united/2ynv4k#4813492",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 80,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5791,
+            "teamName": "Ireland",
+            "opponentTeamId": 8565,
+            "opponentTeamName": "Hungary",
+            "isHomeTeam": false,
+            "id": 4689361,
+            "matchDate": {
+                "utcTime": "2025-11-16T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/ireland-vs-hungary/1pd007#4689361",
+            "leagueId": 10195,
+            "leagueName": "World Cup Qualification UEFA 1st Round Grp. F",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 3,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5791,
+            "teamName": "Ireland",
+            "opponentTeamId": 8361,
+            "opponentTeamName": "Portugal",
+            "isHomeTeam": true,
+            "id": 4689360,
+            "matchDate": {
+                "utcTime": "2025-11-13T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/ireland-vs-portugal/1nmo31#4689360",
+            "leagueId": 10195,
+            "leagueName": "World Cup Qualification UEFA 1st Round Grp. F",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 9879,
+            "opponentTeamName": "Fulham",
+            "isHomeTeam": true,
+            "id": 4813479,
+            "matchDate": {
+                "utcTime": "2025-11-08T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/everton-vs-fulham/2uevfp#4813479",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 1,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 8472,
+            "opponentTeamName": "Sunderland",
+            "isHomeTeam": false,
+            "id": 4813472,
+            "matchDate": {
+                "utcTime": "2025-11-03T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sunderland-vs-everton/2fgq72#4813472",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 83,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 8586,
+            "opponentTeamName": "Tottenham Hotspur",
+            "isHomeTeam": true,
+            "id": 4813460,
+            "matchDate": {
+                "utcTime": "2025-10-26T17:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/tottenham-hotspur-vs-everton/2gmqxt#4813460",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 66,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 8456,
+            "opponentTeamName": "Manchester City",
+            "isHomeTeam": false,
+            "id": 4813450,
+            "matchDate": {
+                "utcTime": "2025-10-18T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/manchester-city-vs-everton/2fauom#4813450",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5791,
+            "teamName": "Ireland",
+            "opponentTeamId": 6583,
+            "opponentTeamName": "Armenia",
+            "isHomeTeam": true,
+            "id": 4689357,
+            "matchDate": {
+                "utcTime": "2025-10-14T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/ireland-vs-armenia/19l6c4#4689357",
+            "leagueId": 10195,
+            "leagueName": "World Cup Qualification UEFA 1st Round Grp. F",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5791,
+            "teamName": "Ireland",
+            "opponentTeamId": 8361,
+            "opponentTeamName": "Portugal",
+            "isHomeTeam": false,
+            "id": 4689356,
+            "matchDate": {
+                "utcTime": "2025-10-11T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/ireland-vs-portugal/1nmo31#4689356",
+            "leagueId": 10195,
+            "leagueName": "World Cup Qualification UEFA 1st Round Grp. F",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 9826,
+            "opponentTeamName": "Crystal Palace",
+            "isHomeTeam": true,
+            "id": 4813440,
+            "matchDate": {
+                "utcTime": "2025-10-05T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/everton-vs-crystal-palace/2tttz7#4813440",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 8654,
+            "opponentTeamName": "West Ham United",
+            "isHomeTeam": true,
+            "id": 4813429,
+            "matchDate": {
+                "utcTime": "2025-09-29T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/west-ham-united-vs-everton/2hby1v#4813429",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 8602,
+            "opponentTeamName": "Wolverhampton Wanderers",
+            "isHomeTeam": false,
+            "id": 4945940,
+            "matchDate": {
+                "utcTime": "2025-09-23T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/wolverhampton-wanderers-vs-everton/2gso21#4945940",
+            "leagueId": 133,
+            "leagueName": "EFL Cup",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 8650,
+            "opponentTeamName": "Liverpool",
+            "isHomeTeam": false,
+            "id": 4813420,
+            "matchDate": {
+                "utcTime": "2025-09-20T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/liverpool-vs-everton/2hagld#4813420",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 10252,
+            "opponentTeamName": "Aston Villa",
+            "isHomeTeam": true,
+            "id": 4813410,
+            "matchDate": {
+                "utcTime": "2025-09-13T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/everton-vs-aston-villa/2ykmb4#4813410",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5791,
+            "teamName": "Ireland",
+            "opponentTeamId": 6583,
+            "opponentTeamName": "Armenia",
+            "isHomeTeam": false,
+            "id": 4689353,
+            "matchDate": {
+                "utcTime": "2025-09-09T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/ireland-vs-armenia/19l6c4#4689353",
+            "leagueId": 10195,
+            "leagueName": "World Cup Qualification UEFA 1st Round Grp. F",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5791,
+            "teamName": "Ireland",
+            "opponentTeamId": 8565,
+            "opponentTeamName": "Hungary",
+            "isHomeTeam": true,
+            "id": 4689352,
+            "matchDate": {
+                "utcTime": "2025-09-06T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/ireland-vs-hungary/1pd007#4689352",
+            "leagueId": 10195,
+            "leagueName": "World Cup Qualification UEFA 1st Round Grp. F",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 8602,
+            "opponentTeamName": "Wolverhampton Wanderers",
+            "isHomeTeam": false,
+            "id": 4813404,
+            "matchDate": {
+                "utcTime": "2025-08-30T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/wolverhampton-wanderers-vs-everton/2gso21#4813404",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 9818,
+            "opponentTeamName": "Mansfield Town",
+            "isHomeTeam": true,
+            "id": 4927192,
+            "matchDate": {
+                "utcTime": "2025-08-27T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/everton-vs-mansfield-town/2tqntz#4927192",
+            "leagueId": 133,
+            "leagueName": "EFL Cup",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 3,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 10204,
+            "opponentTeamName": "Brighton & Hove Albion",
+            "isHomeTeam": true,
+            "id": 4813390,
+            "matchDate": {
+                "utcTime": "2025-08-24T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/everton-vs-brighton-hove-albion/2y16fs#4813390",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 8463,
+            "opponentTeamName": "Leeds United",
+            "isHomeTeam": false,
+            "id": 4813383,
+            "matchDate": {
+                "utcTime": "2025-08-18T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/leeds-united-vs-everton/2fdf72#4813383",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 8686,
+            "opponentTeamName": "Roma",
+            "isHomeTeam": true,
+            "id": 4811180,
+            "matchDate": {
+                "utcTime": "2025-08-09T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/everton-vs-roma/2hnu6d#4811180",
+            "leagueId": 489,
+            "leagueName": "Club Friendlies",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 10260,
+            "opponentTeamName": "Manchester United",
+            "isHomeTeam": false,
+            "id": 4772689,
+            "matchDate": {
+                "utcTime": "2025-08-03T23:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/everton-vs-manchester-united/2ynv4k#4772689",
+            "leagueId": 489,
+            "leagueName": "Premier League Summer Series",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 8654,
+            "opponentTeamName": "West Ham United",
+            "isHomeTeam": false,
+            "id": 4772690,
+            "matchDate": {
+                "utcTime": "2025-07-31T00:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/west-ham-united-vs-everton/2hby1v#4772690",
+            "leagueId": 489,
+            "leagueName": "Premier League Summer Series",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 8678,
+            "opponentTeamName": "AFC Bournemouth",
+            "isHomeTeam": true,
+            "id": 4772684,
+            "matchDate": {
+                "utcTime": "2025-07-26T22:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/everton-vs-afc-bournemouth/2hkv2h#4772684",
+            "leagueId": 489,
+            "leagueName": "Premier League Summer Series",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5791,
+            "teamName": "Ireland",
+            "opponentTeamId": 5792,
+            "opponentTeamName": "Luxembourg",
+            "isHomeTeam": false,
+            "id": 4762576,
+            "matchDate": {
+                "utcTime": "2025-06-10T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/ireland-vs-luxembourg/13y2gw#4762576",
+            "leagueId": 114,
+            "leagueName": "Friendlies",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5791,
+            "teamName": "Ireland",
+            "opponentTeamId": 6395,
+            "opponentTeamName": "Senegal",
+            "isHomeTeam": true,
+            "id": 4762575,
+            "matchDate": {
+                "utcTime": "2025-06-06T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/ireland-vs-senegal/187ore#4762575",
+            "leagueId": 114,
+            "leagueName": "Friendlies",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 23,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 10261,
+            "opponentTeamName": "Newcastle United",
+            "isHomeTeam": false,
+            "id": 4506598,
+            "matchDate": {
+                "utcTime": "2025-05-25T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/everton-vs-newcastle-united/2yo9qd#4506598",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 8466,
+            "opponentTeamName": "Southampton",
+            "isHomeTeam": true,
+            "id": 4506589,
+            "matchDate": {
+                "utcTime": "2025-05-18T13:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/southampton-vs-everton/2feiut#4506589",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 9902,
+            "opponentTeamName": "Ipswich Town",
+            "isHomeTeam": true,
+            "id": 4506568,
+            "matchDate": {
+                "utcTime": "2025-05-03T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/everton-vs-ipswich-town/2uo0th#4506568",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 8455,
+            "opponentTeamName": "Chelsea",
+            "isHomeTeam": false,
+            "id": 4506556,
+            "matchDate": {
+                "utcTime": "2025-04-26T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/chelsea-vs-everton/2fahgy#4506556",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 8456,
+            "opponentTeamName": "Manchester City",
+            "isHomeTeam": true,
+            "id": 4506546,
+            "matchDate": {
+                "utcTime": "2025-04-19T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/manchester-city-vs-everton/2fauom#4506546",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 10203,
+            "opponentTeamName": "Nottingham Forest",
+            "isHomeTeam": false,
+            "id": 4506390,
+            "matchDate": {
+                "utcTime": "2025-04-12T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/everton-vs-nottingham-forest/2y0rvk#4506390",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 9825,
+            "opponentTeamName": "Arsenal",
+            "isHomeTeam": true,
+            "id": 4506376,
+            "matchDate": {
+                "utcTime": "2025-04-05T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/everton-vs-arsenal/2ttfpg#4506376",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 8650,
+            "opponentTeamName": "Liverpool",
+            "isHomeTeam": false,
+            "id": 4506372,
+            "matchDate": {
+                "utcTime": "2025-04-02T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/liverpool-vs-everton/2hagld#4506372",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5791,
+            "teamName": "Ireland",
+            "opponentTeamId": 10150,
+            "opponentTeamName": "Bulgaria",
+            "isHomeTeam": true,
+            "id": 4679412,
+            "matchDate": {
+                "utcTime": "2025-03-23T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/ireland-vs-bulgaria/23nkzy#4679412",
+            "leagueId": 10718,
+            "leagueName": "UEFA Nations League B Qualification",
+            "stage": "final",
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5791,
+            "teamName": "Ireland",
+            "opponentTeamId": 10150,
+            "opponentTeamName": "Bulgaria",
+            "isHomeTeam": false,
+            "id": 4679411,
+            "matchDate": {
+                "utcTime": "2025-03-20T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/ireland-vs-bulgaria/23nkzy#4679411",
+            "leagueId": 10718,
+            "leagueName": "UEFA Nations League B Qualification",
+            "stage": "final",
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 11,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 8654,
+            "opponentTeamName": "West Ham United",
+            "isHomeTeam": true,
+            "id": 4506356,
+            "matchDate": {
+                "utcTime": "2025-03-15T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/west-ham-united-vs-everton/2hby1v#4506356",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 8602,
+            "opponentTeamName": "Wolverhampton Wanderers",
+            "isHomeTeam": false,
+            "id": 4506352,
+            "matchDate": {
+                "utcTime": "2025-03-08T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/wolverhampton-wanderers-vs-everton/2gso21#4506352",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 9937,
+            "opponentTeamName": "Brentford",
+            "isHomeTeam": false,
+            "id": 4506333,
+            "matchDate": {
+                "utcTime": "2025-02-26T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/everton-vs-brentford/2v1yu4#4506333",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 10260,
+            "opponentTeamName": "Manchester United",
+            "isHomeTeam": true,
+            "id": 4506636,
+            "matchDate": {
+                "utcTime": "2025-02-22T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/everton-vs-manchester-united/2ynv4k#4506636",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 9826,
+            "opponentTeamName": "Crystal Palace",
+            "isHomeTeam": false,
+            "id": 4506625,
+            "matchDate": {
+                "utcTime": "2025-02-15T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/everton-vs-crystal-palace/2tttz7#4506625",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 8650,
+            "opponentTeamName": "Liverpool",
+            "isHomeTeam": true,
+            "id": 4506436,
+            "matchDate": {
+                "utcTime": "2025-02-12T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/liverpool-vs-everton/2hagld#4506436",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 8678,
+            "opponentTeamName": "AFC Bournemouth",
+            "isHomeTeam": true,
+            "id": 4710577,
+            "matchDate": {
+                "utcTime": "2025-02-08T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/everton-vs-afc-bournemouth/2hkv2h#4710577",
+            "leagueId": 132,
+            "leagueName": "FA Cup",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 8197,
+            "opponentTeamName": "Leicester City",
+            "isHomeTeam": true,
+            "id": 4506617,
+            "matchDate": {
+                "utcTime": "2025-02-01T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/leicester-city-vs-everton/2coib1#4506617",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 10204,
+            "opponentTeamName": "Brighton & Hove Albion",
+            "isHomeTeam": false,
+            "id": 4506605,
+            "matchDate": {
+                "utcTime": "2025-01-25T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/everton-vs-brighton-hove-albion/2y16fs#4506605",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 8586,
+            "opponentTeamName": "Tottenham Hotspur",
+            "isHomeTeam": true,
+            "id": 4506526,
+            "matchDate": {
+                "utcTime": "2025-01-19T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/tottenham-hotspur-vs-everton/2gmqxt#4506526",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 88,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 10252,
+            "opponentTeamName": "Aston Villa",
+            "isHomeTeam": true,
+            "id": 4506515,
+            "matchDate": {
+                "utcTime": "2025-01-15T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/everton-vs-aston-villa/2ykmb4#4506515",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 7,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8668,
+            "teamName": "Everton",
+            "opponentTeamId": 8677,
+            "opponentTeamName": "Peterborough United",
+            "isHomeTeam": true,
+            "id": 4684093,
+            "matchDate": {
+                "utcTime": "2025-01-09T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/everton-vs-peterborough-united/2hkhom#4684093",
+            "leagueId": 132,
+            "leagueName": "FA Cup",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 1098607,
+                        "teamId": 8668,
+                        "team": "Everton",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2024-07-30T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "46",
+                        "goals": "2",
+                        "assists": "2",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1098607,
+                        "teamId": 9748,
+                        "team": "Lyon",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2023-08-15T00:00:00",
+                        "endDate": "2024-07-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "32",
+                        "goals": "5",
+                        "assists": "2",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1098607,
+                        "teamId": 9826,
+                        "team": "Crystal Palace",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        },
+                        "startDate": "2023-07-01T00:00:00",
+                        "endDate": "2023-08-09T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1098607,
+                        "teamId": 9992,
+                        "team": "RWDM Brussels",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2022-08-27T00:00:00",
+                        "endDate": "2023-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "31",
+                        "goals": "3",
+                        "assists": "1",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1098607,
+                        "teamId": 9826,
+                        "team": "Crystal Palace",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        },
+                        "startDate": "2022-07-11T00:00:00",
+                        "endDate": "2022-08-01T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1098607,
+                        "teamId": 9795,
+                        "team": "Swindon Town",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2022-01-04T00:00:00",
+                        "endDate": "2022-05-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "21",
+                        "goals": "0",
+                        "assists": "2",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1098607,
+                        "teamId": 2201,
+                        "team": "Cork City",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2019-07-01T00:00:00",
+                        "endDate": "2021-02-03T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "10",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "22",
+                        "goals": "0",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.7"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 47,
+                                "leagueName": "Premier League",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27110,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "20",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 133,
+                                "leagueName": "EFL Cup",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27199,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            }
+                        ],
+                        "teamId": 8668,
+                        "team": "Everton",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "24",
+                        "goals": "2",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "7.1"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 47,
+                                "leagueName": "Premier League",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23685,
+                                "goals": "2",
+                                "assists": "0",
+                                "appearances": "20",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 132,
+                                "leagueName": "FA Cup",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 24289,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "7.6"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 133,
+                                "leagueName": "EFL Cup",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23747,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "7.4"
+                                }
+                            }
+                        ],
+                        "teamId": 8668,
+                        "team": "Everton",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "32",
+                        "goals": "5",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "7.0"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 53,
+                                "leagueName": "Ligue 1",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 20868,
+                                "goals": "4",
+                                "assists": "2",
+                                "appearances": "27",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 134,
+                                "leagueName": "Coupe de France",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 22192,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": "7.4"
+                                }
+                            }
+                        ],
+                        "teamId": 9748,
+                        "team": "Lyon",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "31",
+                        "goals": "3",
+                        "assists": "1",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 264,
+                                "leagueName": "First Division B",
+                                "seasonName": "2022/2023",
+                                "tournamentId": -1,
+                                "goals": "3",
+                                "assists": "1",
+                                "appearances": "30",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 149,
+                                "leagueName": "Cup",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 18288,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9992,
+                        "team": "RWDM Brussels",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2021/2022",
+                        "appearances": "21",
+                        "goals": "0",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 109,
+                                "leagueName": "League Two",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16393,
+                                "goals": "0",
+                                "assists": "2",
+                                "appearances": "21",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            }
+                        ],
+                        "teamId": 9795,
+                        "team": "Swindon Town",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2020",
+                        "appearances": "9",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 126,
+                                "leagueName": "Premier Division",
+                                "seasonName": "2020",
+                                "tournamentId": 14854,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "8",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 219,
+                                "leagueName": "FAI Cup",
+                                "seasonName": "2020",
+                                "tournamentId": 15330,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 2201,
+                        "team": "Cork City",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2019",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 126,
+                                "leagueName": "Premier Division",
+                                "seasonName": "2019",
+                                "tournamentId": 13466,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 2201,
+                        "team": "Cork City",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            },
+            "youth": {
+                "teamEntries": [
+                    {
+                        "participantId": 1098607,
+                        "teamId": 773653,
+                        "team": "Everton U21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2024-11-24T00:00:00",
+                        "endDate": "2025-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1098607,
+                        "teamId": 1267874,
+                        "team": "Crystal Palace U21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2023-07-01T00:00:00",
+                        "endDate": "2023-08-15T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1098607,
+                        "teamId": 1267874,
+                        "team": "Crystal Palace U21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2021-07-01T00:00:00",
+                        "endDate": "2022-08-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1098607,
+                        "teamId": 357212,
+                        "team": "Crystal Palace U23",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2021-08-15T00:00:00",
+                        "endDate": "2022-01-03T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "14",
+                        "goals": "1",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1098607,
+                        "teamId": 357212,
+                        "team": "Crystal Palace U23",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2021-02-03T00:00:00",
+                        "endDate": "2021-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "11",
+                        "goals": "3",
+                        "assists": "1",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Premier League Cup",
+                                "seasonName": "2024/2025",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 773653,
+                        "team": "Everton U21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9084,
+                                "leagueName": "Premier League 2",
+                                "seasonName": "2022/2023",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 1267874,
+                        "team": "Crystal Palace U21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2021/2022",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 142,
+                                "leagueName": "EFL Trophy",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16501,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 1267874,
+                        "team": "Crystal Palace U21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2021/2022",
+                        "appearances": "14",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9084,
+                                "leagueName": "Premier League 2",
+                                "seasonName": "2021/2022",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "14",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 357212,
+                        "team": "Crystal Palace U23",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2020/2021",
+                        "appearances": "11",
+                        "goals": "3",
+                        "assists": "1",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10176,
+                                "leagueName": "Premier League 2 Div 2",
+                                "seasonName": "2020/2021",
+                                "tournamentId": -1,
+                                "goals": "3",
+                                "assists": "1",
+                                "appearances": "11",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 357212,
+                        "team": "Crystal Palace U23",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    }
+                ]
+            },
+            "national team": {
+                "teamEntries": [
+                    {
+                        "participantId": 1098607,
+                        "teamId": 5791,
+                        "team": "Ireland",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2024-03-14T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "13",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1098607,
+                        "teamId": 5856,
+                        "team": "Ireland U21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2021-08-27T00:00:00",
+                        "endDate": "2023-08-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "11",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2026",
+                        "appearances": "6",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10195,
+                                "leagueName": "World Cup Qualification UEFA",
+                                "seasonName": "2026",
+                                "tournamentId": 24488,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            }
+                        ],
+                        "teamId": 5791,
+                        "team": "Ireland",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2025",
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.9"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2025",
+                                "tournamentId": 24481,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            }
+                        ],
+                        "teamId": 5791,
+                        "team": "Ireland",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024",
+                        "appearances": "5",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "5.9"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2024",
+                                "tournamentId": 22275,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "5.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9806,
+                                "leagueName": "UEFA Nations League A",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 22886,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5791,
+                        "team": "Ireland",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023",
+                        "appearances": "11",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "UEFA U21 Championship Qualificat",
+                                "seasonName": "2023",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "11",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5856,
+                        "team": "Ireland U21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_fullbacks",
+        "title": "Stats compared to other fullbacks",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.18
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 1
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.63
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.54
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.3
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.2
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "jake-obrien",
+        "pageurl": "/players/1098607/jake-obrien",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Jake O'Brien?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Jake O'Brien is 24 years old. Born on Tue May 15 2001."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Jake O'Brien?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Jake O'Brien is 197 cm tall. Or 6 ft 5.6 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Jake O'Brien born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Jake O'Brien was born Tue May 15 2001 and is now 24 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Jake O'Brien's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Jake O'Brien's preferred foot is right."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Jake O'Brien's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Jake O'Brien's transfer value is estimated to be around €24M."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Jake O'Brien from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Jake O'Brien is from Ireland."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Jake O'Brien scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Jake O'Brien has scored 0 goals in the Premier League."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Jake O'Brien",
+            "birthDate": "2001-05-15T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/1098607/jake-obrien",
+            "nationality": {
+                "@type": "Country",
+                "name": "Ireland"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Everton"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "197"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "83"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Premier League 2025/2026",
+                    "item": "https://www.fotmob.com/leagues/47/overview/premier-league-20252026"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Everton",
+                    "item": "https://www.fotmob.com/teams/8668/overview/everton"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Jake O'Brien",
+                    "item": "https://www.fotmob.com/leagues/1098607/overview/jake-obrien"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025/2026",
+            "tournaments": [
+                {
+                    "name": "Premier League",
+                    "tournamentId": 47,
+                    "entryId": "0-0"
+                },
+                {
+                    "name": "EFL Cup",
+                    "tournamentId": 133,
+                    "entryId": "0-1"
+                },
+                {
+                    "name": "World Cup UEFA qualification",
+                    "tournamentId": 10195,
+                    "entryId": "0-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024/2025",
+            "tournaments": [
+                {
+                    "name": "Premier League",
+                    "tournamentId": 47,
+                    "entryId": "1-0"
+                },
+                {
+                    "name": "FA Cup",
+                    "tournamentId": 132,
+                    "entryId": "1-1"
+                },
+                {
+                    "name": "EFL Cup",
+                    "tournamentId": 133,
+                    "entryId": "1-2"
+                },
+                {
+                    "name": "UEFA Nations League B",
+                    "tournamentId": 9807,
+                    "entryId": "1-3"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023/2024",
+            "tournaments": [
+                {
+                    "name": "Ligue 1",
+                    "tournamentId": 53,
+                    "entryId": "2-0"
+                },
+                {
+                    "name": "Coupe de France",
+                    "tournamentId": 134,
+                    "entryId": "2-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022/2023",
+            "tournaments": [
+                {
+                    "name": "Challenger Pro League",
+                    "tournamentId": 264,
+                    "entryId": "3-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2021/2022",
+            "tournaments": [
+                {
+                    "name": "League Two",
+                    "tournamentId": 109,
+                    "entryId": "4-0"
+                },
+                {
+                    "name": "Premier League 2 Division 1",
+                    "tournamentId": 9084,
+                    "entryId": "4-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2020/2021",
+            "tournaments": [
+                {
+                    "name": "Premier League 2 Division 2",
+                    "tournamentId": 10176,
+                    "entryId": "5-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2020",
+            "tournaments": [
+                {
+                    "name": "Premier Division",
+                    "tournamentId": 126,
+                    "entryId": "6-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2019",
+            "tournaments": [
+                {
+                    "name": "Premier Division",
+                    "tournamentId": 126,
+                    "entryId": "7-0"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2836965887,
+                "playerName": "Jake O'Brien",
+                "eventType": "Miss",
+                "shotType": "Header",
+                "situation": "FromCorner",
+                "teamId": 8668,
+                "playerId": 1098607,
+                "x": 101.206896552,
+                "y": 31.255,
+                "min": 77,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 35.44875,
+                "goalCrossedZ": 4.9409655248,
+                "expectedGoals": 0.201788112521172,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.801422613406367,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.518117357255518
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8463,
+                "awayTeamId": 8668,
+                "homeTeamName": "Leeds United",
+                "awayTeamName": "Everton",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4813383,
+                "matchDate": "2025-08-18T19:00:00Z",
+                "teamColor": "#0035b8",
+                "teamColorDark": "#0051d6"
+            },
+            {
+                "id": 2841097761,
+                "playerName": "Jake O'Brien",
+                "eventType": "Miss",
+                "shotType": "Header",
+                "situation": "SetPiece",
+                "teamId": 8668,
+                "playerId": 1098607,
+                "x": 96.605263157,
+                "y": 34.915,
+                "min": 76,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 42.350625,
+                "goalCrossedZ": 0.9824210478,
+                "expectedGoals": 0.0653747320175171,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.11764640943642,
+                    "zoomRatio": 0.452660728987352
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8602,
+                "awayTeamId": 8668,
+                "homeTeamName": "Wolverhampton Wanderers",
+                "awayTeamName": "Everton",
+                "homeScore": 2,
+                "awayScore": 3,
+                "matchId": 4813404,
+                "matchDate": "2025-08-30T14:00:00Z",
+                "teamColor": "#0035b8",
+                "teamColorDark": "#0051d6"
+            },
+            {
+                "id": 2845440583,
+                "playerName": "Jake O'Brien",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8668,
+                "playerId": 1098607,
+                "x": 92.2,
+                "y": 22.247643316,
+                "min": 62,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 96.7982456132,
+                "blockedY": 26.5165625,
+                "goalCrossedY": 35.525,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0515916012227535,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.596560846560845,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8668,
+                "awayTeamId": 10252,
+                "homeTeamName": "Everton",
+                "awayTeamName": "Aston Villa",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4813410,
+                "matchDate": "2025-09-13T14:00:00Z",
+                "teamColor": "#0035b8",
+                "teamColorDark": "#0051d6"
+            },
+            {
+                "id": 2853765349,
+                "playerName": "Jake O'Brien",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8668,
+                "playerId": 1098607,
+                "x": 98.9210526314,
+                "y": 22.247643316,
+                "min": 48,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 99.9741379314,
+                "blockedY": 24.0692993678,
+                "goalCrossedY": 32.475,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0378425233066082,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.40343915343915,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8668,
+                "awayTeamId": 8654,
+                "homeTeamName": "Everton",
+                "awayTeamName": "West Ham United",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4813429,
+                "matchDate": "2025-09-29T19:00:00Z",
+                "teamColor": "#0035b8",
+                "teamColorDark": "#0051d6"
+            },
+            {
+                "id": 2856483947,
+                "playerName": "Jake O'Brien",
+                "eventType": "AttemptSaved",
+                "shotType": "Header",
+                "situation": "SetPiece",
+                "teamId": 8668,
+                "playerId": 1098607,
+                "x": 98.6315789471,
+                "y": 29.21142857,
+                "min": 48,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.8620689656,
+                "blockedY": 31.94125,
+                "goalCrossedY": 31.865,
+                "goalCrossedZ": 2.2345263048,
+                "expectedGoals": 0.0752520561218262,
+                "expectedGoalsOnTarget": 0.441148310899734,
+                "onGoalShot": {
+                    "x": 1.56481481481482,
+                    "y": 0.591144525079365,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8668,
+                "awayTeamId": 9826,
+                "homeTeamName": "Everton",
+                "awayTeamName": "Crystal Palace",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4813440,
+                "matchDate": "2025-10-05T13:00:00Z",
+                "teamColor": "#0035b8",
+                "teamColorDark": "#0051d6"
+            },
+            {
+                "id": 2879320299,
+                "playerName": "Jake O'Brien",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "ThrowInSetPiece",
+                "teamId": 8668,
+                "playerId": 1098607,
+                "x": 93.4,
+                "y": 40.973809524,
+                "min": 13,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 97.8596491223,
+                "blockedY": 38.032142859,
+                "goalCrossedY": 34.38125,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.174201011657715,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.899140211640211,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8678,
+                "awayTeamId": 8668,
+                "homeTeamName": "AFC Bournemouth",
+                "awayTeamName": "Everton",
+                "homeScore": 0,
+                "awayScore": 1,
+                "matchId": 4813505,
+                "matchDate": "2025-12-02T19:30:00Z",
+                "teamColor": "#0035b8",
+                "teamColorDark": "#0051d6"
+            },
+            {
+                "id": 2886442567,
+                "playerName": "Jake O'Brien",
+                "eventType": "AttemptSaved",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 8668,
+                "playerId": 1098607,
+                "x": 96.605263157,
+                "y": 25.53375,
+                "min": 90,
+                "minAdded": 6,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.9568965518,
+                "blockedY": 32.6275,
+                "goalCrossedY": 30.4925,
+                "goalCrossedZ": 0.8539999958,
+                "expectedGoals": 0.0221296437084675,
+                "expectedGoalsOnTarget": 0.314750105142593,
+                "onGoalShot": {
+                    "x": 1.92791005291005,
+                    "y": 0.225925924814815,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8191,
+                "awayTeamId": 8668,
+                "homeTeamName": "Burnley",
+                "awayTeamName": "Everton",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4813547,
+                "matchDate": "2025-12-27T15:00:00Z",
+                "teamColor": "#0035b8",
+                "teamColorDark": "#0051d6"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.033855089527404236,
+                            "percentileRank": 65.38461538461539,
+                            "percentileRankPer90": 43.58974358974359,
+                            "statFormat": "fraction",
+                            "statValue": "0.63",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.040737127115626534,
+                            "percentileRank": 71.7948717948718,
+                            "percentileRankPer90": 61.53846153846154,
+                            "statFormat": "fraction",
+                            "statValue": "0.76",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.033855089527404236,
+                            "percentileRank": 65.38461538461539,
+                            "percentileRankPer90": 43.58974358974359,
+                            "statFormat": "fraction",
+                            "statValue": "0.63",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 0.3772455089820359,
+                            "percentileRank": 60.256410256410255,
+                            "percentileRankPer90": 29.48717948717949,
+                            "statFormat": "number",
+                            "statValue": "7",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.10778443113772455,
+                            "percentileRank": 53.84615384615385,
+                            "percentileRankPer90": 42.30769230769231,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0.05389221556886228,
+                            "percentileRank": 51.28205128205128,
+                            "percentileRankPer90": 55.12820512820513,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.02313224266389173,
+                            "percentileRank": 34.61538461538461,
+                            "percentileRankPer90": 16.666666666666664,
+                            "statFormat": "fraction",
+                            "statValue": "0.43",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 23.33532934131737,
+                            "percentileRank": 66.66666666666666,
+                            "percentileRankPer90": 15.384615384615385,
+                            "statFormat": "number",
+                            "statValue": "433",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 72.40802675585284,
+                            "percentileRank": 6.41025641025641,
+                            "percentileRankPer90": 6.41025641025641,
+                            "statFormat": "percent",
+                            "statValue": "72.4",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 1.4550898203592815,
+                            "percentileRank": 87.17948717948718,
+                            "percentileRankPer90": 60.256410256410255,
+                            "statFormat": "number",
+                            "statValue": "27",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 33.75,
+                            "percentileRank": 37.17948717948718,
+                            "percentileRankPer90": 37.17948717948718,
+                            "statFormat": "percent",
+                            "statValue": "33.8",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 0.4311377245508982,
+                            "percentileRank": 53.84615384615385,
+                            "percentileRankPer90": 25.64102564102564,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 0.3772455089820359,
+                            "percentileRank": 60.256410256410255,
+                            "percentileRankPer90": 37.17948717948718,
+                            "statFormat": "number",
+                            "statValue": "7",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 20.58823529411765,
+                            "percentileRank": 51.28205128205128,
+                            "percentileRankPer90": 51.28205128205128,
+                            "statFormat": "percent",
+                            "statValue": "20.6",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 0.2155688622754491,
+                            "percentileRank": 44.871794871794876,
+                            "percentileRankPer90": 20.51282051282051,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 26.666666666666668,
+                            "percentileRank": 17.94871794871795,
+                            "percentileRankPer90": 17.94871794871795,
+                            "statFormat": "percent",
+                            "statValue": "26.7",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 55.18562874251497,
+                            "percentileRank": 80.76923076923077,
+                            "percentileRankPer90": 14.102564102564102,
+                            "statFormat": "number",
+                            "statValue": "1024",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 1.18562874251497,
+                            "percentileRank": 66.66666666666666,
+                            "percentileRankPer90": 25.64102564102564,
+                            "statFormat": "number",
+                            "statValue": "22",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 0.592814371257485,
+                            "percentileRank": 21.794871794871796,
+                            "percentileRankPer90": 51.28205128205128,
+                            "statFormat": "number",
+                            "statValue": "11",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 0.32335329341317365,
+                            "percentileRank": 41.02564102564102,
+                            "percentileRankPer90": 20.51282051282051,
+                            "statFormat": "number",
+                            "statValue": "6",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "penalty_conceded_title",
+                            "per90": 0.05389221556886228,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 8.974358974358974,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Penalties conceded"
+                        },
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 1.5089820359281436,
+                            "percentileRank": 64.1025641025641,
+                            "percentileRankPer90": 26.923076923076923,
+                            "statFormat": "number",
+                            "statValue": "28",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 5.227544910179641,
+                            "percentileRank": 87.17948717948718,
+                            "percentileRankPer90": 56.41025641025641,
+                            "statFormat": "number",
+                            "statValue": "97",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 61.392405063291136,
+                            "percentileRank": 87.17948717948718,
+                            "percentileRankPer90": 87.17948717948718,
+                            "statFormat": "percent",
+                            "statValue": "61.4",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 3.179640718562874,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 96.15384615384616,
+                            "statFormat": "number",
+                            "statValue": "59",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 67.04545454545455,
+                            "percentileRank": 89.74358974358975,
+                            "percentileRankPer90": 89.74358974358975,
+                            "statFormat": "percent",
+                            "statValue": "67.0",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 0.4311377245508982,
+                            "percentileRank": 41.02564102564102,
+                            "percentileRankPer90": 6.41025641025641,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "blocked_shots",
+                            "per90": 0.4311377245508982,
+                            "percentileRank": 94.87179487179486,
+                            "percentileRankPer90": 80.76923076923077,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Blocked scoring attempt"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 0.4311377245508982,
+                            "percentileRank": 42.30769230769231,
+                            "percentileRankPer90": 10.256410256410255,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 3.395209580838323,
+                            "percentileRank": 76.92307692307693,
+                            "percentileRankPer90": 26.923076923076923,
+                            "statFormat": "number",
+                            "statValue": "63",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 0.10778443113772455,
+                            "percentileRank": 43.58974358974359,
+                            "percentileRankPer90": 35.8974358974359,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Possession won final 3rd"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 0.16167664670658682,
+                            "percentileRank": 75.64102564102564,
+                            "percentileRankPer90": 93.58974358974359,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0.05389221556886228,
+                            "percentileRank": 48.717948717948715,
+                            "percentileRankPer90": 75.64102564102564,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0.05389221556886228,
+                    "percentileRank": 51.28205128205128,
+                    "percentileRankPer90": 55.12820512820513,
+                    "statFormat": "number",
+                    "statValue": "1",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.731578947368421,
+                    "percentileRank": 32.05128205128205,
+                    "percentileRankPer90": 32.05128205128205,
+                    "statFormat": "fraction",
+                    "statValue": "6.73",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 20,
+                    "percentileRank": 100,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "20",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 18,
+                    "percentileRank": 85.8974358974359,
+                    "percentileRankPer90": 33.33333333333333,
+                    "statFormat": "number",
+                    "statValue": "18",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 91.02564102564102,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "1670",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

@@ -1,0 +1,2978 @@
+{
+    "id": 1272740,
+    "name": "Williot Swedberg",
+    "birthDate": {
+        "utcTime": "2004-02-01T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 9910,
+        "teamName": "Celta Vigo",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#67ade0",
+            "colorAlternate": "#6fb5e8",
+            "colorAway": "#E7305D",
+            "colorAwayAlternate": "#FFFFFF"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Central Midfielder",
+                    "key": "centermidfielder"
+                },
+                "strPosShort": {
+                    "label": "CM",
+                    "key": "centermidfielder_short"
+                },
+                "occurences": 3,
+                "position": "77",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.42,
+                    "ratio": 0.33636363636363636
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Left Midfielder",
+                    "key": "leftmidfielder"
+                },
+                "strPosShort": {
+                    "label": "LM",
+                    "key": "leftmidfielder_short"
+                },
+                "occurences": 2,
+                "position": "78",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.17,
+                    "top": 0.42,
+                    "ratio": 0.2909090909090909
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Attacking Midfielder",
+                    "key": "centerattackingmidfielder"
+                },
+                "strPosShort": {
+                    "label": "AM",
+                    "key": "centerattackingmidfielder_short"
+                },
+                "occurences": 5,
+                "position": "86",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.26,
+                    "ratio": 0.42727272727272725
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Left Winger",
+                    "key": "leftwinger"
+                },
+                "strPosShort": {
+                    "label": "LW",
+                    "key": "leftwinger_short"
+                },
+                "occurences": 8,
+                "position": "88",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.17,
+                    "top": 0.26
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Right Winger",
+                    "key": "rightwinger"
+                },
+                "strPosShort": {
+                    "label": "RW",
+                    "key": "rightwinger_short"
+                },
+                "occurences": 3,
+                "position": "103",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.26,
+                    "ratio": 0.33636363636363636
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Striker",
+                    "key": "striker"
+                },
+                "strPosShort": {
+                    "label": "ST",
+                    "key": "striker_short"
+                },
+                "occurences": 1,
+                "position": "105",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            }
+        ],
+        "primaryPosition": {
+            "label": "Left Winger",
+            "key": "leftwinger"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Central Midfielder",
+                "key": "centermidfielder"
+            },
+            {
+                "label": "Left Midfielder",
+                "key": "leftmidfielder"
+            },
+            {
+                "label": "Attacking Midfielder",
+                "key": "centerattackingmidfielder"
+            },
+            {
+                "label": "Right Winger",
+                "key": "rightwinger"
+            }
+        ]
+    },
+    "injuryInformation": {
+        "name": "Hamstring injury",
+        "key": "injury_42",
+        "expectedReturn": {
+            "expectedReturnKey": "expected_return_date_late",
+            "expectedReturnDateParam": "January 2026",
+            "expectedReturnFallback": "Late January 2026"
+        },
+        "lastUpdated": {
+            "utcTime": "2026-01-03T00:00:00.000Z",
+            "timezone": null
+        }
+    },
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 185,
+                "key": null,
+                "fallback": "185 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 19,
+                "options": {},
+                "key": null,
+                "fallback": 19
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 21,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "21"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "right",
+                "fallback": "Right"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Sweden"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "SWE"
+            },
+            "countryCode": "SWE"
+        },
+        {
+            "value": {
+                "numberValue": 2060000,
+                "key": null,
+                "fallback": "€2.1M"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 87,
+        "leagueName": "LaLiga",
+        "season": "2025/2026",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 3
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 0
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 6
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 11
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 472
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 6.55
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 1
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": {
+        "playerTrophies": [],
+        "coachTrophies": []
+    },
+    "recentMatches": [
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 10267,
+            "opponentTeamName": "Valencia",
+            "isHomeTeam": true,
+            "id": 4837281,
+            "matchDate": {
+                "utcTime": "2026-01-03T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/celta-vigo-vs-valencia/3d7bzj#4837281",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 1,
+            "minutesPlayed": 28,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 8670,
+            "opponentTeamName": "Real Oviedo",
+            "isHomeTeam": false,
+            "id": 4837278,
+            "matchDate": {
+                "utcTime": "2025-12-20T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/real-oviedo-vs-celta-vigo/2us05k#4837278",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 77,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 8393,
+            "opponentTeamName": "Albacete",
+            "isHomeTeam": false,
+            "id": 5091455,
+            "matchDate": {
+                "utcTime": "2025-12-17T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/albacete-vs-celta-vigo/2rqigm#5091455",
+            "leagueId": 138,
+            "leagueName": "Copa del Rey",
+            "stage": "1/16",
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 48,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 8315,
+            "opponentTeamName": "Athletic Club",
+            "isHomeTeam": true,
+            "id": 4837264,
+            "matchDate": {
+                "utcTime": "2025-12-14T16:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/athletic-club-vs-celta-vigo/2qvz7j#4837264",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 76,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 9857,
+            "opponentTeamName": "Bologna",
+            "isHomeTeam": true,
+            "id": 4947888,
+            "matchDate": {
+                "utcTime": "2025-12-11T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/bologna-vs-celta-vigo/38btiy#4947888",
+            "leagueId": 73,
+            "leagueName": "Europa League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 67,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 8633,
+            "opponentTeamName": "Real Madrid",
+            "isHomeTeam": false,
+            "id": 4837255,
+            "matchDate": {
+                "utcTime": "2025-12-07T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/real-madrid-vs-celta-vigo/2uda7y#4837255",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 45,
+            "goals": 2,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 8229,
+            "opponentTeamName": "Sant Andreu",
+            "isHomeTeam": false,
+            "id": 5057234,
+            "matchDate": {
+                "utcTime": "2025-12-04T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sant-andreu-vs-celta-vigo/2pygnk#5057234",
+            "leagueId": 138,
+            "leagueName": "Copa del Rey",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 75,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 8558,
+            "opponentTeamName": "Espanyol",
+            "isHomeTeam": true,
+            "id": 4837241,
+            "matchDate": {
+                "utcTime": "2025-11-30T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/espanyol-vs-celta-vigo/2tjj9s#4837241",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 11,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 210173,
+            "opponentTeamName": "Ludogorets Razgrad",
+            "isHomeTeam": false,
+            "id": 4947863,
+            "matchDate": {
+                "utcTime": "2025-11-27T18:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/celta-vigo-vs-ludogorets-razgrad/b4j0084#4947863",
+            "leagueId": 73,
+            "leagueName": "Europa League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8556,
+            "teamName": "Sweden U21",
+            "opponentTeamId": 5837,
+            "opponentTeamName": "Poland U21",
+            "isHomeTeam": true,
+            "id": 4785832,
+            "matchDate": {
+                "utcTime": "2025-10-14T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/poland-u21-vs-sweden-u21/1poee9#4785832",
+            "leagueId": 10437,
+            "leagueName": "EURO U21 Qualification Grp. E",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 6,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8556,
+            "teamName": "Sweden U21",
+            "opponentTeamId": 6659,
+            "opponentTeamName": "Italy U21",
+            "isHomeTeam": false,
+            "id": 4785829,
+            "matchDate": {
+                "utcTime": "2025-10-10T18:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/italy-u21-vs-sweden-u21/1wx8ac#4785829",
+            "leagueId": 10437,
+            "leagueName": "EURO U21 Qualification Grp. E",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 9906,
+            "opponentTeamName": "Atletico Madrid",
+            "isHomeTeam": true,
+            "id": 4837184,
+            "matchDate": {
+                "utcTime": "2025-10-05T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/atletico-madrid-vs-celta-vigo/38wlu2#4837184",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 63,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 8619,
+            "opponentTeamName": "PAOK Thessaloniki",
+            "isHomeTeam": true,
+            "id": 4947886,
+            "matchDate": {
+                "utcTime": "2025-10-02T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/paok-thessaloniki-vs-celta-vigo/2u7pzb#4947886",
+            "leagueId": 73,
+            "leagueName": "Europa League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 74,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 10268,
+            "opponentTeamName": "Elche",
+            "isHomeTeam": false,
+            "id": 4837177,
+            "matchDate": {
+                "utcTime": "2025-09-28T16:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/celta-vigo-vs-elche/3d7rk1#4837177",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 23,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 10269,
+            "opponentTeamName": "VfB Stuttgart",
+            "isHomeTeam": false,
+            "id": 4947892,
+            "matchDate": {
+                "utcTime": "2025-09-25T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/celta-vigo-vs-vfb-stuttgart/3d874k#4947892",
+            "leagueId": 73,
+            "leagueName": "Europa League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 28,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 7732,
+            "opponentTeamName": "Girona",
+            "isHomeTeam": true,
+            "id": 4837141,
+            "matchDate": {
+                "utcTime": "2025-09-14T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-celta-vigo/2knvod#4837141",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8556,
+            "teamName": "Sweden U21",
+            "opponentTeamId": 57118,
+            "opponentTeamName": "Montenegro U21",
+            "isHomeTeam": false,
+            "id": 4785827,
+            "matchDate": {
+                "utcTime": "2025-09-09T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sweden-u21-vs-montenegro-u21/znyyn7#4785827",
+            "leagueId": 10437,
+            "leagueName": "EURO U21 Qualification Grp. E",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8556,
+            "teamName": "Sweden U21",
+            "opponentTeamId": 5844,
+            "opponentTeamName": "Armenia U21",
+            "isHomeTeam": true,
+            "id": 4785822,
+            "matchDate": {
+                "utcTime": "2025-09-05T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/armenia-u21-vs-sweden-u21/1pqk5o#4785822",
+            "leagueId": 10437,
+            "leagueName": "EURO U21 Qualification Grp. E",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 10205,
+            "opponentTeamName": "Villarreal",
+            "isHomeTeam": true,
+            "id": 4837130,
+            "matchDate": {
+                "utcTime": "2025-08-31T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/celta-vigo-vs-villarreal/3cgk6s#4837130",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 20,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 8603,
+            "opponentTeamName": "Real Betis",
+            "isHomeTeam": true,
+            "id": 4837167,
+            "matchDate": {
+                "utcTime": "2025-08-27T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/real-betis-vs-celta-vigo/2u1dbj#4837167",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 8661,
+            "opponentTeamName": "Mallorca",
+            "isHomeTeam": false,
+            "id": 4837125,
+            "matchDate": {
+                "utcTime": "2025-08-23T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/mallorca-vs-celta-vigo/2uof5k#4837125",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 27,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 8305,
+            "opponentTeamName": "Getafe",
+            "isHomeTeam": true,
+            "id": 4837111,
+            "matchDate": {
+                "utcTime": "2025-08-17T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/getafe-vs-celta-vigo/2qs2ma#4837111",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 57,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 8305,
+            "opponentTeamName": "Getafe",
+            "isHomeTeam": false,
+            "id": 4507133,
+            "matchDate": {
+                "utcTime": "2025-05-24T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/getafe-vs-celta-vigo/2qs2ma#4507133",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 17,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 8370,
+            "opponentTeamName": "Rayo Vallecano",
+            "isHomeTeam": true,
+            "id": 4507118,
+            "matchDate": {
+                "utcTime": "2025-05-18T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/rayo-vallecano-vs-celta-vigo/2rhhu2#4507118",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 79,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 8560,
+            "opponentTeamName": "Real Sociedad",
+            "isHomeTeam": false,
+            "id": 4507111,
+            "matchDate": {
+                "utcTime": "2025-05-13T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/real-sociedad-vs-celta-vigo/2tkbrv#4507111",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 13,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 8302,
+            "opponentTeamName": "Sevilla",
+            "isHomeTeam": true,
+            "id": 4507099,
+            "matchDate": {
+                "utcTime": "2025-05-10T16:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/sevilla-vs-celta-vigo/2qqwgg#4507099",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 70,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 8633,
+            "opponentTeamName": "Real Madrid",
+            "isHomeTeam": false,
+            "id": 4507092,
+            "matchDate": {
+                "utcTime": "2025-05-04T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/real-madrid-vs-celta-vigo/2uda7y#4507092",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 25,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 10205,
+            "opponentTeamName": "Villarreal",
+            "isHomeTeam": true,
+            "id": 4507080,
+            "matchDate": {
+                "utcTime": "2025-04-23T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/celta-vigo-vs-villarreal/3cgk6s#4507080",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 8634,
+            "opponentTeamName": "Barcelona",
+            "isHomeTeam": false,
+            "id": 4507066,
+            "matchDate": {
+                "utcTime": "2025-04-19T16:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/barcelona-vs-celta-vigo/2udoj2#4507066",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 3,
+            "minutesPlayed": 60,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 8558,
+            "opponentTeamName": "Espanyol",
+            "isHomeTeam": true,
+            "id": 4507064,
+            "matchDate": {
+                "utcTime": "2025-04-12T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/espanyol-vs-celta-vigo/2tjj9s#4507064",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 19,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 8661,
+            "opponentTeamName": "Mallorca",
+            "isHomeTeam": false,
+            "id": 4507051,
+            "matchDate": {
+                "utcTime": "2025-04-05T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/mallorca-vs-celta-vigo/2uof5k#4507051",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 11,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 7732,
+            "opponentTeamName": "Girona",
+            "isHomeTeam": false,
+            "id": 4507010,
+            "matchDate": {
+                "utcTime": "2025-03-01T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-celta-vigo/2knvod#4507010",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 17,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 8371,
+            "opponentTeamName": "Osasuna",
+            "isHomeTeam": true,
+            "id": 4506996,
+            "matchDate": {
+                "utcTime": "2025-02-21T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/osasuna-vs-celta-vigo/2rhvxv#4506996",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 86,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 9906,
+            "opponentTeamName": "Atletico Madrid",
+            "isHomeTeam": false,
+            "id": 4506985,
+            "matchDate": {
+                "utcTime": "2025-02-15T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/atletico-madrid-vs-celta-vigo/38wlu2#4506985",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 72,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 8603,
+            "opponentTeamName": "Real Betis",
+            "isHomeTeam": true,
+            "id": 4506982,
+            "matchDate": {
+                "utcTime": "2025-02-08T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/real-betis-vs-celta-vigo/2u1dbj#4506982",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 30,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 10267,
+            "opponentTeamName": "Valencia",
+            "isHomeTeam": false,
+            "id": 4506973,
+            "matchDate": {
+                "utcTime": "2025-02-02T16:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/celta-vigo-vs-valencia/3d7bzj#4506973",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 70,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 9866,
+            "opponentTeamName": "Deportivo Alaves",
+            "isHomeTeam": false,
+            "id": 4506959,
+            "matchDate": {
+                "utcTime": "2025-01-27T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/deportivo-alaves-vs-celta-vigo/38fmty#4506959",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 8315,
+            "opponentTeamName": "Athletic Club",
+            "isHomeTeam": true,
+            "id": 4506948,
+            "matchDate": {
+                "utcTime": "2025-01-19T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/athletic-club-vs-celta-vigo/2qvz7j#4506948",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 8633,
+            "opponentTeamName": "Real Madrid",
+            "isHomeTeam": false,
+            "id": 4707273,
+            "matchDate": {
+                "utcTime": "2025-01-16T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/real-madrid-vs-celta-vigo/2uda7y#4707273",
+            "leagueId": 138,
+            "leagueName": "Copa del Rey",
+            "stage": "1/8",
+            "homeScore": 5,
+            "awayScore": 2,
+            "minutesPlayed": 56,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 8370,
+            "opponentTeamName": "Rayo Vallecano",
+            "isHomeTeam": false,
+            "id": 4506943,
+            "matchDate": {
+                "utcTime": "2025-01-10T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/rayo-vallecano-vs-celta-vigo/2rhhu2#4506943",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 9,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9910,
+            "teamName": "Celta Vigo",
+            "opponentTeamId": 8696,
+            "opponentTeamName": "Racing Santander",
+            "isHomeTeam": false,
+            "id": 4686832,
+            "matchDate": {
+                "utcTime": "2025-01-05T15:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/racing-santander-vs-celta-vigo/2v2d67#4686832",
+            "leagueId": 138,
+            "leagueName": "Copa del Rey",
+            "stage": "1/16",
+            "homeScore": 2,
+            "awayScore": 3,
+            "minutesPlayed": 33,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 1272740,
+                        "teamId": 9910,
+                        "team": "Celta Vigo",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2022-07-01T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "78",
+                        "goals": "14",
+                        "assists": "7",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1272740,
+                        "teamId": 8248,
+                        "team": "Hammarby",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2021-07-10T00:00:00",
+                        "endDate": "2022-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "41",
+                        "goals": "8",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1272740,
+                        "teamId": 4438,
+                        "team": "Hammarby TFF",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2021-01-01T00:00:00",
+                        "endDate": "2021-12-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "11",
+                        "goals": "1",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1272740,
+                        "teamId": 4438,
+                        "team": "Hammarby TFF",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2020-08-01T00:00:00",
+                        "endDate": "2020-12-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "16",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "16",
+                        "goals": "4",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.7"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 87,
+                                "leagueName": "LaLiga",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27233,
+                                "goals": "3",
+                                "assists": "0",
+                                "appearances": "11",
+                                "rating": {
+                                    "rating": "6.6"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 138,
+                                "leagueName": "Copa del Rey",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 28392,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 73,
+                                "leagueName": "Europa League",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 28190,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "7.2"
+                                }
+                            }
+                        ],
+                        "teamId": 9910,
+                        "team": "Celta Vigo",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "35",
+                        "goals": "5",
+                        "assists": "5",
+                        "rating": {
+                            "rating": "6.7"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 87,
+                                "leagueName": "LaLiga",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23686,
+                                "goals": "4",
+                                "assists": "5",
+                                "appearances": "32",
+                                "rating": {
+                                    "rating": "6.6"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 138,
+                                "leagueName": "Copa del Rey",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 24269,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "7.1"
+                                }
+                            }
+                        ],
+                        "teamId": 9910,
+                        "team": "Celta Vigo",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "20",
+                        "goals": "5",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.9"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 87,
+                                "leagueName": "LaLiga",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 21053,
+                                "goals": "5",
+                                "assists": "0",
+                                "appearances": "15",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 138,
+                                "leagueName": "Copa del Rey",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 22078,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": "7.1"
+                                }
+                            }
+                        ],
+                        "teamId": 9910,
+                        "team": "Celta Vigo",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "7",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.2"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 87,
+                                "leagueName": "LaLiga",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 17852,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": "6.2"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 138,
+                                "leagueName": "Copa del Rey",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 18381,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "6.2"
+                                }
+                            }
+                        ],
+                        "teamId": 9910,
+                        "team": "Celta Vigo",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022",
+                        "appearances": "10",
+                        "goals": "5",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "7.3"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 67,
+                                "leagueName": "Allsvenskan",
+                                "seasonName": "2022",
+                                "tournamentId": 17335,
+                                "goals": "5",
+                                "assists": "0",
+                                "appearances": "10",
+                                "rating": {
+                                    "rating": "7.3"
+                                }
+                            }
+                        ],
+                        "teamId": 8248,
+                        "team": "Hammarby",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2021",
+                        "appearances": "31",
+                        "goals": "3",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 67,
+                                "leagueName": "Allsvenskan",
+                                "seasonName": "2021",
+                                "tournamentId": 16005,
+                                "goals": "2",
+                                "assists": "0",
+                                "appearances": "19",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10216,
+                                "leagueName": "Conference League",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16432,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Svenska Cupen",
+                                "seasonName": "2021/2022",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "7",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8248,
+                        "team": "Hammarby",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2021",
+                        "appearances": "11",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 169,
+                                "leagueName": "Ettan",
+                                "seasonName": "2021",
+                                "tournamentId": 16018,
+                                "goals": "1",
+                                "assists": "undefined",
+                                "appearances": "11",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 4438,
+                        "team": "Hammarby TFF",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2020",
+                        "appearances": "16",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 169,
+                                "leagueName": "Ettan",
+                                "seasonName": "2020",
+                                "tournamentId": 14853,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "16",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 4438,
+                        "team": "Hammarby TFF",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            },
+            "national team": {
+                "teamEntries": [
+                    {
+                        "participantId": 1272740,
+                        "teamId": 8520,
+                        "team": "Sweden",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2024-06-03T00:00:00",
+                        "endDate": "2024-08-28T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1272740,
+                        "teamId": 8556,
+                        "team": "Sweden U21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2022-05-01T00:00:00",
+                        "endDate": "2025-10-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "10",
+                        "goals": "2",
+                        "assists": "1",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1272740,
+                        "teamId": 401893,
+                        "team": "Sweden U19",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2021-10-26T00:00:00",
+                        "endDate": "2023-11-01T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "12",
+                        "goals": "3",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2024",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.1"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2024",
+                                "tournamentId": 22275,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.1"
+                                }
+                            }
+                        ],
+                        "teamId": 8520,
+                        "team": "Sweden",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2027",
+                        "appearances": "4",
+                        "goals": "0",
+                        "assists": "1",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "UEFA U21 Championship Qualificat",
+                                "seasonName": "2027",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8556,
+                        "team": "Sweden U21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2025",
+                        "appearances": "6",
+                        "goals": "2",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "UEFA U21 Championship Qualificat",
+                                "seasonName": "2025",
+                                "tournamentId": -1,
+                                "goals": "2",
+                                "assists": "0",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8556,
+                        "team": "Sweden U21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023",
+                        "appearances": "6",
+                        "goals": "2",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "UEFA U19 Championship Qualificat",
+                                "seasonName": "2023",
+                                "tournamentId": -1,
+                                "goals": "2",
+                                "assists": "undefined",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 401893,
+                        "team": "Sweden U19",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022",
+                        "appearances": "6",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "UEFA U19 Championship Qualificat",
+                                "seasonName": "2022",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "undefined",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 401893,
+                        "team": "Sweden U19",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_att_mid_wingers",
+        "title": "Stats compared to other attacking midfielders/wingers",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.05
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.17
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.91
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.78
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.34
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.07
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "williot-swedberg",
+        "pageurl": "/players/1272740/williot-swedberg",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Williot Swedberg?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Williot Swedberg is 21 years old. Born on Sun Feb 01 2004."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Williot Swedberg?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Williot Swedberg is 185 cm tall. Or 6 ft 0.8 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Williot Swedberg born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Williot Swedberg was born Sun Feb 01 2004 and is now 21 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Williot Swedberg's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Williot Swedberg's preferred foot is right."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Williot Swedberg's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Williot Swedberg's transfer value is estimated to be around €2.1M."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Williot Swedberg from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Williot Swedberg is from Sweden."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Williot Swedberg scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Williot Swedberg has scored 3 goals in the LaLiga."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Williot Swedberg",
+            "birthDate": "2004-02-01T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/1272740/williot-swedberg",
+            "nationality": {
+                "@type": "Country",
+                "name": "Sweden"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Celta Vigo"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "185"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "83"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "LaLiga 2025/2026",
+                    "item": "https://www.fotmob.com/leagues/87/overview/laliga-20252026"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Celta Vigo",
+                    "item": "https://www.fotmob.com/teams/9910/overview/celta-vigo"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Williot Swedberg",
+                    "item": "https://www.fotmob.com/leagues/1272740/overview/williot-swedberg"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025/2026",
+            "tournaments": [
+                {
+                    "name": "LaLiga",
+                    "tournamentId": 87,
+                    "entryId": "0-0"
+                },
+                {
+                    "name": "Copa del Rey",
+                    "tournamentId": 138,
+                    "entryId": "0-1"
+                },
+                {
+                    "name": "Europa League",
+                    "tournamentId": 73,
+                    "entryId": "0-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024/2025",
+            "tournaments": [
+                {
+                    "name": "LaLiga",
+                    "tournamentId": 87,
+                    "entryId": "1-0"
+                },
+                {
+                    "name": "Copa del Rey",
+                    "tournamentId": 138,
+                    "entryId": "1-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023/2024",
+            "tournaments": [
+                {
+                    "name": "LaLiga",
+                    "tournamentId": 87,
+                    "entryId": "2-0"
+                },
+                {
+                    "name": "Copa del Rey",
+                    "tournamentId": 138,
+                    "entryId": "2-1"
+                },
+                {
+                    "name": "EURO U-21 Qualification qualification",
+                    "tournamentId": 10437,
+                    "entryId": "2-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022/2023",
+            "tournaments": [
+                {
+                    "name": "LaLiga",
+                    "tournamentId": 87,
+                    "entryId": "3-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022",
+            "tournaments": [
+                {
+                    "name": "Allsvenskan",
+                    "tournamentId": 67,
+                    "entryId": "4-0"
+                },
+                {
+                    "name": "Copa del Rey",
+                    "tournamentId": 138,
+                    "entryId": "4-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2021",
+            "tournaments": [
+                {
+                    "name": "Allsvenskan",
+                    "tournamentId": 67,
+                    "entryId": "5-0"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2838437453,
+                "playerName": "Williot Swedberg",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 9910,
+                "playerId": 1272740,
+                "x": 95.2543859636,
+                "y": 45.752356684,
+                "min": 81,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 41.141904762,
+                "goalCrossedZ": 5.0626206976,
+                "expectedGoals": 0.190782636404037,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.0445964961598853,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.505666956486312
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8661,
+                "awayTeamId": 9910,
+                "homeTeamName": "Mallorca",
+                "awayTeamName": "Celta Vigo",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4837125,
+                "matchDate": "2025-08-23T15:00:00Z",
+                "teamColor": "#67ade0",
+                "teamColorDark": "#6fb5e8"
+            },
+            {
+                "id": 2853122899,
+                "playerName": "Williot Swedberg",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9910,
+                "playerId": 1272740,
+                "x": 100.6379310348,
+                "y": 21.7571974559,
+                "min": 90,
+                "minAdded": 3,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 101.4913793106,
+                "blockedY": 24.0692993678,
+                "goalCrossedY": 33.77125,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0341870784759522,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.06051587301587,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10268,
+                "awayTeamId": 9910,
+                "homeTeamName": "Elche",
+                "awayTeamName": "Celta Vigo",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4837177,
+                "matchDate": "2025-09-28T14:15:00Z",
+                "teamColor": "#67ade0",
+                "teamColorDark": "#6fb5e8"
+            },
+            {
+                "id": 2881297067,
+                "playerName": "Williot Swedberg",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9910,
+                "playerId": 1272740,
+                "x": 94.7719298231,
+                "y": 34.7625,
+                "min": 53,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 30.7975,
+                "goalCrossedZ": 0.160526315,
+                "expectedGoals": 0.250873327255249,
+                "expectedGoalsOnTarget": 0.948761761188507,
+                "onGoalShot": {
+                    "x": 1.84722222222222,
+                    "y": 0.0424672791005291,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8633,
+                "awayTeamId": 9910,
+                "homeTeamName": "Real Madrid",
+                "awayTeamName": "Celta Vigo",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4837255,
+                "matchDate": "2025-12-07T20:00:00Z",
+                "teamColor": "#67ade0",
+                "teamColorDark": "#6fb5e8"
+            },
+            {
+                "id": 2881298815,
+                "playerName": "Williot Swedberg",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9910,
+                "playerId": 1272740,
+                "x": 90.1,
+                "y": 24.2794904507,
+                "min": 60,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 102.7241379312,
+                "blockedY": 32.24625,
+                "goalCrossedY": 34.53375,
+                "goalCrossedZ": 0.160526315,
+                "expectedGoals": 0.0300837960094214,
+                "expectedGoalsOnTarget": 0.0225747991353273,
+                "onGoalShot": {
+                    "x": 0.858796296296295,
+                    "y": 0.0424672791005291,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8633,
+                "awayTeamId": 9910,
+                "homeTeamName": "Real Madrid",
+                "awayTeamName": "Celta Vigo",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4837255,
+                "matchDate": "2025-12-07T20:00:00Z",
+                "teamColor": "#67ade0",
+                "teamColorDark": "#6fb5e8"
+            },
+            {
+                "id": 2881308265,
+                "playerName": "Williot Swedberg",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "FastBreak",
+                "teamId": 9910,
+                "playerId": 1272740,
+                "x": 104.2413793104,
+                "y": 36.135,
+                "min": 90,
+                "minAdded": 3,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 36.97375,
+                "goalCrossedZ": 0.1219999994,
+                "expectedGoals": 0.99078381061554,
+                "expectedGoalsOnTarget": 0.993663787841797,
+                "onGoalShot": {
+                    "x": 0.21329365079365,
+                    "y": 0.0322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8633,
+                "awayTeamId": 9910,
+                "homeTeamName": "Real Madrid",
+                "awayTeamName": "Celta Vigo",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4837255,
+                "matchDate": "2025-12-07T20:00:00Z",
+                "teamColor": "#67ade0",
+                "teamColorDark": "#6fb5e8"
+            },
+            {
+                "id": 2883360213,
+                "playerName": "Williot Swedberg",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FastBreak",
+                "teamId": 9910,
+                "playerId": 1272740,
+                "x": 94.0964912264,
+                "y": 28.959285713,
+                "min": 42,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 99.3070175438,
+                "blockedY": 30.41625,
+                "goalCrossedY": 31.94125,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.292198598384857,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.54464285714286,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9910,
+                "awayTeamId": 8315,
+                "homeTeamName": "Celta Vigo",
+                "awayTeamName": "Athletic Club",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4837264,
+                "matchDate": "2025-12-14T15:15:00Z",
+                "teamColor": "#67ade0",
+                "teamColorDark": "#6fb5e8"
+            },
+            {
+                "id": 2883378587,
+                "playerName": "Williot Swedberg",
+                "eventType": "Goal",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 9910,
+                "playerId": 1272740,
+                "x": 101.0172413796,
+                "y": 35.9825,
+                "min": 48,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 32.0175,
+                "goalCrossedZ": 1.5025263084,
+                "expectedGoals": 0.297944396734238,
+                "expectedGoalsOnTarget": 0.853066027164459,
+                "onGoalShot": {
+                    "x": 1.5244708994709,
+                    "y": 0.397493732380952,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9910,
+                "awayTeamId": 8315,
+                "homeTeamName": "Celta Vigo",
+                "awayTeamName": "Athletic Club",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4837264,
+                "matchDate": "2025-12-14T15:15:00Z",
+                "teamColor": "#67ade0",
+                "teamColorDark": "#6fb5e8"
+            },
+            {
+                "id": 2884763391,
+                "playerName": "Williot Swedberg",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "FastBreak",
+                "teamId": 9910,
+                "playerId": 1272740,
+                "x": 92,
+                "y": 43.7205095493,
+                "min": 76,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 38.200238097,
+                "goalCrossedZ": 3.8547586248,
+                "expectedGoals": 0.118266567587852,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.262053484484949,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.664114215486793
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8670,
+                "awayTeamId": 9910,
+                "homeTeamName": "Real Oviedo",
+                "awayTeamName": "Celta Vigo",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4837278,
+                "matchDate": "2025-12-20T13:00:00Z",
+                "teamColor": "#67ade0",
+                "teamColorDark": "#6fb5e8"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0.5720338983050848,
+                            "percentileRank": 75.90361445783132,
+                            "percentileRankPer90": 96.3855421686747,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.4204639943979554,
+                            "percentileRank": 67.46987951807229,
+                            "percentileRankPer90": 96.3855421686747,
+                            "statFormat": "fraction",
+                            "statValue": "2.21",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.5373495716159626,
+                            "percentileRank": 74.69879518072288,
+                            "percentileRankPer90": 93.97590361445783,
+                            "statFormat": "fraction",
+                            "statValue": "2.82",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.4204639943979554,
+                            "percentileRank": 72.28915662650603,
+                            "percentileRankPer90": 97.59036144578313,
+                            "statFormat": "fraction",
+                            "statValue": "2.21",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 1.5254237288135593,
+                            "percentileRank": 28.915662650602407,
+                            "percentileRankPer90": 27.710843373493976,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.7627118644067796,
+                            "percentileRank": 36.144578313253014,
+                            "percentileRankPer90": 55.42168674698795,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.040764681426650386,
+                            "percentileRank": 14.457831325301203,
+                            "percentileRankPer90": 7.228915662650602,
+                            "statFormat": "fraction",
+                            "statValue": "0.21",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 13.347457627118644,
+                            "percentileRank": 20.481927710843372,
+                            "percentileRankPer90": 6.024096385542169,
+                            "statFormat": "number",
+                            "statValue": "70",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 76.92307692307692,
+                            "percentileRank": 20.481927710843372,
+                            "percentileRankPer90": 20.481927710843372,
+                            "statFormat": "percent",
+                            "statValue": "76.9",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 0.1906779661016949,
+                            "percentileRank": 2.4096385542168677,
+                            "percentileRankPer90": 2.4096385542168677,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 0.1906779661016949,
+                            "percentileRank": 15.66265060240964,
+                            "percentileRankPer90": 20.481927710843372,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 25,
+                            "percentileRank": 59.036144578313255,
+                            "percentileRankPer90": 59.036144578313255,
+                            "statFormat": "percent",
+                            "statValue": "25.0",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 0.7627118644067796,
+                            "percentileRank": 27.710843373493976,
+                            "percentileRankPer90": 31.32530120481928,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 40,
+                            "percentileRank": 40.963855421686745,
+                            "percentileRankPer90": 40.963855421686745,
+                            "statFormat": "percent",
+                            "statValue": "40.0",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 33.559322033898304,
+                            "percentileRank": 22.89156626506024,
+                            "percentileRankPer90": 2.4096385542168677,
+                            "statFormat": "number",
+                            "statValue": "176",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 4.385593220338984,
+                            "percentileRank": 43.373493975903614,
+                            "percentileRankPer90": 65.06024096385542,
+                            "statFormat": "number",
+                            "statValue": "23",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 1.5254237288135593,
+                            "percentileRank": 56.62650602409639,
+                            "percentileRankPer90": 32.53012048192771,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 2.669491525423729,
+                            "percentileRank": 59.036144578313255,
+                            "percentileRankPer90": 85.54216867469879,
+                            "statFormat": "number",
+                            "statValue": "14",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 2.097457627118644,
+                            "percentileRank": 59.036144578313255,
+                            "percentileRankPer90": 84.33734939759037,
+                            "statFormat": "number",
+                            "statValue": "11",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 5.529661016949153,
+                            "percentileRank": 40.963855421686745,
+                            "percentileRankPer90": 62.65060240963856,
+                            "statFormat": "number",
+                            "statValue": "29",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 41.42857142857143,
+                            "percentileRank": 40.963855421686745,
+                            "percentileRankPer90": 40.963855421686745,
+                            "statFormat": "percent",
+                            "statValue": "41.4",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 0.1906779661016949,
+                            "percentileRank": 21.686746987951807,
+                            "percentileRankPer90": 26.506024096385545,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "blocked_shots",
+                            "per90": 0.1906779661016949,
+                            "percentileRank": 63.85542168674698,
+                            "percentileRankPer90": 86.74698795180723,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Blocked scoring attempt"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 2.669491525423729,
+                            "percentileRank": 79.51807228915662,
+                            "percentileRankPer90": 93.97590361445783,
+                            "statFormat": "number",
+                            "statValue": "14",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 1.7161016949152543,
+                            "percentileRank": 15.66265060240964,
+                            "percentileRankPer90": 2.4096385542168677,
+                            "statFormat": "number",
+                            "statValue": "9",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 0.3813559322033898,
+                            "percentileRank": 19.27710843373494,
+                            "percentileRankPer90": 25.301204819277107,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Possession won final 3rd"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 1.3347457627118644,
+                            "percentileRank": 33.734939759036145,
+                            "percentileRankPer90": 14.457831325301203,
+                            "statFormat": "number",
+                            "statValue": "7",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0.1906779661016949,
+                            "percentileRank": 34.93975903614458,
+                            "percentileRankPer90": 37.34939759036144,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0.5720338983050848,
+                    "percentileRank": 75.90361445783132,
+                    "percentileRankPer90": 96.3855421686747,
+                    "statFormat": "number",
+                    "statValue": "3",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.545454545454546,
+                    "percentileRank": 32.53012048192771,
+                    "percentileRankPer90": 32.53012048192771,
+                    "statFormat": "fraction",
+                    "statValue": "6.55",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 11,
+                    "percentileRank": 24.096385542168676,
+                    "percentileRankPer90": 24.096385542168676,
+                    "statFormat": "number",
+                    "statValue": "11",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 6,
+                    "percentileRank": 37.34939759036144,
+                    "percentileRankPer90": 86.74698795180723,
+                    "statFormat": "number",
+                    "statValue": "6",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 33.734939759036145,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "472",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

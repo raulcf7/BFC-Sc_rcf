@@ -1,0 +1,4183 @@
+{
+    "id": 1134721,
+    "name": "Asahi Uenaka",
+    "birthDate": {
+        "utcTime": "2001-11-01T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2026-01-31T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 6581,
+        "teamName": "Yokohama F.Marinos",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#0A55B4",
+            "colorAlternate": "#0A55B4",
+            "colorAway": "#E00B38",
+            "colorAwayAlternate": "#ffffff"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Left Back",
+                    "key": "leftback"
+                },
+                "strPosShort": {
+                    "label": "LB",
+                    "key": "leftback_short"
+                },
+                "occurences": 1,
+                "position": "38",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Central Midfielder",
+                    "key": "centermidfielder"
+                },
+                "strPosShort": {
+                    "label": "CM",
+                    "key": "centermidfielder_short"
+                },
+                "occurences": 2,
+                "position": "75",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.42,
+                    "ratio": 0.2606060606060606
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Left Midfielder",
+                    "key": "leftmidfielder"
+                },
+                "strPosShort": {
+                    "label": "LM",
+                    "key": "leftmidfielder_short"
+                },
+                "occurences": 1,
+                "position": "78",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Attacking Midfielder",
+                    "key": "centerattackingmidfielder"
+                },
+                "strPosShort": {
+                    "label": "AM",
+                    "key": "centerattackingmidfielder_short"
+                },
+                "occurences": 22,
+                "position": "84",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.26
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Striker",
+                    "key": "striker"
+                },
+                "strPosShort": {
+                    "label": "ST",
+                    "key": "striker_short"
+                },
+                "occurences": 7,
+                "position": "104",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.1,
+                    "ratio": 0.4121212121212121
+                }
+            }
+        ],
+        "primaryPosition": {
+            "label": "Attacking Midfielder",
+            "key": "centerattackingmidfielder"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Central Midfielder",
+                "key": "centermidfielder"
+            },
+            {
+                "label": "Striker",
+                "key": "striker"
+            }
+        ]
+    },
+    "injuryInformation": null,
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 179,
+                "key": null,
+                "fallback": "179 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 14,
+                "options": {},
+                "key": null,
+                "fallback": 14
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 24,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "24"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "right",
+                "fallback": "Right"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Japan"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "JPN"
+            },
+            "countryCode": "JPN"
+        },
+        {
+            "value": {
+                "numberValue": 807988,
+                "key": null,
+                "fallback": "€808K"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1769817600000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2026-01-31T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 223,
+        "leagueName": "J. League",
+        "season": "2025",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 7
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 4
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 27
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 33
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 2419
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 6.73
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 4
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": {
+        "playerTrophies": [
+            {
+                "ccode": "JPN",
+                "teamId": 6581,
+                "teamName": "Yokohama F.Marinos",
+                "tournaments": [
+                    {
+                        "ccode": "JPN",
+                        "leagueId": 440,
+                        "leagueName": "Super Cup",
+                        "seasonsWon": [
+                            "2023"
+                        ],
+                        "seasonsRunnerUp": []
+                    }
+                ]
+            }
+        ],
+        "coachTrophies": []
+    },
+    "recentMatches": [
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 4397,
+            "opponentTeamName": "Kashima Antlers",
+            "isHomeTeam": false,
+            "id": 4691328,
+            "matchDate": {
+                "utcTime": "2025-12-06T06:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/kashima-antlers-vs-yokohama-fmarinos/zvsvc#4691328",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 4692,
+            "opponentTeamName": "Cerezo Osaka",
+            "isHomeTeam": true,
+            "id": 4691321,
+            "matchDate": {
+                "utcTime": "2025-11-30T06:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/cerezo-osaka-vs-yokohama-fmarinos/11u5eq#4691321",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 84,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 8542,
+            "opponentTeamName": "Kyoto Sanga FC",
+            "isHomeTeam": false,
+            "id": 4691315,
+            "matchDate": {
+                "utcTime": "2025-11-09T06:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/yokohama-fmarinos-vs-kyoto-sanga-fc/1w3bfg#4691315",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 89,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 6224,
+            "opponentTeamName": "Sanfrecce Hiroshima",
+            "isHomeTeam": true,
+            "id": 4691291,
+            "matchDate": {
+                "utcTime": "2025-10-25T07:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sanfrecce-hiroshima-vs-yokohama-fmarinos/1cthac#4691291",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 6244,
+            "opponentTeamName": "Urawa Red Diamonds",
+            "isHomeTeam": true,
+            "id": 4691265,
+            "matchDate": {
+                "utcTime": "2025-10-18T07:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/urawa-red-diamonds-vs-yokohama-fmarinos/1cyz22#4691265",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 0,
+            "minutesPlayed": 65,
+            "goals": 1,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 8699,
+            "opponentTeamName": "Kashiwa Reysol",
+            "isHomeTeam": false,
+            "id": 4691275,
+            "matchDate": {
+                "utcTime": "2025-10-04T10:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/yokohama-fmarinos-vs-kashiwa-reysol/1xih5f#4691275",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 64,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 4399,
+            "opponentTeamName": "FC Tokyo",
+            "isHomeTeam": false,
+            "id": 4691224,
+            "matchDate": {
+                "utcTime": "2025-09-28T11:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-tokyo-vs-yokohama-fmarinos/zw9tb#4691224",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 3,
+            "minutesPlayed": 81,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 6582,
+            "opponentTeamName": "Gamba Osaka",
+            "isHomeTeam": false,
+            "id": 4691230,
+            "matchDate": {
+                "utcTime": "2025-09-23T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/yokohama-fmarinos-vs-gamba-osaka/1fl420#4691230",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 32,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 8270,
+            "opponentTeamName": "Avispa Fukuoka",
+            "isHomeTeam": true,
+            "id": 4691252,
+            "matchDate": {
+                "utcTime": "2025-09-20T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/yokohama-fmarinos-vs-avispa-fukuoka/1tnxp0#4691252",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 67,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 6304,
+            "opponentTeamName": "Kawasaki Frontale",
+            "isHomeTeam": true,
+            "id": 4691251,
+            "matchDate": {
+                "utcTime": "2025-09-13T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/kawasaki-frontale-vs-yokohama-fmarinos/1dfi7w#4691251",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 8699,
+            "opponentTeamName": "Kashiwa Reysol",
+            "isHomeTeam": false,
+            "id": 4811133,
+            "matchDate": {
+                "utcTime": "2025-09-07T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/yokohama-fmarinos-vs-kashiwa-reysol/1xih5f#4811133",
+            "leagueId": 224,
+            "leagueName": "League Cup",
+            "stage": "1/4",
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 8699,
+            "opponentTeamName": "Kashiwa Reysol",
+            "isHomeTeam": true,
+            "id": 4811132,
+            "matchDate": {
+                "utcTime": "2025-09-03T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/yokohama-fmarinos-vs-kashiwa-reysol/1xih5f#4811132",
+            "leagueId": 224,
+            "leagueName": "League Cup",
+            "stage": "1/4",
+            "homeScore": 1,
+            "awayScore": 4,
+            "minutesPlayed": 44,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 4688,
+            "opponentTeamName": "Vissel Kobe",
+            "isHomeTeam": false,
+            "id": 4691202,
+            "matchDate": {
+                "utcTime": "2025-08-30T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/vissel-kobe-vs-yokohama-fmarinos/11t6mc#4691202",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 194011,
+            "opponentTeamName": "Machida Zelvia",
+            "isHomeTeam": true,
+            "id": 4691222,
+            "matchDate": {
+                "utcTime": "2025-08-23T12:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/yokohama-fmarinos-vs-machida-zelvia/98q56gt#4691222",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 78,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 4426,
+            "opponentTeamName": "Shimizu S-Pulse",
+            "isHomeTeam": false,
+            "id": 4691214,
+            "matchDate": {
+                "utcTime": "2025-08-16T11:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/shimizu-s-pulse-vs-yokohama-fmarinos/102mut#4691214",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 6223,
+            "opponentTeamName": "Tokyo Verdy",
+            "isHomeTeam": false,
+            "id": 4691165,
+            "matchDate": {
+                "utcTime": "2025-08-09T11:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/tokyo-verdy-vs-yokohama-fmarinos/1ct7en#4691165",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 8650,
+            "opponentTeamName": "Liverpool",
+            "isHomeTeam": true,
+            "id": 4771846,
+            "matchDate": {
+                "utcTime": "2025-07-30T12:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/yokohama-fmarinos-vs-liverpool/1x2gay#4771846",
+            "leagueId": 489,
+            "leagueName": "Club Friendlies",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 44,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 8006,
+            "opponentTeamName": "Nagoya Grampus",
+            "isHomeTeam": true,
+            "id": 4691160,
+            "matchDate": {
+                "utcTime": "2025-07-20T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/yokohama-fmarinos-vs-nagoya-grampus/1rcn2o#4691160",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 11,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 194011,
+            "opponentTeamName": "Machida Zelvia",
+            "isHomeTeam": false,
+            "id": 4691134,
+            "matchDate": {
+                "utcTime": "2025-05-31T07:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/yokohama-fmarinos-vs-machida-zelvia/98q56gt#4691134",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 4397,
+            "opponentTeamName": "Kashima Antlers",
+            "isHomeTeam": true,
+            "id": 4691143,
+            "matchDate": {
+                "utcTime": "2025-05-25T07:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/kashima-antlers-vs-yokohama-fmarinos/zvsvc#4691143",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 83,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 4688,
+            "opponentTeamName": "Vissel Kobe",
+            "isHomeTeam": true,
+            "id": 4691054,
+            "matchDate": {
+                "utcTime": "2025-05-21T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/vissel-kobe-vs-yokohama-fmarinos/11t6mc#4691054",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 8542,
+            "opponentTeamName": "Kyoto Sanga FC",
+            "isHomeTeam": true,
+            "id": 4691099,
+            "matchDate": {
+                "utcTime": "2025-05-17T07:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/yokohama-fmarinos-vs-kyoto-sanga-fc/1w3bfg#4691099",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 15,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 8699,
+            "opponentTeamName": "Kashiwa Reysol",
+            "isHomeTeam": true,
+            "id": 4691098,
+            "matchDate": {
+                "utcTime": "2025-05-14T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/yokohama-fmarinos-vs-kashiwa-reysol/1xih5f#4691098",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 4692,
+            "opponentTeamName": "Cerezo Osaka",
+            "isHomeTeam": false,
+            "id": 4691113,
+            "matchDate": {
+                "utcTime": "2025-05-11T08:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/cerezo-osaka-vs-yokohama-fmarinos/11u5eq#4691113",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 101918,
+            "opponentTeamName": "Al Nassr FC",
+            "isHomeTeam": true,
+            "id": 4755969,
+            "matchDate": {
+                "utcTime": "2025-04-26T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/yokohama-fmarinos-vs-al-nassr-fc/2pcf2c3#4755969",
+            "leagueId": 525,
+            "leagueName": "AFC Champions League Elite Final Stage",
+            "stage": "1/4",
+            "homeScore": 1,
+            "awayScore": 4,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 6244,
+            "opponentTeamName": "Urawa Red Diamonds",
+            "isHomeTeam": false,
+            "id": 4691043,
+            "matchDate": {
+                "utcTime": "2025-04-20T09:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/urawa-red-diamonds-vs-yokohama-fmarinos/1cyz22#4691043",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 4426,
+            "opponentTeamName": "Shimizu S-Pulse",
+            "isHomeTeam": true,
+            "id": 4691079,
+            "matchDate": {
+                "utcTime": "2025-04-16T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/shimizu-s-pulse-vs-yokohama-fmarinos/102mut#4691079",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.5",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 8270,
+            "opponentTeamName": "Avispa Fukuoka",
+            "isHomeTeam": false,
+            "id": 4691042,
+            "matchDate": {
+                "utcTime": "2025-04-12T07:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/yokohama-fmarinos-vs-avispa-fukuoka/1tnxp0#4691042",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 21,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 6304,
+            "opponentTeamName": "Kawasaki Frontale",
+            "isHomeTeam": false,
+            "id": 4690973,
+            "matchDate": {
+                "utcTime": "2025-04-09T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/kawasaki-frontale-vs-yokohama-fmarinos/1dfi7w#4690973",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 6223,
+            "opponentTeamName": "Tokyo Verdy",
+            "isHomeTeam": true,
+            "id": 4691021,
+            "matchDate": {
+                "utcTime": "2025-04-05T07:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/tokyo-verdy-vs-yokohama-fmarinos/1ct7en#4691021",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 8006,
+            "opponentTeamName": "Nagoya Grampus",
+            "isHomeTeam": false,
+            "id": 4691034,
+            "matchDate": {
+                "utcTime": "2025-04-02T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/yokohama-fmarinos-vs-nagoya-grampus/1rcn2o#4691034",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 76,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 164739,
+            "opponentTeamName": "Fagiano Okayama FC",
+            "isHomeTeam": false,
+            "id": 4691027,
+            "matchDate": {
+                "utcTime": "2025-03-29T04:55:00.000Z"
+            },
+            "matchPageUrl": "/matches/yokohama-fmarinos-vs-fagiano-okayama-fc/6qpbywh#4691027",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 85,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 6582,
+            "opponentTeamName": "Gamba Osaka",
+            "isHomeTeam": true,
+            "id": 4690978,
+            "matchDate": {
+                "utcTime": "2025-03-16T06:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/yokohama-fmarinos-vs-gamba-osaka/1fl420#4690978",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 198616,
+            "opponentTeamName": "Shanghai Port",
+            "isHomeTeam": true,
+            "id": 4737201,
+            "matchDate": {
+                "utcTime": "2025-03-11T11:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/yokohama-fmarinos-vs-shanghai-port/9o6f58w#4737201",
+            "leagueId": 525,
+            "leagueName": "AFC Champions League Elite Final Stage",
+            "stage": "1/8",
+            "homeScore": 4,
+            "awayScore": 1,
+            "minutesPlayed": 72,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 198616,
+            "opponentTeamName": "Shanghai Port",
+            "isHomeTeam": false,
+            "id": 4737202,
+            "matchDate": {
+                "utcTime": "2025-03-04T13:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/yokohama-fmarinos-vs-shanghai-port/9o6f58w#4737202",
+            "leagueId": 525,
+            "leagueName": "AFC Champions League Elite Final Stage",
+            "stage": "1/8",
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 76,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 6180,
+            "opponentTeamName": "Shonan Bellmare",
+            "isHomeTeam": true,
+            "id": 4690995,
+            "matchDate": {
+                "utcTime": "2025-03-01T05:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/shonan-bellmare-vs-yokohama-fmarinos/1chfa2#4690995",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 88,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 49615,
+            "opponentTeamName": "Yokohama FC",
+            "isHomeTeam": true,
+            "id": 4690949,
+            "matchDate": {
+                "utcTime": "2025-02-26T11:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/yokohama-fmarinos-vs-yokohama-fc/q4439b#4690949",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 31,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 6224,
+            "opponentTeamName": "Sanfrecce Hiroshima",
+            "isHomeTeam": false,
+            "id": 4690944,
+            "matchDate": {
+                "utcTime": "2025-02-23T06:03:00.000Z"
+            },
+            "matchPageUrl": "/matches/sanfrecce-hiroshima-vs-yokohama-fmarinos/1cthac#4690944",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 74,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 198616,
+            "opponentTeamName": "Shanghai Port",
+            "isHomeTeam": false,
+            "id": 4610875,
+            "matchDate": {
+                "utcTime": "2025-02-19T13:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/yokohama-fmarinos-vs-shanghai-port/9o6f58w#4610875",
+            "leagueId": 525,
+            "leagueName": "AFC Champions League Elite East",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 4425,
+            "opponentTeamName": "Albirex Niigata",
+            "isHomeTeam": true,
+            "id": 4690965,
+            "matchDate": {
+                "utcTime": "2025-02-15T06:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/albirex-niigata-vs-yokohama-fmarinos/102ed2#4690965",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 70,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6581,
+            "teamName": "Yokohama F.Marinos",
+            "opponentTeamId": 6628,
+            "opponentTeamName": "Shanghai Shenhua",
+            "isHomeTeam": true,
+            "id": 4610893,
+            "matchDate": {
+                "utcTime": "2025-02-12T11:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/yokohama-fmarinos-vs-shanghai-shenhua/1fy44p#4610893",
+            "leagueId": 525,
+            "leagueName": "AFC Champions League Elite East",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 89,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 1134721,
+                        "teamId": 6581,
+                        "team": "Yokohama F.Marinos",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2023-01-09T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "120",
+                        "goals": "29",
+                        "assists": "8",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1134721,
+                        "teamId": 194016,
+                        "team": "V-Varen Nagasaki",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2020-02-01T00:00:00",
+                        "endDate": "2022-12-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "53",
+                        "goals": "16",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025",
+                        "appearances": "35",
+                        "goals": "8",
+                        "assists": "4",
+                        "rating": {
+                            "rating": "6.7"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 223,
+                                "leagueName": "J. League",
+                                "seasonName": "2025",
+                                "tournamentId": 24506,
+                                "goals": "7",
+                                "assists": "4",
+                                "appearances": "33",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 224,
+                                "leagueName": "J. League Cup",
+                                "seasonName": "2025",
+                                "tournamentId": 24613,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 6581,
+                        "team": "Yokohama F.Marinos",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024",
+                        "appearances": "53",
+                        "goals": "11",
+                        "assists": "4",
+                        "rating": {
+                            "rating": "6.6"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 223,
+                                "leagueName": "J. League",
+                                "seasonName": "2024",
+                                "tournamentId": 22617,
+                                "goals": "3",
+                                "assists": "3",
+                                "appearances": "34",
+                                "rating": {
+                                    "rating": "6.6"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 224,
+                                "leagueName": "J. League Cup",
+                                "seasonName": "2024",
+                                "tournamentId": 22828,
+                                "goals": "3",
+                                "assists": "undefined",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Emperor Cup",
+                                "seasonName": "2024",
+                                "tournamentId": -1,
+                                "goals": "3",
+                                "assists": "undefined",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 525,
+                                "leagueName": "AFC Champions League Elite",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 24070,
+                                "goals": "2",
+                                "assists": "1",
+                                "appearances": "11",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            }
+                        ],
+                        "teamId": 6581,
+                        "team": "Yokohama F.Marinos",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023",
+                        "appearances": "32",
+                        "goals": "10",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "7.1"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 223,
+                                "leagueName": "J. League",
+                                "seasonName": "2023",
+                                "tournamentId": 18576,
+                                "goals": "3",
+                                "assists": "0",
+                                "appearances": "9",
+                                "rating": {
+                                    "rating": "7.1"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 224,
+                                "leagueName": "J. League Cup",
+                                "seasonName": "2023",
+                                "tournamentId": 18588,
+                                "goals": "4",
+                                "assists": "undefined",
+                                "appearances": "8",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 440,
+                                "leagueName": "Super Cup",
+                                "seasonName": "2023",
+                                "tournamentId": 22531,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Emperor Cup",
+                                "seasonName": "2023",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 525,
+                                "leagueName": "AFC Champions League Elite",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 21082,
+                                "goals": "3",
+                                "assists": "0",
+                                "appearances": "12",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            }
+                        ],
+                        "teamId": 6581,
+                        "team": "Yokohama F.Marinos",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022",
+                        "appearances": "29",
+                        "goals": "5",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "J2 League",
+                                "seasonName": "2022",
+                                "tournamentId": -1,
+                                "goals": "5",
+                                "assists": "0",
+                                "appearances": "28",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Emperor Cup",
+                                "seasonName": "2022",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 194016,
+                        "team": "V-Varen Nagasaki",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2021",
+                        "appearances": "22",
+                        "goals": "11",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "J2 League",
+                                "seasonName": "2021",
+                                "tournamentId": -1,
+                                "goals": "10",
+                                "assists": "undefined",
+                                "appearances": "19",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Emperor Cup",
+                                "seasonName": "2021",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "undefined",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 194016,
+                        "team": "V-Varen Nagasaki",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2020",
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "J2 League",
+                                "seasonName": "2020",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 194016,
+                        "team": "V-Varen Nagasaki",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            },
+            "national team": {
+                "teamEntries": [
+                    {
+                        "participantId": 1134721,
+                        "teamId": 298067,
+                        "team": "Japan U23",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2024-07-29T00:00:00",
+                        "endDate": "2024-08-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2024",
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.2"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 66,
+                                "leagueName": "Summer Olympics",
+                                "seasonName": "2024",
+                                "tournamentId": 23037,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "6.2"
+                                }
+                            }
+                        ],
+                        "teamId": 298067,
+                        "team": "Japan U23",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_att_mid_wingers",
+        "title": "Stats compared to other attacking midfielders/wingers",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.12
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.95
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.62
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.59
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.35
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.06
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "asahi-uenaka",
+        "pageurl": "/players/1134721/asahi-uenaka",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Asahi Uenaka?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Asahi Uenaka is 24 years old. Born on Thu Nov 01 2001."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Asahi Uenaka?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Asahi Uenaka is 179 cm tall. Or 5 ft 10.5 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Asahi Uenaka born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Asahi Uenaka was born Thu Nov 01 2001 and is now 24 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Asahi Uenaka's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Asahi Uenaka's preferred foot is right."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Asahi Uenaka's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Asahi Uenaka's transfer value is estimated to be around €808K."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Asahi Uenaka from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Asahi Uenaka is from Japan."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Asahi Uenaka scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Asahi Uenaka has scored 7 goals in the J. League."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Asahi Uenaka",
+            "birthDate": "2001-11-01T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/1134721/asahi-uenaka",
+            "nationality": {
+                "@type": "Country",
+                "name": "Japan"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Yokohama F.Marinos"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "179"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "72"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "J. League 2025",
+                    "item": "https://www.fotmob.com/leagues/223/overview/j-league-2025"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Yokohama F.Marinos",
+                    "item": "https://www.fotmob.com/teams/6581/overview/yokohama-fmarinos"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Asahi Uenaka",
+                    "item": "https://www.fotmob.com/leagues/1134721/overview/asahi-uenaka"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025",
+            "tournaments": [
+                {
+                    "name": "J. League",
+                    "tournamentId": 223,
+                    "entryId": "0-0"
+                },
+                {
+                    "name": "League Cup",
+                    "tournamentId": 224,
+                    "entryId": "0-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024",
+            "tournaments": [
+                {
+                    "name": "J. League",
+                    "tournamentId": 223,
+                    "entryId": "1-0"
+                },
+                {
+                    "name": "Summer Olympics",
+                    "tournamentId": 66,
+                    "entryId": "1-1"
+                },
+                {
+                    "name": "AFC Champions League Elite",
+                    "tournamentId": 525,
+                    "entryId": "1-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023",
+            "tournaments": [
+                {
+                    "name": "J. League",
+                    "tournamentId": 223,
+                    "entryId": "2-0"
+                },
+                {
+                    "name": "League Cup Grp. A",
+                    "tournamentId": 224,
+                    "entryId": "2-1"
+                },
+                {
+                    "name": "AFC Champions League Elite",
+                    "tournamentId": 525,
+                    "entryId": "2-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022",
+            "tournaments": [
+                {
+                    "name": "J. League 2",
+                    "tournamentId": 8974,
+                    "entryId": "3-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2021",
+            "tournaments": [
+                {
+                    "name": "J. League 2",
+                    "tournamentId": 8974,
+                    "entryId": "4-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2020",
+            "tournaments": [
+                {
+                    "name": "J. League 2",
+                    "tournamentId": 8974,
+                    "entryId": "5-0"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2779942309,
+                "playerName": "Asahi Uenaka",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 91.3,
+                "y": 30.22,
+                "min": 57,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.577586207,
+                "blockedY": 34.305,
+                "goalCrossedY": 33.31375,
+                "goalCrossedZ": 0.3659999982,
+                "expectedGoals": 0.102450035512447,
+                "expectedGoalsOnTarget": 0.140884980559349,
+                "onGoalShot": {
+                    "x": 1.18154761904762,
+                    "y": 0.0968253963492064,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6224,
+                "awayTeamId": 6581,
+                "homeTeamName": "Sanfrecce Hiroshima",
+                "awayTeamName": "Yokohama F.Marinos",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4690944,
+                "matchDate": "2025-02-23T05:03:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2781229463,
+                "playerName": "Asahi Uenaka",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 88.8,
+                "y": 35.44875,
+                "min": 90,
+                "minAdded": 5,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 90.9,
+                "blockedY": 35.0675,
+                "goalCrossedY": 33.46625,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0546333156526089,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.1412037037037,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6581,
+                "awayTeamId": 49615,
+                "homeTeamName": "Yokohama F.Marinos",
+                "awayTeamName": "Yokohama FC",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4690949,
+                "matchDate": "2025-02-26T10:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2781229807,
+                "playerName": "Asahi Uenaka",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 97.9561403504,
+                "y": 39.881190477,
+                "min": 90,
+                "minAdded": 5,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 99.5000000004,
+                "blockedY": 38.704523811,
+                "goalCrossedY": 35.29625,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0929099544882774,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.657076719576718,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6581,
+                "awayTeamId": 49615,
+                "homeTeamName": "Yokohama F.Marinos",
+                "awayTeamName": "Yokohama FC",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4690949,
+                "matchDate": "2025-02-26T10:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2781229953,
+                "playerName": "Asahi Uenaka",
+                "eventType": "Miss",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 95.9298245603,
+                "y": 43.7205095493,
+                "min": 90,
+                "minAdded": 6,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 41.4834375,
+                "goalCrossedZ": 1.6951578864,
+                "expectedGoals": 0.0202988665550947,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.226521286026642,
+                    "zoomRatio": 0.505115463314821
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6581,
+                "awayTeamId": 49615,
+                "homeTeamName": "Yokohama F.Marinos",
+                "awayTeamName": "Yokohama FC",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4690949,
+                "matchDate": "2025-02-26T10:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2781905931,
+                "playerName": "Asahi Uenaka",
+                "eventType": "Miss",
+                "shotType": "Header",
+                "situation": "FromCorner",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 101.206896552,
+                "y": 27.614523809,
+                "min": 38,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.103448276,
+                "blockedY": 33.46625,
+                "goalCrossedY": 41.5990625,
+                "goalCrossedZ": 1.1622105206,
+                "expectedGoals": 0.0682087391614914,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.152941303035736,
+                    "zoomRatio": 0.497429781634248
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6581,
+                "awayTeamId": 6180,
+                "homeTeamName": "Yokohama F.Marinos",
+                "awayTeamName": "Shonan Bellmare",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4690995,
+                "matchDate": "2025-03-01T04:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2781909281,
+                "playerName": "Asahi Uenaka",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "FastBreak",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 57.4816666653,
+                "y": 17.8336305751,
+                "min": 58,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 57.6363980982,
+                "goalCrossedZ": 0.5329473658,
+                "expectedGoals": 0.0154824675992131,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.0225477402938388,
+                    "zoomRatio": 0.159922843755448
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 6581,
+                "awayTeamId": 6180,
+                "homeTeamName": "Yokohama F.Marinos",
+                "awayTeamName": "Shonan Bellmare",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4690995,
+                "matchDate": "2025-03-01T04:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2789032609,
+                "playerName": "Asahi Uenaka",
+                "eventType": "Goal",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 85.9235294112,
+                "y": 40.721666667,
+                "min": 75,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 36.5925,
+                "goalCrossedZ": 1.7850526228,
+                "expectedGoals": 0.0539940372109413,
+                "expectedGoalsOnTarget": 0.564475536346436,
+                "onGoalShot": {
+                    "x": 0.314153439153439,
+                    "y": 0.472236143597884,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 6581,
+                "awayTeamId": 6582,
+                "homeTeamName": "Yokohama F.Marinos",
+                "awayTeamName": "Gamba Osaka",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4690978,
+                "matchDate": "2025-03-16T05:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2792398995,
+                "playerName": "Asahi Uenaka",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 95.9298245603,
+                "y": 21.9673885388,
+                "min": 85,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 96.8947368413,
+                "blockedY": 23.0884076476,
+                "goalCrossedY": 32.475,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0284580215811729,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.40343915343915,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 164739,
+                "awayTeamId": 6581,
+                "homeTeamName": "Fagiano Okayama FC",
+                "awayTeamName": "Yokohama F.Marinos",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4691027,
+                "matchDate": "2025-03-29T03:55:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2798531501,
+                "playerName": "Asahi Uenaka",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 84.9573529404,
+                "y": 47.6440764301,
+                "min": 20,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 102.9137931036,
+                "blockedY": 34.53375,
+                "goalCrossedY": 32.3225,
+                "goalCrossedZ": 1.4639999928,
+                "expectedGoals": 0.023468716070056,
+                "expectedGoalsOnTarget": 0.051720779389143,
+                "onGoalShot": {
+                    "x": 1.44378306878307,
+                    "y": 0.387301585396825,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 6304,
+                "awayTeamId": 6581,
+                "homeTeamName": "Kawasaki Frontale",
+                "awayTeamName": "Yokohama F.Marinos",
+                "homeScore": 3,
+                "awayScore": 3,
+                "matchId": 4690973,
+                "matchDate": "2025-04-09T10:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2798548017,
+                "playerName": "Asahi Uenaka",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 93.8,
+                "y": 39.040714287,
+                "min": 89,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 98.2456140347,
+                "blockedY": 31.255,
+                "goalCrossedY": 21.0565605129,
+                "goalCrossedZ": 0.802631575,
+                "expectedGoals": 0.0828722193837166,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.062010687020242,
+                    "zoomRatio": 0.292039840242411
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6304,
+                "awayTeamId": 6581,
+                "homeTeamName": "Kawasaki Frontale",
+                "awayTeamName": "Yokohama F.Marinos",
+                "homeScore": 3,
+                "awayScore": 3,
+                "matchId": 4690973,
+                "matchDate": "2025-04-09T10:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2801885393,
+                "playerName": "Asahi Uenaka",
+                "eventType": "Goal",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 98.2456140347,
+                "y": 36.745,
+                "min": 51,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 34.305,
+                "goalCrossedZ": 1.7850526228,
+                "expectedGoals": 0.348367094993591,
+                "expectedGoalsOnTarget": 0.547823429107666,
+                "onGoalShot": {
+                    "x": 0.919312169312169,
+                    "y": 0.472236143597884,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6581,
+                "awayTeamId": 4426,
+                "homeTeamName": "Yokohama F.Marinos",
+                "awayTeamName": "Shimizu S-Pulse",
+                "homeScore": 2,
+                "awayScore": 3,
+                "matchId": 4691079,
+                "matchDate": "2025-04-16T10:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2801887903,
+                "playerName": "Asahi Uenaka",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "FastBreak",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 40.421844656,
+                "y": 44.1408917151,
+                "min": 60,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 94,
+                "blockedY": 40.637619048,
+                "goalCrossedY": 44.0708280208,
+                "goalCrossedZ": 0.3595789456,
+                "expectedGoals": 0.0102699007838964,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.0357050030898488,
+                    "zoomRatio": 0.375341530228984
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 6581,
+                "awayTeamId": 4426,
+                "homeTeamName": "Yokohama F.Marinos",
+                "awayTeamName": "Shimizu S-Pulse",
+                "homeScore": 2,
+                "awayScore": 3,
+                "matchId": 4691079,
+                "matchDate": "2025-04-16T10:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2803742831,
+                "playerName": "Asahi Uenaka",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 102.155172414,
+                "y": 34.38125,
+                "min": 84,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 25.418125,
+                "goalCrossedZ": 0.3595789456,
+                "expectedGoals": 0.844366252422333,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.0418998115912898,
+                    "zoomRatio": 0.440463185492681
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6244,
+                "awayTeamId": 6581,
+                "homeTeamName": "Urawa Red Diamonds",
+                "awayTeamName": "Yokohama F.Marinos",
+                "homeScore": 3,
+                "awayScore": 1,
+                "matchId": 4691043,
+                "matchDate": "2025-04-20T07:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2813277143,
+                "playerName": "Asahi Uenaka",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 88.6,
+                "y": 25.186875,
+                "min": 15,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.8620689656,
+                "blockedY": 33.46625,
+                "goalCrossedY": 31.7125,
+                "goalCrossedZ": 0.8925263114,
+                "expectedGoals": 0.0622450709342956,
+                "expectedGoalsOnTarget": 0.1654854118824,
+                "onGoalShot": {
+                    "x": 1.60515873015873,
+                    "y": 0.236118071798942,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 4692,
+                "awayTeamId": 6581,
+                "homeTeamName": "Cerezo Osaka",
+                "awayTeamName": "Yokohama F.Marinos",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4691113,
+                "matchDate": "2025-05-11T06:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2813287779,
+                "playerName": "Asahi Uenaka",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 86.5676470584,
+                "y": 23.1584713419,
+                "min": 45,
+                "minAdded": 1,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 24.84,
+                "goalCrossedZ": 5.427586216,
+                "expectedGoals": 0.0505452044308186,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.59253124628821,
+                    "zoomRatio": 0.412663755458516
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 4692,
+                "awayTeamId": 6581,
+                "homeTeamName": "Cerezo Osaka",
+                "awayTeamName": "Yokohama F.Marinos",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4691113,
+                "matchDate": "2025-05-11T06:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2813297419,
+                "playerName": "Asahi Uenaka",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 95.3508771917,
+                "y": 37.684,
+                "min": 59,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 98.9210526314,
+                "blockedY": 36.36375,
+                "goalCrossedY": 33.77125,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0987357944250107,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.06051587301587,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 4692,
+                "awayTeamId": 6581,
+                "homeTeamName": "Cerezo Osaka",
+                "awayTeamName": "Yokohama F.Marinos",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4691113,
+                "matchDate": "2025-05-11T06:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2814640897,
+                "playerName": "Asahi Uenaka",
+                "eventType": "AttemptSaved",
+                "shotType": "Header",
+                "situation": "FromCorner",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 97.9561403504,
+                "y": 31.1025,
+                "min": 75,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 98.6315789471,
+                "blockedY": 31.4075,
+                "goalCrossedY": 34.07625,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0798903778195381,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.979828042328042,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6581,
+                "awayTeamId": 8699,
+                "homeTeamName": "Yokohama F.Marinos",
+                "awayTeamName": "Kashiwa Reysol",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4691098,
+                "matchDate": "2025-05-14T10:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2817580475,
+                "playerName": "Asahi Uenaka",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 90,
+                "y": 41.4834375,
+                "min": 12,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 101.3965517244,
+                "blockedY": 35.22,
+                "goalCrossedY": 31.56,
+                "goalCrossedZ": 0.160526315,
+                "expectedGoals": 0.0807816758751869,
+                "expectedGoalsOnTarget": 0.232563644647598,
+                "onGoalShot": {
+                    "x": 1.64550264550265,
+                    "y": 0.0424672791005291,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6581,
+                "awayTeamId": 4688,
+                "homeTeamName": "Yokohama F.Marinos",
+                "awayTeamName": "Vissel Kobe",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4691054,
+                "matchDate": "2025-05-21T10:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2820256697,
+                "playerName": "Asahi Uenaka",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 77.8674757296,
+                "y": 41.8303125,
+                "min": 71,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 102.629310345,
+                "blockedY": 34.53375,
+                "goalCrossedY": 34.07625,
+                "goalCrossedZ": 0.160526315,
+                "expectedGoals": 0.0273233074694872,
+                "expectedGoalsOnTarget": 0.0108988983556628,
+                "onGoalShot": {
+                    "x": 0.979828042328042,
+                    "y": 0.0424672791005291,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 194011,
+                "awayTeamId": 6581,
+                "homeTeamName": "Machida Zelvia",
+                "awayTeamName": "Yokohama F.Marinos",
+                "homeScore": 0,
+                "awayScore": 3,
+                "matchId": 4691134,
+                "matchDate": "2025-05-31T05:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2828272493,
+                "playerName": "Asahi Uenaka",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "FromCorner",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 92.2,
+                "y": 31.255,
+                "min": 90,
+                "minAdded": 2,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 92.8,
+                "blockedY": 65.376303316,
+                "goalCrossedY": 67.5408530803,
+                "goalCrossedZ": 0.6228421022,
+                "expectedGoals": 0.0814977437257767,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.0185696559568374,
+                    "zoomRatio": 0.112698385784951
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6581,
+                "awayTeamId": 8006,
+                "homeTeamName": "Yokohama F.Marinos",
+                "awayTeamName": "Nagoya Grampus",
+                "homeScore": 3,
+                "awayScore": 0,
+                "matchId": 4691160,
+                "matchDate": "2025-07-20T10:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2828272605,
+                "playerName": "Asahi Uenaka",
+                "eventType": "AttemptSaved",
+                "shotType": "Header",
+                "situation": "FromCorner",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 95.2543859636,
+                "y": 30.268,
+                "min": 90,
+                "minAdded": 3,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.8620689656,
+                "blockedY": 32.475,
+                "goalCrossedY": 35.0675,
+                "goalCrossedZ": 1.8685263066,
+                "expectedGoals": 0.0487566888332367,
+                "expectedGoalsOnTarget": 0.176020875573158,
+                "onGoalShot": {
+                    "x": 0.717592592592592,
+                    "y": 0.494319128730159,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6581,
+                "awayTeamId": 8006,
+                "homeTeamName": "Yokohama F.Marinos",
+                "awayTeamName": "Nagoya Grampus",
+                "homeScore": 3,
+                "awayScore": 0,
+                "matchId": 4691160,
+                "matchDate": "2025-07-20T10:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2828272891,
+                "playerName": "Asahi Uenaka",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 96.7982456132,
+                "y": 37.684,
+                "min": 90,
+                "minAdded": 4,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 34.99125,
+                "goalCrossedZ": 0.9759999952,
+                "expectedGoals": 0.460469365119934,
+                "expectedGoalsOnTarget": 0.545459806919098,
+                "onGoalShot": {
+                    "x": 0.73776455026455,
+                    "y": 0.258201056931217,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6581,
+                "awayTeamId": 8006,
+                "homeTeamName": "Yokohama F.Marinos",
+                "awayTeamName": "Nagoya Grampus",
+                "homeScore": 3,
+                "awayScore": 0,
+                "matchId": 4691160,
+                "matchDate": "2025-07-20T10:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2835323129,
+                "playerName": "Asahi Uenaka",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 92.3,
+                "y": 49.7459872591,
+                "min": 15,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.6724137932,
+                "blockedY": 36.05875,
+                "goalCrossedY": 35.90625,
+                "goalCrossedZ": 2.0739999898,
+                "expectedGoals": 0.0239113233983517,
+                "expectedGoalsOnTarget": 0.154997766017914,
+                "onGoalShot": {
+                    "x": 0.495701058201058,
+                    "y": 0.548677245978836,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 4426,
+                "awayTeamId": 6581,
+                "homeTeamName": "Shimizu S-Pulse",
+                "awayTeamName": "Yokohama F.Marinos",
+                "homeScore": 1,
+                "awayScore": 3,
+                "matchId": 4691214,
+                "matchDate": "2025-08-16T09:30:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2835328831,
+                "playerName": "Asahi Uenaka",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "FastBreak",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 80.345145632,
+                "y": 25.7071875,
+                "min": 40,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 30.316,
+                "goalCrossedZ": 5.1842758704,
+                "expectedGoals": 0.0541585981845856,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.48125990772008,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.493800882514086
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 4426,
+                "awayTeamId": 6581,
+                "homeTeamName": "Shimizu S-Pulse",
+                "awayTeamName": "Yokohama F.Marinos",
+                "homeScore": 1,
+                "awayScore": 3,
+                "matchId": 4691214,
+                "matchDate": "2025-08-16T09:30:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2835352879,
+                "playerName": "Asahi Uenaka",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 81.6966019424,
+                "y": 30.95,
+                "min": 78,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 41.057857143,
+                "goalCrossedZ": 0.7127368386,
+                "expectedGoals": 0.0482536964118481,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.100984877443559,
+                    "zoomRatio": 0.535573322527364
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 4426,
+                "awayTeamId": 6581,
+                "homeTeamName": "Shimizu S-Pulse",
+                "awayTeamName": "Yokohama F.Marinos",
+                "homeScore": 1,
+                "awayScore": 3,
+                "matchId": 4691214,
+                "matchDate": "2025-08-16T09:30:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2835355333,
+                "playerName": "Asahi Uenaka",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 94.3859649107,
+                "y": 31.4075,
+                "min": 82,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 95.8333333322,
+                "blockedY": 31.94125,
+                "goalCrossedY": 35.22,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.104439496994019,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.677248677248676,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 4426,
+                "awayTeamId": 6581,
+                "homeTeamName": "Shimizu S-Pulse",
+                "awayTeamName": "Yokohama F.Marinos",
+                "homeScore": 1,
+                "awayScore": 3,
+                "matchId": 4691214,
+                "matchDate": "2025-08-16T09:30:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2838077645,
+                "playerName": "Asahi Uenaka",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 80.4577669912,
+                "y": 26.4009375,
+                "min": 36,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 27.698571428,
+                "goalCrossedZ": 1.0723157842,
+                "expectedGoals": 0.0414123758673668,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.170170267257296,
+                    "zoomRatio": 0.599863976368184
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 6581,
+                "awayTeamId": 194011,
+                "homeTeamName": "Yokohama F.Marinos",
+                "awayTeamName": "Machida Zelvia",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4691222,
+                "matchDate": "2025-08-23T10:30:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2838084921,
+                "playerName": "Asahi Uenaka",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "IndividualPlay",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 96.7982456132,
+                "y": 18.3941401295,
+                "min": 45,
+                "minAdded": 3,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 40.637619048,
+                "goalCrossedZ": 4.2197241432,
+                "expectedGoals": 0.0156881269067526,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": -2.22044604925e-16,
+                    "y": 0.635728581692475,
+                    "zoomRatio": 0.569481311395682
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6581,
+                "awayTeamId": 194011,
+                "homeTeamName": "Yokohama F.Marinos",
+                "awayTeamName": "Machida Zelvia",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4691222,
+                "matchDate": "2025-08-23T10:30:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2840794957,
+                "playerName": "Asahi Uenaka",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "IndividualPlay",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 83.2733009712,
+                "y": 49.4657324819,
+                "min": 1,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 27.53047619,
+                "goalCrossedZ": 1.7850526228,
+                "expectedGoals": 0.00571899395436048,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.275917157927579,
+                    "zoomRatio": 0.584277933123489
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 4688,
+                "awayTeamId": 6581,
+                "homeTeamName": "Vissel Kobe",
+                "awayTeamName": "Yokohama F.Marinos",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4691202,
+                "matchDate": "2025-08-30T10:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2840835073,
+                "playerName": "Asahi Uenaka",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 101.681034483,
+                "y": 44.1408917151,
+                "min": 69,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 104.3362068966,
+                "blockedY": 36.5925,
+                "goalCrossedY": 33.2375,
+                "goalCrossedZ": 0.8925263114,
+                "expectedGoals": 0.110841453075409,
+                "expectedGoalsOnTarget": 0.107490822672844,
+                "onGoalShot": {
+                    "x": 1.20171957671958,
+                    "y": 0.236118071798942,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 4688,
+                "awayTeamId": 6581,
+                "homeTeamName": "Vissel Kobe",
+                "awayTeamName": "Yokohama F.Marinos",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4691202,
+                "matchDate": "2025-08-30T10:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2845103775,
+                "playerName": "Asahi Uenaka",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "SetPiece",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 101.3965517244,
+                "y": 47.2236942643,
+                "min": 10,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 16.5024203834,
+                "goalCrossedZ": 3.3768275888,
+                "expectedGoals": 0.0321500040590763,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.192988268251478,
+                    "zoomRatio": 0.216029878578972
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6581,
+                "awayTeamId": 6304,
+                "homeTeamName": "Yokohama F.Marinos",
+                "awayTeamName": "Kawasaki Frontale",
+                "homeScore": 0,
+                "awayScore": 3,
+                "matchId": 4691251,
+                "matchDate": "2025-09-13T10:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2845125095,
+                "playerName": "Asahi Uenaka",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 92.6,
+                "y": 28.118809523,
+                "min": 51,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 30.4925,
+                "goalCrossedZ": 4.8280000072,
+                "expectedGoals": 0.125059977173805,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.49201527172892,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.530240264329385
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6581,
+                "awayTeamId": 6304,
+                "homeTeamName": "Yokohama F.Marinos",
+                "awayTeamName": "Kawasaki Frontale",
+                "homeScore": 0,
+                "awayScore": 3,
+                "matchId": 4691251,
+                "matchDate": "2025-09-13T10:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2845153959,
+                "playerName": "Asahi Uenaka",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 100.732758621,
+                "y": 44.9816560467,
+                "min": 85,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 39.881190477,
+                "goalCrossedZ": 1.1622105206,
+                "expectedGoals": 0.0991720259189606,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.110223024625e-16,
+                    "y": 0.197614840931465,
+                    "zoomRatio": 0.642727015012135
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6581,
+                "awayTeamId": 6304,
+                "homeTeamName": "Yokohama F.Marinos",
+                "awayTeamName": "Kawasaki Frontale",
+                "homeScore": 0,
+                "awayScore": 3,
+                "matchId": 4691251,
+                "matchDate": "2025-09-13T10:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2852795865,
+                "playerName": "Asahi Uenaka",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 93.2,
+                "y": 31.255,
+                "min": 40,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 43.650445855,
+                "goalCrossedZ": 0.3595789456,
+                "expectedGoals": 0.251397609710693,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.0372603453770686,
+                    "zoomRatio": 0.391691747386111
+                },
+                "box": "InsideBox",
+                "homeTeamId": 4399,
+                "awayTeamId": 6581,
+                "homeTeamName": "FC Tokyo",
+                "awayTeamName": "Yokohama F.Marinos",
+                "homeScore": 2,
+                "awayScore": 3,
+                "matchId": 4691224,
+                "matchDate": "2025-09-28T09:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2852804353,
+                "playerName": "Asahi Uenaka",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 94.0964912264,
+                "y": 10.6259715702,
+                "min": 57,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.8620689656,
+                "blockedY": 30.56875,
+                "goalCrossedY": 30.41625,
+                "goalCrossedZ": 1.6245263078,
+                "expectedGoals": 0.0206825509667397,
+                "expectedGoalsOnTarget": 0.145447626709938,
+                "onGoalShot": {
+                    "x": 1.94808201058201,
+                    "y": 0.429768864497354,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 4399,
+                "awayTeamId": 6581,
+                "homeTeamName": "FC Tokyo",
+                "awayTeamName": "Yokohama F.Marinos",
+                "homeScore": 2,
+                "awayScore": 3,
+                "matchId": 4691224,
+                "matchDate": "2025-09-28T09:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2852805287,
+                "playerName": "Asahi Uenaka",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 98.3421052628,
+                "y": 30.316,
+                "min": 59,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 100.1637931038,
+                "blockedY": 33.61875,
+                "goalCrossedY": 65.5730805673,
+                "goalCrossedZ": 0.5329473658,
+                "expectedGoals": 0.377963215112686,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.0168798025477428,
+                    "zoomRatio": 0.119722242241858
+                },
+                "box": "InsideBox",
+                "homeTeamId": 4399,
+                "awayTeamId": 6581,
+                "homeTeamName": "FC Tokyo",
+                "awayTeamName": "Yokohama F.Marinos",
+                "homeScore": 2,
+                "awayScore": 3,
+                "matchId": 4691224,
+                "matchDate": "2025-09-28T09:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2855271541,
+                "playerName": "Asahi Uenaka",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "SetPiece",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 89.8,
+                "y": 19.2349044611,
+                "min": 45,
+                "minAdded": 2,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 91.3,
+                "blockedY": 20.5661146528,
+                "goalCrossedY": 33.085,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.00931385718286038,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.24206349206349,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8699,
+                "awayTeamId": 6581,
+                "homeTeamName": "Kashiwa Reysol",
+                "awayTeamName": "Yokohama F.Marinos",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4691275,
+                "matchDate": "2025-10-04T08:30:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2860051197,
+                "playerName": "Asahi Uenaka",
+                "eventType": "Miss",
+                "shotType": "Header",
+                "situation": "FromCorner",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 98.0526315785,
+                "y": 26.942142857,
+                "min": 13,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 33.16125,
+                "goalCrossedZ": 4.341379316,
+                "expectedGoals": 0.0299105849117041,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.13084374497037,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.589674343949908
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6581,
+                "awayTeamId": 6244,
+                "homeTeamName": "Yokohama F.Marinos",
+                "awayTeamName": "Urawa Red Diamonds",
+                "homeScore": 4,
+                "awayScore": 0,
+                "matchId": 4691265,
+                "matchDate": "2025-10-18T05:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2860062823,
+                "playerName": "Asahi Uenaka",
+                "eventType": "Goal",
+                "shotType": "LeftFoot",
+                "situation": "FromCorner",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 98.2456140347,
+                "y": 27.446428571,
+                "min": 45,
+                "minAdded": 4,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 37.27875,
+                "goalCrossedZ": 0.7319999964,
+                "expectedGoals": 0.0994025096297264,
+                "expectedGoalsOnTarget": 0.918620884418488,
+                "onGoalShot": {
+                    "x": 0.13260582010582,
+                    "y": 0.193650792698413,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6581,
+                "awayTeamId": 6244,
+                "homeTeamName": "Yokohama F.Marinos",
+                "awayTeamName": "Urawa Red Diamonds",
+                "homeScore": 4,
+                "awayScore": 0,
+                "matchId": 4691265,
+                "matchDate": "2025-10-18T05:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2863431667,
+                "playerName": "Asahi Uenaka",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 87.3191176468,
+                "y": 23.7189808963,
+                "min": 12,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 36.66875,
+                "goalCrossedZ": 0.2825263144,
+                "expectedGoals": 0.0745498165488243,
+                "expectedGoalsOnTarget": 0.246811628341675,
+                "onGoalShot": {
+                    "x": 0.293981481481481,
+                    "y": 0.0747424112169312,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 6581,
+                "awayTeamId": 6224,
+                "homeTeamName": "Yokohama F.Marinos",
+                "awayTeamName": "Sanfrecce Hiroshima",
+                "homeScore": 3,
+                "awayScore": 0,
+                "matchId": 4691291,
+                "matchDate": "2025-10-25T05:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2871282085,
+                "playerName": "Asahi Uenaka",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "ThrowInSetPiece",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 99.8793103452,
+                "y": 42.46625,
+                "min": 90,
+                "minAdded": 2,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 34.7625,
+                "goalCrossedZ": 2.2345263048,
+                "expectedGoals": 0.0625405237078667,
+                "expectedGoalsOnTarget": 0.384087592363358,
+                "onGoalShot": {
+                    "x": 0.798280423280423,
+                    "y": 0.591144525079365,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8542,
+                "awayTeamId": 6581,
+                "homeTeamName": "Kyoto Sanga FC",
+                "awayTeamName": "Yokohama F.Marinos",
+                "homeScore": 0,
+                "awayScore": 3,
+                "matchId": 4691315,
+                "matchDate": "2025-11-09T05:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2878269455,
+                "playerName": "Asahi Uenaka",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 100.6379310348,
+                "y": 31.865,
+                "min": 25,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 34.68625,
+                "goalCrossedZ": 0.0834736838,
+                "expectedGoals": 0.847588360309601,
+                "expectedGoalsOnTarget": 0.992316603660584,
+                "onGoalShot": {
+                    "x": 0.818452380952381,
+                    "y": 0.0220829851322751,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6581,
+                "awayTeamId": 4692,
+                "homeTeamName": "Yokohama F.Marinos",
+                "awayTeamName": "Cerezo Osaka",
+                "homeScore": 3,
+                "awayScore": 1,
+                "matchId": 4691321,
+                "matchDate": "2025-11-30T05:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            },
+            {
+                "id": 2878276961,
+                "playerName": "Asahi Uenaka",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 6581,
+                "playerId": 1134721,
+                "x": 91.3,
+                "y": 37.355,
+                "min": 41,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 39.208809525,
+                "goalCrossedZ": 5.7925517344,
+                "expectedGoals": 0.100461505353451,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.391000801961424,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.441946851298199
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6581,
+                "awayTeamId": 4692,
+                "homeTeamName": "Yokohama F.Marinos",
+                "awayTeamName": "Cerezo Osaka",
+                "homeScore": 3,
+                "awayScore": 1,
+                "matchId": 4691321,
+                "matchDate": "2025-11-30T05:00:00Z",
+                "teamColor": "#0A55B4",
+                "teamColorDark": "#0A55B4"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0.260438197602315,
+                            "percentileRank": 88,
+                            "percentileRankPer90": 71.2,
+                            "statFormat": "number",
+                            "statValue": "7",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.19867341939256725,
+                            "percentileRank": 91.2,
+                            "percentileRankPer90": 61.6,
+                            "statFormat": "fraction",
+                            "statValue": "5.34",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.19826415354873386,
+                            "percentileRank": 86.4,
+                            "percentileRankPer90": 60.8,
+                            "statFormat": "fraction",
+                            "statValue": "5.33",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.19867341939256725,
+                            "percentileRank": 92.80000000000001,
+                            "percentileRankPer90": 61.6,
+                            "statFormat": "fraction",
+                            "statValue": "5.34",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 1.5998346424142207,
+                            "percentileRank": 82.39999999999999,
+                            "percentileRankPer90": 44.800000000000004,
+                            "statFormat": "number",
+                            "statValue": "43",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.5952873088052915,
+                            "percentileRank": 83.2,
+                            "percentileRankPer90": 51.2,
+                            "statFormat": "number",
+                            "statValue": "16",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0.14882182720132286,
+                            "percentileRank": 80.80000000000001,
+                            "percentileRankPer90": 66.4,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.0633139219004145,
+                            "percentileRank": 56.8,
+                            "percentileRankPer90": 14.399999999999999,
+                            "statFormat": "fraction",
+                            "statValue": "1.70",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 14.138073584125673,
+                            "percentileRank": 63.2,
+                            "percentileRankPer90": 11.200000000000001,
+                            "statFormat": "number",
+                            "statValue": "380",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 70.50092764378479,
+                            "percentileRank": 20,
+                            "percentileRankPer90": 20,
+                            "statFormat": "percent",
+                            "statValue": "70.5",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 0.3720545680033071,
+                            "percentileRank": 64.8,
+                            "percentileRankPer90": 25.6,
+                            "statFormat": "number",
+                            "statValue": "10",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 43.47826086956522,
+                            "percentileRank": 63.2,
+                            "percentileRankPer90": 63.2,
+                            "statFormat": "percent",
+                            "statValue": "43.5",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 0.8557255064076065,
+                            "percentileRank": 68.8,
+                            "percentileRankPer90": 24,
+                            "statFormat": "number",
+                            "statValue": "23",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 0.11161637040099215,
+                            "percentileRank": 37.6,
+                            "percentileRankPer90": 19.2,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 23.076923076923077,
+                            "percentileRank": 59.199999999999996,
+                            "percentileRankPer90": 59.199999999999996,
+                            "statFormat": "percent",
+                            "statValue": "23.1",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 0.7441091360066142,
+                            "percentileRank": 83.2,
+                            "percentileRankPer90": 46.400000000000006,
+                            "statFormat": "number",
+                            "statValue": "20",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 51.282051282051285,
+                            "percentileRank": 74.4,
+                            "percentileRankPer90": 74.4,
+                            "statFormat": "percent",
+                            "statValue": "51.3",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 35.494005787515505,
+                            "percentileRank": 69.6,
+                            "percentileRankPer90": 5.6000000000000005,
+                            "statFormat": "number",
+                            "statValue": "954",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 3.3484911120297642,
+                            "percentileRank": 85.6,
+                            "percentileRankPer90": 56.8,
+                            "statFormat": "number",
+                            "statValue": "90",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 1.3393964448119058,
+                            "percentileRank": 8,
+                            "percentileRankPer90": 40,
+                            "statFormat": "number",
+                            "statValue": "36",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 1.7858619264158744,
+                            "percentileRank": 95.19999999999999,
+                            "percentileRankPer90": 84.8,
+                            "statFormat": "number",
+                            "statValue": "48",
+                            "title": "Fouls won"
+                        },
+                        {
+                            "localizedTitleId": "penalty_won_title",
+                            "per90": 0.037205456800330716,
+                            "percentileRank": 86.4,
+                            "percentileRankPer90": 88,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Penalties awarded"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 1.0045473336089292,
+                            "percentileRank": 75.2,
+                            "percentileRankPer90": 34.4,
+                            "statFormat": "number",
+                            "statValue": "27",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 5.543613063249277,
+                            "percentileRank": 95.19999999999999,
+                            "percentileRankPer90": 71.2,
+                            "statFormat": "number",
+                            "statValue": "149",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 43.440233236151606,
+                            "percentileRank": 52.800000000000004,
+                            "percentileRankPer90": 52.800000000000004,
+                            "statFormat": "percent",
+                            "statValue": "43.4",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 2.08350558081852,
+                            "percentileRank": 96,
+                            "percentileRankPer90": 84,
+                            "statFormat": "number",
+                            "statValue": "56",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 37.58389261744966,
+                            "percentileRank": 58.4,
+                            "percentileRankPer90": 58.4,
+                            "statFormat": "percent",
+                            "statValue": "37.6",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 0.29764365440264573,
+                            "percentileRank": 66.4,
+                            "percentileRankPer90": 26.400000000000002,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "blocked_shots",
+                            "per90": 0.07441091360066143,
+                            "percentileRank": 64.8,
+                            "percentileRankPer90": 60,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Blocked scoring attempt"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 1.4882182720132284,
+                            "percentileRank": 95.19999999999999,
+                            "percentileRankPer90": 74.4,
+                            "statFormat": "number",
+                            "statValue": "40",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 2.4927656056221577,
+                            "percentileRank": 68,
+                            "percentileRankPer90": 6.4,
+                            "statFormat": "number",
+                            "statValue": "67",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 0.4092600248036379,
+                            "percentileRank": 70.39999999999999,
+                            "percentileRankPer90": 27.200000000000003,
+                            "statFormat": "number",
+                            "statValue": "11",
+                            "title": "Possession won final 3rd"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 0.3720545680033071,
+                            "percentileRank": 31.2,
+                            "percentileRankPer90": 73.6,
+                            "statFormat": "number",
+                            "statValue": "10",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0.14882182720132286,
+                            "percentileRank": 4,
+                            "percentileRankPer90": 26.400000000000002,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0.260438197602315,
+                    "percentileRank": 88,
+                    "percentileRankPer90": 71.2,
+                    "statFormat": "number",
+                    "statValue": "7",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0.14882182720132286,
+                    "percentileRank": 80.80000000000001,
+                    "percentileRankPer90": 66.4,
+                    "statFormat": "number",
+                    "statValue": "4",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.7263636363636365,
+                    "percentileRank": 61.6,
+                    "percentileRankPer90": 61.6,
+                    "statFormat": "fraction",
+                    "statValue": "6.73",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 33,
+                    "percentileRank": 77.60000000000001,
+                    "percentileRankPer90": 77.60000000000001,
+                    "statFormat": "number",
+                    "statValue": "33",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 27,
+                    "percentileRank": 83.2,
+                    "percentileRankPer90": 51.2,
+                    "statFormat": "number",
+                    "statValue": "27",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 87.2,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "2419",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

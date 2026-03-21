@@ -1,0 +1,3426 @@
+{
+    "id": 466861,
+    "name": "Sean Klaiber",
+    "birthDate": {
+        "utcTime": "1994-07-31T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2027-06-30T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 8595,
+        "teamName": "Brøndby IF",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#d1a300",
+            "colorAlternate": "#ECC92A",
+            "colorAway": "#084070",
+            "colorAwayAlternate": "#0a5495"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Right Back",
+                    "key": "rightback"
+                },
+                "strPosShort": {
+                    "label": "RB",
+                    "key": "rightback_short"
+                },
+                "occurences": 10,
+                "position": "32",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.74,
+                    "ratio": 0.5448275862068965
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Center Back",
+                    "key": "centerback"
+                },
+                "strPosShort": {
+                    "label": "CB",
+                    "key": "centerback_short"
+                },
+                "occurences": 15,
+                "position": "33",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.74
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Right Wing-Back",
+                    "key": "right_wing_back"
+                },
+                "strPosShort": {
+                    "label": "RWB",
+                    "key": "right_wing_back_short"
+                },
+                "occurences": 3,
+                "position": "62",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.58,
+                    "ratio": 0.30344827586206896
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Right Midfielder",
+                    "key": "rightmidfielder"
+                },
+                "strPosShort": {
+                    "label": "RM",
+                    "key": "rightmidfielder_short"
+                },
+                "occurences": 1,
+                "position": "72",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            }
+        ],
+        "primaryPosition": {
+            "label": "Center Back",
+            "key": "centerback"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Right Back",
+                "key": "rightback"
+            },
+            {
+                "label": "Right Wing-Back",
+                "key": "right_wing_back"
+            }
+        ]
+    },
+    "injuryInformation": {
+        "name": "Foot injury",
+        "key": "injury_21",
+        "expectedReturn": {
+            "expectedReturnKey": "expected_return_date_doubtful",
+            "expectedReturnDateParam": null,
+            "expectedReturnFallback": "Doubtful"
+        },
+        "lastUpdated": {
+            "utcTime": "2025-10-27T00:00:00.000Z",
+            "timezone": null
+        }
+    },
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 179,
+                "key": null,
+                "fallback": "179 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 31,
+                "options": {},
+                "key": null,
+                "fallback": 31
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 31,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "31"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "right",
+                "fallback": "Right"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Suriname"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "SUR"
+            },
+            "countryCode": "SUR"
+        },
+        {
+            "value": {
+                "numberValue": 1155267,
+                "key": null,
+                "fallback": "€1.2M"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1814313600000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2027-06-30T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 46,
+        "leagueName": "Superligaen",
+        "season": "2025/2026",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 0
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 2
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 11
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 11
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 973
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 7.42
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 1
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": {
+        "playerTrophies": [
+            {
+                "ccode": "NED",
+                "teamId": 8593,
+                "teamName": "Ajax",
+                "tournaments": [
+                    {
+                        "ccode": "NED",
+                        "leagueId": 57,
+                        "leagueName": "Eredivisie",
+                        "seasonsWon": [
+                            "2021/2022",
+                            "2020/2021"
+                        ],
+                        "seasonsRunnerUp": []
+                    },
+                    {
+                        "ccode": "NED",
+                        "leagueId": 235,
+                        "leagueName": "KNVB Cup",
+                        "seasonsWon": [
+                            "2020/2021"
+                        ],
+                        "seasonsRunnerUp": [
+                            "2021/2022"
+                        ]
+                    }
+                ]
+            }
+        ],
+        "coachTrophies": []
+    },
+    "recentMatches": [
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 8414,
+            "opponentTeamName": "OB",
+            "isHomeTeam": false,
+            "id": 4802008,
+            "matchDate": {
+                "utcTime": "2025-10-27T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/ob-vs-brondby-if/2e4s70#4802008",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 4,
+            "minutesPlayed": 89,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 8071,
+            "opponentTeamName": "AGF",
+            "isHomeTeam": true,
+            "id": 4802000,
+            "matchDate": {
+                "utcTime": "2025-10-19T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/agf-vs-brondby-if/2aozua#4802000",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 3,
+            "minutesPlayed": 79,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 8454,
+            "opponentTeamName": "Fredericia",
+            "isHomeTeam": false,
+            "id": 4801996,
+            "matchDate": {
+                "utcTime": "2025-10-05T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fredericia-vs-brondby-if/2ejdso#4801996",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 8414,
+            "opponentTeamName": "OB",
+            "isHomeTeam": true,
+            "id": 4801986,
+            "matchDate": {
+                "utcTime": "2025-09-28T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/ob-vs-brondby-if/2e4s70#4801986",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 5,
+            "awayScore": 1,
+            "minutesPlayed": 85,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 8453,
+            "opponentTeamName": "B 93",
+            "isHomeTeam": false,
+            "id": 4956694,
+            "matchDate": {
+                "utcTime": "2025-09-24T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/b-93-vs-brondby-if/2ej0n3#4956694",
+            "leagueId": 242,
+            "leagueName": "DBU Pokalen",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 4,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 8071,
+            "opponentTeamName": "AGF",
+            "isHomeTeam": false,
+            "id": 4801980,
+            "matchDate": {
+                "utcTime": "2025-09-21T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/agf-vs-brondby-if/2aozua#4801980",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 8391,
+            "opponentTeamName": "FC København",
+            "isHomeTeam": true,
+            "id": 4801974,
+            "matchDate": {
+                "utcTime": "2025-09-13T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-kobenhavn-vs-brondby-if/2dwej6#4801974",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 8113,
+            "opponentTeamName": "FC Midtjylland",
+            "isHomeTeam": true,
+            "id": 4801973,
+            "matchDate": {
+                "utcTime": "2025-08-31T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-brondby-if/2b40n1#4801973",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 9848,
+            "opponentTeamName": "Strasbourg",
+            "isHomeTeam": true,
+            "id": 4912662,
+            "matchDate": {
+                "utcTime": "2025-08-28T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/brondby-if-vs-strasbourg/2t9n7e#4912662",
+            "leagueId": 10615,
+            "leagueName": "Conference League Qualification",
+            "stage": "final",
+            "homeScore": 2,
+            "awayScore": 3,
+            "minutesPlayed": 82,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 9848,
+            "opponentTeamName": "Strasbourg",
+            "isHomeTeam": false,
+            "id": 4912638,
+            "matchDate": {
+                "utcTime": "2025-08-21T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/brondby-if-vs-strasbourg/2t9n7e#4912638",
+            "leagueId": 10615,
+            "leagueName": "Conference League Qualification",
+            "stage": "final",
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 61,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 8410,
+            "opponentTeamName": "Randers FC",
+            "isHomeTeam": false,
+            "id": 4801960,
+            "matchDate": {
+                "utcTime": "2025-08-17T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/randers-fc-vs-brondby-if/2e3bpa#4801960",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 6017,
+            "opponentTeamName": "Vikingur Reykjavik",
+            "isHomeTeam": true,
+            "id": 4885242,
+            "matchDate": {
+                "utcTime": "2025-08-14T19:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/vikingur-reykjavik-vs-brondby-if/1rkh5x#4885242",
+            "leagueId": 10615,
+            "leagueName": "Conference League Qualification",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 8231,
+            "opponentTeamName": "Vejle Boldklub",
+            "isHomeTeam": true,
+            "id": 4801954,
+            "matchDate": {
+                "utcTime": "2025-08-10T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/vejle-boldklub-vs-brondby-if/2cafb6#4801954",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 6017,
+            "opponentTeamName": "Vikingur Reykjavik",
+            "isHomeTeam": false,
+            "id": 4885212,
+            "matchDate": {
+                "utcTime": "2025-08-07T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/vikingur-reykjavik-vs-brondby-if/1rkh5x#4885212",
+            "leagueId": 10615,
+            "leagueName": "Conference League Qualification",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 9939,
+            "opponentTeamName": "Viborg",
+            "isHomeTeam": true,
+            "id": 4801949,
+            "matchDate": {
+                "utcTime": "2025-08-03T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/brondby-if-vs-viborg/2u9pi0#4801949",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 6652,
+            "opponentTeamName": "HB Torshavn",
+            "isHomeTeam": true,
+            "id": 4814736,
+            "matchDate": {
+                "utcTime": "2025-07-31T19:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/hb-torshavn-vs-brondby-if/1x7oej#4814736",
+            "leagueId": 10615,
+            "leagueName": "Conference League Qualification",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 10202,
+            "opponentTeamName": "Nordsjælland",
+            "isHomeTeam": false,
+            "id": 4801942,
+            "matchDate": {
+                "utcTime": "2025-07-27T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/brondby-if-vs-nordsjaelland/2x6we6#4801942",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 6652,
+            "opponentTeamName": "HB Torshavn",
+            "isHomeTeam": false,
+            "id": 4814735,
+            "matchDate": {
+                "utcTime": "2025-07-24T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/hb-torshavn-vs-brondby-if/1x7oej#4814735",
+            "leagueId": 10615,
+            "leagueName": "Conference League Qualification",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 8415,
+            "opponentTeamName": "Silkeborg",
+            "isHomeTeam": true,
+            "id": 4801937,
+            "matchDate": {
+                "utcTime": "2025-07-20T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/silkeborg-vs-brondby-if/2e55bi#4801937",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 8071,
+            "opponentTeamName": "AGF",
+            "isHomeTeam": false,
+            "id": 4757641,
+            "matchDate": {
+                "utcTime": "2025-05-25T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/agf-vs-brondby-if/2aozua#4757641",
+            "leagueId": 46,
+            "leagueName": "Superligaen Championship Playoff",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 3,
+            "minutesPlayed": 67,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 8113,
+            "opponentTeamName": "FC Midtjylland",
+            "isHomeTeam": true,
+            "id": 4757638,
+            "matchDate": {
+                "utcTime": "2025-05-19T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-midtjylland-vs-brondby-if/2b40n1#4757638",
+            "leagueId": 46,
+            "leagueName": "Superligaen Championship Playoff",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 10202,
+            "opponentTeamName": "Nordsjælland",
+            "isHomeTeam": false,
+            "id": 4757633,
+            "matchDate": {
+                "utcTime": "2025-05-11T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/brondby-if-vs-nordsjaelland/2x6we6#4757633",
+            "leagueId": 46,
+            "leagueName": "Superligaen Championship Playoff",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 8415,
+            "opponentTeamName": "Silkeborg",
+            "isHomeTeam": false,
+            "id": 4690416,
+            "matchDate": {
+                "utcTime": "2025-05-07T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/silkeborg-vs-brondby-if/2e55bi#4690416",
+            "leagueId": 242,
+            "leagueName": "DBU Pokalen",
+            "stage": "1/2",
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 8391,
+            "opponentTeamName": "FC København",
+            "isHomeTeam": true,
+            "id": 4757632,
+            "matchDate": {
+                "utcTime": "2025-05-04T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-kobenhavn-vs-brondby-if/2dwej6#4757632",
+            "leagueId": 46,
+            "leagueName": "Superligaen Championship Playoff",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 70,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 8415,
+            "opponentTeamName": "Silkeborg",
+            "isHomeTeam": true,
+            "id": 4690414,
+            "matchDate": {
+                "utcTime": "2025-04-30T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/silkeborg-vs-brondby-if/2e55bi#4690414",
+            "leagueId": 242,
+            "leagueName": "DBU Pokalen",
+            "stage": "1/2",
+            "homeScore": 3,
+            "awayScore": 3,
+            "minutesPlayed": 44,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 8410,
+            "opponentTeamName": "Randers FC",
+            "isHomeTeam": false,
+            "id": 4757629,
+            "matchDate": {
+                "utcTime": "2025-04-25T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/randers-fc-vs-brondby-if/2e3bpa#4757629",
+            "leagueId": 46,
+            "leagueName": "Superligaen Championship Playoff",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 79,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 8410,
+            "opponentTeamName": "Randers FC",
+            "isHomeTeam": true,
+            "id": 4757624,
+            "matchDate": {
+                "utcTime": "2025-04-21T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/randers-fc-vs-brondby-if/2e3bpa#4757624",
+            "leagueId": 46,
+            "leagueName": "Superligaen Championship Playoff",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 3,
+            "minutesPlayed": 85,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 10202,
+            "opponentTeamName": "Nordsjælland",
+            "isHomeTeam": true,
+            "id": 4757623,
+            "matchDate": {
+                "utcTime": "2025-04-18T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/brondby-if-vs-nordsjaelland/2x6we6#4757623",
+            "leagueId": 46,
+            "leagueName": "Superligaen Championship Playoff",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 2,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 8391,
+            "opponentTeamName": "FC København",
+            "isHomeTeam": false,
+            "id": 4757620,
+            "matchDate": {
+                "utcTime": "2025-04-13T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-kobenhavn-vs-brondby-if/2dwej6#4757620",
+            "leagueId": 46,
+            "leagueName": "Superligaen Championship Playoff",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 8071,
+            "opponentTeamName": "AGF",
+            "isHomeTeam": true,
+            "id": 4757611,
+            "matchDate": {
+                "utcTime": "2025-04-07T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/agf-vs-brondby-if/2aozua#4757611",
+            "leagueId": 46,
+            "leagueName": "Superligaen Championship Playoff",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 8415,
+            "opponentTeamName": "Silkeborg",
+            "isHomeTeam": true,
+            "id": 4494995,
+            "matchDate": {
+                "utcTime": "2025-03-16T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/silkeborg-vs-brondby-if/2e55bi#4494995",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 62,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.9",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 8410,
+            "opponentTeamName": "Randers FC",
+            "isHomeTeam": false,
+            "id": 4494993,
+            "matchDate": {
+                "utcTime": "2025-03-10T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/randers-fc-vs-brondby-if/2e3bpa#4494993",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 2,
+            "minutesPlayed": 64,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 9907,
+            "opponentTeamName": "Lyngby",
+            "isHomeTeam": true,
+            "id": 4494983,
+            "matchDate": {
+                "utcTime": "2025-03-03T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/brondby-if-vs-lyngby/2tx088#4494983",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 74,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 8231,
+            "opponentTeamName": "Vejle Boldklub",
+            "isHomeTeam": false,
+            "id": 4494980,
+            "matchDate": {
+                "utcTime": "2025-02-23T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/vejle-boldklub-vs-brondby-if/2cafb6#4494980",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8595,
+            "teamName": "Brøndby IF",
+            "opponentTeamId": 9939,
+            "opponentTeamName": "Viborg",
+            "isHomeTeam": true,
+            "id": 4494971,
+            "matchDate": {
+                "utcTime": "2025-02-14T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/brondby-if-vs-viborg/2u9pi0#4494971",
+            "leagueId": 46,
+            "leagueName": "Superligaen",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 1,
+            "minutesPlayed": 80,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 466861,
+                        "teamId": 8595,
+                        "team": "Brøndby IF",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2023-09-01T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "76",
+                        "goals": "4",
+                        "assists": "7",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 466861,
+                        "teamId": 9908,
+                        "team": "FC Utrecht",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        },
+                        "startDate": "2022-08-29T00:00:00",
+                        "endDate": "2023-09-01T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "35",
+                        "goals": "2",
+                        "assists": "5",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 466861,
+                        "teamId": 8593,
+                        "team": "Ajax",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2020-10-03T00:00:00",
+                        "endDate": "2022-08-29T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "22",
+                        "goals": "0",
+                        "assists": "3",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 466861,
+                        "teamId": 9908,
+                        "team": "FC Utrecht",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2015-06-01T00:00:00",
+                        "endDate": "2020-10-03T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "149",
+                        "goals": "9",
+                        "assists": "17",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 466861,
+                        "teamId": 278960,
+                        "team": "Jong FC Utrecht",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2016-10-01T00:00:00",
+                        "endDate": "2017-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "7",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 466861,
+                        "teamId": 6631,
+                        "team": "FC Dordrecht",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2015-01-06T00:00:00",
+                        "endDate": "2015-06-01T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "12",
+                        "goals": "2",
+                        "assists": "1",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 466861,
+                        "teamId": 9908,
+                        "team": "FC Utrecht",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2013-07-01T00:00:00",
+                        "endDate": "2015-01-05T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "4",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "17",
+                        "goals": "0",
+                        "assists": "3",
+                        "rating": {
+                            "rating": "7.4"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 46,
+                                "leagueName": "Superligaen",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27018,
+                                "goals": "0",
+                                "assists": "2",
+                                "appearances": "11",
+                                "rating": {
+                                    "rating": "7.4"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10216,
+                                "leagueName": "Conference League",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 28191,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8595,
+                        "team": "Brøndby IF",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "33",
+                        "goals": "0",
+                        "assists": "3",
+                        "rating": {
+                            "rating": "7.1"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 46,
+                                "leagueName": "Superligaen",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23624,
+                                "goals": "0",
+                                "assists": "3",
+                                "appearances": "26",
+                                "rating": {
+                                    "rating": "7.1"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 242,
+                                "leagueName": "DBU Pokalen",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23829,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10216,
+                                "leagueName": "Conference League",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 24113,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8595,
+                        "team": "Brøndby IF",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "26",
+                        "goals": "4",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "7.3"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 46,
+                                "leagueName": "Superligaen",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 20962,
+                                "goals": "4",
+                                "assists": "1",
+                                "appearances": "23",
+                                "rating": {
+                                    "rating": "7.3"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 242,
+                                "leagueName": "DBU Pokalen",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 21258,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8595,
+                        "team": "Brøndby IF",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "7.3"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 57,
+                                "leagueName": "Eredivisie",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 21111,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "7.3"
+                                }
+                            }
+                        ],
+                        "teamId": 9908,
+                        "team": "FC Utrecht",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "33",
+                        "goals": "2",
+                        "assists": "5",
+                        "rating": {
+                            "rating": "7.3"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 57,
+                                "leagueName": "Eredivisie",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 17789,
+                                "goals": "1",
+                                "assists": "4",
+                                "appearances": "30",
+                                "rating": {
+                                    "rating": "7.3"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 235,
+                                "leagueName": "KNVB Cup",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 18277,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9908,
+                        "team": "FC Utrecht",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2020/2021",
+                        "appearances": "22",
+                        "goals": "0",
+                        "assists": "3",
+                        "rating": {
+                            "rating": "7.0"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 57,
+                                "leagueName": "Eredivisie",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15295,
+                                "goals": "0",
+                                "assists": "3",
+                                "appearances": "15",
+                                "rating": {
+                                    "rating": "7.2"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 235,
+                                "leagueName": "KNVB Cup",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15724,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 42,
+                                "leagueName": "Champions League",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15237,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "6.2"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 73,
+                                "leagueName": "Europa League",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15238,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            }
+                        ],
+                        "teamId": 8593,
+                        "team": "Ajax",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2020/2021",
+                        "appearances": "2",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "7.2"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 57,
+                                "leagueName": "Eredivisie",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15295,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "7.2"
+                                }
+                            }
+                        ],
+                        "teamId": 9908,
+                        "team": "FC Utrecht",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2019/2020",
+                        "appearances": "31",
+                        "goals": "4",
+                        "assists": "4",
+                        "rating": {
+                            "rating": "7.0"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 57,
+                                "leagueName": "Eredivisie",
+                                "seasonName": "2019/2020",
+                                "tournamentId": 14027,
+                                "goals": "4",
+                                "assists": "4",
+                                "appearances": "24",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 235,
+                                "leagueName": "KNVB Cup",
+                                "seasonName": "2019/2020",
+                                "tournamentId": 14465,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 73,
+                                "leagueName": "Europa League",
+                                "seasonName": "2019/2020",
+                                "tournamentId": 14007,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9908,
+                        "team": "FC Utrecht",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2018/2019",
+                        "appearances": "39",
+                        "goals": "2",
+                        "assists": "5",
+                        "rating": {
+                            "rating": "6.9"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 57,
+                                "leagueName": "Eredivisie",
+                                "seasonName": "2018/2019",
+                                "tournamentId": 12766,
+                                "goals": "2",
+                                "assists": "5",
+                                "appearances": "37",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 235,
+                                "leagueName": "KNVB Cup",
+                                "seasonName": "2018/2019",
+                                "tournamentId": 13132,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9908,
+                        "team": "FC Utrecht",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2017/2018",
+                        "appearances": "43",
+                        "goals": "2",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.6"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 57,
+                                "leagueName": "Eredivisie",
+                                "seasonName": "2017/2018",
+                                "tournamentId": 11519,
+                                "goals": "1",
+                                "assists": "2",
+                                "appearances": "36",
+                                "rating": {
+                                    "rating": "6.6"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 235,
+                                "leagueName": "KNVB Cup",
+                                "seasonName": "2017/2018",
+                                "tournamentId": 11630,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 73,
+                                "leagueName": "Europa League",
+                                "seasonName": "2017/2018",
+                                "tournamentId": 11543,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9908,
+                        "team": "FC Utrecht",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2016/2017",
+                        "appearances": "15",
+                        "goals": "0",
+                        "assists": "2",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 57,
+                                "leagueName": "Eredivisie",
+                                "seasonName": "2016/2017",
+                                "tournamentId": 10414,
+                                "goals": "0",
+                                "assists": "2",
+                                "appearances": "14",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 235,
+                                "leagueName": "KNVB Cup",
+                                "seasonName": "2016/2017",
+                                "tournamentId": 10807,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9908,
+                        "team": "FC Utrecht",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2015/2016",
+                        "appearances": "19",
+                        "goals": "0",
+                        "assists": "4",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 57,
+                                "leagueName": "Eredivisie",
+                                "seasonName": "2015/2016",
+                                "tournamentId": 9481,
+                                "goals": "0",
+                                "assists": "4",
+                                "appearances": "17",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 235,
+                                "leagueName": "KNVB Cup",
+                                "seasonName": "2015/2016",
+                                "tournamentId": 9823,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9908,
+                        "team": "FC Utrecht",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2016/2017",
+                        "appearances": "7",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 111,
+                                "leagueName": "Eerste Divisie",
+                                "seasonName": "2016/2017",
+                                "tournamentId": 10415,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "7",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 278960,
+                        "team": "Jong FC Utrecht",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2014/2015",
+                        "appearances": "12",
+                        "goals": "2",
+                        "assists": "1",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 57,
+                                "leagueName": "Eredivisie",
+                                "seasonName": "2014/2015",
+                                "tournamentId": 8561,
+                                "goals": "2",
+                                "assists": "1",
+                                "appearances": "12",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 6631,
+                        "team": "FC Dordrecht",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2014/2015",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 57,
+                                "leagueName": "Eredivisie",
+                                "seasonName": "2014/2015",
+                                "tournamentId": 8561,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9908,
+                        "team": "FC Utrecht",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2013/2014",
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 57,
+                                "leagueName": "Eredivisie",
+                                "seasonName": "2013/2014",
+                                "tournamentId": 7755,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 235,
+                                "leagueName": "KNVB Cup",
+                                "seasonName": "2013/2014",
+                                "tournamentId": 7915,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9908,
+                        "team": "FC Utrecht",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            },
+            "national team": {
+                "teamEntries": [
+                    {
+                        "participantId": 466861,
+                        "teamId": 127411,
+                        "team": "Suriname",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2021-06-25T00:00:00",
+                        "endDate": "2023-10-10T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 466861,
+                        "teamId": -1,
+                        "team": "Netherlands Under 22",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2015-01-01T00:00:00",
+                        "endDate": "2015-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2021",
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.3"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 298,
+                                "leagueName": "CONCACAF Gold Cup",
+                                "seasonName": "2021",
+                                "tournamentId": 15706,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "6.3"
+                                }
+                            }
+                        ],
+                        "teamId": 127411,
+                        "team": "Suriname",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2015",
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Tournoi Maurice Revello",
+                                "seasonName": "2015",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": -1,
+                        "team": "Netherlands Under 22",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_center_backs",
+        "title": "Stats compared to other center-backs",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.97
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.01
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.13
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.97
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.96
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "sean-klaiber",
+        "pageurl": "/players/466861/sean-klaiber",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Sean Klaiber?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Sean Klaiber is 31 years old. Born on Sun Jul 31 1994."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Sean Klaiber?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Sean Klaiber is 179 cm tall. Or 5 ft 10.5 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Sean Klaiber born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Sean Klaiber was born Sun Jul 31 1994 and is now 31 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Sean Klaiber's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Sean Klaiber's preferred foot is right."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Sean Klaiber's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Sean Klaiber's transfer value is estimated to be around €1.2M."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Sean Klaiber from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Sean Klaiber is from Suriname."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Sean Klaiber scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Sean Klaiber has scored 0 goals in the Superligaen."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Sean Klaiber",
+            "birthDate": "1994-07-31T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/466861/sean-klaiber",
+            "nationality": {
+                "@type": "Country",
+                "name": "Suriname"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Brøndby IF"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "179"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "74"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Superligaen 2025/2026",
+                    "item": "https://www.fotmob.com/leagues/46/overview/superligaen-20252026"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Brøndby IF",
+                    "item": "https://www.fotmob.com/teams/8595/overview/brondby-if"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Sean Klaiber",
+                    "item": "https://www.fotmob.com/leagues/466861/overview/sean-klaiber"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025/2026",
+            "tournaments": [
+                {
+                    "name": "Superligaen",
+                    "tournamentId": 46,
+                    "entryId": "0-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024/2025",
+            "tournaments": [
+                {
+                    "name": "Superligaen",
+                    "tournamentId": 46,
+                    "entryId": "1-0"
+                },
+                {
+                    "name": "Conference League Qualification qualification",
+                    "tournamentId": 10615,
+                    "entryId": "1-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023/2024",
+            "tournaments": [
+                {
+                    "name": "Superligaen",
+                    "tournamentId": 46,
+                    "entryId": "2-0"
+                },
+                {
+                    "name": "Eredivisie",
+                    "tournamentId": 57,
+                    "entryId": "2-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022/2023",
+            "tournaments": [
+                {
+                    "name": "Eredivisie",
+                    "tournamentId": 57,
+                    "entryId": "3-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2021",
+            "tournaments": [
+                {
+                    "name": "CONCACAF Gold Cup",
+                    "tournamentId": 298,
+                    "entryId": "4-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2020/2021",
+            "tournaments": [
+                {
+                    "name": "Eredivisie",
+                    "tournamentId": 57,
+                    "entryId": "5-0"
+                },
+                {
+                    "name": "Champions League",
+                    "tournamentId": 42,
+                    "entryId": "5-1"
+                },
+                {
+                    "name": "Europa League",
+                    "tournamentId": 73,
+                    "entryId": "5-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2019/2020",
+            "tournaments": [
+                {
+                    "name": "Eredivisie",
+                    "tournamentId": 57,
+                    "entryId": "6-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2018/2019",
+            "tournaments": [
+                {
+                    "name": "Eredivisie",
+                    "tournamentId": 57,
+                    "entryId": "7-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2017/2018",
+            "tournaments": [
+                {
+                    "name": "Eredivisie",
+                    "tournamentId": 57,
+                    "entryId": "8-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2016/2017",
+            "tournaments": [
+                {
+                    "name": "Eredivisie",
+                    "tournamentId": 57,
+                    "entryId": "9-0"
+                },
+                {
+                    "name": "Eerste Divisie",
+                    "tournamentId": 111,
+                    "entryId": "9-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2015/2016",
+            "tournaments": [
+                {
+                    "name": "Eredivisie",
+                    "tournamentId": 57,
+                    "entryId": "10-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2014/2015",
+            "tournaments": [
+                {
+                    "name": "Eredivisie",
+                    "tournamentId": 57,
+                    "entryId": "11-0"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2828401351,
+                "playerName": "Sean Klaiber",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8595,
+                "playerId": 466861,
+                "x": 78.5432038848,
+                "y": 33.31375,
+                "min": 32,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 32.55125,
+                "goalCrossedZ": 6.513793116,
+                "expectedGoals": 0.0312552563846111,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.15062867421349,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.393012174997054
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8595,
+                "awayTeamId": 8415,
+                "homeTeamName": "Brøndby IF",
+                "awayTeamName": "Silkeborg",
+                "homeScore": 3,
+                "awayScore": 0,
+                "matchId": 4801937,
+                "matchDate": "2025-07-20T18:00:00Z",
+                "teamColor": "#d1a300",
+                "teamColorDark": "#ECC92A"
+            },
+            {
+                "id": 2831743179,
+                "playerName": "Sean Klaiber",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8595,
+                "playerId": 466861,
+                "x": 100.25862069,
+                "y": 22.8782165647,
+                "min": 3,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 101.206896552,
+                "blockedY": 24.6298089222,
+                "goalCrossedY": 30.87375,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0394039675593376,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.82705026455026,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8595,
+                "awayTeamId": 9939,
+                "homeTeamName": "Brøndby IF",
+                "awayTeamName": "Viborg",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4801949,
+                "matchDate": "2025-08-03T16:00:00Z",
+                "teamColor": "#d1a300",
+                "teamColorDark": "#ECC92A"
+            },
+            {
+                "id": 2833833155,
+                "playerName": "Sean Klaiber",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8595,
+                "playerId": 466861,
+                "x": 78.2053398072,
+                "y": 21.6871337616,
+                "min": 26,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 102.8189655174,
+                "blockedY": 34.1525,
+                "goalCrossedY": 31.1025,
+                "goalCrossedZ": 0.4045263138,
+                "expectedGoals": 0.02284169010818,
+                "expectedGoalsOnTarget": 0.234399065375328,
+                "onGoalShot": {
+                    "x": 1.76653439153439,
+                    "y": 0.107017543333333,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8595,
+                "awayTeamId": 8231,
+                "homeTeamName": "Brøndby IF",
+                "awayTeamName": "Vejle Boldklub",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4801954,
+                "matchDate": "2025-08-10T16:00:00Z",
+                "teamColor": "#d1a300",
+                "teamColorDark": "#ECC92A"
+            },
+            {
+                "id": 2842182953,
+                "playerName": "Sean Klaiber",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8595,
+                "playerId": 466861,
+                "x": 85.81617647,
+                "y": 22.5979617875,
+                "min": 21,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 36.745,
+                "goalCrossedZ": 5.5492413888,
+                "expectedGoals": 0.0432972572743893,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.66499067371628,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.461324318161187
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8595,
+                "awayTeamId": 8113,
+                "homeTeamName": "Brøndby IF",
+                "awayTeamName": "FC Midtjylland",
+                "homeScore": 1,
+                "awayScore": 3,
+                "matchId": 4801973,
+                "matchDate": "2025-08-31T18:00:00Z",
+                "teamColor": "#d1a300",
+                "teamColorDark": "#ECC92A"
+            },
+            {
+                "id": 2842274561,
+                "playerName": "Sean Klaiber",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8595,
+                "playerId": 466861,
+                "x": 91.3,
+                "y": 21.1266242072,
+                "min": 83,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 94.4824561388,
+                "blockedY": 23.7189808963,
+                "goalCrossedY": 32.3225,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0293998140841722,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.44378306878307,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8595,
+                "awayTeamId": 8113,
+                "homeTeamName": "Brøndby IF",
+                "awayTeamName": "FC Midtjylland",
+                "homeScore": 1,
+                "awayScore": 3,
+                "matchId": 4801973,
+                "matchDate": "2025-08-31T18:00:00Z",
+                "teamColor": "#d1a300",
+                "teamColorDark": "#ECC92A"
+            },
+            {
+                "id": 2842284575,
+                "playerName": "Sean Klaiber",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8595,
+                "playerId": 466861,
+                "x": 93.9,
+                "y": 19.5852229326,
+                "min": 90,
+                "minAdded": 2,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 94.2894736826,
+                "blockedY": 23.3686624248,
+                "goalCrossedY": 32.475,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0217583328485489,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.40343915343915,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8595,
+                "awayTeamId": 8113,
+                "homeTeamName": "Brøndby IF",
+                "awayTeamName": "FC Midtjylland",
+                "homeScore": 1,
+                "awayScore": 3,
+                "matchId": 4801973,
+                "matchDate": "2025-08-31T18:00:00Z",
+                "teamColor": "#d1a300",
+                "teamColorDark": "#ECC92A"
+            },
+            {
+                "id": 2842285537,
+                "playerName": "Sean Klaiber",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8595,
+                "playerId": 466861,
+                "x": 79.8946601952,
+                "y": 25.53375,
+                "min": 90,
+                "minAdded": 3,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 88.2852941176,
+                "blockedY": 29.043333332,
+                "goalCrossedY": 36.745,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0384182222187519,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.273809523809523,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8595,
+                "awayTeamId": 8113,
+                "homeTeamName": "Brøndby IF",
+                "awayTeamName": "FC Midtjylland",
+                "homeScore": 1,
+                "awayScore": 3,
+                "matchId": 4801973,
+                "matchDate": "2025-08-31T18:00:00Z",
+                "teamColor": "#d1a300",
+                "teamColorDark": "#ECC92A"
+            },
+            {
+                "id": 2849701451,
+                "playerName": "Sean Klaiber",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8595,
+                "playerId": 466861,
+                "x": 74.714077672,
+                "y": 23.0183439533,
+                "min": 74,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 88.1779411764,
+                "blockedY": 27.194285714,
+                "goalCrossedY": 33.8475,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0116311190649867,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.04034391534392,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8071,
+                "awayTeamId": 8595,
+                "homeTeamName": "AGF",
+                "awayTeamName": "Brøndby IF",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4801980,
+                "matchDate": "2025-09-21T16:00:00Z",
+                "teamColor": "#d1a300",
+                "teamColorDark": "#ECC92A"
+            },
+            {
+                "id": 2853251069,
+                "playerName": "Sean Klaiber",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8595,
+                "playerId": 466861,
+                "x": 78.8810679624,
+                "y": 27.278333333,
+                "min": 15,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 84.0616504856,
+                "blockedY": 28.875238094,
+                "goalCrossedY": 34.99125,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0240783020853996,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.73776455026455,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8595,
+                "awayTeamId": 8414,
+                "homeTeamName": "Brøndby IF",
+                "awayTeamName": "OB",
+                "homeScore": 5,
+                "awayScore": 1,
+                "matchId": 4801986,
+                "matchDate": "2025-09-28T18:00:00Z",
+                "teamColor": "#d1a300",
+                "teamColorDark": "#ECC92A"
+            },
+            {
+                "id": 2856799379,
+                "playerName": "Sean Klaiber",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 8595,
+                "playerId": 466861,
+                "x": 85.6014705876,
+                "y": 19.3049681554,
+                "min": 42,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 98.2456140347,
+                "blockedY": 33.695,
+                "goalCrossedY": 40.217380953,
+                "goalCrossedZ": 1.3355789408,
+                "expectedGoals": 0.0161428432911634,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.110223024625e-16,
+                    "y": 0.214813753716596,
+                    "zoomRatio": 0.607973040187618
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8454,
+                "awayTeamId": 8595,
+                "homeTeamName": "Fredericia",
+                "awayTeamName": "Brøndby IF",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4801996,
+                "matchDate": "2025-10-05T18:00:00Z",
+                "teamColor": "#d1a300",
+                "teamColorDark": "#ECC92A"
+            },
+            {
+                "id": 2856827575,
+                "playerName": "Sean Klaiber",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8595,
+                "playerId": 466861,
+                "x": 77.8674757296,
+                "y": 30.28,
+                "min": 54,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 30.244,
+                "goalCrossedZ": 7.0004138072,
+                "expectedGoals": 0.0195396170020103,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.36337080946983,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.365692667677304
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8454,
+                "awayTeamId": 8595,
+                "homeTeamName": "Fredericia",
+                "awayTeamName": "Brøndby IF",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4801996,
+                "matchDate": "2025-10-05T18:00:00Z",
+                "teamColor": "#d1a300",
+                "teamColorDark": "#ECC92A"
+            },
+            {
+                "id": 2856857215,
+                "playerName": "Sean Klaiber",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "FreeKick",
+                "teamId": 8595,
+                "playerId": 466861,
+                "x": 54.4316666643,
+                "y": 10.494786736,
+                "min": 90,
+                "minAdded": 5,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 28.118809523,
+                "goalCrossedZ": 0.802631575,
+                "expectedGoals": 0.0165565852075815,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.136474337659851,
+                    "zoomRatio": 0.642727015012135
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8454,
+                "awayTeamId": 8595,
+                "homeTeamName": "Fredericia",
+                "awayTeamName": "Brøndby IF",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4801996,
+                "matchDate": "2025-10-05T18:00:00Z",
+                "teamColor": "#d1a300",
+                "teamColorDark": "#ECC92A"
+            },
+            {
+                "id": 2856858057,
+                "playerName": "Sean Klaiber",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8595,
+                "playerId": 466861,
+                "x": 92.5,
+                "y": 24.4196178393,
+                "min": 90,
+                "minAdded": 6,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 33.695,
+                "goalCrossedZ": 4.0980689704,
+                "expectedGoals": 0.0342369228601456,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.05040443390602,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.624684459556601
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8454,
+                "awayTeamId": 8595,
+                "homeTeamName": "Fredericia",
+                "awayTeamName": "Brøndby IF",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4801996,
+                "matchDate": "2025-10-05T18:00:00Z",
+                "teamColor": "#d1a300",
+                "teamColorDark": "#ECC92A"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.03224460432977863,
+                            "percentileRank": 36.58536585365854,
+                            "percentileRankPer90": 31.70731707317073,
+                            "statFormat": "fraction",
+                            "statValue": "0.35",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.02168139812267574,
+                            "percentileRank": 36.58536585365854,
+                            "percentileRankPer90": 39.02439024390244,
+                            "statFormat": "fraction",
+                            "statValue": "0.23",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.03224460432977863,
+                            "percentileRank": 36.58536585365854,
+                            "percentileRankPer90": 31.70731707317073,
+                            "statFormat": "fraction",
+                            "statValue": "0.35",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 1.2024665981500513,
+                            "percentileRank": 68.29268292682927,
+                            "percentileRankPer90": 68.29268292682927,
+                            "statFormat": "number",
+                            "statValue": "13",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.09249743062692703,
+                            "percentileRank": 19.51219512195122,
+                            "percentileRankPer90": 29.268292682926827,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0.18499486125385406,
+                            "percentileRank": 65.85365853658537,
+                            "percentileRankPer90": 68.29268292682927,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.14676293513267652,
+                            "percentileRank": 60.97560975609756,
+                            "percentileRankPer90": 60.97560975609756,
+                            "statFormat": "fraction",
+                            "statValue": "1.59",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 47.26618705035971,
+                            "percentileRank": 73.17073170731707,
+                            "percentileRankPer90": 87.8048780487805,
+                            "statFormat": "number",
+                            "statValue": "511",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 82.15434083601286,
+                            "percentileRank": 56.09756097560976,
+                            "percentileRankPer90": 56.09756097560976,
+                            "statFormat": "percent",
+                            "statValue": "82.2",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 3.1449126413155186,
+                            "percentileRank": 85.36585365853658,
+                            "percentileRankPer90": 82.92682926829268,
+                            "statFormat": "number",
+                            "statValue": "34",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 43.58974358974359,
+                            "percentileRank": 48.78048780487805,
+                            "percentileRankPer90": 48.78048780487805,
+                            "statFormat": "percent",
+                            "statValue": "43.6",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 0.8324768756423433,
+                            "percentileRank": 43.90243902439025,
+                            "percentileRankPer90": 34.146341463414636,
+                            "statFormat": "number",
+                            "statValue": "9",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 0.5549845837615621,
+                            "percentileRank": 53.65853658536586,
+                            "percentileRankPer90": 39.02439024390244,
+                            "statFormat": "number",
+                            "statValue": "6",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 30,
+                            "percentileRank": 68.29268292682927,
+                            "percentileRankPer90": 68.29268292682927,
+                            "statFormat": "percent",
+                            "statValue": "30.0",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 0.18499486125385406,
+                            "percentileRank": 14.634146341463413,
+                            "percentileRankPer90": 12.195121951219512,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 22.22222222222222,
+                            "percentileRank": 14.634146341463413,
+                            "percentileRankPer90": 14.634146341463413,
+                            "statFormat": "percent",
+                            "statValue": "22.2",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 82.69270298047277,
+                            "percentileRank": 68.29268292682927,
+                            "percentileRankPer90": 85.36585365853658,
+                            "statFormat": "number",
+                            "statValue": "894",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 1.2024665981500513,
+                            "percentileRank": 29.268292682926827,
+                            "percentileRankPer90": 24.390243902439025,
+                            "statFormat": "number",
+                            "statValue": "13",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 0.27749229188078106,
+                            "percentileRank": 70.73170731707317,
+                            "percentileRankPer90": 85.36585365853658,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 0.7399794450154162,
+                            "percentileRank": 46.34146341463415,
+                            "percentileRankPer90": 36.58536585365854,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "penalty_conceded_title",
+                            "per90": 0.09249743062692703,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 7.317073170731707,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Penalties conceded"
+                        },
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 3.1449126413155186,
+                            "percentileRank": 90.2439024390244,
+                            "percentileRankPer90": 82.92682926829268,
+                            "statFormat": "number",
+                            "statValue": "34",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 4.439876670092497,
+                            "percentileRank": 58.536585365853654,
+                            "percentileRankPer90": 46.34146341463415,
+                            "statFormat": "number",
+                            "statValue": "48",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 57.142857142857146,
+                            "percentileRank": 60.97560975609756,
+                            "percentileRankPer90": 60.97560975609756,
+                            "statFormat": "percent",
+                            "statValue": "57.1",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 0.3699897225077081,
+                            "percentileRank": 19.51219512195122,
+                            "percentileRankPer90": 21.951219512195124,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 44.44444444444444,
+                            "percentileRank": 26.82926829268293,
+                            "percentileRankPer90": 26.82926829268293,
+                            "statFormat": "percent",
+                            "statValue": "44.4",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 1.4799588900308325,
+                            "percentileRank": 78.04878048780488,
+                            "percentileRankPer90": 70.73170731707317,
+                            "statFormat": "number",
+                            "statValue": "16",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "blocked_shots",
+                            "per90": 0.3699897225077081,
+                            "percentileRank": 68.29268292682927,
+                            "percentileRankPer90": 65.85365853658537,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Blocked scoring attempt"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 1.0174717368961972,
+                            "percentileRank": 65.85365853658537,
+                            "percentileRankPer90": 68.29268292682927,
+                            "statFormat": "number",
+                            "statValue": "11",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 4.809866392600205,
+                            "percentileRank": 65.85365853658537,
+                            "percentileRankPer90": 78.04878048780488,
+                            "statFormat": "number",
+                            "statValue": "52",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 0.3699897225077081,
+                            "percentileRank": 51.21951219512195,
+                            "percentileRankPer90": 51.21951219512195,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Possession won final 3rd"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 0.9249743062692702,
+                            "percentileRank": 19.51219512195122,
+                            "percentileRankPer90": 41.46341463414634,
+                            "statFormat": "number",
+                            "statValue": "10",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0.09249743062692703,
+                            "percentileRank": 31.70731707317073,
+                            "percentileRankPer90": 53.65853658536586,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0.18499486125385406,
+                    "percentileRank": 65.85365853658537,
+                    "percentileRankPer90": 68.29268292682927,
+                    "statFormat": "number",
+                    "statValue": "2",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 7.417272727272727,
+                    "percentileRank": 95.1219512195122,
+                    "percentileRankPer90": 95.1219512195122,
+                    "statFormat": "fraction",
+                    "statValue": "7.42",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 11,
+                    "percentileRank": 21.951219512195124,
+                    "percentileRankPer90": 21.951219512195124,
+                    "statFormat": "number",
+                    "statValue": "11",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 11,
+                    "percentileRank": 48.78048780487805,
+                    "percentileRankPer90": 46.34146341463415,
+                    "statFormat": "number",
+                    "statValue": "11",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 51.21951219512195,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "973",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

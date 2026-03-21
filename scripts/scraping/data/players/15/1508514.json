@@ -1,0 +1,1681 @@
+{
+    "id": 1508514,
+    "name": "Tomás Pérez",
+    "birthDate": {
+        "utcTime": "2005-08-26T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2029-06-30T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 9773,
+        "teamName": "FC Porto",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#005898",
+            "colorAlternate": "#005898",
+            "colorAway": "#BDA781",
+            "colorAwayAlternate": "#ffffff"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Center Back",
+                    "key": "centerback"
+                },
+                "strPosShort": {
+                    "label": "CB",
+                    "key": "centerback_short"
+                },
+                "occurences": 1,
+                "position": "35",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Defensive Midfielder",
+                    "key": "centerdefensivemidfielder"
+                },
+                "strPosShort": {
+                    "label": "DM",
+                    "key": "centerdefensivemidfielder_short"
+                },
+                "occurences": 1,
+                "position": "65",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Central Midfielder",
+                    "key": "centermidfielder"
+                },
+                "strPosShort": {
+                    "label": "CM",
+                    "key": "centermidfielder_short"
+                },
+                "occurences": 4,
+                "position": "75",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.42
+                }
+            }
+        ],
+        "primaryPosition": {
+            "label": "Central Midfielder",
+            "key": "centermidfielder"
+        },
+        "nonPrimaryPositions": []
+    },
+    "injuryInformation": {
+        "name": "Achilles tendon injury",
+        "key": "injury_73",
+        "expectedReturn": {
+            "expectedReturnKey": "expected_return_date_early",
+            "expectedReturnDateParam": "March 2026",
+            "expectedReturnFallback": "Early March 2026"
+        },
+        "lastUpdated": {
+            "utcTime": "2025-12-12T00:00:00.000Z",
+            "timezone": null
+        }
+    },
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 182,
+                "key": null,
+                "fallback": "182 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 25,
+                "options": {},
+                "key": null,
+                "fallback": 25
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 20,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "20"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "right",
+                "fallback": "Right"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Argentina"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "ARG"
+            },
+            "countryCode": "ARG"
+        },
+        {
+            "value": {
+                "numberValue": 4615922,
+                "key": null,
+                "fallback": "€4.6M"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1877472000000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2029-06-30T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 185,
+        "leagueName": "Liga Portugal 2",
+        "season": "2025/2026",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 0
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 5
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 5
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 375
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 2
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": null,
+    "recentMatches": [
+        {
+            "teamId": 9773,
+            "teamName": "FC Porto",
+            "opponentTeamId": 10237,
+            "opponentTeamName": "Malmö FF",
+            "isHomeTeam": true,
+            "id": 4947779,
+            "matchDate": {
+                "utcTime": "2025-12-11T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-porto-vs-malmo-ff/3b7elw#4947779",
+            "leagueId": 73,
+            "leagueName": "Europa League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 9773,
+            "teamName": "FC Porto",
+            "opponentTeamId": 7844,
+            "opponentTeamName": "Vitoria de Guimaraes",
+            "isHomeTeam": true,
+            "id": 4847933,
+            "matchDate": {
+                "utcTime": "2025-12-04T21:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/vitoria-de-guimaraes-vs-fc-porto/2kefhi#4847933",
+            "leagueId": 187,
+            "leagueName": "League Cup",
+            "stage": "1/4",
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 338304,
+            "teamName": "FC Porto B",
+            "opponentTeamId": 188154,
+            "opponentTeamName": "Lusitania Lourosa",
+            "isHomeTeam": true,
+            "id": 4844573,
+            "matchDate": {
+                "utcTime": "2025-11-30T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/lusitania-lourosa-vs-fc-porto-b/1rnuq2tr#4844573",
+            "leagueId": 185,
+            "leagueName": "Liga Portugal 2",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 63,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9773,
+            "teamName": "FC Porto",
+            "opponentTeamId": 9831,
+            "opponentTeamName": "Nice",
+            "isHomeTeam": true,
+            "id": 4947778,
+            "matchDate": {
+                "utcTime": "2025-11-27T18:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-porto-vs-nice/36f1ix#4947778",
+            "leagueId": 73,
+            "leagueName": "Europa League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 338304,
+            "teamName": "FC Porto B",
+            "opponentTeamId": 9765,
+            "opponentTeamName": "Portimonense",
+            "isHomeTeam": true,
+            "id": 4844551,
+            "matchDate": {
+                "utcTime": "2025-11-23T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/portimonense-vs-fc-porto-b/rtti5no#4844551",
+            "leagueId": 185,
+            "leagueName": "Liga Portugal 2",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 62,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9773,
+            "teamName": "FC Porto",
+            "opponentTeamId": 9766,
+            "opponentTeamName": "Sintrense",
+            "isHomeTeam": true,
+            "id": 5020863,
+            "matchDate": {
+                "utcTime": "2025-11-22T21:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/sintrense-vs-fc-porto/35nruz#5020863",
+            "leagueId": 186,
+            "leagueName": "Taca de Portugal",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 9773,
+            "teamName": "FC Porto",
+            "opponentTeamId": 9908,
+            "opponentTeamName": "FC Utrecht",
+            "isHomeTeam": false,
+            "id": 4947905,
+            "matchDate": {
+                "utcTime": "2025-11-06T18:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-porto-vs-fc-utrecht/37bgn9#4947905",
+            "leagueId": 73,
+            "leagueName": "Europa League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 5860,
+            "teamName": "Argentina U20",
+            "opponentTeamId": 5951,
+            "opponentTeamName": "Morocco U20",
+            "isHomeTeam": true,
+            "id": 4798345,
+            "matchDate": {
+                "utcTime": "2025-10-20T01:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/argentina-u20-vs-morocco-u20/15j8hh#4798345",
+            "leagueId": 296,
+            "leagueName": "World Cup U20 Final Stage",
+            "stage": "final",
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5860,
+            "teamName": "Argentina U20",
+            "opponentTeamId": 5873,
+            "opponentTeamName": "Colombia U20",
+            "isHomeTeam": true,
+            "id": 4798343,
+            "matchDate": {
+                "utcTime": "2025-10-16T01:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/argentina-u20-vs-colombia-u20/14zjw8#4798343",
+            "leagueId": 296,
+            "leagueName": "World Cup U20 Final Stage",
+            "stage": "1/2",
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5860,
+            "teamName": "Argentina U20",
+            "opponentTeamId": 5880,
+            "opponentTeamName": "Mexico U20",
+            "isHomeTeam": false,
+            "id": 4798339,
+            "matchDate": {
+                "utcTime": "2025-10-12T01:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/argentina-u20-vs-mexico-u20/151bam#4798339",
+            "leagueId": 296,
+            "leagueName": "World Cup U20 Final Stage",
+            "stage": "1/4",
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5860,
+            "teamName": "Argentina U20",
+            "opponentTeamId": 5954,
+            "opponentTeamName": "Nigeria U20",
+            "isHomeTeam": true,
+            "id": 4798332,
+            "matchDate": {
+                "utcTime": "2025-10-08T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/argentina-u20-vs-nigeria-u20/15jztz#4798332",
+            "leagueId": 296,
+            "leagueName": "World Cup U20 Final Stage",
+            "stage": "1/8",
+            "homeScore": 4,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 5860,
+            "teamName": "Argentina U20",
+            "opponentTeamId": 5952,
+            "opponentTeamName": "Italy U20",
+            "isHomeTeam": true,
+            "id": 4798313,
+            "matchDate": {
+                "utcTime": "2025-10-05T01:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/argentina-u20-vs-italy-u20/15jhlm#4798313",
+            "leagueId": 296,
+            "leagueName": "World Cup U20 Grp. D",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 5860,
+            "teamName": "Argentina U20",
+            "opponentTeamId": 5868,
+            "opponentTeamName": "Australia U20",
+            "isHomeTeam": true,
+            "id": 4798312,
+            "matchDate": {
+                "utcTime": "2025-10-02T01:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/argentina-u20-vs-australia-u20/14yams#4798312",
+            "leagueId": 296,
+            "leagueName": "World Cup U20 Grp. D",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5860,
+            "teamName": "Argentina U20",
+            "opponentTeamId": 437577,
+            "opponentTeamName": "Cuba U20",
+            "isHomeTeam": false,
+            "id": 4798310,
+            "matchDate": {
+                "utcTime": "2025-09-29T01:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/argentina-u20-vs-cuba-u20/19608ttb#4798310",
+            "leagueId": 296,
+            "leagueName": "World Cup U20 Grp. D",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 338304,
+            "teamName": "FC Porto B",
+            "opponentTeamId": 1786,
+            "opponentTeamName": "Academico Viseu",
+            "isHomeTeam": false,
+            "id": 4844496,
+            "matchDate": {
+                "utcTime": "2025-08-31T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/academico-viseu-vs-fc-porto-b/qkf5fwv#4844496",
+            "leagueId": 185,
+            "leagueName": "Liga Portugal 2",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 338304,
+            "teamName": "FC Porto B",
+            "opponentTeamId": 6004,
+            "opponentTeamName": "Farense",
+            "isHomeTeam": true,
+            "id": 4844493,
+            "matchDate": {
+                "utcTime": "2025-08-24T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/farense-vs-fc-porto-b/r8abc52#4844493",
+            "leagueId": 185,
+            "leagueName": "Liga Portugal 2",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 73,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 338304,
+            "teamName": "FC Porto B",
+            "opponentTeamId": 4064,
+            "opponentTeamName": "Feirense",
+            "isHomeTeam": true,
+            "id": 4844471,
+            "matchDate": {
+                "utcTime": "2025-08-10T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/feirense-vs-fc-porto-b/qx9qykw#4844471",
+            "leagueId": 185,
+            "leagueName": "Liga Portugal 2",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9773,
+            "teamName": "FC Porto",
+            "opponentTeamId": 9906,
+            "opponentTeamName": "Atletico Madrid",
+            "isHomeTeam": true,
+            "id": 4869573,
+            "matchDate": {
+                "utcTime": "2025-08-03T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-porto-vs-atletico-madrid/37am9u#4869573",
+            "leagueId": 489,
+            "leagueName": "Club Friendlies",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 9773,
+            "teamName": "FC Porto",
+            "opponentTeamId": 101745,
+            "opponentTeamName": "Al Ahly SC",
+            "isHomeTeam": true,
+            "id": 4685713,
+            "matchDate": {
+                "utcTime": "2025-06-24T03:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-porto-vs-al-ahly-sc/2uu5k1q#4685713",
+            "leagueId": 78,
+            "leagueName": "FIFA Club World Cup Grp. A",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 4,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 9773,
+            "teamName": "FC Porto",
+            "opponentTeamId": 960720,
+            "opponentTeamName": "Inter Miami CF",
+            "isHomeTeam": false,
+            "id": 4685711,
+            "matchDate": {
+                "utcTime": "2025-06-19T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-porto-vs-inter-miami-cf/60cav44w#4685711",
+            "leagueId": 78,
+            "leagueName": "FIFA Club World Cup Grp. A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 9773,
+            "teamName": "FC Porto",
+            "opponentTeamId": 10283,
+            "opponentTeamName": "Palmeiras",
+            "isHomeTeam": false,
+            "id": 4685709,
+            "matchDate": {
+                "utcTime": "2025-06-16T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-porto-vs-palmeiras/3br5o9#4685709",
+            "leagueId": 78,
+            "leagueName": "FIFA Club World Cup Grp. A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 8,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9773,
+            "teamName": "FC Porto",
+            "opponentTeamId": 10214,
+            "opponentTeamName": "Nacional",
+            "isHomeTeam": true,
+            "id": 4539370,
+            "matchDate": {
+                "utcTime": "2025-05-17T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-porto-vs-nacional/3axjor#4539370",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 31,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9773,
+            "teamName": "FC Porto",
+            "opponentTeamId": 8613,
+            "opponentTeamName": "Boavista",
+            "isHomeTeam": false,
+            "id": 4539363,
+            "matchDate": {
+                "utcTime": "2025-05-11T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/boavista-vs-fc-porto/2sn588#4539363",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 11,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9773,
+            "teamName": "FC Porto",
+            "opponentTeamId": 8348,
+            "opponentTeamName": "Moreirense",
+            "isHomeTeam": true,
+            "id": 4539351,
+            "matchDate": {
+                "utcTime": "2025-05-02T21:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/moreirense-vs-fc-porto/2prgqi#4539351",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 26,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9773,
+            "teamName": "FC Porto",
+            "opponentTeamId": 1074320,
+            "opponentTeamName": "Estrela da Amadora",
+            "isHomeTeam": false,
+            "id": 4539344,
+            "matchDate": {
+                "utcTime": "2025-04-26T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-porto-vs-estrela-da-amadora/7hybcqc0#4539344",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 9773,
+            "teamName": "FC Porto",
+            "opponentTeamId": 1634,
+            "opponentTeamName": "Famalicao",
+            "isHomeTeam": true,
+            "id": 4539333,
+            "matchDate": {
+                "utcTime": "2025-04-18T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/famalicao-vs-fc-porto/12qsf9#4539333",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 7,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9773,
+            "teamName": "FC Porto",
+            "opponentTeamId": 212821,
+            "opponentTeamName": "Casa Pia AC",
+            "isHomeTeam": false,
+            "id": 4539325,
+            "matchDate": {
+                "utcTime": "2025-04-12T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-porto-vs-casa-pia-ac/bdpwcfk#4539325",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 9773,
+            "teamName": "FC Porto",
+            "opponentTeamId": 9772,
+            "opponentTeamName": "Benfica",
+            "isHomeTeam": true,
+            "id": 4539310,
+            "matchDate": {
+                "utcTime": "2025-04-06T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/benfica-vs-fc-porto/35qac2#4539310",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 4,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 9773,
+            "teamName": "FC Porto",
+            "opponentTeamId": 7842,
+            "opponentTeamName": "Estoril",
+            "isHomeTeam": false,
+            "id": 4539272,
+            "matchDate": {
+                "utcTime": "2025-03-30T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/estoril-vs-fc-porto/2kdoat#4539272",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 9773,
+            "teamName": "FC Porto",
+            "opponentTeamId": 1889,
+            "opponentTeamName": "AVS Futebol SAD",
+            "isHomeTeam": true,
+            "id": 4539262,
+            "matchDate": {
+                "utcTime": "2025-03-15T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/avs-futebol-sad-vs-fc-porto/14hu1i#4539262",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 13,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9773,
+            "teamName": "FC Porto",
+            "opponentTeamId": 10264,
+            "opponentTeamName": "Braga",
+            "isHomeTeam": false,
+            "id": 4539250,
+            "matchDate": {
+                "utcTime": "2025-03-08T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-porto-vs-braga/3bizrw#4539250",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 9773,
+            "teamName": "FC Porto",
+            "opponentTeamId": 158085,
+            "opponentTeamName": "Arouca",
+            "isHomeTeam": false,
+            "id": 4539245,
+            "matchDate": {
+                "utcTime": "2025-03-01T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-porto-vs-arouca/6gzs1k8#4539245",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 9773,
+            "teamName": "FC Porto",
+            "opponentTeamId": 7844,
+            "opponentTeamName": "Vitoria de Guimaraes",
+            "isHomeTeam": true,
+            "id": 4539193,
+            "matchDate": {
+                "utcTime": "2025-02-24T21:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/vitoria-de-guimaraes-vs-fc-porto/2kefhi#4539193",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 63,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9773,
+            "teamName": "FC Porto",
+            "opponentTeamId": 8686,
+            "opponentTeamName": "Roma",
+            "isHomeTeam": false,
+            "id": 4723952,
+            "matchDate": {
+                "utcTime": "2025-02-20T18:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/roma-vs-fc-porto/2tfyxz#4723952",
+            "leagueId": 73,
+            "leagueName": "Europa League Final Stage",
+            "stage": "1/16",
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 8,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9773,
+            "teamName": "FC Porto",
+            "opponentTeamId": 8686,
+            "opponentTeamName": "Roma",
+            "isHomeTeam": true,
+            "id": 4723944,
+            "matchDate": {
+                "utcTime": "2025-02-13T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/roma-vs-fc-porto/2tfyxz#4723944",
+            "leagueId": 73,
+            "leagueName": "Europa League Final Stage",
+            "stage": "1/16",
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 9773,
+            "teamName": "FC Porto",
+            "opponentTeamId": 9768,
+            "opponentTeamName": "Sporting CP",
+            "isHomeTeam": true,
+            "id": 4539177,
+            "matchDate": {
+                "utcTime": "2025-02-07T21:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/sporting-cp-vs-fc-porto/35om0k#4539177",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 1508514,
+                        "teamId": 338304,
+                        "team": "FC Porto B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2025-07-01T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "5",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1508514,
+                        "teamId": 9773,
+                        "team": "FC Porto",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2025-02-03T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "8",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1508514,
+                        "teamId": 10201,
+                        "team": "Newell's Old Boys",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2023-04-01T00:00:00",
+                        "endDate": "2025-02-03T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "18",
+                        "goals": "1",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "5",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Segunda Liga",
+                                "seasonName": "2025/2026",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 338304,
+                        "team": "FC Porto B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "8",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.4"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 61,
+                                "leagueName": "Liga Portugal",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 1000000062,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": "6.4"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 73,
+                                "leagueName": "Europa League",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 1000000174,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "FIFA Club World Cup",
+                                "seasonName": "2025",
+                                "tournamentId": 24449,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9773,
+                        "team": "FC Porto",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024",
+                        "appearances": "18",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.6"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 112,
+                                "leagueName": "Liga Profesional",
+                                "seasonName": "2024",
+                                "tournamentId": 1000000057,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "17",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9305,
+                                "leagueName": "Copa Argentina",
+                                "seasonName": "2024",
+                                "tournamentId": 1000000130,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.0"
+                                }
+                            }
+                        ],
+                        "teamId": 10201,
+                        "team": "Newell's Old Boys",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            },
+            "national team": {
+                "teamEntries": [
+                    {
+                        "participantId": 1508514,
+                        "teamId": 5860,
+                        "team": "Argentina U20",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2025-07-01T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "5",
+                        "goals": "1",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025",
+                        "appearances": "5",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "FIFA U20 World Cup",
+                                "seasonName": "2025",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5860,
+                        "team": "Argentina U20",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": null,
+    "meta": {
+        "seopath": "tomas-perez",
+        "pageurl": "/players/1508514/tomas-perez",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Tomás Pérez?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tomás Pérez is 20 years old. Born on Fri Aug 26 2005."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Tomás Pérez?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tomás Pérez is 182 cm tall. Or 5 ft 11.7 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Tomás Pérez born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tomás Pérez was born Fri Aug 26 2005 and is now 20 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Tomás Pérez's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tomás Pérez's preferred foot is right."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Tomás Pérez's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tomás Pérez's transfer value is estimated to be around €4.6M."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Tomás Pérez from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tomás Pérez is from Argentina."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Tomás Pérez scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tomás Pérez has scored 0 goals in the Liga Portugal."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Tomás Pérez",
+            "birthDate": "2005-08-26T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/1508514/tomas-perez",
+            "nationality": {
+                "@type": "Country",
+                "name": "Argentina"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "FC Porto"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "182"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "70"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Liga Portugal 2 2025/2026",
+                    "item": "https://www.fotmob.com/leagues/185/overview/liga-portugal-2-20252026"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "FC Porto",
+                    "item": "https://www.fotmob.com/teams/9773/overview/fc-porto"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Tomás Pérez",
+                    "item": "https://www.fotmob.com/leagues/1508514/overview/tomas-perez"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025/2026",
+            "tournaments": [
+                {
+                    "name": "Liga Portugal 2",
+                    "tournamentId": 185,
+                    "entryId": "0-0"
+                },
+                {
+                    "name": "FIFA Club World Cup",
+                    "tournamentId": 78,
+                    "entryId": "0-1"
+                },
+                {
+                    "name": "World Cup U20",
+                    "tournamentId": 296,
+                    "entryId": "0-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024/2025",
+            "tournaments": [
+                {
+                    "name": "Liga Portugal",
+                    "tournamentId": 61,
+                    "entryId": "1-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024",
+            "tournaments": [
+                {
+                    "name": "Liga Profesional",
+                    "tournamentId": 112,
+                    "entryId": "2-0"
+                },
+                {
+                    "name": "Cup",
+                    "tournamentId": 9305,
+                    "entryId": "2-1"
+                },
+                {
+                    "name": "Europa League",
+                    "tournamentId": 73,
+                    "entryId": "2-2"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card"
+        ],
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 100,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "375",
+                    "title": "Minutes"
+                },
+                {
+                    "localizedTitleId": "yellow_cards",
+                    "per90": 0.48,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "2",
+                    "title": "Yellow cards"
+                },
+                {
+                    "localizedTitleId": "red_cards",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Red cards"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "shotmap": null,
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

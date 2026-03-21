@@ -1,0 +1,4252 @@
+{
+    "id": 1101251,
+    "name": "Santiago Moreno",
+    "birthDate": {
+        "utcTime": "2000-04-21T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2029-12-31T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 9863,
+        "teamName": "Fluminense",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#900020",
+            "colorAlternate": "#9c0022",
+            "colorAway": "#01633D",
+            "colorAwayAlternate": "#01633D"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Right Midfielder",
+                    "key": "rightmidfielder"
+                },
+                "strPosShort": {
+                    "label": "RM",
+                    "key": "rightmidfielder_short"
+                },
+                "occurences": 4,
+                "position": "72",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.42,
+                    "ratio": 0.38181818181818183
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Left Midfielder",
+                    "key": "leftmidfielder"
+                },
+                "strPosShort": {
+                    "label": "LM",
+                    "key": "leftmidfielder_short"
+                },
+                "occurences": 2,
+                "position": "78",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.17,
+                    "top": 0.42,
+                    "ratio": 0.2909090909090909
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Right Winger",
+                    "key": "rightwinger"
+                },
+                "strPosShort": {
+                    "label": "RW",
+                    "key": "rightwinger_short"
+                },
+                "occurences": 14,
+                "position": "83",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.26
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Left Winger",
+                    "key": "leftwinger"
+                },
+                "strPosShort": {
+                    "label": "LW",
+                    "key": "leftwinger_short"
+                },
+                "occurences": 1,
+                "position": "87",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Striker",
+                    "key": "striker"
+                },
+                "strPosShort": {
+                    "label": "ST",
+                    "key": "striker_short"
+                },
+                "occurences": 1,
+                "position": "104",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            }
+        ],
+        "primaryPosition": {
+            "label": "Right Winger",
+            "key": "rightwinger"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Right Midfielder",
+                "key": "rightmidfielder"
+            },
+            {
+                "label": "Left Midfielder",
+                "key": "leftmidfielder"
+            }
+        ]
+    },
+    "injuryInformation": null,
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 173,
+                "key": null,
+                "fallback": "173 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 30,
+                "options": {},
+                "key": null,
+                "fallback": 30
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 25,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "25"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "right",
+                "fallback": "Right"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Colombia"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "COL"
+            },
+            "countryCode": "COL"
+        },
+        {
+            "value": {
+                "numberValue": 3897803,
+                "key": null,
+                "fallback": "€3.9M"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1893369600000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2029-12-31T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 130,
+        "leagueName": "Major League Soccer",
+        "season": "2025",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 4
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 5
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 20
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 22
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 1705
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 7.24
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 1
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": {
+        "playerTrophies": [
+            {
+                "ccode": "COL",
+                "teamId": 10280,
+                "teamName": "America de Cali",
+                "tournaments": [
+                    {
+                        "ccode": "COL",
+                        "leagueId": 274,
+                        "leagueName": "Primera A",
+                        "seasonsWon": [
+                            "2020",
+                            "2019 Clausura"
+                        ],
+                        "seasonsRunnerUp": []
+                    },
+                    {
+                        "ccode": "COL",
+                        "leagueId": -1,
+                        "leagueName": "Cuadrangular Bogota",
+                        "seasonsWon": [
+                            "2020"
+                        ],
+                        "seasonsRunnerUp": []
+                    }
+                ]
+            }
+        ],
+        "coachTrophies": []
+    },
+    "recentMatches": [
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 163782,
+            "opponentTeamName": "Mirassol",
+            "isHomeTeam": true,
+            "id": 4732765,
+            "matchDate": {
+                "utcTime": "2025-11-06T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-mirassol/6xc3cqq#4732765",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 172341,
+            "opponentTeamName": "Ceara",
+            "isHomeTeam": false,
+            "id": 4732763,
+            "matchDate": {
+                "utcTime": "2025-11-02T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-ceara/7mirj3h#4732763",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 10274,
+            "opponentTeamName": "Juventude",
+            "isHomeTeam": true,
+            "id": 4732735,
+            "matchDate": {
+                "utcTime": "2025-10-17T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-juventude/3cq1t0#4732735",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 163782,
+            "opponentTeamName": "Mirassol",
+            "isHomeTeam": false,
+            "id": 4732599,
+            "matchDate": {
+                "utcTime": "2025-10-09T02:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-mirassol/6xc3cqq#4732599",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 17,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 10272,
+            "opponentTeamName": "Atletico MG",
+            "isHomeTeam": true,
+            "id": 4732725,
+            "matchDate": {
+                "utcTime": "2025-10-04T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-atletico-mg/3cp6qb#4732725",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 1,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 7733,
+            "opponentTeamName": "Vitoria",
+            "isHomeTeam": false,
+            "id": 4732712,
+            "matchDate": {
+                "utcTime": "2025-09-20T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/vitoria-vs-fluminense/2k6i99#4732712",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 9808,
+            "opponentTeamName": "Corinthians",
+            "isHomeTeam": true,
+            "id": 4732695,
+            "matchDate": {
+                "utcTime": "2025-09-14T02:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/corinthians-vs-fluminense/3778sb#4732695",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 65,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 7877,
+            "opponentTeamName": "Bahia",
+            "isHomeTeam": true,
+            "id": 4926090,
+            "matchDate": {
+                "utcTime": "2025-09-11T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/bahia-vs-fluminense/2lp1f9#4926090",
+            "leagueId": 9067,
+            "leagueName": "Cup",
+            "stage": "1/4",
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 8514,
+            "opponentTeamName": "Santos FC",
+            "isHomeTeam": false,
+            "id": 4732688,
+            "matchDate": {
+                "utcTime": "2025-08-31T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/santos-fc-vs-fluminense/2sjln8#4732688",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 65,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 7877,
+            "opponentTeamName": "Bahia",
+            "isHomeTeam": false,
+            "id": 4926086,
+            "matchDate": {
+                "utcTime": "2025-08-29T00:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/bahia-vs-fluminense/2lp1f9#4926086",
+            "leagueId": 9067,
+            "leagueName": "Cup",
+            "stage": "1/4",
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 109705,
+            "opponentTeamName": "Red Bull Bragantino",
+            "isHomeTeam": false,
+            "id": 4732679,
+            "matchDate": {
+                "utcTime": "2025-08-23T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-red-bull-bragantino/3a7xdan#4732679",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 2,
+            "minutesPlayed": 6,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 307690,
+            "teamName": "Portland Timbers",
+            "opponentTeamId": 6358,
+            "opponentTeamName": "Atletico de San Luis",
+            "isHomeTeam": true,
+            "id": 4736030,
+            "matchDate": {
+                "utcTime": "2025-07-31T04:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/atletico-de-san-luis-vs-portland-timbers/mnjtsty#4736030",
+            "leagueId": 10043,
+            "leagueName": "Leagues Cup",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 0,
+            "minutesPlayed": 50,
+            "goals": 0,
+            "assists": 2,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 307690,
+            "teamName": "Portland Timbers",
+            "opponentTeamId": 867280,
+            "opponentTeamName": "Los Angeles FC",
+            "isHomeTeam": false,
+            "id": 4694604,
+            "matchDate": {
+                "utcTime": "2025-07-26T04:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/portland-timbers-vs-los-angeles-fc/8t3y49q7#4694604",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 74,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 307690,
+            "teamName": "Portland Timbers",
+            "opponentTeamId": 207242,
+            "opponentTeamName": "Minnesota United",
+            "isHomeTeam": true,
+            "id": 4694598,
+            "matchDate": {
+                "utcTime": "2025-07-20T04:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/minnesota-united-vs-portland-timbers/1owljo4s#4694598",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 307690,
+            "teamName": "Portland Timbers",
+            "opponentTeamId": 6606,
+            "opponentTeamName": "Real Salt Lake",
+            "isHomeTeam": true,
+            "id": 4694583,
+            "matchDate": {
+                "utcTime": "2025-07-17T04:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/real-salt-lake-vs-portland-timbers/mou7sga#4694583",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 307690,
+            "teamName": "Portland Timbers",
+            "opponentTeamId": 1427963,
+            "opponentTeamName": "St. Louis City",
+            "isHomeTeam": false,
+            "id": 4694571,
+            "matchDate": {
+                "utcTime": "2025-07-14T01:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/portland-timbers-vs-st-louis-city/j7ykhavd#4694571",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 65,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 307690,
+            "teamName": "Portland Timbers",
+            "opponentTeamId": 6580,
+            "opponentTeamName": "New England Revolution",
+            "isHomeTeam": true,
+            "id": 4694552,
+            "matchDate": {
+                "utcTime": "2025-07-06T04:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/new-england-revolution-vs-portland-timbers/mopcnd1#4694552",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 307690,
+            "teamName": "Portland Timbers",
+            "opponentTeamId": 56453,
+            "opponentTeamName": "Toronto FC",
+            "isHomeTeam": false,
+            "id": 4694532,
+            "matchDate": {
+                "utcTime": "2025-06-29T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/toronto-fc-vs-portland-timbers/ughhjgt#4694532",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 36,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 307690,
+            "teamName": "Portland Timbers",
+            "opponentTeamId": 6603,
+            "opponentTeamName": "San Jose Earthquakes",
+            "isHomeTeam": true,
+            "id": 4694502,
+            "matchDate": {
+                "utcTime": "2025-06-14T04:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/san-jose-earthquakes-vs-portland-timbers/motnkwy#4694502",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 80,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 307690,
+            "teamName": "Portland Timbers",
+            "opponentTeamId": 1427963,
+            "opponentTeamName": "St. Louis City",
+            "isHomeTeam": true,
+            "id": 4694498,
+            "matchDate": {
+                "utcTime": "2025-06-09T01:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/portland-timbers-vs-st-louis-city/j7ykhavd#4694498",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 89,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 307690,
+            "teamName": "Portland Timbers",
+            "opponentTeamId": 8314,
+            "opponentTeamName": "Colorado Rapids",
+            "isHomeTeam": true,
+            "id": 4694479,
+            "matchDate": {
+                "utcTime": "2025-05-29T04:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/colorado-rapids-vs-portland-timbers/mxqoz04#4694479",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 86,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 307690,
+            "teamName": "Portland Timbers",
+            "opponentTeamId": 267810,
+            "opponentTeamName": "Orlando City",
+            "isHomeTeam": false,
+            "id": 4694457,
+            "matchDate": {
+                "utcTime": "2025-05-25T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/orlando-city-vs-portland-timbers/242qe5o8#4694457",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 307690,
+            "teamName": "Portland Timbers",
+            "opponentTeamId": 130394,
+            "opponentTeamName": "Seattle Sounders FC",
+            "isHomeTeam": true,
+            "id": 4694448,
+            "matchDate": {
+                "utcTime": "2025-05-18T03:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/seattle-sounders-fc-vs-portland-timbers/182zpaxg#4694448",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 89,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 307690,
+            "teamName": "Portland Timbers",
+            "opponentTeamId": 6606,
+            "opponentTeamName": "Real Salt Lake",
+            "isHomeTeam": false,
+            "id": 4694433,
+            "matchDate": {
+                "utcTime": "2025-05-15T03:40:00.000Z"
+            },
+            "matchPageUrl": "/matches/real-salt-lake-vs-portland-timbers/mou7sga#4694433",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 79,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 307690,
+            "teamName": "Portland Timbers",
+            "opponentTeamId": 6604,
+            "opponentTeamName": "Sporting Kansas City",
+            "isHomeTeam": true,
+            "id": 4694422,
+            "matchDate": {
+                "utcTime": "2025-05-11T04:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/sporting-kansas-city-vs-portland-timbers/motubfd#4694422",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 78,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 307690,
+            "teamName": "Portland Timbers",
+            "opponentTeamId": 6603,
+            "opponentTeamName": "San Jose Earthquakes",
+            "isHomeTeam": false,
+            "id": 4694405,
+            "matchDate": {
+                "utcTime": "2025-05-04T04:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/san-jose-earthquakes-vs-portland-timbers/motnkwy#4694405",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 1,
+            "minutesPlayed": 77,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 307690,
+            "teamName": "Portland Timbers",
+            "opponentTeamId": 6637,
+            "opponentTeamName": "LA Galaxy",
+            "isHomeTeam": false,
+            "id": 4694392,
+            "matchDate": {
+                "utcTime": "2025-04-28T03:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/la-galaxy-vs-portland-timbers/mp00mqp#4694392",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 4,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 307690,
+            "teamName": "Portland Timbers",
+            "opponentTeamId": 867280,
+            "opponentTeamName": "Los Angeles FC",
+            "isHomeTeam": true,
+            "id": 4694377,
+            "matchDate": {
+                "utcTime": "2025-04-20T04:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/portland-timbers-vs-los-angeles-fc/8t3y49q7#4694377",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 307690,
+            "teamName": "Portland Timbers",
+            "opponentTeamId": 6604,
+            "opponentTeamName": "Sporting Kansas City",
+            "isHomeTeam": false,
+            "id": 4694361,
+            "matchDate": {
+                "utcTime": "2025-04-13T20:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/sporting-kansas-city-vs-portland-timbers/motubfd#4694361",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 4,
+            "minutesPlayed": 69,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 307690,
+            "teamName": "Portland Timbers",
+            "opponentTeamId": 1218886,
+            "opponentTeamName": "Austin FC",
+            "isHomeTeam": false,
+            "id": 4694337,
+            "matchDate": {
+                "utcTime": "2025-04-06T01:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/portland-timbers-vs-austin-fc/evaku77m#4694337",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 83,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 307690,
+            "teamName": "Portland Timbers",
+            "opponentTeamId": 8259,
+            "opponentTeamName": "Houston Dynamo FC",
+            "isHomeTeam": true,
+            "id": 4694333,
+            "matchDate": {
+                "utcTime": "2025-03-31T01:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/houston-dynamo-fc-vs-portland-timbers/mxgchfy#4694333",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 307690,
+            "teamName": "Portland Timbers",
+            "opponentTeamId": 8314,
+            "opponentTeamName": "Colorado Rapids",
+            "isHomeTeam": false,
+            "id": 4694314,
+            "matchDate": {
+                "utcTime": "2025-03-23T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/colorado-rapids-vs-portland-timbers/mxqoz04#4694314",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 80,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 307690,
+            "teamName": "Portland Timbers",
+            "opponentTeamId": 6637,
+            "opponentTeamName": "LA Galaxy",
+            "isHomeTeam": true,
+            "id": 4694303,
+            "matchDate": {
+                "utcTime": "2025-03-16T21:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/la-galaxy-vs-portland-timbers/mp00mqp#4694303",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 307690,
+            "teamName": "Portland Timbers",
+            "opponentTeamId": 915807,
+            "opponentTeamName": "Nashville SC",
+            "isHomeTeam": false,
+            "id": 4694284,
+            "matchDate": {
+                "utcTime": "2025-03-09T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/portland-timbers-vs-nashville-sc/9jue30q4#4694284",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 1101251,
+                        "teamId": 9863,
+                        "team": "Fluminense",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2025-08-12T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "5",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1101251,
+                        "teamId": 307690,
+                        "team": "Portland Timbers",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2021-07-29T00:00:00",
+                        "endDate": "2025-08-12T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "146",
+                        "goals": "22",
+                        "assists": "30",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1101251,
+                        "teamId": 614322,
+                        "team": "Portland Timbers 2",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2022-03-21T00:00:00",
+                        "endDate": "2023-03-24T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1101251,
+                        "teamId": 10280,
+                        "team": "America de Cali",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2019-01-01T00:00:00",
+                        "endDate": "2021-07-29T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "57",
+                        "goals": "11",
+                        "assists": "8",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025",
+                        "appearances": "5",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.1"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2025",
+                                "tournamentId": 25077,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": "6.1"
+                                }
+                            }
+                        ],
+                        "teamId": 9863,
+                        "team": "Fluminense",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2025",
+                        "appearances": "23",
+                        "goals": "4",
+                        "assists": "7",
+                        "rating": {
+                            "rating": "7.3"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 130,
+                                "leagueName": "MLS",
+                                "seasonName": "2025",
+                                "tournamentId": 24524,
+                                "goals": "4",
+                                "assists": "5",
+                                "appearances": "22",
+                                "rating": {
+                                    "rating": "7.2"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10043,
+                                "leagueName": "Leagues Cup",
+                                "seasonName": "2025",
+                                "tournamentId": 25098,
+                                "goals": "0",
+                                "assists": "2",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "8.2"
+                                }
+                            }
+                        ],
+                        "teamId": 307690,
+                        "team": "Portland Timbers",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024",
+                        "appearances": "35",
+                        "goals": "7",
+                        "assists": "9",
+                        "rating": {
+                            "rating": "7.4"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 130,
+                                "leagueName": "MLS",
+                                "seasonName": "2024",
+                                "tournamentId": 22602,
+                                "goals": "6",
+                                "assists": "9",
+                                "appearances": "32",
+                                "rating": {
+                                    "rating": "7.4"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10043,
+                                "leagueName": "Leagues Cup",
+                                "seasonName": "2024",
+                                "tournamentId": 22942,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "7.4"
+                                }
+                            }
+                        ],
+                        "teamId": 307690,
+                        "team": "Portland Timbers",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023",
+                        "appearances": "36",
+                        "goals": "3",
+                        "assists": "6",
+                        "rating": {
+                            "rating": "7.1"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 130,
+                                "leagueName": "MLS",
+                                "seasonName": "2023",
+                                "tournamentId": 18572,
+                                "goals": "3",
+                                "assists": "6",
+                                "appearances": "31",
+                                "rating": {
+                                    "rating": "7.2"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9441,
+                                "leagueName": "Open Cup",
+                                "seasonName": "2023",
+                                "tournamentId": 18753,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10043,
+                                "leagueName": "Leagues Cup",
+                                "seasonName": "2023",
+                                "tournamentId": 19154,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            }
+                        ],
+                        "teamId": 307690,
+                        "team": "Portland Timbers",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022",
+                        "appearances": "35",
+                        "goals": "7",
+                        "assists": "6",
+                        "rating": {
+                            "rating": "7.3"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 130,
+                                "leagueName": "MLS",
+                                "seasonName": "2022",
+                                "tournamentId": 17185,
+                                "goals": "7",
+                                "assists": "6",
+                                "appearances": "34",
+                                "rating": {
+                                    "rating": "7.4"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9441,
+                                "leagueName": "Open Cup",
+                                "seasonName": "2022",
+                                "tournamentId": 17404,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.2"
+                                }
+                            }
+                        ],
+                        "teamId": 307690,
+                        "team": "Portland Timbers",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2021",
+                        "appearances": "17",
+                        "goals": "1",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "7.1"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 130,
+                                "leagueName": "MLS",
+                                "seasonName": "2021",
+                                "tournamentId": 16168,
+                                "goals": "1",
+                                "assists": "2",
+                                "appearances": "17",
+                                "rating": {
+                                    "rating": "7.1"
+                                }
+                            }
+                        ],
+                        "teamId": 307690,
+                        "team": "Portland Timbers",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2021",
+                        "appearances": "26",
+                        "goals": "6",
+                        "assists": "4",
+                        "rating": {
+                            "rating": "7.4"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 274,
+                                "leagueName": "Primera A",
+                                "seasonName": "2021",
+                                "tournamentId": 15987,
+                                "goals": "4",
+                                "assists": "4",
+                                "appearances": "19",
+                                "rating": {
+                                    "rating": "7.4"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 299,
+                                "leagueName": "Copa Sudamericana",
+                                "seasonName": "2021",
+                                "tournamentId": 16112,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 45,
+                                "leagueName": "Copa Libertadores",
+                                "seasonName": "2021",
+                                "tournamentId": 16073,
+                                "goals": "2",
+                                "assists": "0",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": "7.6"
+                                }
+                            }
+                        ],
+                        "teamId": 10280,
+                        "team": "America de Cali",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2020",
+                        "appearances": "25",
+                        "goals": "4",
+                        "assists": "3",
+                        "rating": {
+                            "rating": "6.6"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 274,
+                                "leagueName": "Primera A",
+                                "seasonName": "2020",
+                                "tournamentId": 14864,
+                                "goals": "2",
+                                "assists": "2",
+                                "appearances": "17",
+                                "rating": {
+                                    "rating": "6.6"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 45,
+                                "leagueName": "Copa Libertadores",
+                                "seasonName": "2020",
+                                "tournamentId": 14833,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Superliga",
+                                "seasonName": "2020",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Copa Colombia",
+                                "seasonName": "2020",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "undefined",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 10280,
+                        "team": "America de Cali",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2019",
+                        "appearances": "6",
+                        "goals": "1",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.7"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 274,
+                                "leagueName": "Primera A",
+                                "seasonName": "2019",
+                                "tournamentId": 13537,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Copa Colombia",
+                                "seasonName": "2019",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 10280,
+                        "team": "America de Cali",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            },
+            "national team": {
+                "teamEntries": [
+                    {
+                        "participantId": 1101251,
+                        "teamId": 8258,
+                        "team": "Colombia",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2022-11-09T00:00:00",
+                        "endDate": "2023-03-13T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2023",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.0"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2023",
+                                "tournamentId": 18498,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.0"
+                                }
+                            }
+                        ],
+                        "teamId": 8258,
+                        "team": "Colombia",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2022",
+                                "tournamentId": 17169,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8258,
+                        "team": "Colombia",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_att_mid_wingers",
+        "title": "Stats compared to other attacking midfielders/wingers",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.76
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.62
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.73
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.45
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.59
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.94
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "santiago-moreno",
+        "pageurl": "/players/1101251/santiago-moreno",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Santiago Moreno?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Santiago Moreno is 25 years old. Born on Fri Apr 21 2000."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Santiago Moreno?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Santiago Moreno is 173 cm tall. Or 5 ft 8.1 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Santiago Moreno born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Santiago Moreno was born Fri Apr 21 2000 and is now 25 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Santiago Moreno's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Santiago Moreno's preferred foot is right."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Santiago Moreno's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Santiago Moreno's transfer value is estimated to be around €3.9M."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Santiago Moreno from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Santiago Moreno is from Colombia."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Santiago Moreno",
+            "birthDate": "2000-04-21T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/1101251/santiago-moreno",
+            "nationality": {
+                "@type": "Country",
+                "name": "Colombia"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Fluminense"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "173"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "68"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Major League Soccer 2025",
+                    "item": "https://www.fotmob.com/leagues/130/overview/major-league-soccer-2025"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Fluminense",
+                    "item": "https://www.fotmob.com/teams/9863/overview/fluminense"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Santiago Moreno",
+                    "item": "https://www.fotmob.com/leagues/1101251/overview/santiago-moreno"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025",
+            "tournaments": [
+                {
+                    "name": "Major League Soccer",
+                    "tournamentId": 130,
+                    "entryId": "0-0"
+                },
+                {
+                    "name": "Serie A",
+                    "tournamentId": 268,
+                    "entryId": "0-1"
+                },
+                {
+                    "name": "Leagues Cup",
+                    "tournamentId": 10043,
+                    "entryId": "0-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024",
+            "tournaments": [
+                {
+                    "name": "Major League Soccer",
+                    "tournamentId": 130,
+                    "entryId": "1-0"
+                },
+                {
+                    "name": "Leagues Cup",
+                    "tournamentId": 10043,
+                    "entryId": "1-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023",
+            "tournaments": [
+                {
+                    "name": "Major League Soccer",
+                    "tournamentId": 130,
+                    "entryId": "2-0"
+                },
+                {
+                    "name": "US Open Cup",
+                    "tournamentId": 9441,
+                    "entryId": "2-1"
+                },
+                {
+                    "name": "Leagues Cup",
+                    "tournamentId": 10043,
+                    "entryId": "2-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022",
+            "tournaments": [
+                {
+                    "name": "Major League Soccer",
+                    "tournamentId": 130,
+                    "entryId": "3-0"
+                },
+                {
+                    "name": "US Open Cup",
+                    "tournamentId": 9441,
+                    "entryId": "3-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2021",
+            "tournaments": [
+                {
+                    "name": "Major League Soccer",
+                    "tournamentId": 130,
+                    "entryId": "4-0"
+                },
+                {
+                    "name": "Primera A Apertura",
+                    "tournamentId": 274,
+                    "entryId": "4-1"
+                },
+                {
+                    "name": "Copa Libertadores",
+                    "tournamentId": 45,
+                    "entryId": "4-2"
+                },
+                {
+                    "name": "Copa Sudamericana",
+                    "tournamentId": 299,
+                    "entryId": "4-3"
+                }
+            ]
+        },
+        {
+            "seasonName": "2020",
+            "tournaments": [
+                {
+                    "name": "Primera A Apertura",
+                    "tournamentId": 274,
+                    "entryId": "5-0"
+                },
+                {
+                    "name": "Copa Libertadores",
+                    "tournamentId": 45,
+                    "entryId": "5-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2019",
+            "tournaments": [
+                {
+                    "name": "Primera A Clausura",
+                    "tournamentId": 274,
+                    "entryId": "6-0"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2789661427,
+                "playerName": "Santiago Moreno",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 82.8228155344,
+                "y": 47.0135031814,
+                "min": 30,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.4827586208,
+                "blockedY": 35.22,
+                "goalCrossedY": 36.21125,
+                "goalCrossedZ": 0.609999997,
+                "expectedGoals": 0.0167559646070004,
+                "expectedGoalsOnTarget": 0.0431564077734947,
+                "onGoalShot": {
+                    "x": 0.415013227513228,
+                    "y": 0.161375660582011,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 307690,
+                "awayTeamId": 6637,
+                "homeTeamName": "Portland Timbers",
+                "awayTeamName": "LA Galaxy",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4694303,
+                "matchDate": "2025-03-16T20:45:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2791041377,
+                "playerName": "Santiago Moreno",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 73.4752427208,
+                "y": 21.1266242072,
+                "min": 12,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 29.127380951,
+                "goalCrossedZ": 3.0118620704,
+                "expectedGoals": 0.0114112086594105,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.618119750407765,
+                    "zoomRatio": 0.775763498436383
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8314,
+                "awayTeamId": 307690,
+                "homeTeamName": "Colorado Rapids",
+                "awayTeamName": "Portland Timbers",
+                "homeScore": 0,
+                "awayScore": 3,
+                "matchId": 4694314,
+                "matchDate": "2025-03-23T01:30:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2791050041,
+                "playerName": "Santiago Moreno",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 91.4,
+                "y": 31.255,
+                "min": 42,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 94.9649122793,
+                "blockedY": 32.6275,
+                "goalCrossedY": 36.5925,
+                "goalCrossedZ": 0.3595789456,
+                "expectedGoals": 0.346158534288406,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.314153439153439,
+                    "y": 0.0951267051851852,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8314,
+                "awayTeamId": 307690,
+                "homeTeamName": "Colorado Rapids",
+                "awayTeamName": "Portland Timbers",
+                "homeScore": 0,
+                "awayScore": 3,
+                "matchId": 4694314,
+                "matchDate": "2025-03-23T01:30:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2791063579,
+                "playerName": "Santiago Moreno",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 96.7982456132,
+                "y": 34.83875,
+                "min": 69,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 98.7280701752,
+                "blockedY": 34.83875,
+                "goalCrossedY": 35.83,
+                "goalCrossedZ": 0.2054736832,
+                "expectedGoals": 0.134803578257561,
+                "expectedGoalsOnTarget": 0.487065434455872,
+                "onGoalShot": {
+                    "x": 0.515873015873016,
+                    "y": 0.0543581172486773,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8314,
+                "awayTeamId": 307690,
+                "homeTeamName": "Colorado Rapids",
+                "awayTeamName": "Portland Timbers",
+                "homeScore": 0,
+                "awayScore": 3,
+                "matchId": 4694314,
+                "matchDate": "2025-03-23T01:30:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2794127999,
+                "playerName": "Santiago Moreno",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 88.8,
+                "y": 27.278333333,
+                "min": 80,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 29.127380951,
+                "goalCrossedZ": 1.9648420956,
+                "expectedGoals": 0.045205544680357,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.403241475650193,
+                    "zoomRatio": 0.775763498436383
+                },
+                "box": "InsideBox",
+                "homeTeamId": 307690,
+                "awayTeamId": 8259,
+                "homeTeamName": "Portland Timbers",
+                "awayTeamName": "Houston Dynamo FC",
+                "homeScore": 3,
+                "awayScore": 1,
+                "matchId": 4694333,
+                "matchDate": "2025-03-30T23:00:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2794130639,
+                "playerName": "Santiago Moreno",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 99.3070175438,
+                "y": 44.4211464923,
+                "min": 90,
+                "minAdded": 1,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.103448276,
+                "blockedY": 38.368333335,
+                "goalCrossedY": 35.6775,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.147919952869415,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.556216931216931,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 307690,
+                "awayTeamId": 8259,
+                "homeTeamName": "Portland Timbers",
+                "awayTeamName": "Houston Dynamo FC",
+                "homeScore": 3,
+                "awayScore": 1,
+                "matchId": 4694333,
+                "matchDate": "2025-03-30T23:00:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2796847765,
+                "playerName": "Santiago Moreno",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 92.3,
+                "y": 52.3383439482,
+                "min": 51,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.9568965518,
+                "blockedY": 35.22,
+                "goalCrossedY": 31.78875,
+                "goalCrossedZ": 0.3274736826,
+                "expectedGoals": 0.0215075444430113,
+                "expectedGoalsOnTarget": 0.0516048818826675,
+                "onGoalShot": {
+                    "x": 1.58498677248677,
+                    "y": 0.0866332493650794,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 1218886,
+                "awayTeamId": 307690,
+                "homeTeamName": "Austin FC",
+                "awayTeamName": "Portland Timbers",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4694337,
+                "matchDate": "2025-04-05T23:45:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2800981831,
+                "playerName": "Santiago Moreno",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 81.1334951464,
+                "y": 22.3877707046,
+                "min": 21,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 33.5425,
+                "goalCrossedZ": 6.6354482888,
+                "expectedGoals": 0.0371871665120125,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.04669485110211,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.385806638614159
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 6604,
+                "awayTeamId": 307690,
+                "homeTeamName": "Sporting Kansas City",
+                "awayTeamName": "Portland Timbers",
+                "homeScore": 2,
+                "awayScore": 4,
+                "matchId": 4694361,
+                "matchDate": "2025-04-13T18:15:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2801016855,
+                "playerName": "Santiago Moreno",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 78.3179611664,
+                "y": 38.956666668,
+                "min": 51,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 81.2461165056,
+                "blockedY": 38.536428573,
+                "goalCrossedY": 35.525,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0227186940610409,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.596560846560845,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 6604,
+                "awayTeamId": 307690,
+                "homeTeamName": "Sporting Kansas City",
+                "awayTeamName": "Portland Timbers",
+                "homeScore": 2,
+                "awayScore": 4,
+                "matchId": 4694361,
+                "matchDate": "2025-04-13T18:15:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2801026907,
+                "playerName": "Santiago Moreno",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 87.963235294,
+                "y": 54.8159241629,
+                "min": 63,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 24.349554145,
+                "goalCrossedZ": 3.8547586248,
+                "expectedGoals": 0.0178593993186951,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.399438397222115,
+                    "zoomRatio": 0.391691747386111
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 6604,
+                "awayTeamId": 307690,
+                "homeTeamName": "Sporting Kansas City",
+                "awayTeamName": "Portland Timbers",
+                "homeScore": 2,
+                "awayScore": 4,
+                "matchId": 4694361,
+                "matchDate": "2025-04-13T18:15:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2803638047,
+                "playerName": "Santiago Moreno",
+                "eventType": "Goal",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 92.8,
+                "y": 36.2875,
+                "min": 42,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 33.2375,
+                "goalCrossedZ": 0.8925263114,
+                "expectedGoals": 0.311657637357712,
+                "expectedGoalsOnTarget": 0.213465929031372,
+                "onGoalShot": {
+                    "x": 1.20171957671958,
+                    "y": 0.236118071798942,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 307690,
+                "awayTeamId": 867280,
+                "homeTeamName": "Portland Timbers",
+                "awayTeamName": "Los Angeles FC",
+                "homeScore": 3,
+                "awayScore": 3,
+                "matchId": 4694377,
+                "matchDate": "2025-04-20T02:15:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2807681823,
+                "playerName": "Santiago Moreno",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "FastBreak",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 95.3508771917,
+                "y": 29.127380951,
+                "min": 53,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 35.44875,
+                "goalCrossedZ": 0.0834736838,
+                "expectedGoals": 0.389370232820511,
+                "expectedGoalsOnTarget": 0.472158819437027,
+                "onGoalShot": {
+                    "x": 0.616732804232803,
+                    "y": 0.0220829851322751,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6637,
+                "awayTeamId": 307690,
+                "homeTeamName": "LA Galaxy",
+                "awayTeamName": "Portland Timbers",
+                "homeScore": 2,
+                "awayScore": 4,
+                "matchId": 4694392,
+                "matchDate": "2025-04-28T01:00:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2807686533,
+                "playerName": "Santiago Moreno",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FreeKick",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 93.2,
+                "y": 61.8343127926,
+                "min": 83,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 104.7155172414,
+                "blockedY": 36.745,
+                "goalCrossedY": 34.68625,
+                "goalCrossedZ": 1.3034736778,
+                "expectedGoals": 0.0343966074287891,
+                "expectedGoalsOnTarget": 0.0204309169203043,
+                "onGoalShot": {
+                    "x": 0.818452380952381,
+                    "y": 0.344834306296296,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 6637,
+                "awayTeamId": 307690,
+                "homeTeamName": "LA Galaxy",
+                "awayTeamName": "Portland Timbers",
+                "homeScore": 2,
+                "awayScore": 4,
+                "matchId": 4694392,
+                "matchDate": "2025-04-28T01:00:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2810007891,
+                "playerName": "Santiago Moreno",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 91.4,
+                "y": 50.0262420363,
+                "min": 8,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 22.7380891761,
+                "goalCrossedZ": 5.5492413888,
+                "expectedGoals": 0.0173294991254807,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.492744213266492,
+                    "zoomRatio": 0.33564463962706
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6603,
+                "awayTeamId": 307690,
+                "homeTeamName": "San Jose Earthquakes",
+                "awayTeamName": "Portland Timbers",
+                "homeScore": 4,
+                "awayScore": 1,
+                "matchId": 4694405,
+                "matchDate": "2025-05-04T02:30:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2813217209,
+                "playerName": "Santiago Moreno",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 93.9,
+                "y": 28.623095237,
+                "min": 10,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 36.44,
+                "goalCrossedZ": 0.8925263114,
+                "expectedGoals": 0.0651741251349449,
+                "expectedGoalsOnTarget": 0.373446583747864,
+                "onGoalShot": {
+                    "x": 0.354497354497353,
+                    "y": 0.236118071798942,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 307690,
+                "awayTeamId": 6604,
+                "homeTeamName": "Portland Timbers",
+                "awayTeamName": "Sporting Kansas City",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4694422,
+                "matchDate": "2025-05-11T02:30:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2813220995,
+                "playerName": "Santiago Moreno",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 96.2192982446,
+                "y": 30.22,
+                "min": 21,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.2931034484,
+                "blockedY": 34.305,
+                "goalCrossedY": 32.6275,
+                "goalCrossedZ": 0.4879999976,
+                "expectedGoals": 0.402251124382019,
+                "expectedGoalsOnTarget": 0.718518078327179,
+                "onGoalShot": {
+                    "x": 1.36309523809524,
+                    "y": 0.129100528465608,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 307690,
+                "awayTeamId": 6604,
+                "homeTeamName": "Portland Timbers",
+                "awayTeamName": "Sporting Kansas City",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4694422,
+                "matchDate": "2025-05-11T02:30:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2813225107,
+                "playerName": "Santiago Moreno",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 90.8,
+                "y": 50.8670063679,
+                "min": 37,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 24.1393630621,
+                "goalCrossedZ": 1.9648420956,
+                "expectedGoals": 0.0201967135071754,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.19926117430082,
+                    "zoomRatio": 0.383342376745596
+                },
+                "box": "InsideBox",
+                "homeTeamId": 307690,
+                "awayTeamId": 6604,
+                "homeTeamName": "Portland Timbers",
+                "awayTeamName": "Sporting Kansas City",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4694422,
+                "matchDate": "2025-05-11T02:30:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2813236991,
+                "playerName": "Santiago Moreno",
+                "eventType": "Miss",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 96.8947368413,
+                "y": 34.305,
+                "min": 62,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 40.217380953,
+                "goalCrossedZ": 3.9764137976,
+                "expectedGoals": 0.16790483891964,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.110223024625e-16,
+                    "y": 0.639564123166895,
+                    "zoomRatio": 0.607973040187618
+                },
+                "box": "InsideBox",
+                "homeTeamId": 307690,
+                "awayTeamId": 6604,
+                "homeTeamName": "Portland Timbers",
+                "awayTeamName": "Sporting Kansas City",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4694422,
+                "matchDate": "2025-05-11T02:30:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2814915159,
+                "playerName": "Santiago Moreno",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 81.8092233016,
+                "y": 31.865,
+                "min": 9,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 42.6975,
+                "goalCrossedZ": 0.802631575,
+                "expectedGoals": 0.0381396077573299,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.0922830209830411,
+                    "zoomRatio": 0.434607645875252
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 6606,
+                "awayTeamId": 307690,
+                "homeTeamName": "Real Salt Lake",
+                "awayTeamName": "Portland Timbers",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4694433,
+                "matchDate": "2025-05-15T01:40:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2814919617,
+                "playerName": "Santiago Moreno",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "IndividualPlay",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 97.6666666661,
+                "y": 17.2731210207,
+                "min": 23,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 28.539047618,
+                "goalCrossedZ": 1.5153684136,
+                "expectedGoals": 0.026506096124649,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.277491599925839,
+                    "zoomRatio": 0.692186954872445
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6606,
+                "awayTeamId": 307690,
+                "homeTeamName": "Real Salt Lake",
+                "awayTeamName": "Portland Timbers",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4694433,
+                "matchDate": "2025-05-15T01:40:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2816218921,
+                "playerName": "Santiago Moreno",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 76.2907767008,
+                "y": 27.194285714,
+                "min": 18,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 28.37095238,
+                "goalCrossedZ": 3.7417931072,
+                "expectedGoals": 0.0169243197888136,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.664729339632057,
+                    "zoomRatio": 0.671516792035951
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 307690,
+                "awayTeamId": 130394,
+                "homeTeamName": "Portland Timbers",
+                "awayTeamName": "Seattle Sounders FC",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4694448,
+                "matchDate": "2025-05-18T01:30:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2816226321,
+                "playerName": "Santiago Moreno",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 97.7631578942,
+                "y": 34.38125,
+                "min": 36,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 33.00875,
+                "goalCrossedZ": 1.5474736766,
+                "expectedGoals": 0.41772198677063,
+                "expectedGoalsOnTarget": 0.578172862529755,
+                "onGoalShot": {
+                    "x": 1.26223544973545,
+                    "y": 0.409384570529101,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 307690,
+                "awayTeamId": 130394,
+                "homeTeamName": "Portland Timbers",
+                "awayTeamName": "Seattle Sounders FC",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4694448,
+                "matchDate": "2025-05-18T01:30:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2816246551,
+                "playerName": "Santiago Moreno",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 76.1781553416,
+                "y": 43.4402547721,
+                "min": 67,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 82.4849514568,
+                "blockedY": 41.7146875,
+                "goalCrossedY": 33.00875,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0125723108649254,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.26223544973545,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 307690,
+                "awayTeamId": 130394,
+                "homeTeamName": "Portland Timbers",
+                "awayTeamName": "Seattle Sounders FC",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4694448,
+                "matchDate": "2025-05-18T01:30:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2819901641,
+                "playerName": "Santiago Moreno",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 92.9,
+                "y": 36.82125,
+                "min": 7,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.8620689656,
+                "blockedY": 35.22,
+                "goalCrossedY": 36.97375,
+                "goalCrossedZ": 0.770526312,
+                "expectedGoals": 0.0959590598940849,
+                "expectedGoalsOnTarget": 0.523900866508484,
+                "onGoalShot": {
+                    "x": 0.21329365079365,
+                    "y": 0.20384293968254,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 307690,
+                "awayTeamId": 8314,
+                "homeTeamName": "Portland Timbers",
+                "awayTeamName": "Colorado Rapids",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4694479,
+                "matchDate": "2025-05-29T02:30:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2819908075,
+                "playerName": "Santiago Moreno",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "FastBreak",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 48.6366666684,
+                "y": 38.284285716,
+                "min": 45,
+                "minAdded": 5,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 2.0989573472,
+                "goalCrossedZ": 1.0723157842,
+                "expectedGoals": 0.00540694082155824,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.0336138161962516,
+                    "zoomRatio": 0.118491424908591
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 307690,
+                "awayTeamId": 8314,
+                "homeTeamName": "Portland Timbers",
+                "awayTeamName": "Colorado Rapids",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4694479,
+                "matchDate": "2025-05-29T02:30:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2819912155,
+                "playerName": "Santiago Moreno",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "IndividualPlay",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 89.1,
+                "y": 46.7332484042,
+                "min": 62,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.6724137932,
+                "blockedY": 35.0675,
+                "goalCrossedY": 32.85625,
+                "goalCrossedZ": 1.8685263066,
+                "expectedGoals": 0.0318605601787567,
+                "expectedGoalsOnTarget": 0.18529100716114,
+                "onGoalShot": {
+                    "x": 1.30257936507937,
+                    "y": 0.494319128730159,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 307690,
+                "awayTeamId": 8314,
+                "homeTeamName": "Portland Timbers",
+                "awayTeamName": "Colorado Rapids",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4694479,
+                "matchDate": "2025-05-29T02:30:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2821871945,
+                "playerName": "Santiago Moreno",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 76.8538834968,
+                "y": 27.782619047,
+                "min": 40,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 102.9137931036,
+                "blockedY": 33.16125,
+                "goalCrossedY": 36.21125,
+                "goalCrossedZ": 1.5025263084,
+                "expectedGoals": 0.0192571971565485,
+                "expectedGoalsOnTarget": 0.100575514137745,
+                "onGoalShot": {
+                    "x": 0.415013227513228,
+                    "y": 0.397493732380952,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 307690,
+                "awayTeamId": 1427963,
+                "homeTeamName": "Portland Timbers",
+                "awayTeamName": "St. Louis City",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4694498,
+                "matchDate": "2025-06-08T23:00:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2821876659,
+                "playerName": "Santiago Moreno",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 92.6,
+                "y": 41.9459375,
+                "min": 54,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 94,
+                "blockedY": 41.141904762,
+                "goalCrossedY": 33.16125,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0533108673989773,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.22189153439154,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 307690,
+                "awayTeamId": 1427963,
+                "homeTeamName": "Portland Timbers",
+                "awayTeamName": "St. Louis City",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4694498,
+                "matchDate": "2025-06-08T23:00:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2821879345,
+                "playerName": "Santiago Moreno",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 91.6,
+                "y": 41.5990625,
+                "min": 70,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.103448276,
+                "blockedY": 34.38125,
+                "goalCrossedY": 36.36375,
+                "goalCrossedZ": 0.8154736802,
+                "expectedGoals": 0.0490925759077072,
+                "expectedGoalsOnTarget": 0.346597075462341,
+                "onGoalShot": {
+                    "x": 0.374669312169311,
+                    "y": 0.215733777830688,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 307690,
+                "awayTeamId": 1427963,
+                "homeTeamName": "Portland Timbers",
+                "awayTeamName": "St. Louis City",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4694498,
+                "matchDate": "2025-06-08T23:00:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2822447195,
+                "playerName": "Santiago Moreno",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 82.3723300976,
+                "y": 49.6058598705,
+                "min": 41,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 27.362380952,
+                "goalCrossedZ": 4.2197241432,
+                "expectedGoals": 0.0164204593747854,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.635728581692475,
+                    "zoomRatio": 0.569481311395682
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 307690,
+                "awayTeamId": 6603,
+                "homeTeamName": "Portland Timbers",
+                "awayTeamName": "San Jose Earthquakes",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4694502,
+                "matchDate": "2025-06-14T02:30:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2824805877,
+                "playerName": "Santiago Moreno",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FreeKick",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 85.0647058816,
+                "y": 33.00875,
+                "min": 63,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 93.5,
+                "blockedY": 33.8475,
+                "goalCrossedY": 35.14375,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.136572793126106,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.697420634920634,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 56453,
+                "awayTeamId": 307690,
+                "homeTeamName": "Toronto FC",
+                "awayTeamName": "Portland Timbers",
+                "homeScore": 3,
+                "awayScore": 0,
+                "matchId": 4694532,
+                "matchDate": "2025-06-28T23:30:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2825847971,
+                "playerName": "Santiago Moreno",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 90.8,
+                "y": 26.5165625,
+                "min": 53,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 97.3771929818,
+                "blockedY": 29.799761903,
+                "goalCrossedY": 32.78,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.130974069237709,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.32275132275132,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 307690,
+                "awayTeamId": 6580,
+                "homeTeamName": "Portland Timbers",
+                "awayTeamName": "New England Revolution",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4694552,
+                "matchDate": "2025-07-06T02:30:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2825849405,
+                "playerName": "Santiago Moreno",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 76.966504856,
+                "y": 25.9384375,
+                "min": 63,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 90.4,
+                "blockedY": 29.967857141,
+                "goalCrossedY": 34.1525,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0225436557084322,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.959656084656084,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 307690,
+                "awayTeamId": 6580,
+                "homeTeamName": "Portland Timbers",
+                "awayTeamName": "New England Revolution",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4694552,
+                "matchDate": "2025-07-06T02:30:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2825851869,
+                "playerName": "Santiago Moreno",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 85.4941176464,
+                "y": 48.4147770674,
+                "min": 77,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.8620689656,
+                "blockedY": 35.6775,
+                "goalCrossedY": 31.865,
+                "goalCrossedZ": 1.059473679,
+                "expectedGoals": 0.0211844220757484,
+                "expectedGoalsOnTarget": 0.0905116349458694,
+                "onGoalShot": {
+                    "x": 1.56481481481482,
+                    "y": 0.280284042063492,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 307690,
+                "awayTeamId": 6580,
+                "homeTeamName": "Portland Timbers",
+                "awayTeamName": "New England Revolution",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4694552,
+                "matchDate": "2025-07-06T02:30:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2825853799,
+                "playerName": "Santiago Moreno",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 90.8,
+                "y": 38.620476192,
+                "min": 86,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.577586207,
+                "blockedY": 34.83875,
+                "goalCrossedY": 35.83,
+                "goalCrossedZ": 0.8154736802,
+                "expectedGoals": 0.0907098427414894,
+                "expectedGoalsOnTarget": 0.171326696872711,
+                "onGoalShot": {
+                    "x": 0.515873015873016,
+                    "y": 0.215733777830688,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 307690,
+                "awayTeamId": 6580,
+                "homeTeamName": "Portland Timbers",
+                "awayTeamName": "New England Revolution",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4694552,
+                "matchDate": "2025-07-06T02:30:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2827101655,
+                "playerName": "Santiago Moreno",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 78.5432038848,
+                "y": 26.1696875,
+                "min": 11,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 82.1470873792,
+                "blockedY": 27.362380952,
+                "goalCrossedY": 36.135,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0191250704228878,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.435185185185184,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 1427963,
+                "awayTeamId": 307690,
+                "homeTeamName": "St. Louis City",
+                "awayTeamName": "Portland Timbers",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4694571,
+                "matchDate": "2025-07-13T23:00:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2827129737,
+                "playerName": "Santiago Moreno",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 84.85,
+                "y": 30.05190476,
+                "min": 63,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 89.3,
+                "blockedY": 30.56875,
+                "goalCrossedY": 34.915,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0556906051933765,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.757936507936506,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 1427963,
+                "awayTeamId": 307690,
+                "homeTeamName": "St. Louis City",
+                "awayTeamName": "Portland Timbers",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4694571,
+                "matchDate": "2025-07-13T23:00:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2827517463,
+                "playerName": "Santiago Moreno",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "SetPiece",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 89.9,
+                "y": 30.645,
+                "min": 16,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 93.6,
+                "blockedY": 30.95,
+                "goalCrossedY": 32.0175,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0844405218958855,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.5244708994709,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 307690,
+                "awayTeamId": 6606,
+                "homeTeamName": "Portland Timbers",
+                "awayTeamName": "Real Salt Lake",
+                "homeScore": 0,
+                "awayScore": 1,
+                "matchId": 4694583,
+                "matchDate": "2025-07-17T02:30:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2827518407,
+                "playerName": "Santiago Moreno",
+                "eventType": "AttemptSaved",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 93.3,
+                "y": 26.2853125,
+                "min": 16,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 95.640350876,
+                "blockedY": 28.286904761,
+                "goalCrossedY": 35.90625,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0242893043905497,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.495701058201058,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 307690,
+                "awayTeamId": 6606,
+                "homeTeamName": "Portland Timbers",
+                "awayTeamName": "Real Salt Lake",
+                "homeScore": 0,
+                "awayScore": 1,
+                "matchId": 4694583,
+                "matchDate": "2025-07-17T02:30:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2827526549,
+                "playerName": "Santiago Moreno",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 84.6247572816,
+                "y": 18.6743949067,
+                "min": 64,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 93.6,
+                "blockedY": 25.5915625,
+                "goalCrossedY": 35.3725,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0294804312288761,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.636904761904761,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 307690,
+                "awayTeamId": 6606,
+                "homeTeamName": "Portland Timbers",
+                "awayTeamName": "Real Salt Lake",
+                "homeScore": 0,
+                "awayScore": 1,
+                "matchId": 4694583,
+                "matchDate": "2025-07-17T02:30:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2828215331,
+                "playerName": "Santiago Moreno",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FreeKick",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 77.6422330112,
+                "y": 27.782619047,
+                "min": 66,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.8620689656,
+                "blockedY": 34,
+                "goalCrossedY": 32.0175,
+                "goalCrossedZ": 1.0145263108,
+                "expectedGoals": 0.0389464497566223,
+                "expectedGoalsOnTarget": 0.0631966516375542,
+                "onGoalShot": {
+                    "x": 1.5244708994709,
+                    "y": 0.268393203915344,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 307690,
+                "awayTeamId": 207242,
+                "homeTeamName": "Portland Timbers",
+                "awayTeamName": "Minnesota United",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4694598,
+                "matchDate": "2025-07-20T02:30:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2828216409,
+                "playerName": "Santiago Moreno",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 93.3,
+                "y": 42.9865625,
+                "min": 73,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 11.0195260728,
+                "goalCrossedZ": 0.8925263114,
+                "expectedGoals": 0.160783872008324,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.038838464090316,
+                    "zoomRatio": 0.164487469317416
+                },
+                "box": "InsideBox",
+                "homeTeamId": 307690,
+                "awayTeamId": 207242,
+                "homeTeamName": "Portland Timbers",
+                "awayTeamName": "Minnesota United",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4694598,
+                "matchDate": "2025-07-20T02:30:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2828218371,
+                "playerName": "Santiago Moreno",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 91.2,
+                "y": 36.8975,
+                "min": 84,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.577586207,
+                "blockedY": 34.83875,
+                "goalCrossedY": 35.44875,
+                "goalCrossedZ": 0.449473682,
+                "expectedGoals": 0.0498527474701405,
+                "expectedGoalsOnTarget": 0.0779305323958397,
+                "onGoalShot": {
+                    "x": 0.616732804232803,
+                    "y": 0.118908381481481,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 307690,
+                "awayTeamId": 207242,
+                "homeTeamName": "Portland Timbers",
+                "awayTeamName": "Minnesota United",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4694598,
+                "matchDate": "2025-07-20T02:30:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2829294811,
+                "playerName": "Santiago Moreno",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 100.3534482762,
+                "y": 27.950714285,
+                "min": 7,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 100.8275862072,
+                "blockedY": 29.21142857,
+                "goalCrossedY": 36.8975,
+                "goalCrossedZ": 1.60526315,
+                "expectedGoals": 0.132039129734039,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.233465608465608,
+                    "y": 0.424672791005291,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 867280,
+                "awayTeamId": 307690,
+                "homeTeamName": "Los Angeles FC",
+                "awayTeamName": "Portland Timbers",
+                "homeScore": 0,
+                "awayScore": 1,
+                "matchId": 4694604,
+                "matchDate": "2025-07-26T02:30:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            },
+            {
+                "id": 2829295989,
+                "playerName": "Santiago Moreno",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 307690,
+                "playerId": 1101251,
+                "x": 85.81617647,
+                "y": 22.8782165647,
+                "min": 13,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.4827586208,
+                "blockedY": 31.4075,
+                "goalCrossedY": 34.07625,
+                "goalCrossedZ": 0.5265263132,
+                "expectedGoals": 0.0390509143471718,
+                "expectedGoalsOnTarget": 0.118696257472038,
+                "onGoalShot": {
+                    "x": 0.979828042328042,
+                    "y": 0.139292675449735,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 867280,
+                "awayTeamId": 307690,
+                "homeTeamName": "Los Angeles FC",
+                "awayTeamName": "Portland Timbers",
+                "homeScore": 0,
+                "awayScore": 1,
+                "matchId": 4694604,
+                "matchDate": "2025-07-26T02:30:00Z",
+                "teamColor": "#00520C",
+                "teamColorDark": "#1a621c"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0.21114369501466276,
+                            "percentileRank": 61.15702479338842,
+                            "percentileRankPer90": 56.19834710743802,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.20706862508376672,
+                            "percentileRank": 61.15702479338842,
+                            "percentileRankPer90": 45.45454545454545,
+                            "statFormat": "fraction",
+                            "statValue": "3.92",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.24311612987797981,
+                            "percentileRank": 68.59504132231406,
+                            "percentileRankPer90": 56.19834710743802,
+                            "statFormat": "fraction",
+                            "statValue": "4.61",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.20706862508376672,
+                            "percentileRank": 64.46280991735537,
+                            "percentileRankPer90": 51.2396694214876,
+                            "statFormat": "fraction",
+                            "statValue": "3.92",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 2.375366568914956,
+                            "percentileRank": 74.3801652892562,
+                            "percentileRankPer90": 65.28925619834712,
+                            "statFormat": "number",
+                            "statValue": "45",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.9501466275659824,
+                            "percentileRank": 74.3801652892562,
+                            "percentileRankPer90": 73.55371900826447,
+                            "statFormat": "number",
+                            "statValue": "18",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0.26392961876832843,
+                            "percentileRank": 76.03305785123968,
+                            "percentileRankPer90": 73.55371900826447,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.21591180370699975,
+                            "percentileRank": 73.55371900826447,
+                            "percentileRankPer90": 74.3801652892562,
+                            "statFormat": "fraction",
+                            "statValue": "4.09",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 32.252199413489734,
+                            "percentileRank": 73.55371900826447,
+                            "percentileRankPer90": 71.07438016528926,
+                            "statFormat": "number",
+                            "statValue": "611",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 79.24773022049287,
+                            "percentileRank": 38.84297520661157,
+                            "percentileRankPer90": 38.84297520661157,
+                            "statFormat": "percent",
+                            "statValue": "79.2",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 1.0557184750733137,
+                            "percentileRank": 66.11570247933885,
+                            "percentileRankPer90": 53.71900826446281,
+                            "statFormat": "number",
+                            "statValue": "20",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 55.55555555555556,
+                            "percentileRank": 43.80165289256198,
+                            "percentileRankPer90": 43.80165289256198,
+                            "statFormat": "percent",
+                            "statValue": "55.6",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 1.847507331378299,
+                            "percentileRank": 72.72727272727273,
+                            "percentileRankPer90": 73.55371900826447,
+                            "statFormat": "number",
+                            "statValue": "35",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 1.0557184750733137,
+                            "percentileRank": 82.64462809917356,
+                            "percentileRankPer90": 80.16528925619835,
+                            "statFormat": "number",
+                            "statValue": "20",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 26.31578947368421,
+                            "percentileRank": 69.42148760330579,
+                            "percentileRankPer90": 69.42148760330579,
+                            "statFormat": "percent",
+                            "statValue": "26.3",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 2.1114369501466275,
+                            "percentileRank": 88.42975206611571,
+                            "percentileRankPer90": 83.47107438016529,
+                            "statFormat": "number",
+                            "statValue": "40",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 40.816326530612244,
+                            "percentileRank": 38.84297520661157,
+                            "percentileRankPer90": 38.84297520661157,
+                            "statFormat": "percent",
+                            "statValue": "40.8",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 67.35483870967742,
+                            "percentileRank": 76.85950413223141,
+                            "percentileRankPer90": 89.25619834710744,
+                            "statFormat": "number",
+                            "statValue": "1276",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 5.120234604105572,
+                            "percentileRank": 79.33884297520662,
+                            "percentileRankPer90": 73.55371900826447,
+                            "statFormat": "number",
+                            "statValue": "97",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 2.005865102639296,
+                            "percentileRank": 11.570247933884298,
+                            "percentileRankPer90": 10.743801652892563,
+                            "statFormat": "number",
+                            "statValue": "38",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 1.689149560117302,
+                            "percentileRank": 71.07438016528926,
+                            "percentileRankPer90": 58.67768595041323,
+                            "statFormat": "number",
+                            "statValue": "32",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 1.7419354838709677,
+                            "percentileRank": 85.12396694214877,
+                            "percentileRankPer90": 74.3801652892562,
+                            "statFormat": "number",
+                            "statValue": "33",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 6.12316715542522,
+                            "percentileRank": 84.29752066115702,
+                            "percentileRankPer90": 80.16528925619835,
+                            "statFormat": "number",
+                            "statValue": "116",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 42.96296296296296,
+                            "percentileRank": 33.88429752066116,
+                            "percentileRankPer90": 33.88429752066116,
+                            "statFormat": "percent",
+                            "statValue": "43.0",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 0.6334310850439883,
+                            "percentileRank": 80.16528925619835,
+                            "percentileRankPer90": 71.900826446281,
+                            "statFormat": "number",
+                            "statValue": "12",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 60,
+                            "percentileRank": 94.21487603305785,
+                            "percentileRankPer90": 94.21487603305785,
+                            "statFormat": "percent",
+                            "statValue": "60.0",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 0.36950146627565983,
+                            "percentileRank": 51.2396694214876,
+                            "percentileRankPer90": 38.84297520661157,
+                            "statFormat": "number",
+                            "statValue": "7",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 1.4780058651026393,
+                            "percentileRank": 77.68595041322314,
+                            "percentileRankPer90": 63.63636363636363,
+                            "statFormat": "number",
+                            "statValue": "28",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 4.909090909090909,
+                            "percentileRank": 81.81818181818183,
+                            "percentileRankPer90": 87.60330578512396,
+                            "statFormat": "number",
+                            "statValue": "93",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 0.7917888563049854,
+                            "percentileRank": 71.900826446281,
+                            "percentileRankPer90": 74.3801652892562,
+                            "statFormat": "number",
+                            "statValue": "15",
+                            "title": "Possession won final 3rd"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 1.2140762463343109,
+                            "percentileRank": 9.090909090909092,
+                            "percentileRankPer90": 17.355371900826448,
+                            "statFormat": "number",
+                            "statValue": "23",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0.05278592375366569,
+                            "percentileRank": 62.8099173553719,
+                            "percentileRankPer90": 80.99173553719008,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0.21114369501466276,
+                    "percentileRank": 61.15702479338842,
+                    "percentileRankPer90": 56.19834710743802,
+                    "statFormat": "number",
+                    "statValue": "4",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0.26392961876832843,
+                    "percentileRank": 76.03305785123968,
+                    "percentileRankPer90": 73.55371900826447,
+                    "statFormat": "number",
+                    "statValue": "5",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 7.240454545454545,
+                    "percentileRank": 80.99173553719008,
+                    "percentileRankPer90": 80.99173553719008,
+                    "statFormat": "fraction",
+                    "statValue": "7.24",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 22,
+                    "percentileRank": 38.01652892561984,
+                    "percentileRankPer90": 38.01652892561984,
+                    "statFormat": "number",
+                    "statValue": "22",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 20,
+                    "percentileRank": 63.63636363636363,
+                    "percentileRankPer90": 71.900826446281,
+                    "statFormat": "number",
+                    "statValue": "20",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 64.46280991735537,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "1705",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

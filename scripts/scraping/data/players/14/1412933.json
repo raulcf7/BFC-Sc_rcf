@@ -1,0 +1,3056 @@
+{
+    "id": 1412933,
+    "name": "Maurice Krattenmacher",
+    "birthDate": {
+        "utcTime": "2005-08-11T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2027-06-30T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 8177,
+        "teamName": "Hertha BSC",
+        "onLoan": true,
+        "teamColors": {
+            "color": "#0060B0",
+            "colorAlternate": "#1b4fed",
+            "colorAway": "#000000",
+            "colorAwayAlternate": "#ffffff"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Defensive Midfielder",
+                    "key": "centerdefensivemidfielder"
+                },
+                "strPosShort": {
+                    "label": "DM",
+                    "key": "centerdefensivemidfielder_short"
+                },
+                "occurences": 1,
+                "position": "64",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Right Winger",
+                    "key": "rightwinger"
+                },
+                "strPosShort": {
+                    "label": "RW",
+                    "key": "rightwinger_short"
+                },
+                "occurences": 3,
+                "position": "83",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.26,
+                    "ratio": 0.3764705882352941
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Attacking Midfielder",
+                    "key": "centerattackingmidfielder"
+                },
+                "strPosShort": {
+                    "label": "AM",
+                    "key": "centerattackingmidfielder_short"
+                },
+                "occurences": 11,
+                "position": "84",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.26
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Striker",
+                    "key": "striker"
+                },
+                "strPosShort": {
+                    "label": "ST",
+                    "key": "striker_short"
+                },
+                "occurences": 2,
+                "position": "105",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.1,
+                    "ratio": 0.3176470588235294
+                }
+            }
+        ],
+        "primaryPosition": {
+            "label": "Attacking Midfielder",
+            "key": "centerattackingmidfielder"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Right Winger",
+                "key": "rightwinger"
+            },
+            {
+                "label": "Striker",
+                "key": "striker"
+            }
+        ]
+    },
+    "injuryInformation": {
+        "name": "Ankle injury",
+        "key": "injury_30",
+        "expectedReturn": {
+            "expectedReturnKey": "expected_return_date_mid",
+            "expectedReturnDateParam": "January 2026",
+            "expectedReturnFallback": "Mid January 2026"
+        },
+        "lastUpdated": {
+            "utcTime": "2025-12-18T00:00:00.000Z",
+            "timezone": null
+        }
+    },
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 176,
+                "key": null,
+                "fallback": "176 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 14,
+                "options": {},
+                "key": null,
+                "fallback": 14
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 20,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "20"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "both",
+                "fallback": "Both"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Germany"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "GER"
+            },
+            "countryCode": "GER"
+        },
+        {
+            "value": {
+                "numberValue": 5290819,
+                "key": null,
+                "fallback": "€5.3M"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1814313600000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2027-06-30T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 146,
+        "leagueName": "2. Bundesliga",
+        "season": "2025/2026",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 1
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 0
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 5
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 16
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 554
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 6.48
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 0
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": null,
+    "recentMatches": [
+        {
+            "teamId": 8177,
+            "teamName": "Hertha BSC",
+            "opponentTeamId": 8357,
+            "opponentTeamName": "Greuther Fürth",
+            "isHomeTeam": false,
+            "id": 4829791,
+            "matchDate": {
+                "utcTime": "2025-12-12T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/hertha-bsc-vs-greuther-furth/29e0v6#4829791",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 3,
+            "minutesPlayed": 4,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8177,
+            "teamName": "Hertha BSC",
+            "opponentTeamId": 8188,
+            "opponentTeamName": "Magdeburg",
+            "isHomeTeam": true,
+            "id": 4829783,
+            "matchDate": {
+                "utcTime": "2025-12-07T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/hertha-bsc-vs-magdeburg/27qfmv#4829783",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 25,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8177,
+            "teamName": "Hertha BSC",
+            "opponentTeamId": 8350,
+            "opponentTeamName": "Kaiserslautern",
+            "isHomeTeam": true,
+            "id": 5038953,
+            "matchDate": {
+                "utcTime": "2025-12-02T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/hertha-bsc-vs-kaiserslautern/29bjkm#5038953",
+            "leagueId": 209,
+            "leagueName": "DFB Pokal",
+            "stage": "1/8",
+            "homeScore": 6,
+            "awayScore": 1,
+            "minutesPlayed": 19,
+            "goals": 1,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8177,
+            "teamName": "Hertha BSC",
+            "opponentTeamId": 8150,
+            "opponentTeamName": "Holstein Kiel",
+            "isHomeTeam": false,
+            "id": 4829775,
+            "matchDate": {
+                "utcTime": "2025-11-29T13:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/holstein-kiel-vs-hertha-bsc/27d4bx#4829775",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 13,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8177,
+            "teamName": "Hertha BSC",
+            "opponentTeamId": 9776,
+            "opponentTeamName": "Eintracht Braunschweig",
+            "isHomeTeam": true,
+            "id": 4829764,
+            "matchDate": {
+                "utcTime": "2025-11-21T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/hertha-bsc-vs-eintracht-braunschweig/2nyijl#4829764",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 22,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8177,
+            "teamName": "Hertha BSC",
+            "opponentTeamId": 8350,
+            "opponentTeamName": "Kaiserslautern",
+            "isHomeTeam": false,
+            "id": 4829757,
+            "matchDate": {
+                "utcTime": "2025-11-08T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/hertha-bsc-vs-kaiserslautern/29bjkm#4829757",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 8,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8177,
+            "teamName": "Hertha BSC",
+            "opponentTeamId": 8480,
+            "opponentTeamName": "Dynamo Dresden",
+            "isHomeTeam": true,
+            "id": 4829747,
+            "matchDate": {
+                "utcTime": "2025-11-01T13:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/hertha-bsc-vs-dynamo-dresden/2als1l#4829747",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 77,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8177,
+            "teamName": "Hertha BSC",
+            "opponentTeamId": 8232,
+            "opponentTeamName": "Elversberg",
+            "isHomeTeam": true,
+            "id": 4951159,
+            "matchDate": {
+                "utcTime": "2025-10-28T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/hertha-bsc-vs-elversberg/285w19#4951159",
+            "leagueId": 209,
+            "leagueName": "DFB Pokal",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 80,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8177,
+            "teamName": "Hertha BSC",
+            "opponentTeamId": 8194,
+            "opponentTeamName": "Fortuna Düsseldorf",
+            "isHomeTeam": true,
+            "id": 4829737,
+            "matchDate": {
+                "utcTime": "2025-10-25T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/hertha-bsc-vs-fortuna-dusseldorf/27sjf4#4829737",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 31,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8177,
+            "teamName": "Hertha BSC",
+            "opponentTeamId": 9911,
+            "opponentTeamName": "Bochum",
+            "isHomeTeam": false,
+            "id": 4829725,
+            "matchDate": {
+                "utcTime": "2025-10-18T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/hertha-bsc-vs-bochum/2penu3#4829725",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 20,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8177,
+            "teamName": "Hertha BSC",
+            "opponentTeamId": 8171,
+            "opponentTeamName": "Preussen Münster",
+            "isHomeTeam": true,
+            "id": 4829720,
+            "matchDate": {
+                "utcTime": "2025-10-04T13:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/preussen-munster-vs-hertha-bsc/27kh2f#4829720",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 12,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8177,
+            "teamName": "Hertha BSC",
+            "opponentTeamId": 8165,
+            "opponentTeamName": "1. FC Nürnberg",
+            "isHomeTeam": false,
+            "id": 4829712,
+            "matchDate": {
+                "utcTime": "2025-09-28T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/1-fc-nurnberg-vs-hertha-bsc/27ide6#4829712",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 1,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8177,
+            "teamName": "Hertha BSC",
+            "opponentTeamId": 8460,
+            "opponentTeamName": "Paderborn",
+            "isHomeTeam": true,
+            "id": 4829701,
+            "matchDate": {
+                "utcTime": "2025-09-20T13:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/hertha-bsc-vs-paderborn/2aen4f#4829701",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 30,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8177,
+            "teamName": "Hertha BSC",
+            "opponentTeamId": 9904,
+            "opponentTeamName": "Hannover 96",
+            "isHomeTeam": false,
+            "id": 4829693,
+            "matchDate": {
+                "utcTime": "2025-09-13T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/hertha-bsc-vs-hannover-96/2pby5d#4829693",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 3,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8177,
+            "teamName": "Hertha BSC",
+            "opponentTeamId": 8232,
+            "opponentTeamName": "Elversberg",
+            "isHomeTeam": true,
+            "id": 4829683,
+            "matchDate": {
+                "utcTime": "2025-08-29T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/hertha-bsc-vs-elversberg/285w19#4829683",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 68,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8177,
+            "teamName": "Hertha BSC",
+            "opponentTeamId": 8262,
+            "opponentTeamName": "Darmstadt",
+            "isHomeTeam": false,
+            "id": 4829672,
+            "matchDate": {
+                "utcTime": "2025-08-24T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/hertha-bsc-vs-darmstadt/28gg96#4829672",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8177,
+            "teamName": "Hertha BSC",
+            "opponentTeamId": 8171,
+            "opponentTeamName": "Preussen Münster",
+            "isHomeTeam": false,
+            "id": 4810494,
+            "matchDate": {
+                "utcTime": "2025-08-18T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/preussen-munster-vs-hertha-bsc/27kh2f#4810494",
+            "leagueId": 209,
+            "leagueName": "DFB Pokal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8177,
+            "teamName": "Hertha BSC",
+            "opponentTeamId": 8295,
+            "opponentTeamName": "Karlsruher SC",
+            "isHomeTeam": true,
+            "id": 4829665,
+            "matchDate": {
+                "utcTime": "2025-08-10T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/hertha-bsc-vs-karlsruher-sc/28s3ar#4829665",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 81,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8177,
+            "teamName": "Hertha BSC",
+            "opponentTeamId": 10189,
+            "opponentTeamName": "Schalke 04",
+            "isHomeTeam": false,
+            "id": 4829621,
+            "matchDate": {
+                "utcTime": "2025-08-01T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/hertha-bsc-vs-schalke-04/2sf8eq#4829621",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 69,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9823,
+            "teamName": "Bayern München",
+            "opponentTeamId": 10077,
+            "opponentTeamName": "Boca Juniors",
+            "isHomeTeam": true,
+            "id": 4685722,
+            "matchDate": {
+                "utcTime": "2025-06-21T03:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/bayern-munchen-vs-boca-juniors/39wcw5#4685722",
+            "leagueId": 78,
+            "leagueName": "FIFA Club World Cup Grp. C",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 9823,
+            "teamName": "Bayern München",
+            "opponentTeamId": 8523,
+            "opponentTeamName": "Auckland City FC",
+            "isHomeTeam": true,
+            "id": 4685720,
+            "matchDate": {
+                "utcTime": "2025-06-15T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/auckland-city-fc-vs-bayern-munchen/2s7eee#4685720",
+            "leagueId": 78,
+            "leagueName": "FIFA Club World Cup Grp. C",
+            "stage": null,
+            "homeScore": 10,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8201,
+            "teamName": "Ulm",
+            "opponentTeamId": 8171,
+            "opponentTeamName": "Preussen Münster",
+            "isHomeTeam": true,
+            "id": 4535139,
+            "matchDate": {
+                "utcTime": "2025-05-18T15:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/preussen-munster-vs-ulm/27sw23#4535139",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 62,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8201,
+            "teamName": "Ulm",
+            "opponentTeamId": 9790,
+            "opponentTeamName": "Hamburger SV",
+            "isHomeTeam": false,
+            "id": 4535119,
+            "matchDate": {
+                "utcTime": "2025-05-10T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/ulm-vs-hamburger-sv/2od5iy#4535119",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 6,
+            "awayScore": 1,
+            "minutesPlayed": 67,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8201,
+            "teamName": "Ulm",
+            "opponentTeamId": 8357,
+            "opponentTeamName": "Greuther Fürth",
+            "isHomeTeam": false,
+            "id": 4535133,
+            "matchDate": {
+                "utcTime": "2025-04-25T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/ulm-vs-greuther-furth/29mja6#4535133",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 78,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8201,
+            "teamName": "Ulm",
+            "opponentTeamId": 8177,
+            "opponentTeamName": "Hertha BSC",
+            "isHomeTeam": true,
+            "id": 4535129,
+            "matchDate": {
+                "utcTime": "2025-04-20T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/hertha-bsc-vs-ulm/27uzvc#4535129",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 3,
+            "minutesPlayed": 83,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8201,
+            "teamName": "Ulm",
+            "opponentTeamId": 8188,
+            "opponentTeamName": "Magdeburg",
+            "isHomeTeam": true,
+            "id": 4535094,
+            "matchDate": {
+                "utcTime": "2025-04-12T13:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/magdeburg-vs-ulm/27yuxk#4535094",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 22,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8201,
+            "teamName": "Ulm",
+            "opponentTeamId": 10189,
+            "opponentTeamName": "Schalke 04",
+            "isHomeTeam": false,
+            "id": 4535114,
+            "matchDate": {
+                "utcTime": "2025-04-06T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/ulm-vs-schalke-04/2soorq#4535114",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 23,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8201,
+            "teamName": "Ulm",
+            "opponentTeamId": 8262,
+            "opponentTeamName": "Darmstadt",
+            "isHomeTeam": true,
+            "id": 4535106,
+            "matchDate": {
+                "utcTime": "2025-03-28T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/ulm-vs-darmstadt/28owwu#4535106",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 1,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8201,
+            "teamName": "Ulm",
+            "opponentTeamId": 8295,
+            "opponentTeamName": "Karlsruher SC",
+            "isHomeTeam": false,
+            "id": 4535053,
+            "matchDate": {
+                "utcTime": "2025-03-16T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/ulm-vs-karlsruher-sc/290kkf#4535053",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 75,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8201,
+            "teamName": "Ulm",
+            "opponentTeamId": 8722,
+            "opponentTeamName": "1. FC Köln",
+            "isHomeTeam": true,
+            "id": 4535048,
+            "matchDate": {
+                "utcTime": "2025-03-08T13:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/ulm-vs-1-fc-koln/2d9ifg#4535048",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 27,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8201,
+            "teamName": "Ulm",
+            "opponentTeamId": 9776,
+            "opponentTeamName": "Eintracht Braunschweig",
+            "isHomeTeam": false,
+            "id": 4535041,
+            "matchDate": {
+                "utcTime": "2025-03-01T13:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/ulm-vs-eintracht-braunschweig/2o7r8l#4535041",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 74,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8201,
+            "teamName": "Ulm",
+            "opponentTeamId": 8165,
+            "opponentTeamName": "1. FC Nürnberg",
+            "isHomeTeam": false,
+            "id": 4535019,
+            "matchDate": {
+                "utcTime": "2025-02-16T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/1-fc-nurnberg-vs-ulm/27qs9u#4535019",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 59,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 1,
+            "ratingProps": {
+                "rating": "4.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8201,
+            "teamName": "Ulm",
+            "opponentTeamId": 8460,
+            "opponentTeamName": "Paderborn",
+            "isHomeTeam": true,
+            "id": 4535013,
+            "matchDate": {
+                "utcTime": "2025-02-08T13:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/ulm-vs-paderborn/2an7g3#4535013",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 73,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8201,
+            "teamName": "Ulm",
+            "opponentTeamId": 8194,
+            "opponentTeamName": "Fortuna Düsseldorf",
+            "isHomeTeam": false,
+            "id": 4535035,
+            "matchDate": {
+                "utcTime": "2025-02-01T13:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fortuna-dusseldorf-vs-ulm/280ytn#4535035",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 86,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8201,
+            "teamName": "Ulm",
+            "opponentTeamId": 7789,
+            "opponentTeamName": "Jahn Regensburg",
+            "isHomeTeam": true,
+            "id": 4535034,
+            "matchDate": {
+                "utcTime": "2025-01-26T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/jahn-regensburg-vs-ulm/244eie#4535034",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 5,
+            "awayScore": 1,
+            "minutesPlayed": 81,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8201,
+            "teamName": "Ulm",
+            "opponentTeamId": 8350,
+            "opponentTeamName": "Kaiserslautern",
+            "isHomeTeam": false,
+            "id": 4535022,
+            "matchDate": {
+                "utcTime": "2025-01-18T13:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/ulm-vs-kaiserslautern/29k1uy#4535022",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 79,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 1412933,
+                        "teamId": 9823,
+                        "team": "Bayern München",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        },
+                        "startDate": "2026-07-01T00:00:00",
+                        "endDate": null,
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1412933,
+                        "teamId": 8177,
+                        "team": "Hertha BSC",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2025-07-01T00:00:00",
+                        "endDate": "2026-06-30T00:00:00",
+                        "active": true,
+                        "role": null,
+                        "appearances": "19",
+                        "goals": "2",
+                        "assists": "1",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1412933,
+                        "teamId": 9823,
+                        "team": "Bayern München",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        },
+                        "startDate": "2025-06-01T00:00:00",
+                        "endDate": "2025-07-01T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1412933,
+                        "teamId": 8201,
+                        "team": "Ulm",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2024-07-02T00:00:00",
+                        "endDate": "2025-05-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "33",
+                        "goals": "3",
+                        "assists": "4",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1412933,
+                        "teamId": 9823,
+                        "team": "Bayern München",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2024-07-01T00:00:00",
+                        "endDate": "2024-07-02T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1412933,
+                        "teamId": 8486,
+                        "team": "Unterhaching",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2022-07-01T00:00:00",
+                        "endDate": "2024-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "51",
+                        "goals": "5",
+                        "assists": "7",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "19",
+                        "goals": "2",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.6"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 146,
+                                "leagueName": "2. Bundesliga",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 26892,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "16",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 209,
+                                "leagueName": "DFB Pokal",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 26893,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "7.4"
+                                }
+                            }
+                        ],
+                        "teamId": 8177,
+                        "team": "Hertha BSC",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "33",
+                        "goals": "3",
+                        "assists": "4",
+                        "rating": {
+                            "rating": "6.7"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 146,
+                                "leagueName": "2. Bundesliga",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23795,
+                                "goals": "3",
+                                "assists": "4",
+                                "appearances": "32",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 209,
+                                "leagueName": "DFB Pokal",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23599,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            }
+                        ],
+                        "teamId": 8201,
+                        "team": "Ulm",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "35",
+                        "goals": "1",
+                        "assists": "7",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 208,
+                                "leagueName": "3. Liga",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 20949,
+                                "goals": "1",
+                                "assists": "7",
+                                "appearances": "33",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 209,
+                                "leagueName": "DFB Pokal",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 20948,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "6.3"
+                                }
+                            }
+                        ],
+                        "teamId": 8486,
+                        "team": "Unterhaching",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "16",
+                        "goals": "4",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 512,
+                                "leagueName": "Regionalliga",
+                                "seasonName": "2022/2023",
+                                "tournamentId": -1,
+                                "goals": "4",
+                                "assists": "undefined",
+                                "appearances": "16",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8486,
+                        "team": "Unterhaching",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            },
+            "youth": {
+                "teamEntries": [
+                    {
+                        "participantId": 1412933,
+                        "teamId": -1,
+                        "team": "SpVgg Unterhaching Under 19",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2022-04-29T00:00:00",
+                        "endDate": "2024-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "2",
+                        "goals": "2",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1412933,
+                        "teamId": -1,
+                        "team": "SpVgg Unterhaching Under 17",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2020-07-01T00:00:00",
+                        "endDate": "2022-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "23",
+                        "goals": "23",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "1",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "U19 Bundesliga",
+                                "seasonName": "2022/2023",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": -1,
+                        "team": "SpVgg Unterhaching Under 19",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2021/2022",
+                        "appearances": "1",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "U19 Bundesliga",
+                                "seasonName": "2021/2022",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": -1,
+                        "team": "SpVgg Unterhaching Under 19",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2021/2022",
+                        "appearances": "20",
+                        "goals": "23",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "U17 Bundesliga",
+                                "seasonName": "2021/2022",
+                                "tournamentId": -1,
+                                "goals": "23",
+                                "assists": "undefined",
+                                "appearances": "20",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": -1,
+                        "team": "SpVgg Unterhaching Under 17",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2020/2021",
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "U17 Bundesliga",
+                                "seasonName": "2020/2021",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": -1,
+                        "team": "SpVgg Unterhaching Under 17",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            },
+            "national team": {
+                "teamEntries": [
+                    {
+                        "participantId": 1412933,
+                        "teamId": 6590,
+                        "team": "Germany U19",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2023-09-05T00:00:00",
+                        "endDate": "2024-09-09T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "4",
+                        "goals": "1",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1412933,
+                        "teamId": 6591,
+                        "team": "Germany U17",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2021-10-03T00:00:00",
+                        "endDate": "2022-10-07T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "7",
+                        "goals": "2",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2023",
+                        "appearances": "4",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueName": "U19 National Team Friendlies",
+                                "seasonName": "2023",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "UEFA U19 Championship Qualificat",
+                                "seasonName": "2023/2024",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "undefined",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 6590,
+                        "team": "Germany U19",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022",
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 301,
+                                "leagueName": "UEFA U17 Championship",
+                                "seasonName": "2022",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 6591,
+                        "team": "Germany U17",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2021/2022",
+                        "appearances": "4",
+                        "goals": "2",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "UEFA U17 Championship Qualificat",
+                                "seasonName": "2021/2022",
+                                "tournamentId": -1,
+                                "goals": "2",
+                                "assists": "undefined",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 6591,
+                        "team": "Germany U17",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_att_mid_wingers",
+        "title": "Stats compared to other attacking midfielders/wingers",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.54
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.22
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.32
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.37
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.85
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.55
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "maurice-krattenmacher",
+        "pageurl": "/players/1412933/maurice-krattenmacher",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Maurice Krattenmacher?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Maurice Krattenmacher is 20 years old. Born on Thu Aug 11 2005."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Maurice Krattenmacher?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Maurice Krattenmacher is 176 cm tall. Or 5 ft 9.3 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Maurice Krattenmacher born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Maurice Krattenmacher was born Thu Aug 11 2005 and is now 20 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Maurice Krattenmacher's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Maurice Krattenmacher's preferred foot is both."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Maurice Krattenmacher's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Maurice Krattenmacher's transfer value is estimated to be around €5.3M."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Maurice Krattenmacher from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Maurice Krattenmacher is from Germany."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Maurice Krattenmacher scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Maurice Krattenmacher has scored 1 goals in the 2. Bundesliga."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Maurice Krattenmacher",
+            "birthDate": "2005-08-11T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/1412933/maurice-krattenmacher",
+            "nationality": {
+                "@type": "Country",
+                "name": "Germany"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Hertha BSC (on loan)"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "176"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "71"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "2. Bundesliga 2025/2026",
+                    "item": "https://www.fotmob.com/leagues/146/overview/2-bundesliga-20252026"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Hertha BSC (on loan)",
+                    "item": "https://www.fotmob.com/teams/8177/overview/hertha-bsc-loan"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Maurice Krattenmacher",
+                    "item": "https://www.fotmob.com/leagues/1412933/overview/maurice-krattenmacher"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025/2026",
+            "tournaments": [
+                {
+                    "name": "2. Bundesliga",
+                    "tournamentId": 146,
+                    "entryId": "0-0"
+                },
+                {
+                    "name": "DFB Pokal",
+                    "tournamentId": 209,
+                    "entryId": "0-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024/2025",
+            "tournaments": [
+                {
+                    "name": "2. Bundesliga",
+                    "tournamentId": 146,
+                    "entryId": "1-0"
+                },
+                {
+                    "name": "DFB Pokal",
+                    "tournamentId": 209,
+                    "entryId": "1-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023/2024",
+            "tournaments": [
+                {
+                    "name": "3. Liga",
+                    "tournamentId": 208,
+                    "entryId": "2-0"
+                },
+                {
+                    "name": "DFB Pokal",
+                    "tournamentId": 209,
+                    "entryId": "2-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022/2023",
+            "tournaments": [
+                {
+                    "name": "Regionalliga Bayern",
+                    "tournamentId": 512,
+                    "entryId": "3-0"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2833646275,
+                "playerName": "Maurice Krattenmacher",
+                "eventType": "Post",
+                "shotType": "LeftFoot",
+                "situation": "FastBreak",
+                "teamId": 8177,
+                "playerId": 1412933,
+                "x": 88.9,
+                "y": 18.5342675181,
+                "min": 21,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 37.12625,
+                "goalCrossedZ": 2.458,
+                "expectedGoals": 0.037043884396553,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.172949735449736,
+                    "y": 0.65026455026455,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8177,
+                "awayTeamId": 8295,
+                "homeTeamName": "Hertha BSC",
+                "awayTeamName": "Karlsruher SC",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4829665,
+                "matchDate": "2025-08-10T11:30:00Z",
+                "teamColor": "#0060B0",
+                "teamColorDark": "#1b4fed"
+            },
+            {
+                "id": 2833660243,
+                "playerName": "Maurice Krattenmacher",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 8177,
+                "playerId": 1412933,
+                "x": 100.1637931038,
+                "y": 32.0175,
+                "min": 44,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 102.3448275864,
+                "blockedY": 32.24625,
+                "goalCrossedY": 32.475,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.222788661718369,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.40343915343915,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8177,
+                "awayTeamId": 8295,
+                "homeTeamName": "Hertha BSC",
+                "awayTeamName": "Karlsruher SC",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4829665,
+                "matchDate": "2025-08-10T11:30:00Z",
+                "teamColor": "#0060B0",
+                "teamColorDark": "#1b4fed"
+            },
+            {
+                "id": 2833680965,
+                "playerName": "Maurice Krattenmacher",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FastBreak",
+                "teamId": 8177,
+                "playerId": 1412933,
+                "x": 73.8131067984,
+                "y": 25.7071875,
+                "min": 60,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 86.4602941172,
+                "blockedY": 29.295476189,
+                "goalCrossedY": 34.915,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0256479494273663,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.757936507936506,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8177,
+                "awayTeamId": 8295,
+                "homeTeamName": "Hertha BSC",
+                "awayTeamName": "Karlsruher SC",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4829665,
+                "matchDate": "2025-08-10T11:30:00Z",
+                "teamColor": "#0060B0",
+                "teamColorDark": "#1b4fed"
+            },
+            {
+                "id": 2838992923,
+                "playerName": "Maurice Krattenmacher",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "FastBreak",
+                "teamId": 8177,
+                "playerId": 1412933,
+                "x": 99.0175438595,
+                "y": 33.16125,
+                "min": 14,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 59.9321326967,
+                "goalCrossedZ": 0.4430526294,
+                "expectedGoals": 0.66983562707901,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.110223024625e-16,
+                    "y": 0.0170850826109023,
+                    "zoomRatio": 0.145765103248952
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8262,
+                "awayTeamId": 8177,
+                "homeTeamName": "Darmstadt",
+                "awayTeamName": "Hertha BSC",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4829672,
+                "matchDate": "2025-08-24T11:30:00Z",
+                "teamColor": "#0060B0",
+                "teamColorDark": "#1b4fed"
+            },
+            {
+                "id": 2838995615,
+                "playerName": "Maurice Krattenmacher",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8177,
+                "playerId": 1412933,
+                "x": 91.2,
+                "y": 49.1154140104,
+                "min": 19,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 96.0263157884,
+                "blockedY": 43.7905732436,
+                "goalCrossedY": 33.5425,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0291320122778416,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.12103174603175,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8262,
+                "awayTeamId": 8177,
+                "homeTeamName": "Darmstadt",
+                "awayTeamName": "Hertha BSC",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4829672,
+                "matchDate": "2025-08-24T11:30:00Z",
+                "teamColor": "#0060B0",
+                "teamColorDark": "#1b4fed"
+            },
+            {
+                "id": 2839011801,
+                "playerName": "Maurice Krattenmacher",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8177,
+                "playerId": 1412933,
+                "x": 96.0263157884,
+                "y": 30.05190476,
+                "min": 42,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 97.7631578942,
+                "blockedY": 30.304,
+                "goalCrossedY": 33.16125,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.10876189917326,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.22189153439154,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8262,
+                "awayTeamId": 8177,
+                "homeTeamName": "Darmstadt",
+                "awayTeamName": "Hertha BSC",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4829672,
+                "matchDate": "2025-08-24T11:30:00Z",
+                "teamColor": "#0060B0",
+                "teamColorDark": "#1b4fed"
+            },
+            {
+                "id": 2840513739,
+                "playerName": "Maurice Krattenmacher",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8177,
+                "playerId": 1412933,
+                "x": 91.6,
+                "y": 34.38125,
+                "min": 35,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.9568965518,
+                "blockedY": 34.1525,
+                "goalCrossedY": 37.05,
+                "goalCrossedZ": 0.2439999988,
+                "expectedGoals": 0.143506780266762,
+                "expectedGoalsOnTarget": 0.731595873832703,
+                "onGoalShot": {
+                    "x": 0.193121693121694,
+                    "y": 0.0645502642328042,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8177,
+                "awayTeamId": 8232,
+                "homeTeamName": "Hertha BSC",
+                "awayTeamName": "Elversberg",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4829683,
+                "matchDate": "2025-08-29T16:30:00Z",
+                "teamColor": "#0060B0",
+                "teamColorDark": "#1b4fed"
+            },
+            {
+                "id": 2848433125,
+                "playerName": "Maurice Krattenmacher",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8177,
+                "playerId": 1412933,
+                "x": 70.5470873816,
+                "y": 51.7077706995,
+                "min": 80,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.1982758622,
+                "blockedY": 34.68625,
+                "goalCrossedY": 35.22,
+                "goalCrossedZ": 1.6630526234,
+                "expectedGoals": 0.0153537159785628,
+                "expectedGoalsOnTarget": 0.0472842343151569,
+                "onGoalShot": {
+                    "x": 0.677248677248676,
+                    "y": 0.439961011481482,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8177,
+                "awayTeamId": 8460,
+                "homeTeamName": "Hertha BSC",
+                "awayTeamName": "Paderborn",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4829701,
+                "matchDate": "2025-09-20T11:00:00Z",
+                "teamColor": "#0060B0",
+                "teamColorDark": "#1b4fed"
+            },
+            {
+                "id": 2864187543,
+                "playerName": "Maurice Krattenmacher",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8177,
+                "playerId": 1412933,
+                "x": 77.9800970888,
+                "y": 41.057857143,
+                "min": 63,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 101.9655172416,
+                "blockedY": 34.68625,
+                "goalCrossedY": 34.1525,
+                "goalCrossedZ": 0.4045263138,
+                "expectedGoals": 0.0190708581358194,
+                "expectedGoalsOnTarget": 0.00948452111333609,
+                "onGoalShot": {
+                    "x": 0.959656084656084,
+                    "y": 0.107017543333333,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8177,
+                "awayTeamId": 8194,
+                "homeTeamName": "Hertha BSC",
+                "awayTeamName": "Fortuna Düsseldorf",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4829737,
+                "matchDate": "2025-10-25T18:30:00Z",
+                "teamColor": "#0060B0",
+                "teamColorDark": "#1b4fed"
+            },
+            {
+                "id": 2864209969,
+                "playerName": "Maurice Krattenmacher",
+                "eventType": "Goal",
+                "shotType": "LeftFoot",
+                "situation": "FastBreak",
+                "teamId": 8177,
+                "playerId": 1412933,
+                "x": 90.7,
+                "y": 26.5165625,
+                "min": 90,
+                "minAdded": 6,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 32.70375,
+                "goalCrossedZ": 2.151052621,
+                "expectedGoals": 0.189224779605865,
+                "expectedGoalsOnTarget": 0.280563116073608,
+                "onGoalShot": {
+                    "x": 1.34292328042328,
+                    "y": 0.56906153994709,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8177,
+                "awayTeamId": 8194,
+                "homeTeamName": "Hertha BSC",
+                "awayTeamName": "Fortuna Düsseldorf",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4829737,
+                "matchDate": "2025-10-25T18:30:00Z",
+                "teamColor": "#0060B0",
+                "teamColorDark": "#1b4fed"
+            },
+            {
+                "id": 2867070439,
+                "playerName": "Maurice Krattenmacher",
+                "eventType": "AttemptSaved",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 8177,
+                "playerId": 1412933,
+                "x": 100.4482758624,
+                "y": 46.8033120985,
+                "min": 22,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.8620689656,
+                "blockedY": 37.672,
+                "goalCrossedY": 34.4575,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.019224276766181,
+                "expectedGoalsOnTarget": 0.0127153666689992,
+                "onGoalShot": {
+                    "x": 0.878968253968253,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8177,
+                "awayTeamId": 8480,
+                "homeTeamName": "Hertha BSC",
+                "awayTeamName": "Dynamo Dresden",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4829747,
+                "matchDate": "2025-11-01T12:00:00Z",
+                "teamColor": "#0060B0",
+                "teamColorDark": "#1b4fed"
+            },
+            {
+                "id": 2874579647,
+                "playerName": "Maurice Krattenmacher",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8177,
+                "playerId": 1412933,
+                "x": 79.8946601952,
+                "y": 34.22875,
+                "min": 89,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 104.4310344828,
+                "blockedY": 35.525,
+                "goalCrossedY": 35.9825,
+                "goalCrossedZ": 0.6485263126,
+                "expectedGoals": 0.0596854947507382,
+                "expectedGoalsOnTarget": 0.0543559566140175,
+                "onGoalShot": {
+                    "x": 0.4755291005291,
+                    "y": 0.171567807566138,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8177,
+                "awayTeamId": 9776,
+                "homeTeamName": "Hertha BSC",
+                "awayTeamName": "Eintracht Braunschweig",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4829764,
+                "matchDate": "2025-11-21T17:30:00Z",
+                "teamColor": "#0060B0",
+                "teamColorDark": "#1b4fed"
+            },
+            {
+                "id": 2880935193,
+                "playerName": "Maurice Krattenmacher",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8177,
+                "playerId": 1412933,
+                "x": 93.8,
+                "y": 24.955625,
+                "min": 73,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 95.7368421041,
+                "blockedY": 26.6321875,
+                "goalCrossedY": 36.8975,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.045822024345398,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.233465608465608,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8177,
+                "awayTeamId": 8188,
+                "homeTeamName": "Hertha BSC",
+                "awayTeamName": "Magdeburg",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4829783,
+                "matchDate": "2025-12-07T12:30:00Z",
+                "teamColor": "#0060B0",
+                "teamColorDark": "#1b4fed"
+            },
+            {
+                "id": 2880953361,
+                "playerName": "Maurice Krattenmacher",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8177,
+                "playerId": 1412933,
+                "x": 80.7956310688,
+                "y": 44.2810191037,
+                "min": 86,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 94.3859649107,
+                "blockedY": 37.732,
+                "goalCrossedY": 35.83,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0349538139998913,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.515873015873016,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8177,
+                "awayTeamId": 8188,
+                "homeTeamName": "Hertha BSC",
+                "awayTeamName": "Magdeburg",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4829783,
+                "matchDate": "2025-12-07T12:30:00Z",
+                "teamColor": "#0060B0",
+                "teamColorDark": "#1b4fed"
+            },
+            {
+                "id": 2882417087,
+                "playerName": "Maurice Krattenmacher",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "SetPiece",
+                "teamId": 8177,
+                "playerId": 1412933,
+                "x": 86.6749999996,
+                "y": 43.7205095493,
+                "min": 90,
+                "minAdded": 2,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.4827586208,
+                "blockedY": 34.68625,
+                "goalCrossedY": 34.22875,
+                "goalCrossedZ": 0.4879999976,
+                "expectedGoals": 0.0139608951285481,
+                "expectedGoalsOnTarget": 0.0118550192564726,
+                "onGoalShot": {
+                    "x": 0.939484126984128,
+                    "y": 0.129100528465608,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8357,
+                "awayTeamId": 8177,
+                "homeTeamName": "Greuther Fürth",
+                "awayTeamName": "Hertha BSC",
+                "homeScore": 3,
+                "awayScore": 3,
+                "matchId": 4829791,
+                "matchDate": "2025-12-12T17:30:00Z",
+                "teamColor": "#0060B0",
+                "teamColorDark": "#1b4fed"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0.1624548736462094,
+                            "percentileRank": 24.615384615384617,
+                            "percentileRankPer90": 49.23076923076923,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.26546750258022267,
+                            "percentileRank": 40,
+                            "percentileRankPer90": 63.07692307692307,
+                            "statFormat": "fraction",
+                            "statValue": "1.63",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.18648194707257654,
+                            "percentileRank": 27.692307692307693,
+                            "percentileRankPer90": 38.46153846153847,
+                            "statFormat": "fraction",
+                            "statValue": "1.15",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.26546750258022267,
+                            "percentileRank": 44.61538461538462,
+                            "percentileRankPer90": 67.6923076923077,
+                            "statFormat": "fraction",
+                            "statValue": "1.63",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 2.436823104693141,
+                            "percentileRank": 35.38461538461539,
+                            "percentileRankPer90": 75.38461538461539,
+                            "statFormat": "number",
+                            "statValue": "15",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 1.1371841155234657,
+                            "percentileRank": 47.69230769230769,
+                            "percentileRankPer90": 84.61538461538461,
+                            "statFormat": "number",
+                            "statValue": "7",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.11723404003825,
+                            "percentileRank": 35.38461538461539,
+                            "percentileRankPer90": 46.15384615384615,
+                            "statFormat": "fraction",
+                            "statValue": "0.72",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 20.794223826714802,
+                            "percentileRank": 35.38461538461539,
+                            "percentileRankPer90": 61.53846153846154,
+                            "statFormat": "number",
+                            "statValue": "128",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 79.01234567901234,
+                            "percentileRank": 67.6923076923077,
+                            "percentileRankPer90": 67.6923076923077,
+                            "statFormat": "percent",
+                            "statValue": "79.0",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 1.1371841155234657,
+                            "percentileRank": 47.69230769230769,
+                            "percentileRankPer90": 69.23076923076923,
+                            "statFormat": "number",
+                            "statValue": "7",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 70,
+                            "percentileRank": 93.84615384615384,
+                            "percentileRankPer90": 93.84615384615384,
+                            "statFormat": "percent",
+                            "statValue": "70.0",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 1.2996389891696751,
+                            "percentileRank": 32.30769230769231,
+                            "percentileRankPer90": 49.23076923076923,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 0.48736462093862815,
+                            "percentileRank": 40,
+                            "percentileRankPer90": 53.84615384615385,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 33.333333333333336,
+                            "percentileRank": 81.53846153846153,
+                            "percentileRankPer90": 81.53846153846153,
+                            "statFormat": "percent",
+                            "statValue": "33.3",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 1.6245487364620939,
+                            "percentileRank": 44.61538461538462,
+                            "percentileRankPer90": 76.92307692307693,
+                            "statFormat": "number",
+                            "statValue": "10",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 38.46153846153846,
+                            "percentileRank": 29.230769230769234,
+                            "percentileRankPer90": 29.230769230769234,
+                            "statFormat": "percent",
+                            "statValue": "38.5",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 48.57400722021661,
+                            "percentileRank": 30.76923076923077,
+                            "percentileRankPer90": 53.84615384615385,
+                            "statFormat": "number",
+                            "statValue": "299",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 2.9241877256317688,
+                            "percentileRank": 21.53846153846154,
+                            "percentileRankPer90": 24.615384615384617,
+                            "statFormat": "number",
+                            "statValue": "18",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 2.436823104693141,
+                            "percentileRank": 26.153846153846157,
+                            "percentileRankPer90": 1.5384615384615385,
+                            "statFormat": "number",
+                            "statValue": "15",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 5.1985559566787005,
+                            "percentileRank": 90.76923076923077,
+                            "percentileRankPer90": 96.92307692307692,
+                            "statFormat": "number",
+                            "statValue": "32",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 0.6498194945848376,
+                            "percentileRank": 16.923076923076923,
+                            "percentileRankPer90": 12.307692307692308,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 7.635379061371841,
+                            "percentileRank": 53.84615384615385,
+                            "percentileRankPer90": 92.3076923076923,
+                            "statFormat": "number",
+                            "statValue": "47",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 46.07843137254902,
+                            "percentileRank": 60,
+                            "percentileRankPer90": 60,
+                            "statFormat": "percent",
+                            "statValue": "46.1",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 0.1624548736462094,
+                            "percentileRank": 4.615384615384616,
+                            "percentileRankPer90": 9.230769230769232,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 14.285714285714286,
+                            "percentileRank": 6.153846153846154,
+                            "percentileRankPer90": 6.153846153846154,
+                            "statFormat": "percent",
+                            "statValue": "14.3",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 0.1624548736462094,
+                            "percentileRank": 13.846153846153847,
+                            "percentileRankPer90": 23.076923076923077,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 1.6245487364620939,
+                            "percentileRank": 41.53846153846154,
+                            "percentileRankPer90": 67.6923076923077,
+                            "statFormat": "number",
+                            "statValue": "10",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 5.036101083032491,
+                            "percentileRank": 47.69230769230769,
+                            "percentileRankPer90": 93.84615384615384,
+                            "statFormat": "number",
+                            "statValue": "31",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 0.9747292418772563,
+                            "percentileRank": 46.15384615384615,
+                            "percentileRankPer90": 78.46153846153847,
+                            "statFormat": "number",
+                            "statValue": "6",
+                            "title": "Possession won final 3rd"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 1.2996389891696751,
+                            "percentileRank": 27.692307692307693,
+                            "percentileRankPer90": 10.76923076923077,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0.1624548736462094,
+                    "percentileRank": 24.615384615384617,
+                    "percentileRankPer90": 49.23076923076923,
+                    "statFormat": "number",
+                    "statValue": "1",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.483333333333333,
+                    "percentileRank": 20,
+                    "percentileRankPer90": 20,
+                    "statFormat": "fraction",
+                    "statValue": "6.48",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 16,
+                    "percentileRank": 63.07692307692307,
+                    "percentileRankPer90": 63.07692307692307,
+                    "statFormat": "number",
+                    "statValue": "16",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 5,
+                    "percentileRank": 24.615384615384617,
+                    "percentileRankPer90": 10.76923076923077,
+                    "statFormat": "number",
+                    "statValue": "5",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 27.692307692307693,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "554",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

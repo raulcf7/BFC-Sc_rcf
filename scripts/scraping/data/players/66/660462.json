@@ -1,0 +1,3486 @@
+{
+    "id": 660462,
+    "name": "Pierre Lees-Melou",
+    "birthDate": {
+        "utcTime": "1993-05-25T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2027-06-30T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 6379,
+        "teamName": "Paris FC",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#0C1C3D",
+            "colorAlternate": "#0453a6",
+            "colorAway": "#1B9DDE",
+            "colorAwayAlternate": "#66cdff"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Defensive Midfielder",
+                    "key": "centerdefensivemidfielder"
+                },
+                "strPosShort": {
+                    "label": "DM",
+                    "key": "centerdefensivemidfielder_short"
+                },
+                "occurences": 8,
+                "position": "64",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.58,
+                    "ratio": 0.47586206896551725
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Central Midfielder",
+                    "key": "centermidfielder"
+                },
+                "strPosShort": {
+                    "label": "CM",
+                    "key": "centermidfielder_short"
+                },
+                "occurences": 21,
+                "position": "73",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.42
+                }
+            }
+        ],
+        "primaryPosition": {
+            "label": "Central Midfielder",
+            "key": "centermidfielder"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Defensive Midfielder",
+                "key": "centerdefensivemidfielder"
+            }
+        ]
+    },
+    "injuryInformation": {
+        "name": "Shin injury",
+        "key": "injury_122",
+        "expectedReturn": {
+            "expectedReturnKey": "expected_return_date_late",
+            "expectedReturnDateParam": "January 2026",
+            "expectedReturnFallback": "Late January 2026"
+        },
+        "lastUpdated": {
+            "utcTime": "2025-12-07T00:00:00.000Z",
+            "timezone": null
+        }
+    },
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 185,
+                "key": null,
+                "fallback": "185 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 33,
+                "options": {},
+                "key": null,
+                "fallback": 33
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 32,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "32"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "right",
+                "fallback": "Right"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "France"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "FRA"
+            },
+            "countryCode": "FRA"
+        },
+        {
+            "value": {
+                "numberValue": 4050417,
+                "key": null,
+                "fallback": "€4.1M"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1814313600000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2027-06-30T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 53,
+        "leagueName": "Ligue 1",
+        "season": "2025/2026",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 1
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 1
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 12
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 13
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 1069
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 7.07
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 2
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": {
+        "playerTrophies": [],
+        "coachTrophies": []
+    },
+    "recentMatches": [
+        {
+            "teamId": 6379,
+            "teamName": "Paris FC",
+            "opponentTeamId": 8639,
+            "opponentTeamName": "Lille",
+            "isHomeTeam": false,
+            "id": 4830569,
+            "matchDate": {
+                "utcTime": "2025-11-23T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/paris-fc-vs-lille/1v5eh2#4830569",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 2,
+            "minutesPlayed": 74,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6379,
+            "teamName": "Paris FC",
+            "opponentTeamId": 9851,
+            "opponentTeamName": "Rennes",
+            "isHomeTeam": true,
+            "id": 4830564,
+            "matchDate": {
+                "utcTime": "2025-11-07T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/paris-fc-vs-rennes/26fb7k#4830564",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 87,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6379,
+            "teamName": "Paris FC",
+            "opponentTeamId": 9829,
+            "opponentTeamName": "Monaco",
+            "isHomeTeam": false,
+            "id": 4830552,
+            "matchDate": {
+                "utcTime": "2025-11-01T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/paris-fc-vs-monaco/267nv1#4830552",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6379,
+            "teamName": "Paris FC",
+            "opponentTeamId": 9748,
+            "opponentTeamName": "Lyon",
+            "isHomeTeam": true,
+            "id": 4830545,
+            "matchDate": {
+                "utcTime": "2025-10-29T21:05:00.000Z"
+            },
+            "matchPageUrl": "/matches/paris-fc-vs-lyon/25flas#4830545",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 3,
+            "minutesPlayed": 82,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6379,
+            "teamName": "Paris FC",
+            "opponentTeamId": 9830,
+            "opponentTeamName": "Nantes",
+            "isHomeTeam": true,
+            "id": 4830537,
+            "matchDate": {
+                "utcTime": "2025-10-24T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/paris-fc-vs-nantes/2680db#4830537",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6379,
+            "teamName": "Paris FC",
+            "opponentTeamId": 8588,
+            "opponentTeamName": "Lens",
+            "isHomeTeam": false,
+            "id": 4830522,
+            "matchDate": {
+                "utcTime": "2025-10-19T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/paris-fc-vs-lens/1up0fk#4830522",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 82,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6379,
+            "teamName": "Paris FC",
+            "opponentTeamId": 8689,
+            "opponentTeamName": "Lorient",
+            "isHomeTeam": true,
+            "id": 4830519,
+            "matchDate": {
+                "utcTime": "2025-10-03T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/paris-fc-vs-lorient/1vliw7#4830519",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6379,
+            "teamName": "Paris FC",
+            "opponentTeamId": 9831,
+            "opponentTeamName": "Nice",
+            "isHomeTeam": false,
+            "id": 4830507,
+            "matchDate": {
+                "utcTime": "2025-09-28T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/paris-fc-vs-nice/268cvm#4830507",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6379,
+            "teamName": "Paris FC",
+            "opponentTeamId": 9848,
+            "opponentTeamName": "Strasbourg",
+            "isHomeTeam": true,
+            "id": 4830502,
+            "matchDate": {
+                "utcTime": "2025-09-21T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/paris-fc-vs-strasbourg/26e9n2#4830502",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6379,
+            "teamName": "Paris FC",
+            "opponentTeamId": 8521,
+            "opponentTeamName": "Brest",
+            "isHomeTeam": false,
+            "id": 4830486,
+            "matchDate": {
+                "utcTime": "2025-09-14T17:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/paris-fc-vs-brest/1u3kbv#4830486",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6379,
+            "teamName": "Paris FC",
+            "opponentTeamId": 8550,
+            "opponentTeamName": "Metz",
+            "isHomeTeam": true,
+            "id": 4830483,
+            "matchDate": {
+                "utcTime": "2025-08-31T17:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/paris-fc-vs-metz/1ucu3j#4830483",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 24,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8521,
+            "teamName": "Brest",
+            "opponentTeamId": 9941,
+            "opponentTeamName": "Toulouse",
+            "isHomeTeam": false,
+            "id": 4830475,
+            "matchDate": {
+                "utcTime": "2025-08-24T17:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/brest-vs-toulouse/2th5t2#4830475",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8521,
+            "teamName": "Brest",
+            "opponentTeamId": 8639,
+            "opponentTeamName": "Lille",
+            "isHomeTeam": true,
+            "id": 4830460,
+            "matchDate": {
+                "utcTime": "2025-08-17T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/brest-vs-lille/2fo2ub#4830460",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8521,
+            "teamName": "Brest",
+            "opponentTeamId": 9875,
+            "opponentTeamName": "Napoli",
+            "isHomeTeam": false,
+            "id": 4877504,
+            "matchDate": {
+                "utcTime": "2025-08-03T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/brest-vs-napoli/2sr37t#4877504",
+            "leagueId": 489,
+            "leagueName": "Club Friendlies",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8521,
+            "teamName": "Brest",
+            "opponentTeamId": 9831,
+            "opponentTeamName": "Nice",
+            "isHomeTeam": false,
+            "id": 4513019,
+            "matchDate": {
+                "utcTime": "2025-05-17T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/brest-vs-nice/2s9rcv#4513019",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 6,
+            "awayScore": 0,
+            "minutesPlayed": 80,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8521,
+            "teamName": "Brest",
+            "opponentTeamId": 10249,
+            "opponentTeamName": "Montpellier",
+            "isHomeTeam": true,
+            "id": 4514140,
+            "matchDate": {
+                "utcTime": "2025-05-04T17:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/brest-vs-montpellier/2ww104#4514140",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.2",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 8521,
+            "teamName": "Brest",
+            "opponentTeamId": 8592,
+            "opponentTeamName": "Marseille",
+            "isHomeTeam": false,
+            "id": 4514135,
+            "matchDate": {
+                "utcTime": "2025-04-27T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/brest-vs-marseille/2f6tbp#4514135",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8521,
+            "teamName": "Brest",
+            "opponentTeamId": 8588,
+            "opponentTeamName": "Lens",
+            "isHomeTeam": true,
+            "id": 4514121,
+            "matchDate": {
+                "utcTime": "2025-04-20T17:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/brest-vs-lens/2f5cib#4514121",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8521,
+            "teamName": "Brest",
+            "opponentTeamId": 9853,
+            "opponentTeamName": "Saint-Etienne",
+            "isHomeTeam": false,
+            "id": 4514060,
+            "matchDate": {
+                "utcTime": "2025-04-13T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/brest-vs-saint-etienne/2sif3m#4514060",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8521,
+            "teamName": "Brest",
+            "opponentTeamId": 9829,
+            "opponentTeamName": "Monaco",
+            "isHomeTeam": true,
+            "id": 4514048,
+            "matchDate": {
+                "utcTime": "2025-04-05T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/brest-vs-monaco/2s8z1a#4514048",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.7",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 8521,
+            "teamName": "Brest",
+            "opponentTeamId": 9941,
+            "opponentTeamName": "Toulouse",
+            "isHomeTeam": false,
+            "id": 4514041,
+            "matchDate": {
+                "utcTime": "2025-03-30T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/brest-vs-toulouse/2th5t2#4514041",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 4,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8521,
+            "teamName": "Brest",
+            "opponentTeamId": 9837,
+            "opponentTeamName": "Reims",
+            "isHomeTeam": true,
+            "id": 4514031,
+            "matchDate": {
+                "utcTime": "2025-03-16T17:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/brest-vs-reims/2sc4ca#4514031",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8521,
+            "teamName": "Brest",
+            "opponentTeamId": 8121,
+            "opponentTeamName": "Angers",
+            "isHomeTeam": true,
+            "id": 4513945,
+            "matchDate": {
+                "utcTime": "2025-03-09T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/angers-vs-brest/2agfd8#4513945",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8521,
+            "teamName": "Brest",
+            "opponentTeamId": 9748,
+            "opponentTeamName": "Lyon",
+            "isHomeTeam": false,
+            "id": 4513933,
+            "matchDate": {
+                "utcTime": "2025-03-02T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/brest-vs-lyon/2rd6lj#4513933",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8521,
+            "teamName": "Brest",
+            "opponentTeamId": 47214,
+            "opponentTeamName": "Dunkerque",
+            "isHomeTeam": true,
+            "id": 4728080,
+            "matchDate": {
+                "utcTime": "2025-02-26T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/brest-vs-dunkerque/por53h#4728080",
+            "leagueId": 134,
+            "leagueName": "Coupe de France",
+            "stage": "1/4",
+            "homeScore": 2,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8521,
+            "teamName": "Brest",
+            "opponentTeamId": 9848,
+            "opponentTeamName": "Strasbourg",
+            "isHomeTeam": false,
+            "id": 4513925,
+            "matchDate": {
+                "utcTime": "2025-02-23T17:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/brest-vs-strasbourg/2sgg7t#4513925",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8521,
+            "teamName": "Brest",
+            "opponentTeamId": 9847,
+            "opponentTeamName": "Paris Saint-Germain",
+            "isHomeTeam": false,
+            "id": 4723909,
+            "matchDate": {
+                "utcTime": "2025-02-19T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/brest-vs-paris-saint-germain/2sg21j#4723909",
+            "leagueId": 42,
+            "leagueName": "Champions League Final Stage",
+            "stage": "1/16",
+            "homeScore": 7,
+            "awayScore": 0,
+            "minutesPlayed": 82,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8521,
+            "teamName": "Brest",
+            "opponentTeamId": 8583,
+            "opponentTeamName": "Auxerre",
+            "isHomeTeam": true,
+            "id": 4513917,
+            "matchDate": {
+                "utcTime": "2025-02-14T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/brest-vs-auxerre/2f3ii7#4513917",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 30,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8521,
+            "teamName": "Brest",
+            "opponentTeamId": 9847,
+            "opponentTeamName": "Paris Saint-Germain",
+            "isHomeTeam": true,
+            "id": 4723908,
+            "matchDate": {
+                "utcTime": "2025-02-11T18:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/brest-vs-paris-saint-germain/2sg21j#4723908",
+            "leagueId": 42,
+            "leagueName": "Champions League Final Stage",
+            "stage": "1/16",
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 83,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8521,
+            "teamName": "Brest",
+            "opponentTeamId": 9830,
+            "opponentTeamName": "Nantes",
+            "isHomeTeam": false,
+            "id": 4513858,
+            "matchDate": {
+                "utcTime": "2025-02-07T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/brest-vs-nantes/2s9d72#4513858",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.9",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 8521,
+            "teamName": "Brest",
+            "opponentTeamId": 10242,
+            "opponentTeamName": "Troyes",
+            "isHomeTeam": false,
+            "id": 4715235,
+            "matchDate": {
+                "utcTime": "2025-02-04T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/brest-vs-troyes/2wt7mz#4715235",
+            "leagueId": 134,
+            "leagueName": "Coupe de France",
+            "stage": "1/8",
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 21,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8521,
+            "teamName": "Brest",
+            "opponentTeamId": 9847,
+            "opponentTeamName": "Paris Saint-Germain",
+            "isHomeTeam": true,
+            "id": 4513849,
+            "matchDate": {
+                "utcTime": "2025-02-01T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/brest-vs-paris-saint-germain/2sg21j#4513849",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 5,
+            "minutesPlayed": 77,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8521,
+            "teamName": "Brest",
+            "opponentTeamId": 8633,
+            "opponentTeamName": "Real Madrid",
+            "isHomeTeam": true,
+            "id": 4621549,
+            "matchDate": {
+                "utcTime": "2025-01-29T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/brest-vs-real-madrid/2flvek#4621549",
+            "leagueId": 42,
+            "leagueName": "Champions League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 29,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8521,
+            "teamName": "Brest",
+            "opponentTeamId": 9746,
+            "opponentTeamName": "Le Havre",
+            "isHomeTeam": false,
+            "id": 4513842,
+            "matchDate": {
+                "utcTime": "2025-01-26T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/brest-vs-le-havre/2rceek#4513842",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8521,
+            "teamName": "Brest",
+            "opponentTeamId": 9728,
+            "opponentTeamName": "Shakhtar Donetsk",
+            "isHomeTeam": false,
+            "id": 4621616,
+            "matchDate": {
+                "utcTime": "2025-01-22T18:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/brest-vs-shakhtar-donetsk/2r5cst#4621616",
+            "leagueId": 42,
+            "leagueName": "Champions League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8521,
+            "teamName": "Brest",
+            "opponentTeamId": 9830,
+            "opponentTeamName": "Nantes",
+            "isHomeTeam": true,
+            "id": 4698386,
+            "matchDate": {
+                "utcTime": "2025-01-15T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/brest-vs-nantes/2s9d72#4698386",
+            "leagueId": 134,
+            "leagueName": "Coupe de France",
+            "stage": "1/16",
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 7,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 660462,
+                        "teamId": 6379,
+                        "team": "Paris FC",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2025-08-28T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "11",
+                        "goals": "1",
+                        "assists": "1",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 660462,
+                        "teamId": 8521,
+                        "team": "Brest",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2022-07-23T00:00:00",
+                        "endDate": "2025-08-28T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "95",
+                        "goals": "13",
+                        "assists": "7",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 660462,
+                        "teamId": 9850,
+                        "team": "Norwich City",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2021-07-13T00:00:00",
+                        "endDate": "2022-07-23T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "37",
+                        "goals": "1",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 660462,
+                        "teamId": 9831,
+                        "team": "Nice",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2017-06-16T00:00:00",
+                        "endDate": "2021-07-13T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "140",
+                        "goals": "18",
+                        "assists": "16",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 660462,
+                        "teamId": 9836,
+                        "team": "Dijon",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2015-07-01T00:00:00",
+                        "endDate": "2017-06-16T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "52",
+                        "goals": "9",
+                        "assists": "3",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 660462,
+                        "teamId": 576183,
+                        "team": "Dijon B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2015-07-01T00:00:00",
+                        "endDate": "2016-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "7",
+                        "goals": "2",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 660462,
+                        "teamId": -1,
+                        "team": "US Lège-Cap-Ferret",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2013-07-01T00:00:00",
+                        "endDate": "2015-07-16T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "50",
+                        "goals": "13",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "11",
+                        "goals": "1",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "7.1"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 53,
+                                "leagueName": "Ligue 1",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27212,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "11",
+                                "rating": {
+                                    "rating": "7.1"
+                                }
+                            }
+                        ],
+                        "teamId": 6379,
+                        "team": "Paris FC",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "7.1"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 53,
+                                "leagueName": "Ligue 1",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27212,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "7.1"
+                                }
+                            }
+                        ],
+                        "teamId": 8521,
+                        "team": "Brest",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "28",
+                        "goals": "3",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "7.1"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 53,
+                                "leagueName": "Ligue 1",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23724,
+                                "goals": "2",
+                                "assists": "2",
+                                "appearances": "20",
+                                "rating": {
+                                    "rating": "7.1"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 134,
+                                "leagueName": "Coupe de France",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 24294,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "6.3"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 42,
+                                "leagueName": "Champions League",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 24110,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": "7.5"
+                                }
+                            }
+                        ],
+                        "teamId": 8521,
+                        "team": "Brest",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "31",
+                        "goals": "4",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "7.7"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 53,
+                                "leagueName": "Ligue 1",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 20868,
+                                "goals": "4",
+                                "assists": "0",
+                                "appearances": "29",
+                                "rating": {
+                                    "rating": "7.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 134,
+                                "leagueName": "Coupe de France",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 22192,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "7.5"
+                                }
+                            }
+                        ],
+                        "teamId": 8521,
+                        "team": "Brest",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "34",
+                        "goals": "6",
+                        "assists": "5",
+                        "rating": {
+                            "rating": "7.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 53,
+                                "leagueName": "Ligue 1",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 17810,
+                                "goals": "5",
+                                "assists": "5",
+                                "appearances": "32",
+                                "rating": {
+                                    "rating": "7.5"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 134,
+                                "leagueName": "Coupe de France",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 18310,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "7.4"
+                                }
+                            }
+                        ],
+                        "teamId": 8521,
+                        "team": "Brest",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2021/2022",
+                        "appearances": "37",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 47,
+                                "leagueName": "Premier League",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16390,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "33",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 132,
+                                "leagueName": "FA Cup",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16818,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 133,
+                                "leagueName": "EFL Cup",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16490,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.3"
+                                }
+                            }
+                        ],
+                        "teamId": 9850,
+                        "team": "Norwich City",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2020/2021",
+                        "appearances": "33",
+                        "goals": "5",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.9"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 53,
+                                "leagueName": "Ligue 1",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15293,
+                                "goals": "4",
+                                "assists": "2",
+                                "appearances": "29",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 134,
+                                "leagueName": "Coupe de France",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15769,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "7.6"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 73,
+                                "leagueName": "Europa League",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15238,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            }
+                        ],
+                        "teamId": 9831,
+                        "team": "Nice",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2019/2020",
+                        "appearances": "29",
+                        "goals": "6",
+                        "assists": "6",
+                        "rating": {
+                            "rating": "7.0"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 53,
+                                "leagueName": "Ligue 1",
+                                "seasonName": "2019/2020",
+                                "tournamentId": 14026,
+                                "goals": "5",
+                                "assists": "6",
+                                "appearances": "26",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 134,
+                                "leagueName": "Coupe de France",
+                                "seasonName": "2019/2020",
+                                "tournamentId": 14634,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 150,
+                                "leagueName": "Coupe de la Ligue",
+                                "seasonName": "2019/2020",
+                                "tournamentId": 14278,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9831,
+                        "team": "Nice",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2018/2019",
+                        "appearances": "31",
+                        "goals": "2",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 53,
+                                "leagueName": "Ligue 1",
+                                "seasonName": "2018/2019",
+                                "tournamentId": 12737,
+                                "goals": "2",
+                                "assists": "1",
+                                "appearances": "30",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 150,
+                                "leagueName": "Coupe de la Ligue",
+                                "seasonName": "2018/2019",
+                                "tournamentId": 12954,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9831,
+                        "team": "Nice",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2017/2018",
+                        "appearances": "47",
+                        "goals": "5",
+                        "assists": "7",
+                        "rating": {
+                            "rating": "7.0"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 53,
+                                "leagueName": "Ligue 1",
+                                "seasonName": "2017/2018",
+                                "tournamentId": 11527,
+                                "goals": "5",
+                                "assists": "6",
+                                "appearances": "34",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 150,
+                                "leagueName": "Coupe de la Ligue",
+                                "seasonName": "2017/2018",
+                                "tournamentId": 11734,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 42,
+                                "leagueName": "Champions League",
+                                "seasonName": "2017/2018",
+                                "tournamentId": 11542,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 73,
+                                "leagueName": "Europa League",
+                                "seasonName": "2017/2018",
+                                "tournamentId": 11543,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "7",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            }
+                        ],
+                        "teamId": 9831,
+                        "team": "Nice",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2016/2017",
+                        "appearances": "34",
+                        "goals": "7",
+                        "assists": "3",
+                        "rating": {
+                            "rating": "7.0"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 53,
+                                "leagueName": "Ligue 1",
+                                "seasonName": "2016/2017",
+                                "tournamentId": 10381,
+                                "goals": "7",
+                                "assists": "3",
+                                "appearances": "32",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 134,
+                                "leagueName": "Coupe de France",
+                                "seasonName": "2016/2017",
+                                "tournamentId": 10949,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 150,
+                                "leagueName": "Coupe de la Ligue",
+                                "seasonName": "2016/2017",
+                                "tournamentId": 10591,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9836,
+                        "team": "Dijon",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2015/2016",
+                        "appearances": "18",
+                        "goals": "2",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 110,
+                                "leagueName": "Ligue 2",
+                                "seasonName": "2015/2016",
+                                "tournamentId": 9508,
+                                "goals": "2",
+                                "assists": "undefined",
+                                "appearances": "16",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 134,
+                                "leagueName": "Coupe de France",
+                                "seasonName": "2015/2016",
+                                "tournamentId": 9927,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 150,
+                                "leagueName": "Coupe de la Ligue",
+                                "seasonName": "2015/2016",
+                                "tournamentId": 9682,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9836,
+                        "team": "Dijon",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2015/2016",
+                        "appearances": "7",
+                        "goals": "2",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "National 3",
+                                "seasonName": "2015/2016",
+                                "tournamentId": -1,
+                                "goals": "2",
+                                "assists": "undefined",
+                                "appearances": "7",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 576183,
+                        "team": "Dijon B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2014/2015",
+                        "appearances": "26",
+                        "goals": "10",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "National 3",
+                                "seasonName": "2014/2015",
+                                "tournamentId": -1,
+                                "goals": "10",
+                                "assists": "undefined",
+                                "appearances": "26",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": -1,
+                        "team": "US Lège-Cap-Ferret",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2013/2014",
+                        "appearances": "24",
+                        "goals": "3",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "National 3",
+                                "seasonName": "2013/2014",
+                                "tournamentId": -1,
+                                "goals": "3",
+                                "assists": "undefined",
+                                "appearances": "24",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": -1,
+                        "team": "US Lège-Cap-Ferret",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_midfielders",
+        "title": "Stats compared to other midfielders",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.62
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.1
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.71
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.64
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.67
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.78
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "pierre-lees-melou",
+        "pageurl": "/players/660462/pierre-lees-melou",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Pierre Lees-Melou?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Pierre Lees-Melou is 32 years old. Born on Tue May 25 1993."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Pierre Lees-Melou?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Pierre Lees-Melou is 185 cm tall. Or 6 ft 0.8 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Pierre Lees-Melou born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Pierre Lees-Melou was born Tue May 25 1993 and is now 32 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Pierre Lees-Melou's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Pierre Lees-Melou's preferred foot is right."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Pierre Lees-Melou's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Pierre Lees-Melou's transfer value is estimated to be around €4.1M."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Pierre Lees-Melou from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Pierre Lees-Melou is from France."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Pierre Lees-Melou scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Pierre Lees-Melou has scored 1 goals in the Ligue 1."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Pierre Lees-Melou",
+            "birthDate": "1993-05-25T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/660462/pierre-lees-melou",
+            "nationality": {
+                "@type": "Country",
+                "name": "France"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Paris FC"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "185"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "67"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Ligue 1 2025/2026",
+                    "item": "https://www.fotmob.com/leagues/53/overview/ligue-1-20252026"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Paris FC",
+                    "item": "https://www.fotmob.com/teams/6379/overview/paris-fc"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Pierre Lees-Melou",
+                    "item": "https://www.fotmob.com/leagues/660462/overview/pierre-lees-melou"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025/2026",
+            "tournaments": [
+                {
+                    "name": "Ligue 1",
+                    "tournamentId": 53,
+                    "entryId": "0-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024/2025",
+            "tournaments": [
+                {
+                    "name": "Ligue 1",
+                    "tournamentId": 53,
+                    "entryId": "1-0"
+                },
+                {
+                    "name": "Coupe de France",
+                    "tournamentId": 134,
+                    "entryId": "1-1"
+                },
+                {
+                    "name": "Champions League",
+                    "tournamentId": 42,
+                    "entryId": "1-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023/2024",
+            "tournaments": [
+                {
+                    "name": "Ligue 1",
+                    "tournamentId": 53,
+                    "entryId": "2-0"
+                },
+                {
+                    "name": "Coupe de France",
+                    "tournamentId": 134,
+                    "entryId": "2-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022/2023",
+            "tournaments": [
+                {
+                    "name": "Ligue 1",
+                    "tournamentId": 53,
+                    "entryId": "3-0"
+                },
+                {
+                    "name": "Coupe de France",
+                    "tournamentId": 134,
+                    "entryId": "3-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2021/2022",
+            "tournaments": [
+                {
+                    "name": "Premier League",
+                    "tournamentId": 47,
+                    "entryId": "4-0"
+                },
+                {
+                    "name": "FA Cup",
+                    "tournamentId": 132,
+                    "entryId": "4-1"
+                },
+                {
+                    "name": "EFL Cup",
+                    "tournamentId": 133,
+                    "entryId": "4-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2020/2021",
+            "tournaments": [
+                {
+                    "name": "Ligue 1",
+                    "tournamentId": 53,
+                    "entryId": "5-0"
+                },
+                {
+                    "name": "Coupe de France",
+                    "tournamentId": 134,
+                    "entryId": "5-1"
+                },
+                {
+                    "name": "Europa League",
+                    "tournamentId": 73,
+                    "entryId": "5-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2019/2020",
+            "tournaments": [
+                {
+                    "name": "Ligue 1",
+                    "tournamentId": 53,
+                    "entryId": "6-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2018/2019",
+            "tournaments": [
+                {
+                    "name": "Ligue 1",
+                    "tournamentId": 53,
+                    "entryId": "7-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2017/2018",
+            "tournaments": [
+                {
+                    "name": "Ligue 1",
+                    "tournamentId": 53,
+                    "entryId": "8-0"
+                },
+                {
+                    "name": "Europa League",
+                    "tournamentId": 73,
+                    "entryId": "8-1"
+                },
+                {
+                    "name": "Champions League Qualification qualification",
+                    "tournamentId": 10611,
+                    "entryId": "8-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2016/2017",
+            "tournaments": [
+                {
+                    "name": "Ligue 1",
+                    "tournamentId": 53,
+                    "entryId": "9-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2015/2016",
+            "tournaments": [
+                {
+                    "name": "Ligue 2",
+                    "tournamentId": 110,
+                    "entryId": "10-0"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2836259443,
+                "playerName": "Pierre Lees-Melou",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8521,
+                "playerId": 660462,
+                "x": 89.5,
+                "y": 53.5294267513,
+                "min": 9,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 28.707142856,
+                "goalCrossedZ": 1.5153684136,
+                "expectedGoals": 0.0104677230119705,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.286304423560312,
+                    "zoomRatio": 0.714170040331624
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8521,
+                "awayTeamId": 8639,
+                "homeTeamName": "Brest",
+                "awayTeamName": "Lille",
+                "homeScore": 3,
+                "awayScore": 3,
+                "matchId": 4830460,
+                "matchDate": "2025-08-17T13:00:00Z",
+                "teamColor": "#ED1C24",
+                "teamColorDark": "#ED1C24"
+            },
+            {
+                "id": 2836325699,
+                "playerName": "Pierre Lees-Melou",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8521,
+                "playerId": 660462,
+                "x": 80.345145632,
+                "y": 28.707142856,
+                "min": 77,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 43.5103184664,
+                "goalCrossedZ": 0.7127368386,
+                "expectedGoals": 0.0262336209416389,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.0749435301370929,
+                    "zoomRatio": 0.397463030639274
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8521,
+                "awayTeamId": 8639,
+                "homeTeamName": "Brest",
+                "awayTeamName": "Lille",
+                "homeScore": 3,
+                "awayScore": 3,
+                "matchId": 4830460,
+                "matchDate": "2025-08-17T13:00:00Z",
+                "teamColor": "#ED1C24",
+                "teamColorDark": "#ED1C24"
+            },
+            {
+                "id": 2839230381,
+                "playerName": "Pierre Lees-Melou",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8521,
+                "playerId": 660462,
+                "x": 80.4577669912,
+                "y": 30.316,
+                "min": 82,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 91.4,
+                "blockedY": 31.78875,
+                "goalCrossedY": 35.14375,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0466116294264793,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.697420634920634,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9941,
+                "awayTeamId": 8521,
+                "homeTeamName": "Toulouse",
+                "awayTeamName": "Brest",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4830475,
+                "matchDate": "2025-08-24T15:15:00Z",
+                "teamColor": "#ED1C24",
+                "teamColorDark": "#ED1C24"
+            },
+            {
+                "id": 2839240035,
+                "playerName": "Pierre Lees-Melou",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "FromCorner",
+                "teamId": 8521,
+                "playerId": 660462,
+                "x": 93.5,
+                "y": 46.3128662384,
+                "min": 90,
+                "minAdded": 2,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 100.6379310348,
+                "blockedY": 35.525,
+                "goalCrossedY": 25.3025,
+                "goalCrossedZ": 1.5153684136,
+                "expectedGoals": 0.0332055687904358,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.174230343615982,
+                    "zoomRatio": 0.434607645875252
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9941,
+                "awayTeamId": 8521,
+                "homeTeamName": "Toulouse",
+                "awayTeamName": "Brest",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4830475,
+                "matchDate": "2025-08-24T15:15:00Z",
+                "teamColor": "#ED1C24",
+                "teamColorDark": "#ED1C24"
+            },
+            {
+                "id": 2849397459,
+                "playerName": "Pierre Lees-Melou",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6379,
+                "playerId": 660462,
+                "x": 83.8364077672,
+                "y": 31.78875,
+                "min": 2,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 104.1465517242,
+                "blockedY": 33.8475,
+                "goalCrossedY": 32.24625,
+                "goalCrossedZ": 0.3659999982,
+                "expectedGoals": 0.0401312597095966,
+                "expectedGoalsOnTarget": 0.0701559707522392,
+                "onGoalShot": {
+                    "x": 1.46395502645503,
+                    "y": 0.0968253963492064,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 6379,
+                "awayTeamId": 9848,
+                "homeTeamName": "Paris FC",
+                "awayTeamName": "Strasbourg",
+                "homeScore": 2,
+                "awayScore": 3,
+                "matchId": 4830502,
+                "matchDate": "2025-09-21T13:00:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2852959129,
+                "playerName": "Pierre Lees-Melou",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 6379,
+                "playerId": 660462,
+                "x": 82.4849514568,
+                "y": 35.60125,
+                "min": 44,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 86.9970588232,
+                "blockedY": 31.94125,
+                "goalCrossedY": 34.4575,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0278987623751163,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.878968253968253,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9831,
+                "awayTeamId": 6379,
+                "homeTeamName": "Nice",
+                "awayTeamName": "Paris FC",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4830507,
+                "matchDate": "2025-09-28T13:00:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2853003195,
+                "playerName": "Pierre Lees-Melou",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FastBreak",
+                "teamId": 6379,
+                "playerId": 660462,
+                "x": 55.549999998,
+                "y": 27.950714285,
+                "min": 66,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 60.3283333329,
+                "blockedY": 28.539047618,
+                "goalCrossedY": 33.085,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0187029223889112,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.24206349206349,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9831,
+                "awayTeamId": 6379,
+                "homeTeamName": "Nice",
+                "awayTeamName": "Paris FC",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4830507,
+                "matchDate": "2025-09-28T13:00:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2855086241,
+                "playerName": "Pierre Lees-Melou",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6379,
+                "playerId": 660462,
+                "x": 82.7101941752,
+                "y": 25.7071875,
+                "min": 41,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 86.5676470584,
+                "blockedY": 26.942142857,
+                "goalCrossedY": 34.4575,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0312998704612255,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.878968253968253,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 6379,
+                "awayTeamId": 8689,
+                "homeTeamName": "Paris FC",
+                "awayTeamName": "Lorient",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4830519,
+                "matchDate": "2025-10-03T18:45:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2861314881,
+                "playerName": "Pierre Lees-Melou",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "FastBreak",
+                "teamId": 6379,
+                "playerId": 660462,
+                "x": 90.4,
+                "y": 30.316,
+                "min": 27,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 36.745,
+                "goalCrossedZ": 0.160526315,
+                "expectedGoals": 0.105959057807922,
+                "expectedGoalsOnTarget": 0.655922770500183,
+                "onGoalShot": {
+                    "x": 0.273809523809523,
+                    "y": 0.0424672791005291,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8588,
+                "awayTeamId": 6379,
+                "homeTeamName": "Lens",
+                "awayTeamName": "Paris FC",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4830522,
+                "matchDate": "2025-10-19T13:00:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2861333913,
+                "playerName": "Pierre Lees-Melou",
+                "eventType": "Miss",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 6379,
+                "playerId": 660462,
+                "x": 97.7631578942,
+                "y": 40.973809524,
+                "min": 30,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 104.525862069,
+                "blockedY": 28.118809523,
+                "goalCrossedY": 23.9992356735,
+                "goalCrossedZ": 0.802631575,
+                "expectedGoals": 0.0357961542904377,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.0802570232430324,
+                    "zoomRatio": 0.377971110666388
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8588,
+                "awayTeamId": 6379,
+                "homeTeamName": "Lens",
+                "awayTeamName": "Paris FC",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4830522,
+                "matchDate": "2025-10-19T13:00:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2863231855,
+                "playerName": "Pierre Lees-Melou",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "IndividualPlay",
+                "teamId": 6379,
+                "playerId": 660462,
+                "x": 86.6749999996,
+                "y": 17.8336305751,
+                "min": 9,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.2931034484,
+                "blockedY": 33.00875,
+                "goalCrossedY": 35.3725,
+                "goalCrossedZ": 0.609999997,
+                "expectedGoals": 0.0194122940301895,
+                "expectedGoalsOnTarget": 0.0280524492263794,
+                "onGoalShot": {
+                    "x": 0.636904761904761,
+                    "y": 0.161375660582011,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 6379,
+                "awayTeamId": 9830,
+                "homeTeamName": "Paris FC",
+                "awayTeamName": "Nantes",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4830537,
+                "matchDate": "2025-10-24T18:45:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2863236577,
+                "playerName": "Pierre Lees-Melou",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "FromCorner",
+                "teamId": 6379,
+                "playerId": 660462,
+                "x": 89.2,
+                "y": 34.07625,
+                "min": 15,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 97.6666666661,
+                "blockedY": 37.672,
+                "goalCrossedY": 43.5103184664,
+                "goalCrossedZ": 1.5153684136,
+                "expectedGoals": 0.0583556517958641,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.159339397408594,
+                    "zoomRatio": 0.397463030639274
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6379,
+                "awayTeamId": 9830,
+                "homeTeamName": "Paris FC",
+                "awayTeamName": "Nantes",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4830537,
+                "matchDate": "2025-10-24T18:45:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2866236211,
+                "playerName": "Pierre Lees-Melou",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6379,
+                "playerId": 660462,
+                "x": 93,
+                "y": 25.418125,
+                "min": 39,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 94.9649122793,
+                "blockedY": 26.6321875,
+                "goalCrossedY": 34.4575,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0473347827792168,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.878968253968253,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6379,
+                "awayTeamId": 9748,
+                "homeTeamName": "Paris FC",
+                "awayTeamName": "Lyon",
+                "homeScore": 3,
+                "awayScore": 3,
+                "matchId": 4830545,
+                "matchDate": "2025-10-29T20:05:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2867526091,
+                "playerName": "Pierre Lees-Melou",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6379,
+                "playerId": 660462,
+                "x": 74.9393203904,
+                "y": 36.745,
+                "min": 15,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 25.0134375,
+                "goalCrossedZ": 0.802631575,
+                "expectedGoals": 0.0245,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.0893146378273116,
+                    "zoomRatio": 0.420628021003582
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9829,
+                "awayTeamId": 6379,
+                "homeTeamName": "Monaco",
+                "awayTeamName": "Paris FC",
+                "homeScore": 0,
+                "awayScore": 1,
+                "matchId": 4830552,
+                "matchDate": "2025-11-01T18:00:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2867617579,
+                "playerName": "Pierre Lees-Melou",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 6379,
+                "playerId": 660462,
+                "x": 93.6,
+                "y": 42.46625,
+                "min": 76,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 96.9912280694,
+                "blockedY": 40.217380953,
+                "goalCrossedY": 34.53375,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.122252747416496,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.858796296296295,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9829,
+                "awayTeamId": 6379,
+                "homeTeamName": "Monaco",
+                "awayTeamName": "Paris FC",
+                "homeScore": 0,
+                "awayScore": 1,
+                "matchId": 4830552,
+                "matchDate": "2025-11-01T18:00:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2867617729,
+                "playerName": "Pierre Lees-Melou",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6379,
+                "playerId": 660462,
+                "x": 87.2117647056,
+                "y": 42.92875,
+                "min": 77,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 93.5,
+                "blockedY": 39.881190477,
+                "goalCrossedY": 33.695,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0272827036678791,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.08068783068783,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9829,
+                "awayTeamId": 6379,
+                "homeTeamName": "Monaco",
+                "awayTeamName": "Paris FC",
+                "homeScore": 0,
+                "awayScore": 1,
+                "matchId": 4830552,
+                "matchDate": "2025-11-01T18:00:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2870203765,
+                "playerName": "Pierre Lees-Melou",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6379,
+                "playerId": 660462,
+                "x": 97.6666666661,
+                "y": 23.2985987305,
+                "min": 35,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 104.8103448276,
+                "blockedY": 31.63625,
+                "goalCrossedY": 31.94125,
+                "goalCrossedZ": 0.1219999994,
+                "expectedGoals": 0.0544764623045921,
+                "expectedGoalsOnTarget": 0.0727920606732368,
+                "onGoalShot": {
+                    "x": 1.54464285714286,
+                    "y": 0.0322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6379,
+                "awayTeamId": 9851,
+                "homeTeamName": "Paris FC",
+                "awayTeamName": "Rennes",
+                "homeScore": 0,
+                "awayScore": 1,
+                "matchId": 4830564,
+                "matchDate": "2025-11-07T19:45:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2870211997,
+                "playerName": "Pierre Lees-Melou",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6379,
+                "playerId": 660462,
+                "x": 98.3421052628,
+                "y": 21.1266242072,
+                "min": 42,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 99.8793103452,
+                "blockedY": 23.8591082849,
+                "goalCrossedY": 32.78,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0460196547210216,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.32275132275132,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6379,
+                "awayTeamId": 9851,
+                "homeTeamName": "Paris FC",
+                "awayTeamName": "Rennes",
+                "homeScore": 0,
+                "awayScore": 1,
+                "matchId": 4830564,
+                "matchDate": "2025-11-07T19:45:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0.08419083255378859,
+                            "percentileRank": 53.125,
+                            "percentileRankPer90": 65.625,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.06336202177631174,
+                            "percentileRank": 57.291666666666664,
+                            "percentileRankPer90": 42.70833333333333,
+                            "statFormat": "fraction",
+                            "statValue": "0.75",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.06962582036866777,
+                            "percentileRank": 63.541666666666664,
+                            "percentileRankPer90": 52.083333333333336,
+                            "statFormat": "fraction",
+                            "statValue": "0.83",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.06336202177631174,
+                            "percentileRank": 62.5,
+                            "percentileRankPer90": 46.875,
+                            "statFormat": "fraction",
+                            "statValue": "0.75",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 1.5154349859681948,
+                            "percentileRank": 87.5,
+                            "percentileRankPer90": 78.125,
+                            "statFormat": "number",
+                            "statValue": "18",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.33676333021515437,
+                            "percentileRank": 66.66666666666666,
+                            "percentileRankPer90": 53.125,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0.08419083255378859,
+                            "percentileRank": 57.291666666666664,
+                            "percentileRankPer90": 65.625,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.07005275076410278,
+                            "percentileRank": 60.416666666666664,
+                            "percentileRankPer90": 42.70833333333333,
+                            "statFormat": "fraction",
+                            "statValue": "0.83",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 41.75865294667914,
+                            "percentileRank": 78.125,
+                            "percentileRankPer90": 64.58333333333334,
+                            "statFormat": "number",
+                            "statValue": "496",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 84.78632478632478,
+                            "percentileRank": 46.875,
+                            "percentileRankPer90": 46.875,
+                            "statFormat": "percent",
+                            "statValue": "84.8",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 3.956969130028064,
+                            "percentileRank": 95.83333333333334,
+                            "percentileRankPer90": 94.79166666666666,
+                            "statFormat": "number",
+                            "statValue": "47",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 54.02298850574713,
+                            "percentileRank": 43.75,
+                            "percentileRankPer90": 43.75,
+                            "statFormat": "percent",
+                            "statValue": "54.0",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 0.7577174929840974,
+                            "percentileRank": 59.375,
+                            "percentileRankPer90": 42.70833333333333,
+                            "statFormat": "number",
+                            "statValue": "9",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 0.16838166510757718,
+                            "percentileRank": 47.91666666666667,
+                            "percentileRankPer90": 45.83333333333333,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 18.181818181818183,
+                            "percentileRank": 47.91666666666667,
+                            "percentileRankPer90": 47.91666666666667,
+                            "statFormat": "percent",
+                            "statValue": "18.2",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 0.5051449953227315,
+                            "percentileRank": 54.166666666666664,
+                            "percentileRankPer90": 34.375,
+                            "statFormat": "number",
+                            "statValue": "6",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 50,
+                            "percentileRank": 46.875,
+                            "percentileRankPer90": 46.875,
+                            "statFormat": "percent",
+                            "statValue": "50.0",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 65.07951356407858,
+                            "percentileRank": 78.125,
+                            "percentileRankPer90": 60.416666666666664,
+                            "statFormat": "number",
+                            "statValue": "773",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 1.6838166510757717,
+                            "percentileRank": 75,
+                            "percentileRankPer90": 58.333333333333336,
+                            "statFormat": "number",
+                            "statValue": "20",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 0.5051449953227315,
+                            "percentileRank": 51.041666666666664,
+                            "percentileRankPer90": 79.16666666666666,
+                            "statFormat": "number",
+                            "statValue": "6",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 1.3470533208606175,
+                            "percentileRank": 81.25,
+                            "percentileRankPer90": 69.79166666666666,
+                            "statFormat": "number",
+                            "statValue": "16",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "penalty_conceded_title",
+                            "per90": 0.16838166510757718,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 3.125,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Penalties conceded"
+                        },
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 2.862488306828812,
+                            "percentileRank": 91.66666666666666,
+                            "percentileRankPer90": 83.33333333333334,
+                            "statFormat": "number",
+                            "statValue": "34",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 5.135640785781104,
+                            "percentileRank": 80.20833333333334,
+                            "percentileRankPer90": 61.458333333333336,
+                            "statFormat": "number",
+                            "statValue": "61",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 52.58620689655172,
+                            "percentileRank": 56.25,
+                            "percentileRankPer90": 56.25,
+                            "statFormat": "percent",
+                            "statValue": "52.6",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 0.42095416276894293,
+                            "percentileRank": 45.83333333333333,
+                            "percentileRankPer90": 27.083333333333332,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 38.46153846153846,
+                            "percentileRank": 28.125,
+                            "percentileRankPer90": 28.125,
+                            "statFormat": "percent",
+                            "statValue": "38.5",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 0.7577174929840974,
+                            "percentileRank": 61.458333333333336,
+                            "percentileRankPer90": 35.41666666666667,
+                            "statFormat": "number",
+                            "statValue": "9",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "blocked_shots",
+                            "per90": 0.42095416276894293,
+                            "percentileRank": 85.41666666666666,
+                            "percentileRankPer90": 73.95833333333334,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Blocked scoring attempt"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 1.5996258185219832,
+                            "percentileRank": 82.29166666666666,
+                            "percentileRankPer90": 66.66666666666666,
+                            "statFormat": "number",
+                            "statValue": "19",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 6.061739943872779,
+                            "percentileRank": 86.45833333333334,
+                            "percentileRankPer90": 82.29166666666666,
+                            "statFormat": "number",
+                            "statValue": "72",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 0.6735266604303087,
+                            "percentileRank": 81.25,
+                            "percentileRankPer90": 70.83333333333334,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Possession won final 3rd"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 1.5154349859681948,
+                            "percentileRank": 4.166666666666666,
+                            "percentileRankPer90": 9.375,
+                            "statFormat": "number",
+                            "statValue": "18",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0.16838166510757718,
+                            "percentileRank": 28.125,
+                            "percentileRankPer90": 58.333333333333336,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0.08419083255378859,
+                    "percentileRank": 53.125,
+                    "percentileRankPer90": 65.625,
+                    "statFormat": "number",
+                    "statValue": "1",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0.08419083255378859,
+                    "percentileRank": 57.291666666666664,
+                    "percentileRankPer90": 65.625,
+                    "statFormat": "number",
+                    "statValue": "1",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 7.066923076923077,
+                    "percentileRank": 78.125,
+                    "percentileRankPer90": 78.125,
+                    "statFormat": "fraction",
+                    "statValue": "7.07",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 13,
+                    "percentileRank": 43.75,
+                    "percentileRankPer90": 43.75,
+                    "statFormat": "number",
+                    "statValue": "13",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 12,
+                    "percentileRank": 66.66666666666666,
+                    "percentileRankPer90": 48.95833333333333,
+                    "statFormat": "number",
+                    "statValue": "12",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 72.91666666666666,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "1069",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

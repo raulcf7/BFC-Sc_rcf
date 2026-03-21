@@ -1,0 +1,4075 @@
+{
+    "id": 1159237,
+    "name": "Pau Victor",
+    "birthDate": {
+        "utcTime": "2001-11-26T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2030-06-30T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 10264,
+        "teamName": "Braga",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#D9222A",
+            "colorAlternate": "#D9222A",
+            "colorAway": "#3C4A55",
+            "colorAwayAlternate": "#EECBB1"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Right Midfielder",
+                    "key": "rightmidfielder"
+                },
+                "strPosShort": {
+                    "label": "RM",
+                    "key": "rightmidfielder_short"
+                },
+                "occurences": 1,
+                "position": "72",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Attacking Midfielder",
+                    "key": "centerattackingmidfielder"
+                },
+                "strPosShort": {
+                    "label": "AM",
+                    "key": "centerattackingmidfielder_short"
+                },
+                "occurences": 2,
+                "position": "85",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.26,
+                    "ratio": 0.325
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Right Winger",
+                    "key": "rightwinger"
+                },
+                "strPosShort": {
+                    "label": "RW",
+                    "key": "rightwinger_short"
+                },
+                "occurences": 3,
+                "position": "103",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.26,
+                    "ratio": 0.3875
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Striker",
+                    "key": "striker"
+                },
+                "strPosShort": {
+                    "label": "ST",
+                    "key": "striker_short"
+                },
+                "occurences": 9,
+                "position": "104",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.1
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Left Winger",
+                    "key": "leftwinger"
+                },
+                "strPosShort": {
+                    "label": "LW",
+                    "key": "leftwinger_short"
+                },
+                "occurences": 1,
+                "position": "107",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            }
+        ],
+        "primaryPosition": {
+            "label": "Striker",
+            "key": "striker"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Attacking Midfielder",
+                "key": "centerattackingmidfielder"
+            },
+            {
+                "label": "Right Winger",
+                "key": "rightwinger"
+            }
+        ]
+    },
+    "injuryInformation": null,
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 184,
+                "key": null,
+                "fallback": "184 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 18,
+                "options": {},
+                "key": null,
+                "fallback": 18
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 24,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "24"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "right",
+                "fallback": "Right"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Spain"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "ESP"
+            },
+            "countryCode": "ESP"
+        },
+        {
+            "value": {
+                "numberValue": 12568251,
+                "key": null,
+                "fallback": "€12.6M"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1909008000000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2030-06-30T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 61,
+        "leagueName": "Liga Portugal",
+        "season": "2025/2026",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 3
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 0
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 12
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 16
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 1027
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 6.81
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 3
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": {
+        "playerTrophies": [
+            {
+                "ccode": "ESP",
+                "teamId": 8634,
+                "teamName": "Barcelona",
+                "tournaments": [
+                    {
+                        "ccode": "ESP",
+                        "leagueId": 87,
+                        "leagueName": "LaLiga",
+                        "seasonsWon": [
+                            "2024/2025"
+                        ],
+                        "seasonsRunnerUp": [
+                            "2023/2024"
+                        ]
+                    },
+                    {
+                        "ccode": "ESP",
+                        "leagueId": 138,
+                        "leagueName": "Copa del Rey",
+                        "seasonsWon": [
+                            "2024/2025"
+                        ],
+                        "seasonsRunnerUp": []
+                    },
+                    {
+                        "ccode": "ESP",
+                        "leagueId": 139,
+                        "leagueName": "Super Cup",
+                        "seasonsWon": [
+                            "2024/2025"
+                        ],
+                        "seasonsRunnerUp": [
+                            "2023/2024"
+                        ]
+                    }
+                ]
+            }
+        ],
+        "coachTrophies": []
+    },
+    "recentMatches": [
+        {
+            "teamId": 10264,
+            "teamName": "Braga",
+            "opponentTeamId": 1074320,
+            "opponentTeamName": "Estrela da Amadora",
+            "isHomeTeam": false,
+            "id": 4844313,
+            "matchDate": {
+                "utcTime": "2026-01-03T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/braga-vs-estrela-da-amadora/7i74yy9w#4844313",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10264,
+            "teamName": "Braga",
+            "opponentTeamId": 9772,
+            "opponentTeamName": "Benfica",
+            "isHomeTeam": true,
+            "id": 4844304,
+            "matchDate": {
+                "utcTime": "2025-12-28T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/benfica-vs-braga/3bikba#4844304",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 77,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10264,
+            "teamName": "Braga",
+            "opponentTeamId": 1800,
+            "opponentTeamName": "Caldas",
+            "isHomeTeam": false,
+            "id": 5074279,
+            "matchDate": {
+                "utcTime": "2025-12-23T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/caldas-vs-braga/17bvrs#5074279",
+            "leagueId": 186,
+            "leagueName": "Taca de Portugal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 24,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10264,
+            "teamName": "Braga",
+            "opponentTeamId": 7842,
+            "opponentTeamName": "Estoril",
+            "isHomeTeam": false,
+            "id": 4844295,
+            "matchDate": {
+                "utcTime": "2025-12-19T21:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/estoril-vs-braga/2pllld#4844295",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10264,
+            "teamName": "Braga",
+            "opponentTeamId": 1567,
+            "opponentTeamName": "Santa Clara",
+            "isHomeTeam": true,
+            "id": 4844280,
+            "matchDate": {
+                "utcTime": "2025-12-15T19:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/santa-clara-vs-braga/15o7j7#4844280",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 31,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10264,
+            "teamName": "Braga",
+            "opponentTeamId": 9831,
+            "opponentTeamName": "Nice",
+            "isHomeTeam": false,
+            "id": 4947877,
+            "matchDate": {
+                "utcTime": "2025-12-11T18:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/nice-vs-braga/3c7xuv#4947877",
+            "leagueId": 73,
+            "leagueName": "Europa League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 86,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10264,
+            "teamName": "Braga",
+            "opponentTeamId": 1634,
+            "opponentTeamName": "Famalicao",
+            "isHomeTeam": false,
+            "id": 4844277,
+            "matchDate": {
+                "utcTime": "2025-12-06T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/famalicao-vs-braga/1658z5#4844277",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 87,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.3",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 10264,
+            "teamName": "Braga",
+            "opponentTeamId": 158085,
+            "opponentTeamName": "Arouca",
+            "isHomeTeam": false,
+            "id": 4844260,
+            "matchDate": {
+                "utcTime": "2025-12-01T21:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/braga-vs-arouca/6id0bjs#4844260",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 4,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10264,
+            "teamName": "Braga",
+            "opponentTeamId": 8548,
+            "opponentTeamName": "Rangers",
+            "isHomeTeam": false,
+            "id": 4947789,
+            "matchDate": {
+                "utcTime": "2025-11-27T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/rangers-vs-braga/2xcy0a#4947789",
+            "leagueId": 73,
+            "leagueName": "Europa League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10264,
+            "teamName": "Braga",
+            "opponentTeamId": 10214,
+            "opponentTeamName": "Nacional",
+            "isHomeTeam": true,
+            "id": 5020865,
+            "matchDate": {
+                "utcTime": "2025-11-23T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/nacional-vs-braga/3guhi1#5020865",
+            "leagueId": 186,
+            "leagueName": "Taca de Portugal",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10264,
+            "teamName": "Braga",
+            "opponentTeamId": 8348,
+            "opponentTeamName": "Moreirense",
+            "isHomeTeam": true,
+            "id": 4844256,
+            "matchDate": {
+                "utcTime": "2025-11-09T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/moreirense-vs-braga/2v4q4e#4844256",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 70,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10264,
+            "teamName": "Braga",
+            "opponentTeamId": 9987,
+            "opponentTeamName": "Genk",
+            "isHomeTeam": true,
+            "id": 4947815,
+            "matchDate": {
+                "utcTime": "2025-11-06T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/genk-vs-braga/3e3e9p#4947815",
+            "leagueId": 73,
+            "leagueName": "Europa League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 4,
+            "minutesPlayed": 13,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10264,
+            "teamName": "Braga",
+            "opponentTeamId": 9773,
+            "opponentTeamName": "FC Porto",
+            "isHomeTeam": false,
+            "id": 4844249,
+            "matchDate": {
+                "utcTime": "2025-11-02T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-porto-vs-braga/3bizrw#4844249",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 62,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10264,
+            "teamName": "Braga",
+            "opponentTeamId": 1567,
+            "opponentTeamName": "Santa Clara",
+            "isHomeTeam": true,
+            "id": 4847932,
+            "matchDate": {
+                "utcTime": "2025-10-29T20:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/santa-clara-vs-braga/15o7j7#4847932",
+            "leagueId": 187,
+            "leagueName": "League Cup",
+            "stage": "1/4",
+            "homeScore": 5,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 1,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.7",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 10264,
+            "teamName": "Braga",
+            "opponentTeamId": 212821,
+            "opponentTeamName": "Casa Pia AC",
+            "isHomeTeam": true,
+            "id": 4844238,
+            "matchDate": {
+                "utcTime": "2025-10-26T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/braga-vs-casa-pia-ac/bfj5tts#4844238",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10264,
+            "teamName": "Braga",
+            "opponentTeamId": 8687,
+            "opponentTeamName": "FK Crvena Zvezda",
+            "isHomeTeam": true,
+            "id": 4947813,
+            "matchDate": {
+                "utcTime": "2025-10-23T18:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/fk-crvena-zvezda-vs-braga/2yx79n#4947813",
+            "leagueId": 73,
+            "leagueName": "Europa League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 24,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10264,
+            "teamName": "Braga",
+            "opponentTeamId": 7824,
+            "opponentTeamName": "Braganca",
+            "isHomeTeam": false,
+            "id": 4979792,
+            "matchDate": {
+                "utcTime": "2025-10-18T16:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/braganca-vs-braga/2pem84#4979792",
+            "leagueId": 186,
+            "leagueName": "Taca de Portugal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10264,
+            "teamName": "Braga",
+            "opponentTeamId": 9768,
+            "opponentTeamName": "Sporting CP",
+            "isHomeTeam": false,
+            "id": 4844231,
+            "matchDate": {
+                "utcTime": "2025-10-05T20:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/sporting-cp-vs-braga/3bguh4#4844231",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10264,
+            "teamName": "Braga",
+            "opponentTeamId": 9925,
+            "opponentTeamName": "Celtic",
+            "isHomeTeam": false,
+            "id": 4947837,
+            "matchDate": {
+                "utcTime": "2025-10-02T18:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/celtic-vs-braga/3dcivs#4947837",
+            "leagueId": 73,
+            "leagueName": "Europa League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 71,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10264,
+            "teamName": "Braga",
+            "opponentTeamId": 10214,
+            "opponentTeamName": "Nacional",
+            "isHomeTeam": true,
+            "id": 4844220,
+            "matchDate": {
+                "utcTime": "2025-09-28T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/nacional-vs-braga/3guhi1#4844220",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 22,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10264,
+            "teamName": "Braga",
+            "opponentTeamId": 10235,
+            "opponentTeamName": "Feyenoord",
+            "isHomeTeam": true,
+            "id": 4947812,
+            "matchDate": {
+                "utcTime": "2025-09-24T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/feyenoord-vs-braga/3h3phy#4947812",
+            "leagueId": 73,
+            "leagueName": "Europa League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 19,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10264,
+            "teamName": "Braga",
+            "opponentTeamId": 7844,
+            "opponentTeamName": "Vitoria de Guimaraes",
+            "isHomeTeam": false,
+            "id": 4844214,
+            "matchDate": {
+                "utcTime": "2025-09-20T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/vitoria-de-guimaraes-vs-braga/2pmdje#4844214",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 11,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10264,
+            "teamName": "Braga",
+            "opponentTeamId": 9764,
+            "opponentTeamName": "Gil Vicente",
+            "isHomeTeam": true,
+            "id": 4844202,
+            "matchDate": {
+                "utcTime": "2025-09-14T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/gil-vicente-vs-braga/3bf4ne#4844202",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10264,
+            "teamName": "Braga",
+            "opponentTeamId": 7841,
+            "opponentTeamName": "Rio Ave",
+            "isHomeTeam": false,
+            "id": 4844196,
+            "matchDate": {
+                "utcTime": "2025-08-31T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/rio-ave-vs-braga/2pl7me#4844196",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10264,
+            "teamName": "Braga",
+            "opponentTeamId": 545012,
+            "opponentTeamName": "Lincoln Red Imps FC",
+            "isHomeTeam": true,
+            "id": 4912270,
+            "matchDate": {
+                "utcTime": "2025-08-28T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/braga-vs-lincoln-red-imps-fc/1ytms05e#4912270",
+            "leagueId": 10613,
+            "leagueName": "Europa League Qualification",
+            "stage": "final",
+            "homeScore": 5,
+            "awayScore": 1,
+            "minutesPlayed": 24,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10264,
+            "teamName": "Braga",
+            "opponentTeamId": 1889,
+            "opponentTeamName": "AVS Futebol SAD",
+            "isHomeTeam": true,
+            "id": 4844183,
+            "matchDate": {
+                "utcTime": "2025-08-24T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/avs-futebol-sad-vs-braga/17yzee#4844183",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 79,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10264,
+            "teamName": "Braga",
+            "opponentTeamId": 545012,
+            "opponentTeamName": "Lincoln Red Imps FC",
+            "isHomeTeam": false,
+            "id": 4912258,
+            "matchDate": {
+                "utcTime": "2025-08-21T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/braga-vs-lincoln-red-imps-fc/1ytms05e#4912258",
+            "leagueId": 10613,
+            "leagueName": "Europa League Qualification",
+            "stage": "final",
+            "homeScore": 0,
+            "awayScore": 4,
+            "minutesPlayed": 25,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10264,
+            "teamName": "Braga",
+            "opponentTeamId": 9780,
+            "opponentTeamName": "Alverca",
+            "isHomeTeam": false,
+            "id": 4844171,
+            "matchDate": {
+                "utcTime": "2025-08-17T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/alverca-vs-braga/3bm00y#4844171",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 83,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10264,
+            "teamName": "Braga",
+            "opponentTeamId": 9731,
+            "opponentTeamName": "CFR Cluj",
+            "isHomeTeam": true,
+            "id": 4885176,
+            "matchDate": {
+                "utcTime": "2025-08-14T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/cfr-cluj-vs-braga/3b0z25#4885176",
+            "leagueId": 10613,
+            "leagueName": "Europa League Qualification",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 18,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10264,
+            "teamName": "Braga",
+            "opponentTeamId": 188163,
+            "opponentTeamName": "Tondela",
+            "isHomeTeam": true,
+            "id": 4844162,
+            "matchDate": {
+                "utcTime": "2025-08-10T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/braga-vs-tondela/91l3471#4844162",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 55,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10264,
+            "teamName": "Braga",
+            "opponentTeamId": 9731,
+            "opponentTeamName": "CFR Cluj",
+            "isHomeTeam": false,
+            "id": 4885175,
+            "matchDate": {
+                "utcTime": "2025-08-07T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/cfr-cluj-vs-braga/3b0z25#4885175",
+            "leagueId": 10613,
+            "leagueName": "Europa League Qualification",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 9,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8634,
+            "teamName": "Barcelona",
+            "opponentTeamId": 8315,
+            "opponentTeamName": "Athletic Club",
+            "isHomeTeam": false,
+            "id": 4507126,
+            "matchDate": {
+                "utcTime": "2025-05-25T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/athletic-club-vs-barcelona/2diy4x#4507126",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 1,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8634,
+            "teamName": "Barcelona",
+            "opponentTeamId": 10205,
+            "opponentTeamName": "Villarreal",
+            "isHomeTeam": true,
+            "id": 4507117,
+            "matchDate": {
+                "utcTime": "2025-05-18T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/barcelona-vs-villarreal/2xnua6#4507117",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 3,
+            "minutesPlayed": 16,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8634,
+            "teamName": "Barcelona",
+            "opponentTeamId": 8558,
+            "opponentTeamName": "Espanyol",
+            "isHomeTeam": false,
+            "id": 4507107,
+            "matchDate": {
+                "utcTime": "2025-05-15T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/espanyol-vs-barcelona/2fzuy6#4507107",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8634,
+            "teamName": "Barcelona",
+            "opponentTeamId": 8633,
+            "opponentTeamName": "Real Madrid",
+            "isHomeTeam": true,
+            "id": 4507097,
+            "matchDate": {
+                "utcTime": "2025-05-11T16:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/real-madrid-vs-barcelona/2grk20#4507097",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 3,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8634,
+            "teamName": "Barcelona",
+            "opponentTeamId": 8636,
+            "opponentTeamName": "Inter",
+            "isHomeTeam": false,
+            "id": 4737578,
+            "matchDate": {
+                "utcTime": "2025-05-06T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/barcelona-vs-inter/2gso15#4737578",
+            "leagueId": 42,
+            "leagueName": "Champions League Final Stage",
+            "stage": "1/2",
+            "homeScore": 4,
+            "awayScore": 3,
+            "minutesPlayed": 15,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8634,
+            "teamName": "Barcelona",
+            "opponentTeamId": 10281,
+            "opponentTeamName": "Real Valladolid",
+            "isHomeTeam": false,
+            "id": 4507091,
+            "matchDate": {
+                "utcTime": "2025-05-03T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/barcelona-vs-real-valladolid/2yilao#4507091",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 62,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8634,
+            "teamName": "Barcelona",
+            "opponentTeamId": 8636,
+            "opponentTeamName": "Inter",
+            "isHomeTeam": true,
+            "id": 4737576,
+            "matchDate": {
+                "utcTime": "2025-04-30T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/barcelona-vs-inter/2gso15#4737576",
+            "leagueId": 42,
+            "leagueName": "Champions League Final Stage",
+            "stage": "1/2",
+            "homeScore": 3,
+            "awayScore": 3,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8634,
+            "teamName": "Barcelona",
+            "opponentTeamId": 8633,
+            "opponentTeamName": "Real Madrid",
+            "isHomeTeam": true,
+            "id": 4731604,
+            "matchDate": {
+                "utcTime": "2025-04-26T22:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/real-madrid-vs-barcelona/2grk20#4731604",
+            "leagueId": 138,
+            "leagueName": "Copa del Rey",
+            "stage": "final",
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 5,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8634,
+            "teamName": "Barcelona",
+            "opponentTeamId": 8661,
+            "opponentTeamName": "Mallorca",
+            "isHomeTeam": true,
+            "id": 4507078,
+            "matchDate": {
+                "utcTime": "2025-04-22T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/barcelona-vs-mallorca/2h1xfx#4507078",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 13,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8634,
+            "teamName": "Barcelona",
+            "opponentTeamId": 9910,
+            "opponentTeamName": "Celta Vigo",
+            "isHomeTeam": true,
+            "id": 4507066,
+            "matchDate": {
+                "utcTime": "2025-04-19T16:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/barcelona-vs-celta-vigo/2udoj2#4507066",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 3,
+            "minutesPlayed": 2,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8634,
+            "teamName": "Barcelona",
+            "opponentTeamId": 9789,
+            "opponentTeamName": "Borussia Dortmund",
+            "isHomeTeam": false,
+            "id": 4737573,
+            "matchDate": {
+                "utcTime": "2025-04-15T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/barcelona-vs-borussia-dortmund/2t1qox#4737573",
+            "leagueId": 42,
+            "leagueName": "Champions League Final Stage",
+            "stage": "1/4",
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8634,
+            "teamName": "Barcelona",
+            "opponentTeamId": 7854,
+            "opponentTeamName": "Leganes",
+            "isHomeTeam": false,
+            "id": 4507060,
+            "matchDate": {
+                "utcTime": "2025-04-12T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/leganes-vs-barcelona/28xr0u#4507060",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8634,
+            "teamName": "Barcelona",
+            "opponentTeamId": 9789,
+            "opponentTeamName": "Borussia Dortmund",
+            "isHomeTeam": true,
+            "id": 4737569,
+            "matchDate": {
+                "utcTime": "2025-04-09T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/barcelona-vs-borussia-dortmund/2t1qox#4737569",
+            "leagueId": 42,
+            "leagueName": "Champions League Final Stage",
+            "stage": "1/4",
+            "homeScore": 4,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8634,
+            "teamName": "Barcelona",
+            "opponentTeamId": 8603,
+            "opponentTeamName": "Real Betis",
+            "isHomeTeam": true,
+            "id": 4507045,
+            "matchDate": {
+                "utcTime": "2025-04-05T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/real-betis-vs-barcelona/2gggox#4507045",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8634,
+            "teamName": "Barcelona",
+            "opponentTeamId": 9906,
+            "opponentTeamName": "Atletico Madrid",
+            "isHomeTeam": false,
+            "id": 4731571,
+            "matchDate": {
+                "utcTime": "2025-04-02T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/barcelona-vs-atletico-madrid/2uc3ao#4731571",
+            "leagueId": 138,
+            "leagueName": "Copa del Rey",
+            "stage": "1/2",
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8634,
+            "teamName": "Barcelona",
+            "opponentTeamId": 7732,
+            "opponentTeamName": "Girona",
+            "isHomeTeam": true,
+            "id": 4507036,
+            "matchDate": {
+                "utcTime": "2025-03-30T16:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-barcelona/27qslv#4507036",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8634,
+            "teamName": "Barcelona",
+            "opponentTeamId": 8371,
+            "opponentTeamName": "Osasuna",
+            "isHomeTeam": true,
+            "id": 4507016,
+            "matchDate": {
+                "utcTime": "2025-03-27T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/osasuna-vs-barcelona/2e3bqd#4507016",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 6,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8634,
+            "teamName": "Barcelona",
+            "opponentTeamId": 9906,
+            "opponentTeamName": "Atletico Madrid",
+            "isHomeTeam": false,
+            "id": 4507025,
+            "matchDate": {
+                "utcTime": "2025-03-16T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/barcelona-vs-atletico-madrid/2uc3ao#4507025",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 4,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8634,
+            "teamName": "Barcelona",
+            "opponentTeamId": 9772,
+            "opponentTeamName": "Benfica",
+            "isHomeTeam": true,
+            "id": 4737563,
+            "matchDate": {
+                "utcTime": "2025-03-11T18:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/barcelona-vs-benfica/2sv14h#4737563",
+            "leagueId": 42,
+            "leagueName": "Champions League Final Stage",
+            "stage": "1/8",
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8634,
+            "teamName": "Barcelona",
+            "opponentTeamId": 9772,
+            "opponentTeamName": "Benfica",
+            "isHomeTeam": false,
+            "id": 4737555,
+            "matchDate": {
+                "utcTime": "2025-03-05T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/barcelona-vs-benfica/2sv14h#4737555",
+            "leagueId": 42,
+            "leagueName": "Champions League Final Stage",
+            "stage": "1/8",
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8634,
+            "teamName": "Barcelona",
+            "opponentTeamId": 8560,
+            "opponentTeamName": "Real Sociedad",
+            "isHomeTeam": true,
+            "id": 4507005,
+            "matchDate": {
+                "utcTime": "2025-03-02T16:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/real-sociedad-vs-barcelona/2g0lhd#4507005",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8634,
+            "teamName": "Barcelona",
+            "opponentTeamId": 9906,
+            "opponentTeamName": "Atletico Madrid",
+            "isHomeTeam": true,
+            "id": 4731569,
+            "matchDate": {
+                "utcTime": "2025-02-25T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/barcelona-vs-atletico-madrid/2uc3ao#4731569",
+            "leagueId": 138,
+            "leagueName": "Copa del Rey",
+            "stage": "1/2",
+            "homeScore": 4,
+            "awayScore": 4,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8634,
+            "teamName": "Barcelona",
+            "opponentTeamId": 8306,
+            "opponentTeamName": "Las Palmas",
+            "isHomeTeam": false,
+            "id": 4507000,
+            "matchDate": {
+                "utcTime": "2025-02-22T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/las-palmas-vs-barcelona/2dfogo#4507000",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8634,
+            "teamName": "Barcelona",
+            "opponentTeamId": 8370,
+            "opponentTeamName": "Rayo Vallecano",
+            "isHomeTeam": true,
+            "id": 4506986,
+            "matchDate": {
+                "utcTime": "2025-02-17T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/rayo-vallecano-vs-barcelona/2e2ym0#4506986",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8634,
+            "teamName": "Barcelona",
+            "opponentTeamId": 8302,
+            "opponentTeamName": "Sevilla",
+            "isHomeTeam": false,
+            "id": 4506981,
+            "matchDate": {
+                "utcTime": "2025-02-09T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sevilla-vs-barcelona/2de86m#4506981",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 4,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8634,
+            "teamName": "Barcelona",
+            "opponentTeamId": 10267,
+            "opponentTeamName": "Valencia",
+            "isHomeTeam": false,
+            "id": 4717295,
+            "matchDate": {
+                "utcTime": "2025-02-06T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/barcelona-vs-valencia/2ycx1d#4717295",
+            "leagueId": 138,
+            "leagueName": "Copa del Rey",
+            "stage": "1/4",
+            "homeScore": 0,
+            "awayScore": 5,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8634,
+            "teamName": "Barcelona",
+            "opponentTeamId": 9866,
+            "opponentTeamName": "Deportivo Alaves",
+            "isHomeTeam": true,
+            "id": 4506974,
+            "matchDate": {
+                "utcTime": "2025-02-02T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/barcelona-vs-deportivo-alaves/2tw7n8#4506974",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 1,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8634,
+            "teamName": "Barcelona",
+            "opponentTeamId": 8524,
+            "opponentTeamName": "Atalanta",
+            "isHomeTeam": true,
+            "id": 4621536,
+            "matchDate": {
+                "utcTime": "2025-01-29T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/atalanta-vs-barcelona/2fnccv#4621536",
+            "leagueId": 42,
+            "leagueName": "Champions League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 1,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8634,
+            "teamName": "Barcelona",
+            "opponentTeamId": 10267,
+            "opponentTeamName": "Valencia",
+            "isHomeTeam": true,
+            "id": 4506957,
+            "matchDate": {
+                "utcTime": "2025-01-26T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/barcelona-vs-valencia/2ycx1d#4506957",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 7,
+            "awayScore": 1,
+            "minutesPlayed": 19,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8634,
+            "teamName": "Barcelona",
+            "opponentTeamId": 9772,
+            "opponentTeamName": "Benfica",
+            "isHomeTeam": false,
+            "id": 4621537,
+            "matchDate": {
+                "utcTime": "2025-01-21T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/barcelona-vs-benfica/2sv14h#4621537",
+            "leagueId": 42,
+            "leagueName": "Champions League",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 5,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8634,
+            "teamName": "Barcelona",
+            "opponentTeamId": 8305,
+            "opponentTeamName": "Getafe",
+            "isHomeTeam": false,
+            "id": 4506950,
+            "matchDate": {
+                "utcTime": "2025-01-18T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/getafe-vs-barcelona/2dfbe4#4506950",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8634,
+            "teamName": "Barcelona",
+            "opponentTeamId": 8603,
+            "opponentTeamName": "Real Betis",
+            "isHomeTeam": true,
+            "id": 4707274,
+            "matchDate": {
+                "utcTime": "2025-01-15T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/real-betis-vs-barcelona/2gggox#4707274",
+            "leagueId": 138,
+            "leagueName": "Copa del Rey",
+            "stage": "1/8",
+            "homeScore": 5,
+            "awayScore": 1,
+            "minutesPlayed": 18,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8634,
+            "teamName": "Barcelona",
+            "opponentTeamId": 8633,
+            "opponentTeamName": "Real Madrid",
+            "isHomeTeam": false,
+            "id": 4582241,
+            "matchDate": {
+                "utcTime": "2025-01-12T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/real-madrid-vs-barcelona/2grk20#4582241",
+            "leagueId": 139,
+            "leagueName": "Super Cup",
+            "stage": "final",
+            "homeScore": 2,
+            "awayScore": 5,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 1159237,
+                        "teamId": 10264,
+                        "team": "Braga",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2025-07-25T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "29",
+                        "goals": "7",
+                        "assists": "1",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1159237,
+                        "teamId": 8634,
+                        "team": "Barcelona",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2024-07-24T00:00:00",
+                        "endDate": "2025-07-25T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "29",
+                        "goals": "2",
+                        "assists": "1",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1159237,
+                        "teamId": 7732,
+                        "team": "Girona",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        },
+                        "startDate": "2024-07-01T00:00:00",
+                        "endDate": "2024-07-24T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1159237,
+                        "teamId": 8634,
+                        "team": "Barcelona",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2023-10-07T00:00:00",
+                        "endDate": "2024-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1159237,
+                        "teamId": 161774,
+                        "team": "Barca Atletic",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2023-08-17T00:00:00",
+                        "endDate": "2024-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "39",
+                        "goals": "20",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1159237,
+                        "teamId": 4033,
+                        "team": "Sabadell",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2022-08-29T00:00:00",
+                        "endDate": "2023-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "36",
+                        "goals": "7",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1159237,
+                        "teamId": -1,
+                        "team": "Girona FC II",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2020-07-01T00:00:00",
+                        "endDate": "2022-08-29T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "48",
+                        "goals": "14",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1159237,
+                        "teamId": 7732,
+                        "team": "Girona",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2020-06-12T00:00:00",
+                        "endDate": "2022-08-29T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "11",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "29",
+                        "goals": "7",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 61,
+                                "leagueName": "Liga Portugal",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27181,
+                                "goals": "3",
+                                "assists": "0",
+                                "appearances": "16",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 73,
+                                "leagueName": "Europa League",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 28190,
+                                "goals": "3",
+                                "assists": "0",
+                                "appearances": "9",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Taça de Portugal",
+                                "seasonName": "2025/2026",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Taça da Liga",
+                                "seasonName": "2025/2026",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 10264,
+                        "team": "Braga",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "29",
+                        "goals": "2",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.4"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 87,
+                                "leagueName": "LaLiga",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23686,
+                                "goals": "2",
+                                "assists": "1",
+                                "appearances": "21",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 138,
+                                "leagueName": "Copa del Rey",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 24269,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "6.2"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 42,
+                                "leagueName": "Champions League",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 24110,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": "6.0"
+                                }
+                            }
+                        ],
+                        "teamId": 8634,
+                        "team": "Barcelona",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "39",
+                        "goals": "20",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Primera División RFEF",
+                                "seasonName": "2023/2024",
+                                "tournamentId": -1,
+                                "goals": "20",
+                                "assists": "undefined",
+                                "appearances": "39",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 161774,
+                        "team": "Barca Atletic",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "36",
+                        "goals": "7",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Primera División RFEF",
+                                "seasonName": "2022/2023",
+                                "tournamentId": -1,
+                                "goals": "7",
+                                "assists": "undefined",
+                                "appearances": "36",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 4033,
+                        "team": "Sabadell",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2021/2022",
+                        "appearances": "33",
+                        "goals": "8",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Tercera División RFEF",
+                                "seasonName": "2021/2022",
+                                "tournamentId": -1,
+                                "goals": "8",
+                                "assists": "undefined",
+                                "appearances": "33",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": -1,
+                        "team": "Girona FC II",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2020/2021",
+                        "appearances": "15",
+                        "goals": "6",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Tercera División RFEF",
+                                "seasonName": "2020/2021",
+                                "tournamentId": -1,
+                                "goals": "6",
+                                "assists": "undefined",
+                                "appearances": "15",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": -1,
+                        "team": "Girona FC II",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2020/2021",
+                        "appearances": "10",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.1"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 140,
+                                "leagueName": "LaLiga2",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15586,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "7",
+                                "rating": {
+                                    "rating": "6.0"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 138,
+                                "leagueName": "Copa del Rey",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15839,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "6.4"
+                                }
+                            }
+                        ],
+                        "teamId": 7732,
+                        "team": "Girona",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2019/2020",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.0"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 140,
+                                "leagueName": "LaLiga2",
+                                "seasonName": "2019/2020",
+                                "tournamentId": 14186,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.0"
+                                }
+                            }
+                        ],
+                        "teamId": 7732,
+                        "team": "Girona",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_forwards",
+        "title": "Stats compared to other forwards",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.31
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.16
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.6
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.6
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.47
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.95
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "pau-victor",
+        "pageurl": "/players/1159237/pau-victor",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Pau Victor?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Pau Victor is 24 years old. Born on Mon Nov 26 2001."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Pau Victor?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Pau Victor is 184 cm tall. Or 6 ft 0.4 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Pau Victor born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Pau Victor was born Mon Nov 26 2001 and is now 24 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Pau Victor's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Pau Victor's preferred foot is right."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Pau Victor's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Pau Victor's transfer value is estimated to be around €12.6M."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Pau Victor from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Pau Victor is from Spain."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Pau Victor scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Pau Victor has scored 3 goals in the Liga Portugal."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Pau Victor",
+            "birthDate": "2001-11-26T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/1159237/pau-victor",
+            "nationality": {
+                "@type": "Country",
+                "name": "Spain"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Braga"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "184"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "76"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Liga Portugal 2025/2026",
+                    "item": "https://www.fotmob.com/leagues/61/overview/liga-portugal-20252026"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Braga",
+                    "item": "https://www.fotmob.com/teams/10264/overview/braga"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Pau Victor",
+                    "item": "https://www.fotmob.com/leagues/1159237/overview/pau-victor"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025/2026",
+            "tournaments": [
+                {
+                    "name": "Liga Portugal",
+                    "tournamentId": 61,
+                    "entryId": "0-0"
+                },
+                {
+                    "name": "League Cup",
+                    "tournamentId": 187,
+                    "entryId": "0-1"
+                },
+                {
+                    "name": "Taca de Portugal",
+                    "tournamentId": 186,
+                    "entryId": "0-2"
+                },
+                {
+                    "name": "Europa League",
+                    "tournamentId": 73,
+                    "entryId": "0-3"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024/2025",
+            "tournaments": [
+                {
+                    "name": "LaLiga",
+                    "tournamentId": 87,
+                    "entryId": "1-0"
+                },
+                {
+                    "name": "Copa del Rey",
+                    "tournamentId": 138,
+                    "entryId": "1-1"
+                },
+                {
+                    "name": "Champions League",
+                    "tournamentId": 42,
+                    "entryId": "1-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023/2024",
+            "tournaments": [
+                {
+                    "name": "Primera Federacion - Group 1",
+                    "tournamentId": 8968,
+                    "entryId": "2-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022/2023",
+            "tournaments": [
+                {
+                    "name": "Primera Federacion - Group 2",
+                    "tournamentId": 8968,
+                    "entryId": "3-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2020/2021",
+            "tournaments": [
+                {
+                    "name": "LaLiga2",
+                    "tournamentId": 140,
+                    "entryId": "4-0"
+                },
+                {
+                    "name": "Copa del Rey",
+                    "tournamentId": 138,
+                    "entryId": "4-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2019/2020",
+            "tournaments": [
+                {
+                    "name": "LaLiga2",
+                    "tournamentId": 140,
+                    "entryId": "5-0"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2833982983,
+                "playerName": "Pau Victor",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10264,
+                "playerId": 1159237,
+                "x": 94.1929824545,
+                "y": 30.95,
+                "min": 37,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 35.83,
+                "goalCrossedZ": 0.160526315,
+                "expectedGoals": 0.52690201997757,
+                "expectedGoalsOnTarget": 0.694063127040863,
+                "onGoalShot": {
+                    "x": 0.515873015873016,
+                    "y": 0.0424672791005291,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10264,
+                "awayTeamId": 188163,
+                "homeTeamName": "Braga",
+                "awayTeamName": "Tondela",
+                "homeScore": 3,
+                "awayScore": 0,
+                "matchId": 4844162,
+                "matchDate": "2025-08-10T19:30:00Z",
+                "teamColor": "#D9222A",
+                "teamColorDark": "#D9222A"
+            },
+            {
+                "id": 2839393699,
+                "playerName": "Pau Victor",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10264,
+                "playerId": 1159237,
+                "x": 92.7,
+                "y": 27.278333333,
+                "min": 11,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 38.368333335,
+                "goalCrossedZ": 0.2696842092,
+                "expectedGoals": 0.126995056867599,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.0617361791141792,
+                    "zoomRatio": 0.865318580364243
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10264,
+                "awayTeamId": 1889,
+                "homeTeamName": "Braga",
+                "awayTeamName": "AVS Futebol SAD",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4844183,
+                "matchDate": "2025-08-24T19:30:00Z",
+                "teamColor": "#D9222A",
+                "teamColorDark": "#D9222A"
+            },
+            {
+                "id": 2839413633,
+                "playerName": "Pau Victor",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10264,
+                "playerId": 1159237,
+                "x": 83.6111650488,
+                "y": 39.376904763,
+                "min": 36,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 85.6014705876,
+                "blockedY": 38.368333335,
+                "goalCrossedY": 30.56875,
+                "goalCrossedZ": 1.60526315,
+                "expectedGoals": 0.0253866799175739,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.9077380952381,
+                    "y": 0.424672791005291,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10264,
+                "awayTeamId": 1889,
+                "homeTeamName": "Braga",
+                "awayTeamName": "AVS Futebol SAD",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4844183,
+                "matchDate": "2025-08-24T19:30:00Z",
+                "teamColor": "#D9222A",
+                "teamColorDark": "#D9222A"
+            },
+            {
+                "id": 2839441899,
+                "playerName": "Pau Victor",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10264,
+                "playerId": 1159237,
+                "x": 90.7,
+                "y": 23.9992356735,
+                "min": 52,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 44.2109554094,
+                "goalCrossedZ": 4.341379316,
+                "expectedGoals": 0.0328817367553711,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.425168766480305,
+                    "zoomRatio": 0.370190628442095
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10264,
+                "awayTeamId": 1889,
+                "homeTeamName": "Braga",
+                "awayTeamName": "AVS Futebol SAD",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4844183,
+                "matchDate": "2025-08-24T19:30:00Z",
+                "teamColor": "#D9222A",
+                "teamColorDark": "#D9222A"
+            },
+            {
+                "id": 2839454079,
+                "playerName": "Pau Victor",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10264,
+                "playerId": 1159237,
+                "x": 100.3534482762,
+                "y": 45.3319745182,
+                "min": 76,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 104.051724138,
+                "blockedY": 37.58375,
+                "goalCrossedY": 34,
+                "goalCrossedZ": 1.1814736784,
+                "expectedGoals": 0.0610787495970726,
+                "expectedGoalsOnTarget": 0.063744343817234,
+                "onGoalShot": {
+                    "x": 1,
+                    "y": 0.312559174179894,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10264,
+                "awayTeamId": 1889,
+                "homeTeamName": "Braga",
+                "awayTeamName": "AVS Futebol SAD",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4844183,
+                "matchDate": "2025-08-24T19:30:00Z",
+                "teamColor": "#D9222A",
+                "teamColorDark": "#D9222A"
+            },
+            {
+                "id": 2842332057,
+                "playerName": "Pau Victor",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10264,
+                "playerId": 1159237,
+                "x": 82.4849514568,
+                "y": 27.278333333,
+                "min": 53,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 25.7071875,
+                "goalCrossedZ": 3.0118620704,
+                "expectedGoals": 0.0362116098403931,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.363189457183555,
+                    "zoomRatio": 0.455816407280401
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 7841,
+                "awayTeamId": 10264,
+                "homeTeamName": "Rio Ave",
+                "awayTeamName": "Braga",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4844196,
+                "matchDate": "2025-08-31T19:30:00Z",
+                "teamColor": "#D9222A",
+                "teamColorDark": "#D9222A"
+            },
+            {
+                "id": 2842349843,
+                "playerName": "Pau Victor",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10264,
+                "playerId": 1159237,
+                "x": 91.4,
+                "y": 30.7975,
+                "min": 80,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 93.2,
+                "blockedY": 31.1025,
+                "goalCrossedY": 33.2375,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0760935619473457,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.20171957671958,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 7841,
+                "awayTeamId": 10264,
+                "homeTeamName": "Rio Ave",
+                "awayTeamName": "Braga",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4844196,
+                "matchDate": "2025-08-31T19:30:00Z",
+                "teamColor": "#D9222A",
+                "teamColorDark": "#D9222A"
+            },
+            {
+                "id": 2842352505,
+                "playerName": "Pau Victor",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10264,
+                "playerId": 1159237,
+                "x": 94.4824561388,
+                "y": 47.4338853472,
+                "min": 86,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 28.791190475,
+                "goalCrossedZ": 2.407894725,
+                "expectedGoals": 0.0602189600467682,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.462273522086604,
+                    "zoomRatio": 0.725693650700349
+                },
+                "box": "InsideBox",
+                "homeTeamId": 7841,
+                "awayTeamId": 10264,
+                "homeTeamName": "Rio Ave",
+                "awayTeamName": "Braga",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4844196,
+                "matchDate": "2025-08-31T19:30:00Z",
+                "teamColor": "#D9222A",
+                "teamColorDark": "#D9222A"
+            },
+            {
+                "id": 2846644405,
+                "playerName": "Pau Victor",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "ThrowInSetPiece",
+                "teamId": 10264,
+                "playerId": 1159237,
+                "x": 96.2192982446,
+                "y": 35.75375,
+                "min": 12,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.9568965518,
+                "blockedY": 34,
+                "goalCrossedY": 35.29625,
+                "goalCrossedZ": 1.5025263084,
+                "expectedGoals": 0.0894084945321083,
+                "expectedGoalsOnTarget": 0.386346399784088,
+                "onGoalShot": {
+                    "x": 0.657076719576718,
+                    "y": 0.397493732380952,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10264,
+                "awayTeamId": 9764,
+                "homeTeamName": "Braga",
+                "awayTeamName": "Gil Vicente",
+                "homeScore": 0,
+                "awayScore": 1,
+                "matchId": 4844202,
+                "matchDate": "2025-09-14T19:30:00Z",
+                "teamColor": "#D9222A",
+                "teamColorDark": "#D9222A"
+            },
+            {
+                "id": 2872000873,
+                "playerName": "Pau Victor",
+                "eventType": "Miss",
+                "shotType": "Header",
+                "situation": "SetPiece",
+                "teamId": 10264,
+                "playerId": 1159237,
+                "x": 96.8947368413,
+                "y": 25.7071875,
+                "min": 58,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 28.707142856,
+                "goalCrossedZ": 5.427586216,
+                "expectedGoals": 0.0392788164317608,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.66043732093526,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.471664548128847
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10264,
+                "awayTeamId": 8348,
+                "homeTeamName": "Braga",
+                "awayTeamName": "Moreirense",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4844256,
+                "matchDate": "2025-11-09T20:30:00Z",
+                "teamColor": "#D9222A",
+                "teamColorDark": "#D9222A"
+            },
+            {
+                "id": 2872009535,
+                "playerName": "Pau Victor",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FastBreak",
+                "teamId": 10264,
+                "playerId": 1159237,
+                "x": 91.1,
+                "y": 34.99125,
+                "min": 79,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 93.4,
+                "blockedY": 34.83875,
+                "goalCrossedY": 33.92375,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.163369998335838,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.02017195767196,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10264,
+                "awayTeamId": 8348,
+                "homeTeamName": "Braga",
+                "awayTeamName": "Moreirense",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4844256,
+                "matchDate": "2025-11-09T20:30:00Z",
+                "teamColor": "#D9222A",
+                "teamColorDark": "#D9222A"
+            },
+            {
+                "id": 2879078719,
+                "playerName": "Pau Victor",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10264,
+                "playerId": 1159237,
+                "x": 85.279411764,
+                "y": 35.14375,
+                "min": 44,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 28.959285713,
+                "goalCrossedZ": 1.60526315,
+                "expectedGoals": 0.0611803568899632,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.3184594600293,
+                    "zoomRatio": 0.749893722353719
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 158085,
+                "awayTeamId": 10264,
+                "homeTeamName": "Arouca",
+                "awayTeamName": "Braga",
+                "homeScore": 0,
+                "awayScore": 4,
+                "matchId": 4844260,
+                "matchDate": "2025-12-01T20:15:00Z",
+                "teamColor": "#D9222A",
+                "teamColorDark": "#D9222A"
+            },
+            {
+                "id": 2879087507,
+                "playerName": "Pau Victor",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 10264,
+                "playerId": 1159237,
+                "x": 86.4602941172,
+                "y": 32.55125,
+                "min": 58,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.2931034484,
+                "blockedY": 33.61875,
+                "goalCrossedY": 33.61875,
+                "goalCrossedZ": 1.7465263072,
+                "expectedGoals": 0.0469453074038029,
+                "expectedGoalsOnTarget": 0.174104258418083,
+                "onGoalShot": {
+                    "x": 1.10085978835979,
+                    "y": 0.462043996613757,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 158085,
+                "awayTeamId": 10264,
+                "homeTeamName": "Arouca",
+                "awayTeamName": "Braga",
+                "homeScore": 0,
+                "awayScore": 4,
+                "matchId": 4844260,
+                "matchDate": "2025-12-01T20:15:00Z",
+                "teamColor": "#D9222A",
+                "teamColorDark": "#D9222A"
+            },
+            {
+                "id": 2880717743,
+                "playerName": "Pau Victor",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 10264,
+                "playerId": 1159237,
+                "x": 94.4824561388,
+                "y": 43.3001273835,
+                "min": 59,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 102.2500000002,
+                "blockedY": 36.8975,
+                "goalCrossedY": 33.00875,
+                "goalCrossedZ": 1.2585263096,
+                "expectedGoals": 0.176206305623054,
+                "expectedGoalsOnTarget": 0.180704206228256,
+                "onGoalShot": {
+                    "x": 1.26223544973545,
+                    "y": 0.332943468148148,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 1634,
+                "awayTeamId": 10264,
+                "homeTeamName": "Famalicao",
+                "awayTeamName": "Braga",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4844277,
+                "matchDate": "2025-12-06T20:30:00Z",
+                "teamColor": "#D9222A",
+                "teamColorDark": "#D9222A"
+            },
+            {
+                "id": 2880721807,
+                "playerName": "Pau Victor",
+                "eventType": "Goal",
+                "shotType": "LeftFoot",
+                "situation": "SetPiece",
+                "teamId": 10264,
+                "playerId": 1159237,
+                "x": 101.5862068968,
+                "y": 37.05,
+                "min": 72,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 36.97375,
+                "goalCrossedZ": 0.160526315,
+                "expectedGoals": 0.573539078235626,
+                "expectedGoalsOnTarget": 0.921045482158661,
+                "onGoalShot": {
+                    "x": 0.21329365079365,
+                    "y": 0.0424672791005291,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 1634,
+                "awayTeamId": 10264,
+                "homeTeamName": "Famalicao",
+                "awayTeamName": "Braga",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4844277,
+                "matchDate": "2025-12-06T20:30:00Z",
+                "teamColor": "#D9222A",
+                "teamColorDark": "#D9222A"
+            },
+            {
+                "id": 2880725197,
+                "playerName": "Pau Victor",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10264,
+                "playerId": 1159237,
+                "x": 97.1842105256,
+                "y": 31.1025,
+                "min": 80,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.8620689656,
+                "blockedY": 32.9325,
+                "goalCrossedY": 32.09375,
+                "goalCrossedZ": 1.380526309,
+                "expectedGoals": 0.2686807513237,
+                "expectedGoalsOnTarget": 0.489860892295837,
+                "onGoalShot": {
+                    "x": 1.50429894179894,
+                    "y": 0.36521860026455,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 1634,
+                "awayTeamId": 10264,
+                "homeTeamName": "Famalicao",
+                "awayTeamName": "Braga",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4844277,
+                "matchDate": "2025-12-06T20:30:00Z",
+                "teamColor": "#D9222A",
+                "teamColorDark": "#D9222A"
+            },
+            {
+                "id": 2884571905,
+                "playerName": "Pau Victor",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 10264,
+                "playerId": 1159237,
+                "x": 95.640350876,
+                "y": 38.284285716,
+                "min": 4,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 98.9210526314,
+                "blockedY": 37.696,
+                "goalCrossedY": 36.745,
+                "goalCrossedZ": 0.1219999994,
+                "expectedGoals": 0.444031536579132,
+                "expectedGoalsOnTarget": 0.626202464103699,
+                "onGoalShot": {
+                    "x": 0.273809523809523,
+                    "y": 0.0322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 7842,
+                "awayTeamId": 10264,
+                "homeTeamName": "Estoril",
+                "awayTeamName": "Braga",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4844295,
+                "matchDate": "2025-12-19T20:15:00Z",
+                "teamColor": "#D9222A",
+                "teamColorDark": "#D9222A"
+            },
+            {
+                "id": 2884617401,
+                "playerName": "Pau Victor",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 10264,
+                "playerId": 1159237,
+                "x": 101.3017241382,
+                "y": 34.22875,
+                "min": 48,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": true,
+                "isFromInsideBox": true,
+                "blockedX": 104.7155172414,
+                "blockedY": 34,
+                "goalCrossedY": 34,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.474193155765533,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 7842,
+                "awayTeamId": 10264,
+                "homeTeamName": "Estoril",
+                "awayTeamName": "Braga",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4844295,
+                "matchDate": "2025-12-19T20:15:00Z",
+                "teamColor": "#D9222A",
+                "teamColorDark": "#D9222A"
+            },
+            {
+                "id": 2884617437,
+                "playerName": "Pau Victor",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10264,
+                "playerId": 1159237,
+                "x": 96.605263157,
+                "y": 38.452380954,
+                "min": 48,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 31.1025,
+                "goalCrossedZ": 5.7925517344,
+                "expectedGoals": 0.105891302227974,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.33876746075041,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.441946851298199
+                },
+                "box": "InsideBox",
+                "homeTeamId": 7842,
+                "awayTeamId": 10264,
+                "homeTeamName": "Estoril",
+                "awayTeamName": "Braga",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4844295,
+                "matchDate": "2025-12-19T20:15:00Z",
+                "teamColor": "#D9222A",
+                "teamColorDark": "#D9222A"
+            },
+            {
+                "id": 2886592427,
+                "playerName": "Pau Victor",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10264,
+                "playerId": 1159237,
+                "x": 100.6379310348,
+                "y": 26.4009375,
+                "min": 45,
+                "minAdded": 1,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 35.9825,
+                "goalCrossedZ": 0.3274736826,
+                "expectedGoals": 0.275489717721939,
+                "expectedGoalsOnTarget": 0.770492970943451,
+                "onGoalShot": {
+                    "x": 0.4755291005291,
+                    "y": 0.0866332493650794,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10264,
+                "awayTeamId": 9772,
+                "homeTeamName": "Braga",
+                "awayTeamName": "Benfica",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4844304,
+                "matchDate": "2025-12-28T18:00:00Z",
+                "teamColor": "#D9222A",
+                "teamColorDark": "#D9222A"
+            },
+            {
+                "id": 2887467991,
+                "playerName": "Pau Victor",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10264,
+                "playerId": 1159237,
+                "x": 87.963235294,
+                "y": 46.7332484042,
+                "min": 7,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.6724137932,
+                "blockedY": 34.99125,
+                "goalCrossedY": 30.7975,
+                "goalCrossedZ": 0.3274736826,
+                "expectedGoals": 0.0347270704805851,
+                "expectedGoalsOnTarget": 0.408622950315475,
+                "onGoalShot": {
+                    "x": 1.84722222222222,
+                    "y": 0.0866332493650794,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 1074320,
+                "awayTeamId": 10264,
+                "homeTeamName": "Estrela da Amadora",
+                "awayTeamName": "Braga",
+                "homeScore": 3,
+                "awayScore": 3,
+                "matchId": 4844313,
+                "matchDate": "2026-01-03T18:00:00Z",
+                "teamColor": "#D9222A",
+                "teamColorDark": "#D9222A"
+            },
+            {
+                "id": 2887502565,
+                "playerName": "Pau Victor",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "ThrowInSetPiece",
+                "teamId": 10264,
+                "playerId": 1159237,
+                "x": 98.2456140347,
+                "y": 30.7975,
+                "min": 82,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 40.301428572,
+                "goalCrossedZ": 0.3595789456,
+                "expectedGoals": 0.468456327915192,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": -2.22044604925e-16,
+                    "y": 0.0570630836311891,
+                    "zoomRatio": 0.599863976368184
+                },
+                "box": "InsideBox",
+                "homeTeamId": 1074320,
+                "awayTeamId": 10264,
+                "homeTeamName": "Estrela da Amadora",
+                "awayTeamName": "Braga",
+                "homeScore": 3,
+                "awayScore": 3,
+                "matchId": 4844313,
+                "matchDate": "2026-01-03T18:00:00Z",
+                "teamColor": "#D9222A",
+                "teamColorDark": "#D9222A"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0.2629016553067186,
+                            "percentileRank": 63.41463414634146,
+                            "percentileRankPer90": 43.90243902439025,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.3651703831747885,
+                            "percentileRank": 73.17073170731707,
+                            "percentileRankPer90": 43.90243902439025,
+                            "statFormat": "fraction",
+                            "statValue": "4.17",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.41320251513131057,
+                            "percentileRank": 70.73170731707317,
+                            "percentileRankPer90": 53.65853658536586,
+                            "statFormat": "fraction",
+                            "statValue": "4.72",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.3651703831747885,
+                            "percentileRank": 78.04878048780488,
+                            "percentileRankPer90": 63.41463414634146,
+                            "statFormat": "fraction",
+                            "statValue": "4.17",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 1.9279454722492695,
+                            "percentileRank": 63.41463414634146,
+                            "percentileRankPer90": 29.268292682926827,
+                            "statFormat": "number",
+                            "statValue": "22",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.9639727361246347,
+                            "percentileRank": 65.85365853658537,
+                            "percentileRankPer90": 43.90243902439025,
+                            "statFormat": "number",
+                            "statValue": "11",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.060193690724358935,
+                            "percentileRank": 82.92682926829268,
+                            "percentileRankPer90": 65.85365853658537,
+                            "statFormat": "fraction",
+                            "statValue": "0.69",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 28.13047711781889,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "321",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 84.47368421052632,
+                            "percentileRank": 92.6829268292683,
+                            "percentileRankPer90": 92.6829268292683,
+                            "statFormat": "percent",
+                            "statValue": "84.5",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 0.7010710808179162,
+                            "percentileRank": 90.2439024390244,
+                            "percentileRankPer90": 80.48780487804879,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 53.333333333333336,
+                            "percentileRank": 56.09756097560976,
+                            "percentileRankPer90": 56.09756097560976,
+                            "statFormat": "percent",
+                            "statValue": "53.3",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 0.4381694255111977,
+                            "percentileRank": 46.34146341463415,
+                            "percentileRankPer90": 12.195121951219512,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 0.2629016553067186,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 95.1219512195122,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 30,
+                            "percentileRank": 82.92682926829268,
+                            "percentileRankPer90": 82.92682926829268,
+                            "statFormat": "percent",
+                            "statValue": "30.0",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 1.4021421616358325,
+                            "percentileRank": 90.2439024390244,
+                            "percentileRankPer90": 92.6829268292683,
+                            "statFormat": "number",
+                            "statValue": "16",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 64,
+                            "percentileRank": 85.36585365853658,
+                            "percentileRankPer90": 85.36585365853658,
+                            "statFormat": "percent",
+                            "statValue": "64.0",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 48.63680623174294,
+                            "percentileRank": 95.1219512195122,
+                            "percentileRankPer90": 92.6829268292683,
+                            "statFormat": "number",
+                            "statValue": "555",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 5.258033106134372,
+                            "percentileRank": 85.36585365853658,
+                            "percentileRankPer90": 78.04878048780488,
+                            "statFormat": "number",
+                            "statValue": "60",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 0.7887049659201558,
+                            "percentileRank": 34.146341463414636,
+                            "percentileRankPer90": 73.17073170731707,
+                            "statFormat": "number",
+                            "statValue": "9",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 1.2268743914313536,
+                            "percentileRank": 60.97560975609756,
+                            "percentileRankPer90": 34.146341463414636,
+                            "statFormat": "number",
+                            "statValue": "14",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 1.139240506329114,
+                            "percentileRank": 92.6829268292683,
+                            "percentileRankPer90": 75.60975609756098,
+                            "statFormat": "number",
+                            "statValue": "13",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 4.469328140214216,
+                            "percentileRank": 73.17073170731707,
+                            "percentileRankPer90": 31.70731707317073,
+                            "statFormat": "number",
+                            "statValue": "51",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 50,
+                            "percentileRank": 90.2439024390244,
+                            "percentileRankPer90": 90.2439024390244,
+                            "statFormat": "percent",
+                            "statValue": "50.0",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 0.7887049659201558,
+                            "percentileRank": 31.70731707317073,
+                            "percentileRankPer90": 7.317073170731707,
+                            "statFormat": "number",
+                            "statValue": "9",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 50,
+                            "percentileRank": 75.60975609756098,
+                            "percentileRankPer90": 75.60975609756098,
+                            "statFormat": "percent",
+                            "statValue": "50.0",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 0.08763388510223953,
+                            "percentileRank": 29.268292682926827,
+                            "percentileRankPer90": 36.58536585365854,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 1.489776046738072,
+                            "percentileRank": 75.60975609756098,
+                            "percentileRankPer90": 31.70731707317073,
+                            "statFormat": "number",
+                            "statValue": "17",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 2.7166504381694256,
+                            "percentileRank": 87.8048780487805,
+                            "percentileRankPer90": 75.60975609756098,
+                            "statFormat": "number",
+                            "statValue": "31",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 0.3505355404089581,
+                            "percentileRank": 58.536585365853654,
+                            "percentileRankPer90": 34.146341463414636,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Possession won final 3rd"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 0.7010710808179162,
+                            "percentileRank": 2.4390243902439024,
+                            "percentileRankPer90": 14.634146341463413,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0.2629016553067186,
+                            "percentileRank": 7.317073170731707,
+                            "percentileRankPer90": 41.46341463414634,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0.2629016553067186,
+                    "percentileRank": 63.41463414634146,
+                    "percentileRankPer90": 43.90243902439025,
+                    "statFormat": "number",
+                    "statValue": "3",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.829375,
+                    "percentileRank": 68.29268292682927,
+                    "percentileRankPer90": 68.29268292682927,
+                    "statFormat": "fraction",
+                    "statValue": "6.83",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 16,
+                    "percentileRank": 68.29268292682927,
+                    "percentileRankPer90": 68.29268292682927,
+                    "statFormat": "number",
+                    "statValue": "16",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 12,
+                    "percentileRank": 70.73170731707317,
+                    "percentileRankPer90": 63.41463414634146,
+                    "statFormat": "number",
+                    "statValue": "12",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 80.48780487804879,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "1027",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

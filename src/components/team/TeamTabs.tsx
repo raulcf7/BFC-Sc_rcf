@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import { LayoutDashboard, Calendar, Users, BarChart3, Repeat, History } from "lucide-react";
 
-export type TeamTab = 'overview' | 'fixtures' | 'squad' | 'stats' | 'transfers' | 'history';
+export type TeamTab = 'overview' | 'fixtures' | 'squad' | 'stats' | 'transfers' | 'history' | 'style';
 
 interface TeamTabsProps {
     activeTab: TeamTab;
@@ -17,6 +17,7 @@ export function TeamTabs({ activeTab, onTabChange, teamColor }: TeamTabsProps) {
         { id: 'fixtures', label: 'Fixtures' },
         { id: 'squad', label: 'Squad' },
         { id: 'stats', label: 'Stats' },
+        { id: 'style', label: 'Playing Style' },
         { id: 'transfers', label: 'Transfers' },
         { id: 'history', label: 'History' },
     ];

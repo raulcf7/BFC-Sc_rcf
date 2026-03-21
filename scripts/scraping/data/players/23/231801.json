@@ -1,0 +1,4192 @@
+{
+    "id": 231801,
+    "name": "Robert Brady",
+    "birthDate": {
+        "utcTime": "1992-01-14T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2026-06-30T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 8411,
+        "teamName": "Preston North End",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#001850",
+            "colorAlternate": "#1c549c",
+            "colorAway": "#60a4d6",
+            "colorAwayAlternate": "#ffffff"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Left Back",
+                    "key": "leftback"
+                },
+                "strPosShort": {
+                    "label": "LB",
+                    "key": "leftback_short"
+                },
+                "occurences": 1,
+                "position": "38",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Left Wing-Back",
+                    "key": "left_wing_back"
+                },
+                "strPosShort": {
+                    "label": "LWB",
+                    "key": "left_wing_back_short"
+                },
+                "occurences": 4,
+                "position": "59",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.17,
+                    "top": 0.58
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Right Midfielder",
+                    "key": "rightmidfielder"
+                },
+                "strPosShort": {
+                    "label": "RM",
+                    "key": "rightmidfielder_short"
+                },
+                "occurences": 1,
+                "position": "71",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Central Midfielder",
+                    "key": "centermidfielder"
+                },
+                "strPosShort": {
+                    "label": "CM",
+                    "key": "centermidfielder_short"
+                },
+                "occurences": 2,
+                "position": "77",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.42,
+                    "ratio": 0.33333333333333337
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Left Midfielder",
+                    "key": "leftmidfielder"
+                },
+                "strPosShort": {
+                    "label": "LM",
+                    "key": "leftmidfielder_short"
+                },
+                "occurences": 3,
+                "position": "79",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.17,
+                    "top": 0.42,
+                    "ratio": 0.4
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Attacking Midfielder",
+                    "key": "centerattackingmidfielder"
+                },
+                "strPosShort": {
+                    "label": "AM",
+                    "key": "centerattackingmidfielder_short"
+                },
+                "occurences": 2,
+                "position": "86",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.26,
+                    "ratio": 0.33333333333333337
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Left Winger",
+                    "key": "leftwinger"
+                },
+                "strPosShort": {
+                    "label": "LW",
+                    "key": "leftwinger_short"
+                },
+                "occurences": 2,
+                "position": "87",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.17,
+                    "top": 0.26,
+                    "ratio": 0.33333333333333337
+                }
+            }
+        ],
+        "primaryPosition": {
+            "label": "Left Wing-Back",
+            "key": "left_wing_back"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Central Midfielder",
+                "key": "centermidfielder"
+            },
+            {
+                "label": "Left Midfielder",
+                "key": "leftmidfielder"
+            },
+            {
+                "label": "Attacking Midfielder",
+                "key": "centerattackingmidfielder"
+            },
+            {
+                "label": "Left Winger",
+                "key": "leftwinger"
+            }
+        ]
+    },
+    "injuryInformation": {
+        "name": "Calf injury",
+        "key": "injury_101",
+        "expectedReturn": {
+            "expectedReturnKey": "expected_return_date_mid",
+            "expectedReturnDateParam": "January 2026",
+            "expectedReturnFallback": "Mid January 2026"
+        },
+        "lastUpdated": {
+            "utcTime": "2025-08-07T00:00:00.000Z",
+            "timezone": null
+        }
+    },
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 176,
+                "key": null,
+                "fallback": "176 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 11,
+                "options": {},
+                "key": null,
+                "fallback": 11
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 33,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "33"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "left",
+                "fallback": "Left"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Ireland"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "IRL"
+            },
+            "countryCode": "IRL"
+        },
+        {
+            "value": {
+                "numberValue": 301036,
+                "key": null,
+                "fallback": "€301K"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1782777600000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2026-06-30T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 48,
+        "leagueName": "Championship",
+        "season": "2024/2025",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 0
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 4
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 17
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 29
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 1641
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 6.94
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 7
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": {
+        "playerTrophies": [
+            {
+                "ccode": "ENG",
+                "teamId": 10260,
+                "teamName": "Manchester United",
+                "tournaments": [
+                    {
+                        "ccode": "ENG",
+                        "leagueId": 47,
+                        "leagueName": "Premier League",
+                        "seasonsWon": [
+                            "2010/2011"
+                        ],
+                        "seasonsRunnerUp": []
+                    }
+                ]
+            }
+        ],
+        "coachTrophies": []
+    },
+    "recentMatches": [
+        {
+            "teamId": 5791,
+            "teamName": "Ireland",
+            "opponentTeamId": 5792,
+            "opponentTeamName": "Luxembourg",
+            "isHomeTeam": false,
+            "id": 4762576,
+            "matchDate": {
+                "utcTime": "2025-06-10T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/ireland-vs-luxembourg/13y2gw#4762576",
+            "leagueId": 114,
+            "leagueName": "Friendlies",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 21,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5791,
+            "teamName": "Ireland",
+            "opponentTeamId": 6395,
+            "opponentTeamName": "Senegal",
+            "isHomeTeam": true,
+            "id": 4762575,
+            "matchDate": {
+                "utcTime": "2025-06-06T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/ireland-vs-senegal/187ore#4762575",
+            "leagueId": 114,
+            "leagueName": "Friendlies",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 85,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8411,
+            "teamName": "Preston North End",
+            "opponentTeamId": 8427,
+            "opponentTeamName": "Bristol City",
+            "isHomeTeam": false,
+            "id": 4520606,
+            "matchDate": {
+                "utcTime": "2025-05-03T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/preston-north-end-vs-bristol-city/2cer1c#4520606",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 84,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8411,
+            "teamName": "Preston North End",
+            "opponentTeamId": 8401,
+            "opponentTeamName": "Plymouth Argyle",
+            "isHomeTeam": true,
+            "id": 4520571,
+            "matchDate": {
+                "utcTime": "2025-04-26T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/plymouth-argyle-vs-preston-north-end/2c5dh5#4520571",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8411,
+            "teamName": "Preston North End",
+            "opponentTeamId": 8667,
+            "opponentTeamName": "Hull City",
+            "isHomeTeam": false,
+            "id": 4520546,
+            "matchDate": {
+                "utcTime": "2025-04-21T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/preston-north-end-vs-hull-city/2etzoo#4520546",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8411,
+            "teamName": "Preston North End",
+            "opponentTeamId": 10172,
+            "opponentTeamName": "Queens Park Rangers",
+            "isHomeTeam": true,
+            "id": 4520549,
+            "matchDate": {
+                "utcTime": "2025-04-18T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/preston-north-end-vs-queens-park-rangers/2ut60f#4520549",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8411,
+            "teamName": "Preston North End",
+            "opponentTeamId": 8463,
+            "opponentTeamName": "Leeds United",
+            "isHomeTeam": false,
+            "id": 4520564,
+            "matchDate": {
+                "utcTime": "2025-04-12T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/preston-north-end-vs-leeds-united/2crrau#4520564",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 64,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8411,
+            "teamName": "Preston North End",
+            "opponentTeamId": 8344,
+            "opponentTeamName": "Cardiff City",
+            "isHomeTeam": true,
+            "id": 4520618,
+            "matchDate": {
+                "utcTime": "2025-04-08T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/cardiff-city-vs-preston-north-end/2bkvah#4520618",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8411,
+            "teamName": "Preston North End",
+            "opponentTeamId": 10194,
+            "opponentTeamName": "Stoke City",
+            "isHomeTeam": true,
+            "id": 4520514,
+            "matchDate": {
+                "utcTime": "2025-04-05T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/preston-north-end-vs-stoke-city/2v1xnq#4520514",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8411,
+            "teamName": "Preston North End",
+            "opponentTeamId": 10170,
+            "opponentTeamName": "Derby County",
+            "isHomeTeam": false,
+            "id": 4520502,
+            "matchDate": {
+                "utcTime": "2025-04-02T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/preston-north-end-vs-derby-county/2usdc2#4520502",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 32,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8411,
+            "teamName": "Preston North End",
+            "opponentTeamId": 10252,
+            "opponentTeamName": "Aston Villa",
+            "isHomeTeam": true,
+            "id": 4744327,
+            "matchDate": {
+                "utcTime": "2025-03-30T14:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/preston-north-end-vs-aston-villa/2vp3lz#4744327",
+            "leagueId": 132,
+            "leagueName": "FA Cup",
+            "stage": "1/4",
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5791,
+            "teamName": "Ireland",
+            "opponentTeamId": 10150,
+            "opponentTeamName": "Bulgaria",
+            "isHomeTeam": true,
+            "id": 4679412,
+            "matchDate": {
+                "utcTime": "2025-03-23T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/ireland-vs-bulgaria/23nkzy#4679412",
+            "leagueId": 10718,
+            "leagueName": "UEFA Nations League B Qualification",
+            "stage": "final",
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 66,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.0",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 5791,
+            "teamName": "Ireland",
+            "opponentTeamId": 10150,
+            "opponentTeamName": "Bulgaria",
+            "isHomeTeam": false,
+            "id": 4679411,
+            "matchDate": {
+                "utcTime": "2025-03-20T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/ireland-vs-bulgaria/23nkzy#4679411",
+            "leagueId": 10718,
+            "leagueName": "UEFA Nations League B Qualification",
+            "stage": "final",
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8411,
+            "teamName": "Preston North End",
+            "opponentTeamId": 8462,
+            "opponentTeamName": "Portsmouth",
+            "isHomeTeam": true,
+            "id": 4520497,
+            "matchDate": {
+                "utcTime": "2025-03-15T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/preston-north-end-vs-portsmouth/2crea3#4520497",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8411,
+            "teamName": "Preston North End",
+            "opponentTeamId": 8472,
+            "opponentTeamName": "Sunderland",
+            "isHomeTeam": false,
+            "id": 4520486,
+            "matchDate": {
+                "utcTime": "2025-03-11T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/preston-north-end-vs-sunderland/2cv0iu#4520486",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8411,
+            "teamName": "Preston North End",
+            "opponentTeamId": 8657,
+            "opponentTeamName": "Sheffield United",
+            "isHomeTeam": false,
+            "id": 4520456,
+            "matchDate": {
+                "utcTime": "2025-03-08T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/preston-north-end-vs-sheffield-united/2eqbxr#4520456",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 73,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8411,
+            "teamName": "Preston North End",
+            "opponentTeamId": 10003,
+            "opponentTeamName": "Swansea City",
+            "isHomeTeam": true,
+            "id": 4520537,
+            "matchDate": {
+                "utcTime": "2025-03-04T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/preston-north-end-vs-swansea-city/2sy5pw#4520537",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 62,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8411,
+            "teamName": "Preston North End",
+            "opponentTeamId": 8191,
+            "opponentTeamName": "Burnley",
+            "isHomeTeam": true,
+            "id": 4730562,
+            "matchDate": {
+                "utcTime": "2025-03-01T13:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/burnley-vs-preston-north-end/2a268q#4730562",
+            "leagueId": 132,
+            "leagueName": "FA Cup",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 71,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.3",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 8411,
+            "teamName": "Preston North End",
+            "opponentTeamId": 8669,
+            "opponentTeamName": "Coventry City",
+            "isHomeTeam": false,
+            "id": 4520441,
+            "matchDate": {
+                "utcTime": "2025-02-22T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/preston-north-end-vs-coventry-city/2euq1l#4520441",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 25,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8411,
+            "teamName": "Preston North End",
+            "opponentTeamId": 10004,
+            "opponentTeamName": "Millwall",
+            "isHomeTeam": true,
+            "id": 4520395,
+            "matchDate": {
+                "utcTime": "2025-02-18T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/preston-north-end-vs-millwall/2syjxf#4520395",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 28,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8411,
+            "teamName": "Preston North End",
+            "opponentTeamId": 8191,
+            "opponentTeamName": "Burnley",
+            "isHomeTeam": true,
+            "id": 4520446,
+            "matchDate": {
+                "utcTime": "2025-02-15T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/burnley-vs-preston-north-end/2a268q#4520446",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 1,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8411,
+            "teamName": "Preston North End",
+            "opponentTeamId": 8549,
+            "opponentTeamName": "Middlesbrough",
+            "isHomeTeam": true,
+            "id": 4520415,
+            "matchDate": {
+                "utcTime": "2025-01-25T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/preston-north-end-vs-middlesbrough/2dmxz9#4520415",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 29,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8411,
+            "teamName": "Preston North End",
+            "opponentTeamId": 9817,
+            "opponentTeamName": "Watford",
+            "isHomeTeam": false,
+            "id": 4520356,
+            "matchDate": {
+                "utcTime": "2025-01-21T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/preston-north-end-vs-watford/2qx5bv#4520356",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 18,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8411,
+            "teamName": "Preston North End",
+            "opponentTeamId": 8346,
+            "opponentTeamName": "Luton Town",
+            "isHomeTeam": false,
+            "id": 4520384,
+            "matchDate": {
+                "utcTime": "2025-01-18T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/luton-town-vs-preston-north-end/2bll5e#4520384",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 231801,
+                        "teamId": 8411,
+                        "team": "Preston North End",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        },
+                        "startDate": "2022-07-04T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "100",
+                        "goals": "2",
+                        "assists": "12",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 231801,
+                        "teamId": 8678,
+                        "team": "AFC Bournemouth",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        },
+                        "startDate": "2021-10-18T00:00:00",
+                        "endDate": "2022-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "7",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 231801,
+                        "teamId": 8191,
+                        "team": "Burnley",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2017-01-31T00:00:00",
+                        "endDate": "2021-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "87",
+                        "goals": "6",
+                        "assists": "9",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 231801,
+                        "teamId": 9850,
+                        "team": "Norwich City",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2015-07-29T00:00:00",
+                        "endDate": "2017-01-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "62",
+                        "goals": "7",
+                        "assists": "7",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 231801,
+                        "teamId": 8667,
+                        "team": "Hull City",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2013-01-08T00:00:00",
+                        "endDate": "2015-07-29T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "71",
+                        "goals": "10",
+                        "assists": "4",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 231801,
+                        "teamId": 8667,
+                        "team": "Hull City",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2012-11-02T00:00:00",
+                        "endDate": "2013-01-07T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "12",
+                        "goals": "1",
+                        "assists": null,
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 231801,
+                        "teamId": 10260,
+                        "team": "Manchester United",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2012-07-01T00:00:00",
+                        "endDate": "2012-11-01T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 231801,
+                        "teamId": 8667,
+                        "team": "Hull City",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2011-07-19T00:00:00",
+                        "endDate": "2012-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "41",
+                        "goals": "3",
+                        "assists": "2",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 231801,
+                        "teamId": 10260,
+                        "team": "Manchester United",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2010-10-25T00:00:00",
+                        "endDate": "2011-07-19T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "32",
+                        "goals": "1",
+                        "assists": "4",
+                        "rating": {
+                            "rating": "7.0"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 48,
+                                "leagueName": "Championship",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23744,
+                                "goals": "0",
+                                "assists": "4",
+                                "appearances": "29",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 132,
+                                "leagueName": "FA Cup",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 24289,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "7.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 133,
+                                "leagueName": "EFL Cup",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23747,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.6"
+                                }
+                            }
+                        ],
+                        "teamId": 8411,
+                        "team": "Preston North End",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "32",
+                        "goals": "1",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 48,
+                                "leagueName": "Championship",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 20721,
+                                "goals": "1",
+                                "assists": "2",
+                                "appearances": "32",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            }
+                        ],
+                        "teamId": 8411,
+                        "team": "Preston North End",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "36",
+                        "goals": "0",
+                        "assists": "6",
+                        "rating": {
+                            "rating": "7.1"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 48,
+                                "leagueName": "Championship",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 17834,
+                                "goals": "0",
+                                "assists": "6",
+                                "appearances": "34",
+                                "rating": {
+                                    "rating": "7.1"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 132,
+                                "leagueName": "FA Cup",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 17927,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            }
+                        ],
+                        "teamId": 8411,
+                        "team": "Preston North End",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2021/2022",
+                        "appearances": "7",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 48,
+                                "leagueName": "Championship",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16391,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 132,
+                                "leagueName": "FA Cup",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16818,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.0"
+                                }
+                            }
+                        ],
+                        "teamId": 8678,
+                        "team": "AFC Bournemouth",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2020/2021",
+                        "appearances": "21",
+                        "goals": "1",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 47,
+                                "leagueName": "Premier League",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15382,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "19",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 132,
+                                "leagueName": "FA Cup",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15661,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "7.2"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 133,
+                                "leagueName": "EFL Cup",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15532,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8191,
+                        "team": "Burnley",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2019/2020",
+                        "appearances": "18",
+                        "goals": "1",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.1"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 47,
+                                "leagueName": "Premier League",
+                                "seasonName": "2019/2020",
+                                "tournamentId": 14022,
+                                "goals": "1",
+                                "assists": "2",
+                                "appearances": "17",
+                                "rating": {
+                                    "rating": "6.1"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 132,
+                                "leagueName": "FA Cup",
+                                "seasonName": "2019/2020",
+                                "tournamentId": 14445,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8191,
+                        "team": "Burnley",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2018/2019",
+                        "appearances": "17",
+                        "goals": "0",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.1"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 47,
+                                "leagueName": "Premier League",
+                                "seasonName": "2018/2019",
+                                "tournamentId": 12776,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "16",
+                                "rating": {
+                                    "rating": "6.1"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 132,
+                                "leagueName": "FA Cup",
+                                "seasonName": "2018/2019",
+                                "tournamentId": 13150,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.3"
+                                }
+                            }
+                        ],
+                        "teamId": 8191,
+                        "team": "Burnley",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2017/2018",
+                        "appearances": "17",
+                        "goals": "3",
+                        "assists": "3",
+                        "rating": {
+                            "rating": "6.9"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 47,
+                                "leagueName": "Premier League",
+                                "seasonName": "2017/2018",
+                                "tournamentId": 11522,
+                                "goals": "1",
+                                "assists": "2",
+                                "appearances": "15",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 133,
+                                "leagueName": "EFL Cup",
+                                "seasonName": "2017/2018",
+                                "tournamentId": 11540,
+                                "goals": "2",
+                                "assists": "1",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8191,
+                        "team": "Burnley",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2016/2017",
+                        "appearances": "14",
+                        "goals": "1",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.9"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 47,
+                                "leagueName": "Premier League",
+                                "seasonName": "2016/2017",
+                                "tournamentId": 10418,
+                                "goals": "1",
+                                "assists": "2",
+                                "appearances": "14",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            }
+                        ],
+                        "teamId": 8191,
+                        "team": "Burnley",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2016/2017",
+                        "appearances": "26",
+                        "goals": "4",
+                        "assists": "5",
+                        "rating": {
+                            "rating": "7.1"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 48,
+                                "leagueName": "Championship",
+                                "seasonName": "2016/2017",
+                                "tournamentId": 10455,
+                                "goals": "4",
+                                "assists": "4",
+                                "appearances": "23",
+                                "rating": {
+                                    "rating": "7.1"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 132,
+                                "leagueName": "FA Cup",
+                                "seasonName": "2016/2017",
+                                "tournamentId": 10811,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 133,
+                                "leagueName": "EFL Cup",
+                                "seasonName": "2016/2017",
+                                "tournamentId": 10458,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9850,
+                        "team": "Norwich City",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2015/2016",
+                        "appearances": "36",
+                        "goals": "3",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "5.7"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 47,
+                                "leagueName": "Premier League",
+                                "seasonName": "2015/2016",
+                                "tournamentId": 9501,
+                                "goals": "3",
+                                "assists": "2",
+                                "appearances": "36",
+                                "rating": {
+                                    "rating": "5.7"
+                                }
+                            }
+                        ],
+                        "teamId": 9850,
+                        "team": "Norwich City",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2014/2015",
+                        "appearances": "32",
+                        "goals": "3",
+                        "assists": "3",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 47,
+                                "leagueName": "Premier League",
+                                "seasonName": "2014/2015",
+                                "tournamentId": 8598,
+                                "goals": "0",
+                                "assists": "2",
+                                "appearances": "27",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 132,
+                                "leagueName": "FA Cup",
+                                "seasonName": "2014/2015",
+                                "tournamentId": 8962,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 133,
+                                "leagueName": "EFL Cup",
+                                "seasonName": "2014/2015",
+                                "tournamentId": 8595,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 73,
+                                "leagueName": "Europa League",
+                                "seasonName": "2014/2015",
+                                "tournamentId": 8629,
+                                "goals": "2",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8667,
+                        "team": "Hull City",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2013/2014",
+                        "appearances": "18",
+                        "goals": "4",
+                        "assists": "1",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 47,
+                                "leagueName": "Premier League",
+                                "seasonName": "2013/2014",
+                                "tournamentId": 7758,
+                                "goals": "3",
+                                "assists": "1",
+                                "appearances": "16",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 132,
+                                "leagueName": "FA Cup",
+                                "seasonName": "2013/2014",
+                                "tournamentId": 8154,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 133,
+                                "leagueName": "EFL Cup",
+                                "seasonName": "2013/2014",
+                                "tournamentId": 7744,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8667,
+                        "team": "Hull City",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2012/2013",
+                        "appearances": "33",
+                        "goals": "4",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 48,
+                                "leagueName": "Championship",
+                                "seasonName": "2012/2013",
+                                "tournamentId": 6939,
+                                "goals": "4",
+                                "assists": "undefined",
+                                "appearances": "32",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 132,
+                                "leagueName": "FA Cup",
+                                "seasonName": "2012/2013",
+                                "tournamentId": 7313,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8667,
+                        "team": "Hull City",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2012/2013",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 133,
+                                "leagueName": "EFL Cup",
+                                "seasonName": "2012/2013",
+                                "tournamentId": 6925,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 10260,
+                        "team": "Manchester United",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2011/2012",
+                        "appearances": "41",
+                        "goals": "3",
+                        "assists": "2",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 48,
+                                "leagueName": "Championship",
+                                "seasonName": "2011/2012",
+                                "tournamentId": 6119,
+                                "goals": "3",
+                                "assists": "2",
+                                "appearances": "39",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 132,
+                                "leagueName": "FA Cup",
+                                "seasonName": "2011/2012",
+                                "tournamentId": 6498,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8667,
+                        "team": "Hull City",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    }
+                ]
+            },
+            "national team": {
+                "teamEntries": [
+                    {
+                        "participantId": 231801,
+                        "teamId": 5791,
+                        "team": "Ireland",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2012-01-01T00:00:00",
+                        "endDate": "2025-08-26T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "72",
+                        "goals": "10",
+                        "assists": "10",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 231801,
+                        "teamId": 5856,
+                        "team": "Ireland U21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2010-09-01T00:00:00",
+                        "endDate": "2012-09-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "9",
+                        "goals": "4",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 231801,
+                        "teamId": 268834,
+                        "team": "Ireland U19",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2009-06-01T00:00:00",
+                        "endDate": "2011-12-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "5",
+                        "goals": "2",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025",
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.7"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2025",
+                                "tournamentId": 24481,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            }
+                        ],
+                        "teamId": 5791,
+                        "team": "Ireland",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024",
+                        "appearances": "10",
+                        "goals": "1",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "7.1"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2024",
+                                "tournamentId": 22275,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": "7.1"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9806,
+                                "leagueName": "UEFA Nations League A",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 22886,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5791,
+                        "team": "Ireland",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022",
+                        "appearances": "5",
+                        "goals": "1",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.2"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10195,
+                                "leagueName": "World Cup Qualification UEFA",
+                                "seasonName": "2022",
+                                "tournamentId": 17272,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "6.2"
+                                }
+                            },
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2022",
+                                "tournamentId": 17169,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.2"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9806,
+                                "leagueName": "UEFA Nations League A",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 17161,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5791,
+                        "team": "Ireland",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2021",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.1"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2021",
+                                "tournamentId": 15943,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.1"
+                                }
+                            }
+                        ],
+                        "teamId": 5791,
+                        "team": "Ireland",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2020",
+                        "appearances": "12",
+                        "goals": "1",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.2"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10607,
+                                "leagueName": "EURO Qualification",
+                                "seasonName": "2020",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2020",
+                                "tournamentId": 14773,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.2"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9806,
+                                "leagueName": "UEFA Nations League A",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15023,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5791,
+                        "team": "Ireland",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2019",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "1",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2019",
+                                "tournamentId": 13365,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5791,
+                        "team": "Ireland",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2018",
+                        "appearances": "11",
+                        "goals": "0",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "7.3"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10195,
+                                "leagueName": "World Cup Qualification UEFA",
+                                "seasonName": "2018",
+                                "tournamentId": 17271,
+                                "goals": "0",
+                                "assists": "2",
+                                "appearances": "9",
+                                "rating": {
+                                    "rating": "7.3"
+                                }
+                            },
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2018",
+                                "tournamentId": 11352,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9806,
+                                "leagueName": "UEFA Nations League A",
+                                "seasonName": "2018/2019",
+                                "tournamentId": 12469,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5791,
+                        "team": "Ireland",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2017",
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2017",
+                                "tournamentId": 10882,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5791,
+                        "team": "Ireland",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2016",
+                        "appearances": "19",
+                        "goals": "4",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "7.2"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 50,
+                                "leagueName": "EURO",
+                                "seasonName": "2016",
+                                "tournamentId": 8479,
+                                "goals": "2",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": "7.2"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10607,
+                                "leagueName": "EURO Qualification",
+                                "seasonName": "2016",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "11",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2016",
+                                "tournamentId": 10041,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5791,
+                        "team": "Ireland",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2015",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2015",
+                                "tournamentId": 9099,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5791,
+                        "team": "Ireland",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2014",
+                        "appearances": "4",
+                        "goals": "2",
+                        "assists": "2",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10195,
+                                "leagueName": "World Cup Qualification UEFA",
+                                "seasonName": "2014",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2014",
+                                "tournamentId": 8170,
+                                "goals": "2",
+                                "assists": "1",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5791,
+                        "team": "Ireland",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2013",
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2013",
+                                "tournamentId": 7374,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5791,
+                        "team": "Ireland",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2012",
+                        "appearances": "2",
+                        "goals": "1",
+                        "assists": "1",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2012",
+                                "tournamentId": 6538,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5791,
+                        "team": "Ireland",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2013",
+                        "appearances": "7",
+                        "goals": "4",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 288,
+                                "leagueName": "EURO U21",
+                                "seasonName": "2013",
+                                "tournamentId": 7388,
+                                "goals": "4",
+                                "assists": "0",
+                                "appearances": "7",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5856,
+                        "team": "Ireland U21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2011",
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 288,
+                                "leagueName": "EURO U21",
+                                "seasonName": "2011",
+                                "tournamentId": 5773,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5856,
+                        "team": "Ireland U21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2011",
+                        "appearances": "3",
+                        "goals": "2",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 287,
+                                "leagueName": "UEFA U19 Championship",
+                                "seasonName": "2011",
+                                "tournamentId": -1,
+                                "goals": "2",
+                                "assists": "undefined",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 268834,
+                        "team": "Ireland U19",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2010",
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 287,
+                                "leagueName": "UEFA U19 Championship",
+                                "seasonName": "2010",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 268834,
+                        "team": "Ireland U19",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_midfielders",
+        "title": "Stats compared to other midfielders",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.98
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.98
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.74
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.5
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.62
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.83
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "robert-brady",
+        "pageurl": "/players/231801/robert-brady",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Robert Brady?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Robert Brady is 33 years old. Born on Tue Jan 14 1992."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Robert Brady?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Robert Brady is 176 cm tall. Or 5 ft 9.3 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Robert Brady born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Robert Brady was born Tue Jan 14 1992 and is now 33 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Robert Brady's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Robert Brady's preferred foot is left."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Robert Brady's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Robert Brady's transfer value is estimated to be around €301K."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Robert Brady from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Robert Brady is from Ireland."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Robert Brady scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Robert Brady has scored 0 goals in the Championship."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Robert Brady",
+            "birthDate": "1992-01-14T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/231801/robert-brady",
+            "nationality": {
+                "@type": "Country",
+                "name": "Ireland"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Preston North End"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "176"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "71"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Championship 2024/2025",
+                    "item": "https://www.fotmob.com/leagues/48/overview/championship-20242025"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Preston North End",
+                    "item": "https://www.fotmob.com/teams/8411/overview/preston-north-end"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Robert Brady",
+                    "item": "https://www.fotmob.com/leagues/231801/overview/robert-brady"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2024/2025",
+            "tournaments": [
+                {
+                    "name": "Championship",
+                    "tournamentId": 48,
+                    "entryId": "0-0"
+                },
+                {
+                    "name": "FA Cup",
+                    "tournamentId": 132,
+                    "entryId": "0-1"
+                },
+                {
+                    "name": "EFL Cup",
+                    "tournamentId": 133,
+                    "entryId": "0-2"
+                },
+                {
+                    "name": "UEFA Nations League B",
+                    "tournamentId": 9807,
+                    "entryId": "0-3"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023/2024",
+            "tournaments": [
+                {
+                    "name": "Championship",
+                    "tournamentId": 48,
+                    "entryId": "1-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022/2023",
+            "tournaments": [
+                {
+                    "name": "Championship",
+                    "tournamentId": 48,
+                    "entryId": "2-0"
+                },
+                {
+                    "name": "FA Cup",
+                    "tournamentId": 132,
+                    "entryId": "2-1"
+                },
+                {
+                    "name": "UEFA Nations League B",
+                    "tournamentId": 9807,
+                    "entryId": "2-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2021/2022",
+            "tournaments": [
+                {
+                    "name": "Championship",
+                    "tournamentId": 48,
+                    "entryId": "3-0"
+                },
+                {
+                    "name": "FA Cup",
+                    "tournamentId": 132,
+                    "entryId": "3-1"
+                },
+                {
+                    "name": "World Cup UEFA qualification",
+                    "tournamentId": 10195,
+                    "entryId": "3-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2020/2021",
+            "tournaments": [
+                {
+                    "name": "Premier League",
+                    "tournamentId": 47,
+                    "entryId": "4-0"
+                },
+                {
+                    "name": "FA Cup",
+                    "tournamentId": 132,
+                    "entryId": "4-1"
+                },
+                {
+                    "name": "UEFA Nations League B",
+                    "tournamentId": 9807,
+                    "entryId": "4-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2019/2020",
+            "tournaments": [
+                {
+                    "name": "Premier League",
+                    "tournamentId": 47,
+                    "entryId": "5-0"
+                },
+                {
+                    "name": "FA Cup",
+                    "tournamentId": 132,
+                    "entryId": "5-1"
+                },
+                {
+                    "name": "EURO Qualification qualification",
+                    "tournamentId": 10607,
+                    "entryId": "5-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2018/2019",
+            "tournaments": [
+                {
+                    "name": "Premier League",
+                    "tournamentId": 47,
+                    "entryId": "6-0"
+                },
+                {
+                    "name": "FA Cup",
+                    "tournamentId": 132,
+                    "entryId": "6-1"
+                },
+                {
+                    "name": "UEFA Nations League B",
+                    "tournamentId": 9807,
+                    "entryId": "6-2"
+                },
+                {
+                    "name": "EURO Qualification playoff",
+                    "tournamentId": 10607,
+                    "entryId": "6-3"
+                }
+            ]
+        },
+        {
+            "seasonName": "2017/2018",
+            "tournaments": [
+                {
+                    "name": "Premier League",
+                    "tournamentId": 47,
+                    "entryId": "7-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2016/2017",
+            "tournaments": [
+                {
+                    "name": "Premier League",
+                    "tournamentId": 47,
+                    "entryId": "8-0"
+                },
+                {
+                    "name": "Championship",
+                    "tournamentId": 48,
+                    "entryId": "8-1"
+                },
+                {
+                    "name": "FA Cup",
+                    "tournamentId": 132,
+                    "entryId": "8-2"
+                },
+                {
+                    "name": "EFL Cup",
+                    "tournamentId": 133,
+                    "entryId": "8-3"
+                },
+                {
+                    "name": "EURO",
+                    "tournamentId": 50,
+                    "entryId": "8-4"
+                },
+                {
+                    "name": "World Cup UEFA qualification",
+                    "tournamentId": 10195,
+                    "entryId": "8-5"
+                }
+            ]
+        },
+        {
+            "seasonName": "2015/2016",
+            "tournaments": [
+                {
+                    "name": "Premier League",
+                    "tournamentId": 47,
+                    "entryId": "9-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2014/2015",
+            "tournaments": [
+                {
+                    "name": "Premier League",
+                    "tournamentId": 47,
+                    "entryId": "10-0"
+                },
+                {
+                    "name": "EURO Qualification qualification",
+                    "tournamentId": 10607,
+                    "entryId": "10-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2013/2014",
+            "tournaments": [
+                {
+                    "name": "Premier League",
+                    "tournamentId": 47,
+                    "entryId": "11-0"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2707379385,
+                "playerName": "Robert Brady",
+                "eventType": "Miss",
+                "shotType": "Header",
+                "situation": "FromCorner",
+                "teamId": 8411,
+                "playerId": 231801,
+                "x": 100.3534482762,
+                "y": 42.813125,
+                "min": 50,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 105,
+                "blockedY": 39.292857144,
+                "goalCrossedY": 39.62904762,
+                "goalCrossedZ": 1.2456842044,
+                "expectedGoals": 0.0332782417535782,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.221295730377922,
+                    "zoomRatio": 0.671516792035951
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8411,
+                "awayTeamId": 8657,
+                "homeTeamName": "Preston North End",
+                "awayTeamName": "Sheffield United",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4520343,
+                "matchDate": "2024-08-09T19:00:00Z",
+                "teamColor": "#001850",
+                "teamColorDark": "#1c549c"
+            },
+            {
+                "id": 2709698941,
+                "playerName": "Robert Brady",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8411,
+                "playerId": 231801,
+                "x": 93.3,
+                "y": 39.040714287,
+                "min": 29,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 98.7280701752,
+                "blockedY": 37.2025,
+                "goalCrossedY": 36.05875,
+                "goalCrossedZ": 0.449473682,
+                "expectedGoals": 0.522312045097351,
+                "expectedGoalsOnTarget": 0.285262167453766,
+                "onGoalShot": {
+                    "x": 0.455357142857142,
+                    "y": 0.118908381481481,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10003,
+                "awayTeamId": 8411,
+                "homeTeamName": "Swansea City",
+                "awayTeamName": "Preston North End",
+                "homeScore": 3,
+                "awayScore": 0,
+                "matchId": 4519737,
+                "matchDate": "2024-08-17T14:00:00Z",
+                "teamColor": "#001850",
+                "teamColorDark": "#1c549c"
+            },
+            {
+                "id": 2729506515,
+                "playerName": "Robert Brady",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "SetPiece",
+                "teamId": 8411,
+                "playerId": 231801,
+                "x": 76.6286407784,
+                "y": 18.2540127409,
+                "min": 25,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 37.12625,
+                "goalCrossedZ": 3.6201379344,
+                "expectedGoals": 0.0129645280539989,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.415146959697383,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.707155375399886
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8411,
+                "awayTeamId": 9817,
+                "homeTeamName": "Preston North End",
+                "awayTeamName": "Watford",
+                "homeScore": 3,
+                "awayScore": 0,
+                "matchId": 4519566,
+                "matchDate": "2024-10-02T18:45:00Z",
+                "teamColor": "#001850",
+                "teamColorDark": "#1c549c"
+            },
+            {
+                "id": 2730477569,
+                "playerName": "Robert Brady",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8411,
+                "playerId": 231801,
+                "x": 89.5,
+                "y": 37.78,
+                "min": 39,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.4827586208,
+                "blockedY": 35.22,
+                "goalCrossedY": 34.53375,
+                "goalCrossedZ": 0.7319999964,
+                "expectedGoals": 0.0737085267901421,
+                "expectedGoalsOnTarget": 0.0302965939044952,
+                "onGoalShot": {
+                    "x": 0.858796296296295,
+                    "y": 0.193650792698413,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8191,
+                "awayTeamId": 8411,
+                "homeTeamName": "Burnley",
+                "awayTeamName": "Preston North End",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4519588,
+                "matchDate": "2024-10-05T11:30:00Z",
+                "teamColor": "#001850",
+                "teamColorDark": "#1c549c"
+            },
+            {
+                "id": 2735209625,
+                "playerName": "Robert Brady",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 8411,
+                "playerId": 231801,
+                "x": 84.3995145632,
+                "y": 49.956178342,
+                "min": 6,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 33.00875,
+                "goalCrossedZ": 6.3921379432,
+                "expectedGoals": 0.00689190207049251,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.10502319525769,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.40049198292464
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8411,
+                "awayTeamId": 8669,
+                "homeTeamName": "Preston North End",
+                "awayTeamName": "Coventry City",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4519623,
+                "matchDate": "2024-10-19T11:30:00Z",
+                "teamColor": "#001850",
+                "teamColorDark": "#1c549c"
+            },
+            {
+                "id": 2735228079,
+                "playerName": "Robert Brady",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8411,
+                "playerId": 231801,
+                "x": 97.9561403504,
+                "y": 45.8224203783,
+                "min": 25,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 24.84,
+                "goalCrossedZ": 1.2456842044,
+                "expectedGoals": 0.12641841173172,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.135991725371179,
+                    "zoomRatio": 0.412663755458516
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8411,
+                "awayTeamId": 8669,
+                "homeTeamName": "Preston North End",
+                "awayTeamName": "Coventry City",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4519623,
+                "matchDate": "2024-10-19T11:30:00Z",
+                "teamColor": "#001850",
+                "teamColorDark": "#1c549c"
+            },
+            {
+                "id": 2735286175,
+                "playerName": "Robert Brady",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "FromCorner",
+                "teamId": 8411,
+                "playerId": 231801,
+                "x": 99.8793103452,
+                "y": 20.5661146528,
+                "min": 72,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 104.3362068966,
+                "blockedY": 33.16125,
+                "goalCrossedY": 35.29625,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0553965121507645,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.657076719576718,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8411,
+                "awayTeamId": 8669,
+                "homeTeamName": "Preston North End",
+                "awayTeamName": "Coventry City",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4519623,
+                "matchDate": "2024-10-19T11:30:00Z",
+                "teamColor": "#001850",
+                "teamColorDark": "#1c549c"
+            },
+            {
+                "id": 2784073273,
+                "playerName": "Robert Brady",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 8411,
+                "playerId": 231801,
+                "x": 92.5,
+                "y": 37.732,
+                "min": 59,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 95.5438596479,
+                "blockedY": 37.27875,
+                "goalCrossedY": 34.68625,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0415260121226311,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.818452380952381,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8411,
+                "awayTeamId": 10003,
+                "homeTeamName": "Preston North End",
+                "awayTeamName": "Swansea City",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4520537,
+                "matchDate": "2025-03-04T19:45:00Z",
+                "teamColor": "#001850",
+                "teamColorDark": "#1c549c"
+            },
+            {
+                "id": 2784074239,
+                "playerName": "Robert Brady",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8411,
+                "playerId": 231801,
+                "x": 72.7995145656,
+                "y": 36.21125,
+                "min": 60,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 77.7548543704,
+                "blockedY": 36.05875,
+                "goalCrossedY": 35.14375,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.00840227212756872,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.697420634920634,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8411,
+                "awayTeamId": 10003,
+                "homeTeamName": "Preston North End",
+                "awayTeamName": "Swansea City",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4520537,
+                "matchDate": "2025-03-04T19:45:00Z",
+                "teamColor": "#001850",
+                "teamColorDark": "#1c549c"
+            },
+            {
+                "id": 2798362671,
+                "playerName": "Robert Brady",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "FromCorner",
+                "teamId": 8411,
+                "playerId": 231801,
+                "x": 92.2,
+                "y": 49.3956687876,
+                "min": 47,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.9568965518,
+                "blockedY": 36.8975,
+                "goalCrossedY": 35.29625,
+                "goalCrossedZ": 0.0385263156,
+                "expectedGoals": 0.0269615482538939,
+                "expectedGoalsOnTarget": 0.0241279918700457,
+                "onGoalShot": {
+                    "x": 0.657076719576718,
+                    "y": 0.010192146984127,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8411,
+                "awayTeamId": 8344,
+                "homeTeamName": "Preston North End",
+                "awayTeamName": "Cardiff City",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4520618,
+                "matchDate": "2025-04-08T18:45:00Z",
+                "teamColor": "#001850",
+                "teamColorDark": "#1c549c"
+            },
+            {
+                "id": 2798393963,
+                "playerName": "Robert Brady",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "SetPiece",
+                "teamId": 8411,
+                "playerId": 231801,
+                "x": 91.1,
+                "y": 34.38125,
+                "min": 87,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 96.605263157,
+                "blockedY": 32.24625,
+                "goalCrossedY": 25.418125,
+                "goalCrossedZ": 0.6228421022,
+                "expectedGoals": 0.0452897883951664,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.0725764593634841,
+                    "zoomRatio": 0.440463185492681
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8411,
+                "awayTeamId": 8344,
+                "homeTeamName": "Preston North End",
+                "awayTeamName": "Cardiff City",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4520618,
+                "matchDate": "2025-04-08T18:45:00Z",
+                "teamColor": "#001850",
+                "teamColorDark": "#1c549c"
+            },
+            {
+                "id": 2802419709,
+                "playerName": "Robert Brady",
+                "eventType": "Miss",
+                "shotType": "Header",
+                "situation": "FromCorner",
+                "teamId": 8411,
+                "playerId": 231801,
+                "x": 96.5087719289,
+                "y": 29.715714284,
+                "min": 32,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 45.5421656011,
+                "goalCrossedZ": 0.9824210478,
+                "expectedGoals": 0.0547711364924908,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.0851158336964402,
+                    "zoomRatio": 0.327494868002912
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8411,
+                "awayTeamId": 10172,
+                "homeTeamName": "Preston North End",
+                "awayTeamName": "Queens Park Rangers",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4520549,
+                "matchDate": "2025-04-18T14:00:00Z",
+                "teamColor": "#001850",
+                "teamColorDark": "#1c549c"
+            },
+            {
+                "id": 2804456923,
+                "playerName": "Robert Brady",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8411,
+                "playerId": 231801,
+                "x": 77.9800970888,
+                "y": 19.3049681554,
+                "min": 3,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 89.7,
+                "blockedY": 24.6998726165,
+                "goalCrossedY": 32.475,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0181603617966175,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.40343915343915,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8667,
+                "awayTeamId": 8411,
+                "homeTeamName": "Hull City",
+                "awayTeamName": "Preston North End",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4520546,
+                "matchDate": "2025-04-21T14:00:00Z",
+                "teamColor": "#001850",
+                "teamColorDark": "#1c549c"
+            },
+            {
+                "id": 2804491523,
+                "playerName": "Robert Brady",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8411,
+                "playerId": 231801,
+                "x": 90.4,
+                "y": 29.21142857,
+                "min": 27,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 92.1,
+                "blockedY": 30.05190476,
+                "goalCrossedY": 35.90625,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0473929904401302,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.495701058201058,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8667,
+                "awayTeamId": 8411,
+                "homeTeamName": "Hull City",
+                "awayTeamName": "Preston North End",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4520546,
+                "matchDate": "2025-04-21T14:00:00Z",
+                "teamColor": "#001850",
+                "teamColorDark": "#1c549c"
+            },
+            {
+                "id": 2804514277,
+                "playerName": "Robert Brady",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8411,
+                "playerId": 231801,
+                "x": 76.0655339824,
+                "y": 37.5075,
+                "min": 43,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 35.3725,
+                "goalCrossedZ": 5.9142069072,
+                "expectedGoals": 0.0138246593996882,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.842832044243802,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.432856009295758
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8667,
+                "awayTeamId": 8411,
+                "homeTeamName": "Hull City",
+                "awayTeamName": "Preston North End",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4520546,
+                "matchDate": "2025-04-21T14:00:00Z",
+                "teamColor": "#001850",
+                "teamColorDark": "#1c549c"
+            },
+            {
+                "id": 2806337185,
+                "playerName": "Robert Brady",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8411,
+                "playerId": 231801,
+                "x": 78.655825244,
+                "y": 41.057857143,
+                "min": 53,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.2931034484,
+                "blockedY": 34,
+                "goalCrossedY": 35.44875,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0157853309065104,
+                "expectedGoalsOnTarget": 0.0418660081923008,
+                "onGoalShot": {
+                    "x": 0.616732804232803,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8411,
+                "awayTeamId": 8401,
+                "homeTeamName": "Preston North End",
+                "awayTeamName": "Plymouth Argyle",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4520571,
+                "matchDate": "2025-04-26T14:00:00Z",
+                "teamColor": "#001850",
+                "teamColorDark": "#1c549c"
+            },
+            {
+                "id": 2806367483,
+                "playerName": "Robert Brady",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8411,
+                "playerId": 231801,
+                "x": 86.5676470584,
+                "y": 39.545000001,
+                "min": 70,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 26.5165625,
+                "goalCrossedZ": 6.3921379432,
+                "expectedGoals": 0.0327550955116749,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.79287214906551,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.40049198292464
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8411,
+                "awayTeamId": 8401,
+                "homeTeamName": "Preston North End",
+                "awayTeamName": "Plymouth Argyle",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4520571,
+                "matchDate": "2025-04-26T14:00:00Z",
+                "teamColor": "#001850",
+                "teamColorDark": "#1c549c"
+            },
+            {
+                "id": 2809199069,
+                "playerName": "Robert Brady",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8411,
+                "playerId": 231801,
+                "x": 87.2117647056,
+                "y": 41.4834375,
+                "min": 5,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 94.9649122793,
+                "blockedY": 16.7826751606,
+                "goalCrossedY": 0.655924171,
+                "goalCrossedZ": 1.5153684136,
+                "expectedGoals": 0.112876355648041,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.0454464061733585,
+                    "zoomRatio": 0.113363465803795
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8427,
+                "awayTeamId": 8411,
+                "homeTeamName": "Bristol City",
+                "awayTeamName": "Preston North End",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4520606,
+                "matchDate": "2025-05-03T11:30:00Z",
+                "teamColor": "#001850",
+                "teamColorDark": "#1c549c"
+            },
+            {
+                "id": 2809201241,
+                "playerName": "Robert Brady",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8411,
+                "playerId": 231801,
+                "x": 74.9393203904,
+                "y": 38.116190478,
+                "min": 7,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 35.60125,
+                "goalCrossedZ": 5.3059310432,
+                "expectedGoals": 0.0203763581812382,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.795616558976157,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.48247894274481
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8427,
+                "awayTeamId": 8411,
+                "homeTeamName": "Bristol City",
+                "awayTeamName": "Preston North End",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4520606,
+                "matchDate": "2025-05-03T11:30:00Z",
+                "teamColor": "#001850",
+                "teamColorDark": "#1c549c"
+            },
+            {
+                "id": 2809209593,
+                "playerName": "Robert Brady",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8411,
+                "playerId": 231801,
+                "x": 91.1,
+                "y": 44.7714649638,
+                "min": 14,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 92.8,
+                "blockedY": 43.5103184664,
+                "goalCrossedY": 34.53375,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0313887856900692,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.858796296296295,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8427,
+                "awayTeamId": 8411,
+                "homeTeamName": "Bristol City",
+                "awayTeamName": "Preston North End",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4520606,
+                "matchDate": "2025-05-03T11:30:00Z",
+                "teamColor": "#001850",
+                "teamColorDark": "#1c549c"
+            },
+            {
+                "id": 2809231231,
+                "playerName": "Robert Brady",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8411,
+                "playerId": 231801,
+                "x": 85.279411764,
+                "y": 30.05190476,
+                "min": 36,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 38.620476192,
+                "goalCrossedZ": 1.60526315,
+                "expectedGoals": 0.0345484465360642,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.347423746664768,
+                    "zoomRatio": 0.818097495350107
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8427,
+                "awayTeamId": 8411,
+                "homeTeamName": "Bristol City",
+                "awayTeamName": "Preston North End",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4520606,
+                "matchDate": "2025-05-03T11:30:00Z",
+                "teamColor": "#001850",
+                "teamColorDark": "#1c549c"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.07635466141500245,
+                            "percentileRank": 34.161490683229815,
+                            "percentileRankPer90": 13.664596273291925,
+                            "statFormat": "fraction",
+                            "statValue": "1.39",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.020928701600383362,
+                            "percentileRank": 16.149068322981368,
+                            "percentileRankPer90": 6.832298136645963,
+                            "statFormat": "fraction",
+                            "statValue": "0.38",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.07635466141500245,
+                            "percentileRank": 34.161490683229815,
+                            "percentileRankPer90": 13.664596273291925,
+                            "statFormat": "fraction",
+                            "statValue": "1.39",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 1.1517367458866545,
+                            "percentileRank": 40.37267080745342,
+                            "percentileRankPer90": 19.25465838509317,
+                            "statFormat": "number",
+                            "statValue": "21",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.2193784277879342,
+                            "percentileRank": 26.08695652173913,
+                            "percentileRankPer90": 9.937888198757763,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0.2193784277879342,
+                            "percentileRank": 74.53416149068323,
+                            "percentileRankPer90": 78.88198757763976,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.2598397256687311,
+                            "percentileRank": 85.71428571428571,
+                            "percentileRankPer90": 95.03105590062113,
+                            "statFormat": "fraction",
+                            "statValue": "4.74",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 27.69652650822669,
+                            "percentileRank": 74.53416149068323,
+                            "percentileRankPer90": 80.74534161490683,
+                            "statFormat": "number",
+                            "statValue": "505",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 69.55922865013774,
+                            "percentileRank": 12.422360248447205,
+                            "percentileRankPer90": 12.422360248447205,
+                            "statFormat": "percent",
+                            "statValue": "69.6",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 2.1937842778793417,
+                            "percentileRank": 91.92546583850931,
+                            "percentileRankPer90": 94.40993788819875,
+                            "statFormat": "number",
+                            "statValue": "40",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 38.46153846153846,
+                            "percentileRank": 28.57142857142857,
+                            "percentileRankPer90": 28.57142857142857,
+                            "statFormat": "percent",
+                            "statValue": "38.5",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 2.1389396709323583,
+                            "percentileRank": 78.26086956521739,
+                            "percentileRankPer90": 92.54658385093167,
+                            "statFormat": "number",
+                            "statValue": "39",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 1.7550274223034736,
+                            "percentileRank": 88.81987577639751,
+                            "percentileRankPer90": 96.27329192546584,
+                            "statFormat": "number",
+                            "statValue": "32",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 23.880597014925375,
+                            "percentileRank": 61.49068322981367,
+                            "percentileRankPer90": 61.49068322981367,
+                            "statFormat": "percent",
+                            "statValue": "23.9",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 0.9872029250457038,
+                            "percentileRank": 55.27950310559007,
+                            "percentileRankPer90": 39.75155279503105,
+                            "statFormat": "number",
+                            "statValue": "18",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 78.26086956521739,
+                            "percentileRank": 97.51552795031056,
+                            "percentileRankPer90": 97.51552795031056,
+                            "statFormat": "percent",
+                            "statValue": "78.3",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 64.49725776965265,
+                            "percentileRank": 74.53416149068323,
+                            "percentileRankPer90": 95.65217391304348,
+                            "statFormat": "number",
+                            "statValue": "1176",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 1.425959780621572,
+                            "percentileRank": 32.298136645962735,
+                            "percentileRankPer90": 6.211180124223603,
+                            "statFormat": "number",
+                            "statValue": "26",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 0.5484460694698354,
+                            "percentileRank": 72.67080745341616,
+                            "percentileRankPer90": 96.27329192546584,
+                            "statFormat": "number",
+                            "statValue": "10",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 0.712979890310786,
+                            "percentileRank": 37.88819875776397,
+                            "percentileRankPer90": 13.664596273291925,
+                            "statFormat": "number",
+                            "statValue": "13",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 2.1389396709323583,
+                            "percentileRank": 73.29192546583852,
+                            "percentileRankPer90": 78.26086956521739,
+                            "statFormat": "number",
+                            "statValue": "39",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 6.307129798903109,
+                            "percentileRank": 68.94409937888199,
+                            "percentileRankPer90": 78.88198757763976,
+                            "statFormat": "number",
+                            "statValue": "115",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 53.48837209302326,
+                            "percentileRank": 94.40993788819875,
+                            "percentileRankPer90": 94.40993788819875,
+                            "statFormat": "percent",
+                            "statValue": "53.5",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 2.4680073126142594,
+                            "percentileRank": 95.03105590062113,
+                            "percentileRankPer90": 94.40993788819875,
+                            "statFormat": "number",
+                            "statValue": "45",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 52.94117647058823,
+                            "percentileRank": 91.92546583850931,
+                            "percentileRankPer90": 91.92546583850931,
+                            "statFormat": "percent",
+                            "statValue": "52.9",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 1.206581352833638,
+                            "percentileRank": 93.16770186335404,
+                            "percentileRankPer90": 96.8944099378882,
+                            "statFormat": "number",
+                            "statValue": "22",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "blocked_shots",
+                            "per90": 0.16453382084095064,
+                            "percentileRank": 70.80745341614907,
+                            "percentileRankPer90": 76.3975155279503,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Blocked scoring attempt"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 1.6453382084095065,
+                            "percentileRank": 75.15527950310559,
+                            "percentileRankPer90": 75.77639751552795,
+                            "statFormat": "number",
+                            "statValue": "30",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 5.210237659963437,
+                            "percentileRank": 71.42857142857143,
+                            "percentileRankPer90": 90.06211180124224,
+                            "statFormat": "number",
+                            "statValue": "95",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 0.2742230347349177,
+                            "percentileRank": 31.67701863354037,
+                            "percentileRankPer90": 13.664596273291925,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Possession won final 3rd"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 0.8226691042047533,
+                            "percentileRank": 39.75155279503105,
+                            "percentileRankPer90": 47.82608695652174,
+                            "statFormat": "number",
+                            "statValue": "15",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0.38391224862888484,
+                            "percentileRank": 7.453416149068323,
+                            "percentileRankPer90": 8.074534161490684,
+                            "statFormat": "number",
+                            "statValue": "7",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0.2193784277879342,
+                    "percentileRank": 74.53416149068323,
+                    "percentileRankPer90": 78.88198757763976,
+                    "statFormat": "number",
+                    "statValue": "4",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.943928571428572,
+                    "percentileRank": 80.74534161490683,
+                    "percentileRankPer90": 80.74534161490683,
+                    "statFormat": "fraction",
+                    "statValue": "6.94",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 29,
+                    "percentileRank": 49.68944099378882,
+                    "percentileRankPer90": 49.68944099378882,
+                    "statFormat": "number",
+                    "statValue": "29",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 17,
+                    "percentileRank": 52.79503105590062,
+                    "percentileRankPer90": 27.95031055900621,
+                    "statFormat": "number",
+                    "statValue": "17",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 58.38509316770186,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "1641",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

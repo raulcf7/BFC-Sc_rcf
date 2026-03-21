@@ -1,0 +1,4327 @@
+{
+    "id": 145550,
+    "name": "Kevin Trapp",
+    "birthDate": {
+        "utcTime": "1990-07-08T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2028-06-30T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 6379,
+        "teamName": "Paris FC",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#0C1C3D",
+            "colorAlternate": "#0453a6",
+            "colorAway": "#1B9DDE",
+            "colorAwayAlternate": "#66cdff"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Keeper",
+                    "key": "keeper_long"
+                },
+                "strPosShort": {
+                    "label": "GK",
+                    "key": "keeper"
+                },
+                "occurences": 26,
+                "position": "11",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.9
+                }
+            }
+        ],
+        "primaryPosition": {
+            "label": "Keeper",
+            "key": "keeper_long"
+        },
+        "nonPrimaryPositions": []
+    },
+    "injuryInformation": null,
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 189,
+                "key": null,
+                "fallback": "189 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 35,
+                "options": {},
+                "key": null,
+                "fallback": 35
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 35,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "35"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "right",
+                "fallback": "Right"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Germany"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "GER"
+            },
+            "countryCode": "GER"
+        },
+        {
+            "value": {
+                "numberValue": 1365272,
+                "key": null,
+                "fallback": "€1.4M"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1845936000000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2028-06-30T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 53,
+        "leagueName": "Ligue 1",
+        "season": "2025/2026",
+        "stats": [
+            {
+                "title": "Clean sheets",
+                "localizedTitleId": "clean_sheet_title",
+                "value": 2
+            },
+            {
+                "title": "Goals conceded",
+                "localizedTitleId": "goals_conceded",
+                "value": 11
+            },
+            {
+                "title": "Saved penalties",
+                "localizedTitleId": "saved_penalties",
+                "value": "1/3"
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 6.78
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 6
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 540
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 0
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": {
+        "playerTrophies": [
+            {
+                "ccode": "GER",
+                "teamId": 9810,
+                "teamName": "Eintracht Frankfurt",
+                "tournaments": [
+                    {
+                        "ccode": "GER",
+                        "leagueId": 73,
+                        "leagueName": "UEFA Europa League",
+                        "seasonsWon": [
+                            "2021/2022"
+                        ],
+                        "seasonsRunnerUp": []
+                    }
+                ]
+            },
+            {
+                "ccode": "INT",
+                "teamId": 8570,
+                "teamName": "Germany",
+                "tournaments": [
+                    {
+                        "ccode": "GER",
+                        "leagueId": 43,
+                        "leagueName": "FIFA Confederations Cup",
+                        "seasonsWon": [
+                            "2017 Russia"
+                        ],
+                        "seasonsRunnerUp": []
+                    }
+                ]
+            },
+            {
+                "ccode": "FRA",
+                "teamId": 9847,
+                "teamName": "Paris Saint-Germain",
+                "tournaments": [
+                    {
+                        "ccode": "FRA",
+                        "leagueId": 207,
+                        "leagueName": "Trophée des Champions",
+                        "seasonsWon": [
+                            "2019/2020",
+                            "2018/2019",
+                            "2017/2018",
+                            "2016/2017",
+                            "2015/2016"
+                        ],
+                        "seasonsRunnerUp": []
+                    },
+                    {
+                        "ccode": "FRA",
+                        "leagueId": 134,
+                        "leagueName": "Coupe de France",
+                        "seasonsWon": [
+                            "2017/2018",
+                            "2016/2017",
+                            "2015/2016"
+                        ],
+                        "seasonsRunnerUp": []
+                    },
+                    {
+                        "ccode": "FRA",
+                        "leagueId": 150,
+                        "leagueName": "Coupe de la Ligue",
+                        "seasonsWon": [
+                            "2017/2018",
+                            "2016/2017",
+                            "2015/2016"
+                        ],
+                        "seasonsRunnerUp": []
+                    },
+                    {
+                        "ccode": "FRA",
+                        "leagueId": 53,
+                        "leagueName": "Ligue 1",
+                        "seasonsWon": [
+                            "2017/2018",
+                            "2015/2016"
+                        ],
+                        "seasonsRunnerUp": [
+                            "2016/2017"
+                        ]
+                    }
+                ]
+            },
+            {
+                "ccode": "GER",
+                "teamId": 8350,
+                "teamName": "Kaiserslautern",
+                "tournaments": [
+                    {
+                        "ccode": "GER",
+                        "leagueId": 146,
+                        "leagueName": "2. Bundesliga",
+                        "seasonsWon": [
+                            "2009/2010"
+                        ],
+                        "seasonsRunnerUp": []
+                    }
+                ]
+            }
+        ],
+        "coachTrophies": []
+    },
+    "recentMatches": [
+        {
+            "teamId": 6379,
+            "teamName": "Paris FC",
+            "opponentTeamId": 9847,
+            "opponentTeamName": "Paris Saint-Germain",
+            "isHomeTeam": false,
+            "id": 4830609,
+            "matchDate": {
+                "utcTime": "2026-01-04T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/paris-fc-vs-paris-saint-germain/26dx4a#4830609",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6379,
+            "teamName": "Paris FC",
+            "opponentTeamId": 7773,
+            "opponentTeamName": "Raon L Etape",
+            "isHomeTeam": false,
+            "id": 5078995,
+            "matchDate": {
+                "utcTime": "2025-12-20T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/paris-fc-vs-raon-l-etape/1nmnmp#5078995",
+            "leagueId": 134,
+            "leagueName": "Coupe de France",
+            "stage": "1/32",
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 6379,
+            "teamName": "Paris FC",
+            "opponentTeamId": 9941,
+            "opponentTeamName": "Toulouse",
+            "isHomeTeam": true,
+            "id": 4830599,
+            "matchDate": {
+                "utcTime": "2025-12-13T21:05:00.000Z"
+            },
+            "matchPageUrl": "/matches/paris-fc-vs-toulouse/27apit#4830599",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6379,
+            "teamName": "Paris FC",
+            "opponentTeamId": 9746,
+            "opponentTeamName": "Le Havre",
+            "isHomeTeam": false,
+            "id": 4830586,
+            "matchDate": {
+                "utcTime": "2025-12-07T17:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/paris-fc-vs-le-havre/25ewet#4830586",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.9",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 6379,
+            "teamName": "Paris FC",
+            "opponentTeamId": 8583,
+            "opponentTeamName": "Auxerre",
+            "isHomeTeam": true,
+            "id": 4830582,
+            "matchDate": {
+                "utcTime": "2025-11-29T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/paris-fc-vs-auxerre/1uneoy#4830582",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 6379,
+            "teamName": "Paris FC",
+            "opponentTeamId": 8639,
+            "opponentTeamName": "Lille",
+            "isHomeTeam": false,
+            "id": 4830569,
+            "matchDate": {
+                "utcTime": "2025-11-23T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/paris-fc-vs-lille/1v5eh2#4830569",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6379,
+            "teamName": "Paris FC",
+            "opponentTeamId": 9851,
+            "opponentTeamName": "Rennes",
+            "isHomeTeam": true,
+            "id": 4830564,
+            "matchDate": {
+                "utcTime": "2025-11-07T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/paris-fc-vs-rennes/26fb7k#4830564",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 6379,
+            "teamName": "Paris FC",
+            "opponentTeamId": 9829,
+            "opponentTeamName": "Monaco",
+            "isHomeTeam": false,
+            "id": 4830552,
+            "matchDate": {
+                "utcTime": "2025-11-01T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/paris-fc-vs-monaco/267nv1#4830552",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6379,
+            "teamName": "Paris FC",
+            "opponentTeamId": 9748,
+            "opponentTeamName": "Lyon",
+            "isHomeTeam": true,
+            "id": 4830545,
+            "matchDate": {
+                "utcTime": "2025-10-29T21:05:00.000Z"
+            },
+            "matchPageUrl": "/matches/paris-fc-vs-lyon/25flas#4830545",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 3,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 6379,
+            "teamName": "Paris FC",
+            "opponentTeamId": 9830,
+            "opponentTeamName": "Nantes",
+            "isHomeTeam": true,
+            "id": 4830537,
+            "matchDate": {
+                "utcTime": "2025-10-24T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/paris-fc-vs-nantes/2680db#4830537",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 6379,
+            "teamName": "Paris FC",
+            "opponentTeamId": 8588,
+            "opponentTeamName": "Lens",
+            "isHomeTeam": false,
+            "id": 4830522,
+            "matchDate": {
+                "utcTime": "2025-10-19T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/paris-fc-vs-lens/1up0fk#4830522",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 6379,
+            "teamName": "Paris FC",
+            "opponentTeamId": 8689,
+            "opponentTeamName": "Lorient",
+            "isHomeTeam": true,
+            "id": 4830519,
+            "matchDate": {
+                "utcTime": "2025-10-03T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/paris-fc-vs-lorient/1vliw7#4830519",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 6379,
+            "teamName": "Paris FC",
+            "opponentTeamId": 9831,
+            "opponentTeamName": "Nice",
+            "isHomeTeam": false,
+            "id": 4830507,
+            "matchDate": {
+                "utcTime": "2025-09-28T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/paris-fc-vs-nice/268cvm#4830507",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 6379,
+            "teamName": "Paris FC",
+            "opponentTeamId": 9848,
+            "opponentTeamName": "Strasbourg",
+            "isHomeTeam": true,
+            "id": 4830502,
+            "matchDate": {
+                "utcTime": "2025-09-21T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/paris-fc-vs-strasbourg/26e9n2#4830502",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 3,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 6379,
+            "teamName": "Paris FC",
+            "opponentTeamId": 8521,
+            "opponentTeamName": "Brest",
+            "isHomeTeam": false,
+            "id": 4830486,
+            "matchDate": {
+                "utcTime": "2025-09-14T17:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/paris-fc-vs-brest/1u3kbv#4830486",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 6379,
+            "teamName": "Paris FC",
+            "opponentTeamId": 8550,
+            "opponentTeamName": "Metz",
+            "isHomeTeam": true,
+            "id": 4830483,
+            "matchDate": {
+                "utcTime": "2025-08-31T17:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/paris-fc-vs-metz/1ucu3j#4830483",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6379,
+            "teamName": "Paris FC",
+            "opponentTeamId": 8592,
+            "opponentTeamName": "Marseille",
+            "isHomeTeam": false,
+            "id": 4830471,
+            "matchDate": {
+                "utcTime": "2025-08-23T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/paris-fc-vs-marseille/1uqamy#4830471",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 5,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 9810,
+            "teamName": "Eintracht Frankfurt",
+            "opponentTeamId": 9879,
+            "opponentTeamName": "Fulham",
+            "isHomeTeam": false,
+            "id": 4808203,
+            "matchDate": {
+                "utcTime": "2025-08-09T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/eintracht-frankfurt-vs-fulham/37eu50#4808203",
+            "leagueId": 489,
+            "leagueName": "Club Friendlies",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9810,
+            "teamName": "Eintracht Frankfurt",
+            "opponentTeamId": 191716,
+            "opponentTeamName": "Philadelphia Union",
+            "isHomeTeam": false,
+            "id": 4768404,
+            "matchDate": {
+                "utcTime": "2025-08-02T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/eintracht-frankfurt-vs-philadelphia-union/9bty8bj#4768404",
+            "leagueId": 489,
+            "leagueName": "Club Friendlies",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 9810,
+            "teamName": "Eintracht Frankfurt",
+            "opponentTeamId": 614316,
+            "opponentTeamName": "Louisville City FC",
+            "isHomeTeam": false,
+            "id": 4768403,
+            "matchDate": {
+                "utcTime": "2025-07-30T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/eintracht-frankfurt-vs-louisville-city-fc/2hh37rdf#4768403",
+            "leagueId": 489,
+            "leagueName": "Club Friendlies",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 5,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9810,
+            "teamName": "Eintracht Frankfurt",
+            "opponentTeamId": 10252,
+            "opponentTeamName": "Aston Villa",
+            "isHomeTeam": true,
+            "id": 4811177,
+            "matchDate": {
+                "utcTime": "2025-07-27T01:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/eintracht-frankfurt-vs-aston-villa/3btqkj#4811177",
+            "leagueId": 489,
+            "leagueName": "Club Friendlies",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9810,
+            "teamName": "Eintracht Frankfurt",
+            "opponentTeamId": 8358,
+            "opponentTeamName": "Freiburg",
+            "isHomeTeam": false,
+            "id": 4534841,
+            "matchDate": {
+                "utcTime": "2025-05-17T15:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/freiburg-vs-eintracht-frankfurt/2q9qsu#4534841",
+            "leagueId": 54,
+            "leagueName": "Bundesliga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9810,
+            "teamName": "Eintracht Frankfurt",
+            "opponentTeamId": 8152,
+            "opponentTeamName": "St. Pauli",
+            "isHomeTeam": true,
+            "id": 4534831,
+            "matchDate": {
+                "utcTime": "2025-05-11T17:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/st-pauli-vs-eintracht-frankfurt/2o1za1#4534831",
+            "leagueId": 54,
+            "leagueName": "Bundesliga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9810,
+            "teamName": "Eintracht Frankfurt",
+            "opponentTeamId": 9905,
+            "opponentTeamName": "Mainz 05",
+            "isHomeTeam": false,
+            "id": 4534824,
+            "matchDate": {
+                "utcTime": "2025-05-04T19:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/eintracht-frankfurt-vs-mainz-05/37ptfb#4534824",
+            "leagueId": 54,
+            "leagueName": "Bundesliga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9810,
+            "teamName": "Eintracht Frankfurt",
+            "opponentTeamId": 178475,
+            "opponentTeamName": "RB Leipzig",
+            "isHomeTeam": true,
+            "id": 4534813,
+            "matchDate": {
+                "utcTime": "2025-04-26T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/eintracht-frankfurt-vs-rb-leipzig/855fslx#4534813",
+            "leagueId": 54,
+            "leagueName": "Bundesliga",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9810,
+            "teamName": "Eintracht Frankfurt",
+            "opponentTeamId": 8406,
+            "opponentTeamName": "Augsburg",
+            "isHomeTeam": false,
+            "id": 4534806,
+            "matchDate": {
+                "utcTime": "2025-04-20T15:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/augsburg-vs-eintracht-frankfurt/2qsgli#4534806",
+            "leagueId": 54,
+            "leagueName": "Bundesliga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9810,
+            "teamName": "Eintracht Frankfurt",
+            "opponentTeamId": 8149,
+            "opponentTeamName": "Union Berlin",
+            "isHomeTeam": true,
+            "id": 4534759,
+            "matchDate": {
+                "utcTime": "2025-03-09T15:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/union-berlin-vs-eintracht-frankfurt/2o0tpa#4534759",
+            "leagueId": 54,
+            "leagueName": "Bundesliga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9810,
+            "teamName": "Eintracht Frankfurt",
+            "opponentTeamId": 8593,
+            "opponentTeamName": "Ajax",
+            "isHomeTeam": false,
+            "id": 4737587,
+            "matchDate": {
+                "utcTime": "2025-03-06T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/ajax-vs-eintracht-frankfurt/2stujs#4737587",
+            "leagueId": 73,
+            "leagueName": "Europa League Final Stage",
+            "stage": "1/8",
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9810,
+            "teamName": "Eintracht Frankfurt",
+            "opponentTeamId": 8178,
+            "opponentTeamName": "Bayer Leverkusen",
+            "isHomeTeam": true,
+            "id": 4534749,
+            "matchDate": {
+                "utcTime": "2025-03-01T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/bayer-leverkusen-vs-eintracht-frankfurt/2obzwc#4534749",
+            "leagueId": 54,
+            "leagueName": "Bundesliga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 4,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9810,
+            "teamName": "Eintracht Frankfurt",
+            "opponentTeamId": 9823,
+            "opponentTeamName": "Bayern München",
+            "isHomeTeam": false,
+            "id": 4534738,
+            "matchDate": {
+                "utcTime": "2025-02-23T17:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/eintracht-frankfurt-vs-bayern-munchen/36r8iw#4534738",
+            "leagueId": 54,
+            "leagueName": "Bundesliga",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9810,
+            "teamName": "Eintracht Frankfurt",
+            "opponentTeamId": 8150,
+            "opponentTeamName": "Holstein Kiel",
+            "isHomeTeam": true,
+            "id": 4534731,
+            "matchDate": {
+                "utcTime": "2025-02-16T17:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/holstein-kiel-vs-eintracht-frankfurt/2o17k6#4534731",
+            "leagueId": 54,
+            "leagueName": "Bundesliga",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9810,
+            "teamName": "Eintracht Frankfurt",
+            "opponentTeamId": 9788,
+            "opponentTeamName": "Borussia Mönchengladbach",
+            "isHomeTeam": false,
+            "id": 4534727,
+            "matchDate": {
+                "utcTime": "2025-02-08T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/borussia-monchengladbach-vs-eintracht-frankfurt/36cirf#4534727",
+            "leagueId": 54,
+            "leagueName": "Bundesliga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9810,
+            "teamName": "Eintracht Frankfurt",
+            "opponentTeamId": 8721,
+            "opponentTeamName": "Wolfsburg",
+            "isHomeTeam": true,
+            "id": 4534714,
+            "matchDate": {
+                "utcTime": "2025-02-02T15:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/wolfsburg-vs-eintracht-frankfurt/2u8ii0#4534714",
+            "leagueId": 54,
+            "leagueName": "Bundesliga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9810,
+            "teamName": "Eintracht Frankfurt",
+            "opponentTeamId": 8686,
+            "opponentTeamName": "Roma",
+            "isHomeTeam": false,
+            "id": 4622018,
+            "matchDate": {
+                "utcTime": "2025-01-30T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/roma-vs-eintracht-frankfurt/2tumia#4622018",
+            "leagueId": 73,
+            "leagueName": "Europa League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9810,
+            "teamName": "Eintracht Frankfurt",
+            "opponentTeamId": 8226,
+            "opponentTeamName": "Hoffenheim",
+            "isHomeTeam": false,
+            "id": 4534704,
+            "matchDate": {
+                "utcTime": "2025-01-26T15:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/hoffenheim-vs-eintracht-frankfurt/2ouj10#4534704",
+            "leagueId": 54,
+            "leagueName": "Bundesliga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9810,
+            "teamName": "Eintracht Frankfurt",
+            "opponentTeamId": 8222,
+            "opponentTeamName": "Ferencvaros",
+            "isHomeTeam": true,
+            "id": 4622023,
+            "matchDate": {
+                "utcTime": "2025-01-23T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/ferencvaros-vs-eintracht-frankfurt/2oszd6#4622023",
+            "leagueId": 73,
+            "leagueName": "Europa League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9810,
+            "teamName": "Eintracht Frankfurt",
+            "opponentTeamId": 9789,
+            "opponentTeamName": "Borussia Dortmund",
+            "isHomeTeam": true,
+            "id": 4534696,
+            "matchDate": {
+                "utcTime": "2025-01-17T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/borussia-dortmund-vs-eintracht-frankfurt/36cxvu#4534696",
+            "leagueId": 54,
+            "leagueName": "Bundesliga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.3",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 9810,
+            "teamName": "Eintracht Frankfurt",
+            "opponentTeamId": 8358,
+            "opponentTeamName": "Freiburg",
+            "isHomeTeam": true,
+            "id": 4534687,
+            "matchDate": {
+                "utcTime": "2025-01-14T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/freiburg-vs-eintracht-frankfurt/2q9qsu#4534687",
+            "leagueId": 54,
+            "leagueName": "Bundesliga",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9810,
+            "teamName": "Eintracht Frankfurt",
+            "opponentTeamId": 8152,
+            "opponentTeamName": "St. Pauli",
+            "isHomeTeam": false,
+            "id": 4534683,
+            "matchDate": {
+                "utcTime": "2025-01-11T15:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/st-pauli-vs-eintracht-frankfurt/2o1za1#4534683",
+            "leagueId": 54,
+            "leagueName": "Bundesliga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.6",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 145550,
+                        "teamId": 6379,
+                        "team": "Paris FC",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2025-08-19T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "6",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 145550,
+                        "teamId": 9810,
+                        "team": "Eintracht Frankfurt",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2019-08-07T00:00:00",
+                        "endDate": "2025-08-19T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "242",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 145550,
+                        "teamId": 9847,
+                        "team": "Paris Saint-Germain",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        },
+                        "startDate": "2019-07-01T00:00:00",
+                        "endDate": "2019-08-07T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 145550,
+                        "teamId": 9810,
+                        "team": "Eintracht Frankfurt",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2018-08-31T00:00:00",
+                        "endDate": "2019-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "45",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 145550,
+                        "teamId": 9847,
+                        "team": "Paris Saint-Germain",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2015-07-08T00:00:00",
+                        "endDate": "2018-08-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "91",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 145550,
+                        "teamId": 9810,
+                        "team": "Eintracht Frankfurt",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2012-07-01T00:00:00",
+                        "endDate": "2015-07-08T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "96",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 145550,
+                        "teamId": 8490,
+                        "team": "Kaiserslautern II",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2008-07-01T00:00:00",
+                        "endDate": "2012-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "39",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 145550,
+                        "teamId": 8350,
+                        "team": "Kaiserslautern",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2008-07-01T00:00:00",
+                        "endDate": "2012-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "36",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "6",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 53,
+                                "leagueName": "Ligue 1",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27212,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            }
+                        ],
+                        "teamId": 6379,
+                        "team": "Paris FC",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "36",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.9"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 54,
+                                "leagueName": "Bundesliga",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23794,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "26",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 209,
+                                "leagueName": "DFB Pokal",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23599,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "6.3"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 73,
+                                "leagueName": "Europa League",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 24112,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "7",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            }
+                        ],
+                        "teamId": 9810,
+                        "team": "Eintracht Frankfurt",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "43",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.3"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 54,
+                                "leagueName": "Bundesliga",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 20946,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "32",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 209,
+                                "leagueName": "DFB Pokal",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 20948,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "6.2"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10216,
+                                "leagueName": "Conference League",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 21016,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "9",
+                                "rating": {
+                                    "rating": "5.7"
+                                }
+                            }
+                        ],
+                        "teamId": 9810,
+                        "team": "Eintracht Frankfurt",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "48",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 54,
+                                "leagueName": "Bundesliga",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 17801,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "33",
+                                "rating": {
+                                    "rating": "6.3"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 209,
+                                "leagueName": "DFB Pokal",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 17692,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 42,
+                                "leagueName": "Champions League",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 17697,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "8",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 74,
+                                "leagueName": "UEFA Super Cup",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 20926,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9810,
+                        "team": "Eintracht Frankfurt",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2021/2022",
+                        "appearances": "46",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 54,
+                                "leagueName": "Bundesliga",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16494,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "32",
+                                "rating": {
+                                    "rating": "6.4"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 209,
+                                "leagueName": "DFB Pokal",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16553,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 73,
+                                "leagueName": "Europa League",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16640,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "13",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            }
+                        ],
+                        "teamId": 9810,
+                        "team": "Eintracht Frankfurt",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2020/2021",
+                        "appearances": "35",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.3"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 54,
+                                "leagueName": "Bundesliga",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15481,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "33",
+                                "rating": {
+                                    "rating": "6.3"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 209,
+                                "leagueName": "DFB Pokal",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15391,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "6.4"
+                                }
+                            }
+                        ],
+                        "teamId": 9810,
+                        "team": "Eintracht Frankfurt",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2019/2020",
+                        "appearances": "34",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.2"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 54,
+                                "leagueName": "Bundesliga",
+                                "seasonName": "2019/2020",
+                                "tournamentId": 14144,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "22",
+                                "rating": {
+                                    "rating": "6.3"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 209,
+                                "leagueName": "DFB Pokal",
+                                "seasonName": "2019/2020",
+                                "tournamentId": 14035,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 73,
+                                "leagueName": "Europa League",
+                                "seasonName": "2019/2020",
+                                "tournamentId": 14007,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "8",
+                                "rating": {
+                                    "rating": "6.0"
+                                }
+                            }
+                        ],
+                        "teamId": 9810,
+                        "team": "Eintracht Frankfurt",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2018/2019",
+                        "appearances": "45",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 54,
+                                "leagueName": "Bundesliga",
+                                "seasonName": "2018/2019",
+                                "tournamentId": 12876,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "33",
+                                "rating": {
+                                    "rating": "6.4"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 73,
+                                "leagueName": "Europa League",
+                                "seasonName": "2018/2019",
+                                "tournamentId": 12765,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "12",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            }
+                        ],
+                        "teamId": 9810,
+                        "team": "Eintracht Frankfurt",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2017/2018",
+                        "appearances": "14",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 53,
+                                "leagueName": "Ligue 1",
+                                "seasonName": "2017/2018",
+                                "tournamentId": 11527,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 134,
+                                "leagueName": "Coupe de France",
+                                "seasonName": "2017/2018",
+                                "tournamentId": 12102,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 150,
+                                "leagueName": "Coupe de la Ligue",
+                                "seasonName": "2017/2018",
+                                "tournamentId": 11734,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9847,
+                        "team": "Paris Saint-Germain",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2016/2017",
+                        "appearances": "31",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 53,
+                                "leagueName": "Ligue 1",
+                                "seasonName": "2016/2017",
+                                "tournamentId": 10381,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "24",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 207,
+                                "leagueName": "Trophée des champions",
+                                "seasonName": "2016/2017",
+                                "tournamentId": 11461,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 134,
+                                "leagueName": "Coupe de France",
+                                "seasonName": "2016/2017",
+                                "tournamentId": 10949,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 150,
+                                "leagueName": "Coupe de la Ligue",
+                                "seasonName": "2016/2017",
+                                "tournamentId": 10591,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 42,
+                                "leagueName": "Champions League",
+                                "seasonName": "2016/2017",
+                                "tournamentId": 10436,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "5.6"
+                                }
+                            }
+                        ],
+                        "teamId": 9847,
+                        "team": "Paris Saint-Germain",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2015/2016",
+                        "appearances": "46",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 53,
+                                "leagueName": "Ligue 1",
+                                "seasonName": "2015/2016",
+                                "tournamentId": 9507,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "35",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 207,
+                                "leagueName": "Trophée des champions",
+                                "seasonName": "2015/2016",
+                                "tournamentId": 10359,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 42,
+                                "leagueName": "Champions League",
+                                "seasonName": "2015/2016",
+                                "tournamentId": 9528,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "10",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9847,
+                        "team": "Paris Saint-Germain",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2014/2015",
+                        "appearances": "23",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 54,
+                                "leagueName": "Bundesliga",
+                                "seasonName": "2014/2015",
+                                "tournamentId": 8633,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "22",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 209,
+                                "leagueName": "DFB Pokal",
+                                "seasonName": "2014/2015",
+                                "tournamentId": 8550,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9810,
+                        "team": "Eintracht Frankfurt",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2013/2014",
+                        "appearances": "46",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 54,
+                                "leagueName": "Bundesliga",
+                                "seasonName": "2013/2014",
+                                "tournamentId": 7771,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "34",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 209,
+                                "leagueName": "DFB Pokal",
+                                "seasonName": "2013/2014",
+                                "tournamentId": 7743,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 73,
+                                "leagueName": "Europa League",
+                                "seasonName": "2013/2014",
+                                "tournamentId": 7780,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "9",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9810,
+                        "team": "Eintracht Frankfurt",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2012/2013",
+                        "appearances": "27",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 54,
+                                "leagueName": "Bundesliga",
+                                "seasonName": "2012/2013",
+                                "tournamentId": 6991,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "26",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 209,
+                                "leagueName": "DFB Pokal",
+                                "seasonName": "2012/2013",
+                                "tournamentId": 6976,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9810,
+                        "team": "Eintracht Frankfurt",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2011/2012",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 512,
+                                "leagueName": "Regionalliga",
+                                "seasonName": "2011/2012",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8490,
+                        "team": "Kaiserslautern II",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2010/2011",
+                        "appearances": "4",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 512,
+                                "leagueName": "Regionalliga",
+                                "seasonName": "2010/2011",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8490,
+                        "team": "Kaiserslautern II",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2009/2010",
+                        "appearances": "15",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 512,
+                                "leagueName": "Regionalliga",
+                                "seasonName": "2009/2010",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "15",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8490,
+                        "team": "Kaiserslautern II",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2008/2009",
+                        "appearances": "19",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 512,
+                                "leagueName": "Regionalliga",
+                                "seasonName": "2008/2009",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "19",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8490,
+                        "team": "Kaiserslautern II",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2011/2012",
+                        "appearances": "26",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 54,
+                                "leagueName": "Bundesliga",
+                                "seasonName": "2011/2012",
+                                "tournamentId": 6137,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "23",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 209,
+                                "leagueName": "DFB Pokal",
+                                "seasonName": "2011/2012",
+                                "tournamentId": 6104,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8350,
+                        "team": "Kaiserslautern",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2010/2011",
+                        "appearances": "9",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 54,
+                                "leagueName": "Bundesliga",
+                                "seasonName": "2010/2011",
+                                "tournamentId": 5345,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "9",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8350,
+                        "team": "Kaiserslautern",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2009/2010",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 209,
+                                "leagueName": "DFB Pokal",
+                                "seasonName": "2009/2010",
+                                "tournamentId": 4540,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8350,
+                        "team": "Kaiserslautern",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            },
+            "national team": {
+                "teamEntries": [
+                    {
+                        "participantId": 145550,
+                        "teamId": 8570,
+                        "team": "Germany",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2015-01-01T00:00:00",
+                        "endDate": "2024-03-14T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "9",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 145550,
+                        "teamId": 6638,
+                        "team": "Germany U21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2010-09-01T00:00:00",
+                        "endDate": "2012-10-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "6",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2023",
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "5.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2023",
+                                "tournamentId": 18498,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "5.8"
+                                }
+                            }
+                        ],
+                        "teamId": 8570,
+                        "team": "Germany",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.3"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2022",
+                                "tournamentId": 17169,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.3"
+                                }
+                            }
+                        ],
+                        "teamId": 8570,
+                        "team": "Germany",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2020",
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "7.7"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2020",
+                                "tournamentId": 14773,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "7.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9806,
+                                "leagueName": "UEFA Nations League A",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15023,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            }
+                        ],
+                        "teamId": 8570,
+                        "team": "Germany",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2018",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2018",
+                                "tournamentId": 11352,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8570,
+                        "team": "Germany",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2017",
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2017",
+                                "tournamentId": 10882,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8570,
+                        "team": "Germany",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2013",
+                        "appearances": "5",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 288,
+                                "leagueName": "EURO U21",
+                                "seasonName": "2013",
+                                "tournamentId": 7388,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 6638,
+                        "team": "Germany U21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2011",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 288,
+                                "leagueName": "EURO U21",
+                                "seasonName": "2011",
+                                "tournamentId": 5773,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 6638,
+                        "team": "Germany U21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_keepers",
+        "title": "Stats compared to other keepers",
+        "items": [
+            {
+                "key": "keeper_sweeper_actions",
+                "title": "Sweeper actions",
+                "value": 0.59
+            },
+            {
+                "key": "goals_conceded",
+                "title": "Goals conceded",
+                "value": 0.32
+            },
+            {
+                "key": "save_percentage",
+                "title": "Save percentage",
+                "value": 0.65
+            },
+            {
+                "key": "keeper_high_claim",
+                "title": "High claims",
+                "value": 0.75
+            },
+            {
+                "key": "clean_sheet",
+                "title": "Clean sheets",
+                "value": 0.47
+            },
+            {
+                "key": "long_ball_succeeeded_accuracy",
+                "title": "Long ball percentage",
+                "value": 0.47
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "kevin-trapp",
+        "pageurl": "/players/145550/kevin-trapp",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Kevin Trapp?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Kevin Trapp is 35 years old. Born on Sun Jul 08 1990."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Kevin Trapp?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Kevin Trapp is 189 cm tall. Or 6 ft 2.4 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Kevin Trapp born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Kevin Trapp was born Sun Jul 08 1990 and is now 35 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Kevin Trapp's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Kevin Trapp's preferred foot is right."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Kevin Trapp's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Kevin Trapp's transfer value is estimated to be around €1.4M."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Kevin Trapp from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Kevin Trapp is from Germany."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Kevin Trapp",
+            "birthDate": "1990-07-08T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/145550/kevin-trapp",
+            "nationality": {
+                "@type": "Country",
+                "name": "Germany"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Paris FC"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "189"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "88"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Ligue 1 2025/2026",
+                    "item": "https://www.fotmob.com/leagues/53/overview/ligue-1-20252026"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Paris FC",
+                    "item": "https://www.fotmob.com/teams/6379/overview/paris-fc"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Kevin Trapp",
+                    "item": "https://www.fotmob.com/leagues/145550/overview/kevin-trapp"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025/2026",
+            "tournaments": [
+                {
+                    "name": "Ligue 1",
+                    "tournamentId": 53,
+                    "entryId": "0-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024/2025",
+            "tournaments": [
+                {
+                    "name": "Bundesliga",
+                    "tournamentId": 54,
+                    "entryId": "1-0"
+                },
+                {
+                    "name": "DFB Pokal",
+                    "tournamentId": 209,
+                    "entryId": "1-1"
+                },
+                {
+                    "name": "Europa League",
+                    "tournamentId": 73,
+                    "entryId": "1-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023/2024",
+            "tournaments": [
+                {
+                    "name": "Bundesliga",
+                    "tournamentId": 54,
+                    "entryId": "2-0"
+                },
+                {
+                    "name": "DFB Pokal",
+                    "tournamentId": 209,
+                    "entryId": "2-1"
+                },
+                {
+                    "name": "Conference League",
+                    "tournamentId": 10216,
+                    "entryId": "2-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022/2023",
+            "tournaments": [
+                {
+                    "name": "Bundesliga",
+                    "tournamentId": 54,
+                    "entryId": "3-0"
+                },
+                {
+                    "name": "DFB Pokal",
+                    "tournamentId": 209,
+                    "entryId": "3-1"
+                },
+                {
+                    "name": "Champions League",
+                    "tournamentId": 42,
+                    "entryId": "3-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2021/2022",
+            "tournaments": [
+                {
+                    "name": "Bundesliga",
+                    "tournamentId": 54,
+                    "entryId": "4-0"
+                },
+                {
+                    "name": "DFB Pokal",
+                    "tournamentId": 209,
+                    "entryId": "4-1"
+                },
+                {
+                    "name": "Europa League",
+                    "tournamentId": 73,
+                    "entryId": "4-2"
+                },
+                {
+                    "name": "UEFA Super Cup",
+                    "tournamentId": 74,
+                    "entryId": "4-3"
+                }
+            ]
+        },
+        {
+            "seasonName": "2020/2021",
+            "tournaments": [
+                {
+                    "name": "Bundesliga",
+                    "tournamentId": 54,
+                    "entryId": "5-0"
+                },
+                {
+                    "name": "DFB Pokal",
+                    "tournamentId": 209,
+                    "entryId": "5-1"
+                },
+                {
+                    "name": "UEFA Nations League A",
+                    "tournamentId": 9806,
+                    "entryId": "5-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2019/2020",
+            "tournaments": [
+                {
+                    "name": "Bundesliga",
+                    "tournamentId": 54,
+                    "entryId": "6-0"
+                },
+                {
+                    "name": "Europa League",
+                    "tournamentId": 73,
+                    "entryId": "6-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2018/2019",
+            "tournaments": [
+                {
+                    "name": "Bundesliga",
+                    "tournamentId": 54,
+                    "entryId": "7-0"
+                },
+                {
+                    "name": "Europa League",
+                    "tournamentId": 73,
+                    "entryId": "7-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2017/2018",
+            "tournaments": [
+                {
+                    "name": "Ligue 1",
+                    "tournamentId": 53,
+                    "entryId": "8-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2016/2017",
+            "tournaments": [
+                {
+                    "name": "Ligue 1",
+                    "tournamentId": 53,
+                    "entryId": "9-0"
+                },
+                {
+                    "name": "Champions League",
+                    "tournamentId": 42,
+                    "entryId": "9-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2015/2016",
+            "tournaments": [
+                {
+                    "name": "Ligue 1",
+                    "tournamentId": 53,
+                    "entryId": "10-0"
+                },
+                {
+                    "name": "Champions League",
+                    "tournamentId": 42,
+                    "entryId": "10-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2014/2015",
+            "tournaments": [
+                {
+                    "name": "Bundesliga",
+                    "tournamentId": 54,
+                    "entryId": "11-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2013/2014",
+            "tournaments": [
+                {
+                    "name": "1. Bundesliga",
+                    "tournamentId": 54,
+                    "entryId": "12-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2011/2012",
+            "tournaments": [
+                {
+                    "name": "Bundesliga",
+                    "tournamentId": 54,
+                    "entryId": "13-0"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "keeperShotmap": [
+            {
+                "id": 2842008571,
+                "playerName": "Sadibou Sané",
+                "eventType": "Goal",
+                "shotType": "LeftFoot",
+                "situation": "FromCorner",
+                "teamId": 8550,
+                "playerId": 1523208,
+                "x": 95.2543859636,
+                "y": 30.22,
+                "min": 22,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 31.865,
+                "goalCrossedZ": 1.7079999916,
+                "expectedGoals": 0.108348935842514,
+                "expectedGoalsOnTarget": 0.5163294672966,
+                "onGoalShot": {
+                    "x": 1.56481481481482,
+                    "y": 0.45185184962963,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6379,
+                "awayTeamId": 8550,
+                "homeTeamName": "Paris FC",
+                "awayTeamName": "Metz",
+                "homeScore": 3,
+                "awayScore": 2,
+                "matchId": 4830483,
+                "matchDate": "2025-08-31T15:15:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2842074081,
+                "playerName": "Boubacar Traore",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8550,
+                "playerId": 1054122,
+                "x": 96.1228070165,
+                "y": 31.1025,
+                "min": 54,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 35.22,
+                "goalCrossedZ": 0.2054736832,
+                "expectedGoals": 0.463486343622208,
+                "expectedGoalsOnTarget": 0.987100481987,
+                "onGoalShot": {
+                    "x": 0.677248677248676,
+                    "y": 0.0543581172486773,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6379,
+                "awayTeamId": 8550,
+                "homeTeamName": "Paris FC",
+                "awayTeamName": "Metz",
+                "homeScore": 3,
+                "awayScore": 2,
+                "matchId": 4830483,
+                "matchDate": "2025-08-31T15:15:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2867594967,
+                "playerName": "Maghnes Akliouche",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 9829,
+                "playerId": 1305618,
+                "x": 92.2,
+                "y": 37.756,
+                "min": 58,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 102.9137931036,
+                "blockedY": 36.51625,
+                "goalCrossedY": 36.5925,
+                "goalCrossedZ": 0.160526315,
+                "expectedGoals": 0.359892904758453,
+                "expectedGoalsOnTarget": 0.265869796276093,
+                "onGoalShot": {
+                    "x": 0.314153439153439,
+                    "y": 0.0424672791005291,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9829,
+                "awayTeamId": 6379,
+                "homeTeamName": "Monaco",
+                "awayTeamName": "Paris FC",
+                "homeScore": 0,
+                "awayScore": 1,
+                "matchId": 4830552,
+                "matchDate": "2025-11-01T18:00:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2876072371,
+                "playerName": "Olivier Giroud",
+                "eventType": "AttemptSaved",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 8639,
+                "playerId": 46469,
+                "x": 99.784482759,
+                "y": 33.92375,
+                "min": 16,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.9568965518,
+                "blockedY": 33.695,
+                "goalCrossedY": 32.78,
+                "goalCrossedZ": 0.9759999952,
+                "expectedGoals": 0.232622176408768,
+                "expectedGoalsOnTarget": 0.348908632993698,
+                "onGoalShot": {
+                    "x": 1.32275132275132,
+                    "y": 0.258201056931217,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8639,
+                "awayTeamId": 6379,
+                "homeTeamName": "Lille",
+                "awayTeamName": "Paris FC",
+                "homeScore": 4,
+                "awayScore": 2,
+                "matchId": 4830569,
+                "matchDate": "2025-11-23T19:45:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2876072895,
+                "playerName": "Romain Perraud",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8639,
+                "playerId": 815465,
+                "x": 89.9,
+                "y": 50.1663694249,
+                "min": 17,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.4827586208,
+                "blockedY": 35.75375,
+                "goalCrossedY": 33.00875,
+                "goalCrossedZ": 0.0385263156,
+                "expectedGoals": 0.0262349359691143,
+                "expectedGoalsOnTarget": 0.0243670511990786,
+                "onGoalShot": {
+                    "x": 1.26223544973545,
+                    "y": 0.010192146984127,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8639,
+                "awayTeamId": 6379,
+                "homeTeamName": "Lille",
+                "awayTeamName": "Paris FC",
+                "homeScore": 4,
+                "awayScore": 2,
+                "matchId": 4830569,
+                "matchDate": "2025-11-23T19:45:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2876092387,
+                "playerName": "Olivier Giroud",
+                "eventType": "Goal",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8639,
+                "playerId": 46469,
+                "x": 95.5438596479,
+                "y": 37.58375,
+                "min": 40,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 30.72125,
+                "goalCrossedZ": 1.0145263108,
+                "expectedGoals": 0.260564386844635,
+                "expectedGoalsOnTarget": 0.951083540916443,
+                "onGoalShot": {
+                    "x": 1.86739417989418,
+                    "y": 0.268393203915344,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8639,
+                "awayTeamId": 6379,
+                "homeTeamName": "Lille",
+                "awayTeamName": "Paris FC",
+                "homeScore": 4,
+                "awayScore": 2,
+                "matchId": 4830569,
+                "matchDate": "2025-11-23T19:45:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2876093641,
+                "playerName": "Olivier Giroud",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8639,
+                "playerId": 46469,
+                "x": 97.3771929818,
+                "y": 32.0175,
+                "min": 42,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 102.2500000002,
+                "blockedY": 32.3225,
+                "goalCrossedY": 34.4575,
+                "goalCrossedZ": 1.059473679,
+                "expectedGoals": 0.542974650859833,
+                "expectedGoalsOnTarget": 0.523942828178406,
+                "onGoalShot": {
+                    "x": 0.878968253968253,
+                    "y": 0.280284042063492,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8639,
+                "awayTeamId": 6379,
+                "homeTeamName": "Lille",
+                "awayTeamName": "Paris FC",
+                "homeScore": 4,
+                "awayScore": 2,
+                "matchId": 4830569,
+                "matchDate": "2025-11-23T19:45:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2876095193,
+                "playerName": "Hamza Igamane",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8639,
+                "playerId": 1421275,
+                "x": 94.7719298231,
+                "y": 29.379523808,
+                "min": 45,
+                "minAdded": 0,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.2931034484,
+                "blockedY": 33.46625,
+                "goalCrossedY": 33.085,
+                "goalCrossedZ": 0.609999997,
+                "expectedGoals": 0.0902438387274742,
+                "expectedGoalsOnTarget": 0.159432977437973,
+                "onGoalShot": {
+                    "x": 1.24206349206349,
+                    "y": 0.161375660582011,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8639,
+                "awayTeamId": 6379,
+                "homeTeamName": "Lille",
+                "awayTeamName": "Paris FC",
+                "homeScore": 4,
+                "awayScore": 2,
+                "matchId": 4830569,
+                "matchDate": "2025-11-23T19:45:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2876095285,
+                "playerName": "Nabil Bentaleb",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8639,
+                "playerId": 500520,
+                "x": 81.6966019424,
+                "y": 22.1775796217,
+                "min": 45,
+                "minAdded": 0,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 102.9137931036,
+                "blockedY": 33.31375,
+                "goalCrossedY": 35.44875,
+                "goalCrossedZ": 0.0385263156,
+                "expectedGoals": 0.0113112414255738,
+                "expectedGoalsOnTarget": 0.0271031558513641,
+                "onGoalShot": {
+                    "x": 0.616732804232803,
+                    "y": 0.010192146984127,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8639,
+                "awayTeamId": 6379,
+                "homeTeamName": "Lille",
+                "awayTeamName": "Paris FC",
+                "homeScore": 4,
+                "awayScore": 2,
+                "matchId": 4830569,
+                "matchDate": "2025-11-23T19:45:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2876115493,
+                "playerName": "Chancel Mbemba",
+                "eventType": "AttemptSaved",
+                "shotType": "Header",
+                "situation": "FromCorner",
+                "teamId": 8639,
+                "playerId": 277761,
+                "x": 97.570175438,
+                "y": 37.12625,
+                "min": 61,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.1982758622,
+                "blockedY": 35.0675,
+                "goalCrossedY": 32.55125,
+                "goalCrossedZ": 0.8925263114,
+                "expectedGoals": 0.106009006500244,
+                "expectedGoalsOnTarget": 0.296402186155319,
+                "onGoalShot": {
+                    "x": 1.3832671957672,
+                    "y": 0.236118071798942,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8639,
+                "awayTeamId": 6379,
+                "homeTeamName": "Lille",
+                "awayTeamName": "Paris FC",
+                "homeScore": 4,
+                "awayScore": 2,
+                "matchId": 4830569,
+                "matchDate": "2025-11-23T19:45:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2876126441,
+                "playerName": "Olivier Giroud",
+                "eventType": "Goal",
+                "shotType": "LeftFoot",
+                "situation": "Penalty",
+                "teamId": 8639,
+                "playerId": 46469,
+                "x": 94,
+                "y": 34,
+                "min": 77,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 32.475,
+                "goalCrossedZ": 1.2585263096,
+                "expectedGoals": 0.7884,
+                "expectedGoalsOnTarget": 0.833616197109222,
+                "onGoalShot": {
+                    "x": 1.40343915343915,
+                    "y": 0.332943468148148,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8639,
+                "awayTeamId": 6379,
+                "homeTeamName": "Lille",
+                "awayTeamName": "Paris FC",
+                "homeScore": 4,
+                "awayScore": 2,
+                "matchId": 4830569,
+                "matchDate": "2025-11-23T19:45:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2876128681,
+                "playerName": "Aissa Mandi",
+                "eventType": "Goal",
+                "shotType": "Header",
+                "situation": "FromCorner",
+                "teamId": 8639,
+                "playerId": 210683,
+                "x": 101.9655172416,
+                "y": 30.645,
+                "min": 80,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 33.2375,
+                "goalCrossedZ": 0.6934736808,
+                "expectedGoals": 0.727923572063446,
+                "expectedGoalsOnTarget": 0.991704106330872,
+                "onGoalShot": {
+                    "x": 1.20171957671958,
+                    "y": 0.183458645714286,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8639,
+                "awayTeamId": 6379,
+                "homeTeamName": "Lille",
+                "awayTeamName": "Paris FC",
+                "homeScore": 4,
+                "awayScore": 2,
+                "matchId": 4830569,
+                "matchDate": "2025-11-23T19:45:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2876139189,
+                "playerName": "Marius Broholm",
+                "eventType": "Goal",
+                "shotType": "LeftFoot",
+                "situation": "Penalty",
+                "teamId": 8639,
+                "playerId": 1276934,
+                "x": 94,
+                "y": 34,
+                "min": 90,
+                "minAdded": 6,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 36.36375,
+                "goalCrossedZ": 1.5474736766,
+                "expectedGoals": 0.7884,
+                "expectedGoalsOnTarget": 0.982602596282959,
+                "onGoalShot": {
+                    "x": 0.374669312169311,
+                    "y": 0.409384570529101,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8639,
+                "awayTeamId": 6379,
+                "homeTeamName": "Lille",
+                "awayTeamName": "Paris FC",
+                "homeScore": 4,
+                "awayScore": 2,
+                "matchId": 4830569,
+                "matchDate": "2025-11-23T19:45:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2881132311,
+                "playerName": "Issa Soumaré",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9746,
+                "playerId": 1103837,
+                "x": 77.9800970888,
+                "y": 39.376904763,
+                "min": 56,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 102.9137931036,
+                "blockedY": 35.525,
+                "goalCrossedY": 31.78875,
+                "goalCrossedZ": 1.5025263084,
+                "expectedGoals": 0.035858690738678,
+                "expectedGoalsOnTarget": 0.263712912797928,
+                "onGoalShot": {
+                    "x": 1.58498677248677,
+                    "y": 0.397493732380952,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9746,
+                "awayTeamId": 6379,
+                "homeTeamName": "Le Havre",
+                "awayTeamName": "Paris FC",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4830586,
+                "matchDate": "2025-12-07T16:15:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2881140543,
+                "playerName": "Issa Soumaré",
+                "eventType": "AttemptSaved",
+                "shotType": "Header",
+                "situation": "FromCorner",
+                "teamId": 9746,
+                "playerId": 1103837,
+                "x": 96.7982456132,
+                "y": 37.5075,
+                "min": 64,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 104.1465517242,
+                "blockedY": 33.8475,
+                "goalCrossedY": 34.53375,
+                "goalCrossedZ": 1.3419999934,
+                "expectedGoals": 0.0861984565854072,
+                "expectedGoalsOnTarget": 0.0842002034187317,
+                "onGoalShot": {
+                    "x": 0.858796296296295,
+                    "y": 0.355026453280423,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9746,
+                "awayTeamId": 6379,
+                "homeTeamName": "Le Havre",
+                "awayTeamName": "Paris FC",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4830586,
+                "matchDate": "2025-12-07T16:15:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2883057121,
+                "playerName": "Djibril Sidibé",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "Penalty",
+                "teamId": 9941,
+                "playerId": 242156,
+                "x": 94,
+                "y": 34,
+                "min": 19,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 104.9051724138,
+                "blockedY": 33.695,
+                "goalCrossedY": 36.82125,
+                "goalCrossedZ": 0.2439999988,
+                "expectedGoals": 0.7884,
+                "expectedGoalsOnTarget": 0.848380744457245,
+                "onGoalShot": {
+                    "x": 0.253637566137564,
+                    "y": 0.0645502642328042,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6379,
+                "awayTeamId": 9941,
+                "homeTeamName": "Paris FC",
+                "awayTeamName": "Toulouse",
+                "homeScore": 0,
+                "awayScore": 3,
+                "matchId": 4830599,
+                "matchDate": "2025-12-13T20:05:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2883063347,
+                "playerName": "Santiago Hidalgo",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9941,
+                "playerId": 1362516,
+                "x": 101.4913793106,
+                "y": 32.9325,
+                "min": 29,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 33.77125,
+                "goalCrossedZ": 0.3274736826,
+                "expectedGoals": 0.747554898262024,
+                "expectedGoalsOnTarget": 0.98690390586853,
+                "onGoalShot": {
+                    "x": 1.06051587301587,
+                    "y": 0.0866332493650794,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6379,
+                "awayTeamId": 9941,
+                "homeTeamName": "Paris FC",
+                "awayTeamName": "Toulouse",
+                "homeScore": 0,
+                "awayScore": 3,
+                "matchId": 4830599,
+                "matchDate": "2025-12-13T20:05:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2883068205,
+                "playerName": "Yann Gboho",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9941,
+                "playerId": 955411,
+                "x": 91.2,
+                "y": 38.704523811,
+                "min": 37,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 31.865,
+                "goalCrossedZ": 0.8539999958,
+                "expectedGoals": 0.172717154026032,
+                "expectedGoalsOnTarget": 0.435875087976456,
+                "onGoalShot": {
+                    "x": 1.56481481481482,
+                    "y": 0.225925924814815,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6379,
+                "awayTeamId": 9941,
+                "homeTeamName": "Paris FC",
+                "awayTeamName": "Toulouse",
+                "homeScore": 0,
+                "awayScore": 3,
+                "matchId": 4830599,
+                "matchDate": "2025-12-13T20:05:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2883090503,
+                "playerName": "Yann Gboho",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9941,
+                "playerId": 955411,
+                "x": 95.0614035074,
+                "y": 28.959285713,
+                "min": 69,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 33.5425,
+                "goalCrossedZ": 0.2054736832,
+                "expectedGoals": 0.570741415023804,
+                "expectedGoalsOnTarget": 0.354623943567276,
+                "onGoalShot": {
+                    "x": 1.12103174603175,
+                    "y": 0.0543581172486773,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6379,
+                "awayTeamId": 9941,
+                "homeTeamName": "Paris FC",
+                "awayTeamName": "Toulouse",
+                "homeScore": 0,
+                "awayScore": 3,
+                "matchId": 4830599,
+                "matchDate": "2025-12-13T20:05:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2887753011,
+                "playerName": "Senny Mayulu",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9847,
+                "playerId": 1574189,
+                "x": 102.5344827588,
+                "y": 22.8081528704,
+                "min": 31,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 104.4310344828,
+                "blockedY": 30.328,
+                "goalCrossedY": 34,
+                "goalCrossedZ": 1.059473679,
+                "expectedGoals": 0.054048627614975,
+                "expectedGoalsOnTarget": 0.0571291595697403,
+                "onGoalShot": {
+                    "x": 1,
+                    "y": 0.280284042063492,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9847,
+                "awayTeamId": 6379,
+                "homeTeamName": "Paris Saint-Germain",
+                "awayTeamName": "Paris FC",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4830609,
+                "matchDate": "2026-01-04T19:45:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2887754111,
+                "playerName": "Fabián Ruiz",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 9847,
+                "playerId": 605654,
+                "x": 92,
+                "y": 46.8733757928,
+                "min": 36,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.2931034484,
+                "blockedY": 36.21125,
+                "goalCrossedY": 35.29625,
+                "goalCrossedZ": 0.4045263138,
+                "expectedGoals": 0.0231500677764416,
+                "expectedGoalsOnTarget": 0.0360229089856148,
+                "onGoalShot": {
+                    "x": 0.657076719576718,
+                    "y": 0.107017543333333,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9847,
+                "awayTeamId": 6379,
+                "homeTeamName": "Paris Saint-Germain",
+                "awayTeamName": "Paris FC",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4830609,
+                "matchDate": "2026-01-04T19:45:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2887756719,
+                "playerName": "Désiré Doué",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9847,
+                "playerId": 1339208,
+                "x": 94.9649122793,
+                "y": 38.116190478,
+                "min": 45,
+                "minAdded": 0,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 34.7625,
+                "goalCrossedZ": 1.990526306,
+                "expectedGoals": 0.589652955532074,
+                "expectedGoalsOnTarget": 0.844045102596283,
+                "onGoalShot": {
+                    "x": 0.798280423280423,
+                    "y": 0.526594260846561,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9847,
+                "awayTeamId": 6379,
+                "homeTeamName": "Paris Saint-Germain",
+                "awayTeamName": "Paris FC",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4830609,
+                "matchDate": "2026-01-04T19:45:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2887757199,
+                "playerName": "Désiré Doué",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 9847,
+                "playerId": 1339208,
+                "x": 95.7368421041,
+                "y": 13.1840758371,
+                "min": 45,
+                "minAdded": 2,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 104.1465517242,
+                "blockedY": 30.7975,
+                "goalCrossedY": 34.61,
+                "goalCrossedZ": 0.2054736832,
+                "expectedGoals": 0.0216930117458105,
+                "expectedGoalsOnTarget": 0.0201368406414986,
+                "onGoalShot": {
+                    "x": 0.838624338624339,
+                    "y": 0.0543581172486773,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9847,
+                "awayTeamId": 6379,
+                "homeTeamName": "Paris Saint-Germain",
+                "awayTeamName": "Paris FC",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4830609,
+                "matchDate": "2026-01-04T19:45:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2887762005,
+                "playerName": "Ousmane Dembélé",
+                "eventType": "Goal",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 9847,
+                "playerId": 692984,
+                "x": 89.9,
+                "y": 20.145732487,
+                "min": 53,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 32.39875,
+                "goalCrossedZ": 0.3659999982,
+                "expectedGoals": 0.0317114591598511,
+                "expectedGoalsOnTarget": 0.165872037410736,
+                "onGoalShot": {
+                    "x": 1.42361111111111,
+                    "y": 0.0968253963492064,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9847,
+                "awayTeamId": 6379,
+                "homeTeamName": "Paris Saint-Germain",
+                "awayTeamName": "Paris FC",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4830609,
+                "matchDate": "2026-01-04T19:45:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            },
+            {
+                "id": 2887763937,
+                "playerName": "Nuno Mendes",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 9847,
+                "playerId": 1158945,
+                "x": 97.1842105256,
+                "y": 47.4338853472,
+                "min": 67,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.103448276,
+                "blockedY": 37.696,
+                "goalCrossedY": 34.22875,
+                "goalCrossedZ": 1.0979999946,
+                "expectedGoals": 0.0499951206147671,
+                "expectedGoalsOnTarget": 0.0281530190259218,
+                "onGoalShot": {
+                    "x": 0.939484126984128,
+                    "y": 0.290476189047619,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9847,
+                "awayTeamId": 6379,
+                "homeTeamName": "Paris Saint-Germain",
+                "awayTeamName": "Paris FC",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4830609,
+                "matchDate": "2026-01-04T19:45:00Z",
+                "teamColor": "#0C1C3D",
+                "teamColorDark": "#0453a6"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "saves",
+                            "per90": 2.833333333333333,
+                            "percentileRank": 36.36363636363637,
+                            "percentileRankPer90": 60.60606060606061,
+                            "statFormat": "number",
+                            "statValue": "17",
+                            "title": "Saves"
+                        },
+                        {
+                            "localizedTitleId": "save_percentage",
+                            "per90": 60.714285714285715,
+                            "percentileRank": 24.242424242424242,
+                            "percentileRankPer90": 24.242424242424242,
+                            "statFormat": "percent",
+                            "statValue": "60.7",
+                            "title": "Save percentage"
+                        },
+                        {
+                            "localizedTitleId": "goals_conceded",
+                            "per90": 1.8333333333333335,
+                            "percentileRank": 57.57575757575758,
+                            "percentileRankPer90": 18.181818181818183,
+                            "statFormat": "number",
+                            "statValue": "11",
+                            "title": "Goals conceded"
+                        },
+                        {
+                            "localizedTitleId": "goals_prevented",
+                            "per90": 0.0055999755859375,
+                            "percentileRank": 54.54545454545454,
+                            "percentileRankPer90": 54.54545454545454,
+                            "statFormat": "fraction",
+                            "statValue": "0.03",
+                            "title": "Goals prevented"
+                        },
+                        {
+                            "localizedTitleId": "clean_sheet_team_title",
+                            "per90": 0.33333333333333337,
+                            "percentileRank": 42.42424242424242,
+                            "percentileRankPer90": 57.57575757575758,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Clean sheets"
+                        },
+                        {
+                            "localizedTitleId": "penalties_faced",
+                            "per90": 0.6666666666666667,
+                            "percentileRank": 72.72727272727273,
+                            "percentileRankPer90": 93.93939393939394,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Penalty goals faced"
+                        },
+                        {
+                            "localizedTitleId": "penalty_goals_conceded",
+                            "per90": 0.33333333333333337,
+                            "percentileRank": 21.21212121212121,
+                            "percentileRankPer90": 6.0606060606060606,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Penalty goals conceded"
+                        },
+                        {
+                            "localizedTitleId": "penalty_saves",
+                            "per90": 0.16666666666666669,
+                            "percentileRank": 63.63636363636363,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Penalty goals saves"
+                        },
+                        {
+                            "localizedTitleId": "error_led_to_goal",
+                            "per90": 0.16666666666666669,
+                            "percentileRank": 9.090909090909092,
+                            "percentileRankPer90": 9.090909090909092,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Error led to goal"
+                        },
+                        {
+                            "localizedTitleId": "keeper_sweeper",
+                            "per90": 0.33333333333333337,
+                            "percentileRank": 24.242424242424242,
+                            "percentileRankPer90": 36.36363636363637,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Acted as sweeper"
+                        },
+                        {
+                            "localizedTitleId": "keeper_high_claim",
+                            "per90": 0.8333333333333333,
+                            "percentileRank": 42.42424242424242,
+                            "percentileRankPer90": 51.515151515151516,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "High claims"
+                        }
+                    ],
+                    "localizedTitleId": "goalkeeping",
+                    "title": "Goalkeeping",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 73.46938775510205,
+                            "percentileRank": 36.36363636363637,
+                            "percentileRankPer90": 36.36363636363637,
+                            "statFormat": "percent",
+                            "statValue": "73.5",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 4.333333333333333,
+                            "percentileRank": 36.36363636363637,
+                            "percentileRankPer90": 30.303030303030305,
+                            "statFormat": "number",
+                            "statValue": "26",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 28.88888888888889,
+                            "percentileRank": 6.0606060606060606,
+                            "percentileRankPer90": 6.0606060606060606,
+                            "statFormat": "percent",
+                            "statValue": "28.9",
+                            "title": "Long ball accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "distribution",
+                    "title": "Distribution",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals_conceded",
+                    "per90": 1.8333333333333335,
+                    "percentileRank": 57.57575757575758,
+                    "percentileRankPer90": 18.181818181818183,
+                    "statFormat": "number",
+                    "statValue": "11",
+                    "title": "Conceded"
+                },
+                {
+                    "localizedTitleId": "clean_sheet_title",
+                    "per90": 0.33333333333333337,
+                    "percentileRank": 42.42424242424242,
+                    "percentileRankPer90": 57.57575757575758,
+                    "statFormat": "number",
+                    "statValue": "2",
+                    "title": "Clean sheets"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.781666666666666,
+                    "percentileRank": 36.36363636363637,
+                    "percentileRankPer90": 36.36363636363637,
+                    "statFormat": "fraction",
+                    "statValue": "6.78",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 6,
+                    "percentileRank": 36.36363636363637,
+                    "percentileRankPer90": 36.36363636363637,
+                    "statFormat": "number",
+                    "statValue": "6",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 6,
+                    "percentileRank": 36.36363636363637,
+                    "percentileRankPer90": 15.151515151515152,
+                    "statFormat": "number",
+                    "statValue": "6",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "saved_penalties",
+                    "per90": 1,
+                    "statFormat": "unknown",
+                    "statValue": "1/4",
+                    "title": "Penalties saved"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "shotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

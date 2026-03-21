@@ -1,0 +1,2812 @@
+{
+    "id": 1432421,
+    "name": "Antoine Joujou",
+    "birthDate": {
+        "utcTime": "2003-03-12T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 1634,
+        "teamName": "Famalicao",
+        "onLoan": true,
+        "teamColors": {
+            "color": "#232949",
+            "colorAlternate": "#ffffff",
+            "colorAway": "#04826D",
+            "colorAwayAlternate": "#04826D"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Left Midfielder",
+                    "key": "leftmidfielder"
+                },
+                "strPosShort": {
+                    "label": "LM",
+                    "key": "leftmidfielder_short"
+                },
+                "occurences": 3,
+                "position": "78",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.17,
+                    "top": 0.42
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Right Winger",
+                    "key": "rightwinger"
+                },
+                "strPosShort": {
+                    "label": "RW",
+                    "key": "rightwinger_short"
+                },
+                "occurences": 3,
+                "position": "82",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.26,
+                    "ratio": 0.5
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Left Winger",
+                    "key": "leftwinger"
+                },
+                "strPosShort": {
+                    "label": "LW",
+                    "key": "leftwinger_short"
+                },
+                "occurences": 3,
+                "position": "87",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.17,
+                    "top": 0.26,
+                    "ratio": 0.5
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Striker",
+                    "key": "striker"
+                },
+                "strPosShort": {
+                    "label": "ST",
+                    "key": "striker_short"
+                },
+                "occurences": 1,
+                "position": "115",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            }
+        ],
+        "primaryPosition": {
+            "label": "Left Midfielder",
+            "key": "leftmidfielder"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Right Winger",
+                "key": "rightwinger"
+            },
+            {
+                "label": "Left Winger",
+                "key": "leftwinger"
+            }
+        ]
+    },
+    "injuryInformation": null,
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 189,
+                "key": null,
+                "fallback": "189 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 77,
+                "options": {},
+                "key": null,
+                "fallback": 77
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 22,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "22"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "left",
+                "fallback": "Left"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "France"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "FRA"
+            },
+            "countryCode": "FRA"
+        },
+        {
+            "value": {
+                "numberValue": 1662311,
+                "key": null,
+                "fallback": "€1.7M"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 61,
+        "leagueName": "Liga Portugal",
+        "season": "2025/2026",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 1
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 0
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 3
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 13
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 337
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 6.47
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 0
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": {
+        "playerTrophies": [
+            {
+                "ccode": "FRA",
+                "teamId": 9746,
+                "teamName": "Le Havre",
+                "tournaments": [
+                    {
+                        "ccode": "FRA",
+                        "leagueId": 110,
+                        "leagueName": "Ligue 2",
+                        "seasonsWon": [
+                            "2022/2023"
+                        ],
+                        "seasonsRunnerUp": []
+                    }
+                ]
+            }
+        ],
+        "coachTrophies": []
+    },
+    "recentMatches": [
+        {
+            "teamId": 1634,
+            "teamName": "Famalicao",
+            "opponentTeamId": 9780,
+            "opponentTeamName": "Alverca",
+            "isHomeTeam": false,
+            "id": 4844306,
+            "matchDate": {
+                "utcTime": "2026-01-04T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/famalicao-vs-alverca/12si29#4844306",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 59,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1634,
+            "teamName": "Famalicao",
+            "opponentTeamId": 1074320,
+            "opponentTeamName": "Estrela da Amadora",
+            "isHomeTeam": true,
+            "id": 4844300,
+            "matchDate": {
+                "utcTime": "2025-12-27T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/famalicao-vs-estrela-da-amadora/7dwxtlbx#4844300",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 3,
+            "minutesPlayed": 1,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1634,
+            "teamName": "Famalicao",
+            "opponentTeamId": 9772,
+            "opponentTeamName": "Benfica",
+            "isHomeTeam": false,
+            "id": 4844291,
+            "matchDate": {
+                "utcTime": "2025-12-22T21:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/famalicao-vs-benfica/12qjmd#4844291",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 21,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1634,
+            "teamName": "Famalicao",
+            "opponentTeamId": 9773,
+            "opponentTeamName": "FC Porto",
+            "isHomeTeam": false,
+            "id": 5074274,
+            "matchDate": {
+                "utcTime": "2025-12-18T21:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/famalicao-vs-fc-porto/12qsf9#5074274",
+            "leagueId": 186,
+            "leagueName": "Taca de Portugal",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 1,
+            "minutesPlayed": 65,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1634,
+            "teamName": "Famalicao",
+            "opponentTeamId": 7842,
+            "opponentTeamName": "Estoril",
+            "isHomeTeam": true,
+            "id": 4844282,
+            "matchDate": {
+                "utcTime": "2025-12-14T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/famalicao-vs-estoril/qqkoc#4844282",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 0,
+            "minutesPlayed": 10,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1634,
+            "teamName": "Famalicao",
+            "opponentTeamId": 10264,
+            "opponentTeamName": "Braga",
+            "isHomeTeam": true,
+            "id": 4844277,
+            "matchDate": {
+                "utcTime": "2025-12-06T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/famalicao-vs-braga/1658z5#4844277",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 9,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1634,
+            "teamName": "Famalicao",
+            "opponentTeamId": 8348,
+            "opponentTeamName": "Moreirense",
+            "isHomeTeam": false,
+            "id": 4844266,
+            "matchDate": {
+                "utcTime": "2025-11-29T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/famalicao-vs-moreirense/to3rx#4844266",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 1,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1634,
+            "teamName": "Famalicao",
+            "opponentTeamId": 7842,
+            "opponentTeamName": "Estoril",
+            "isHomeTeam": false,
+            "id": 5020873,
+            "matchDate": {
+                "utcTime": "2025-11-22T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/famalicao-vs-estoril/qqkoc#5020873",
+            "leagueId": 186,
+            "leagueName": "Taca de Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1634,
+            "teamName": "Famalicao",
+            "opponentTeamId": 9773,
+            "opponentTeamName": "FC Porto",
+            "isHomeTeam": true,
+            "id": 4844254,
+            "matchDate": {
+                "utcTime": "2025-11-09T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/famalicao-vs-fc-porto/12qsf9#4844254",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 22,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1634,
+            "teamName": "Famalicao",
+            "opponentTeamId": 10214,
+            "opponentTeamName": "Nacional",
+            "isHomeTeam": false,
+            "id": 4844247,
+            "matchDate": {
+                "utcTime": "2025-11-01T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/famalicao-vs-nacional/15siw6#4844247",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 60,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1634,
+            "teamName": "Famalicao",
+            "opponentTeamId": 7844,
+            "opponentTeamName": "Vitoria de Guimaraes",
+            "isHomeTeam": true,
+            "id": 4844236,
+            "matchDate": {
+                "utcTime": "2025-10-26T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/famalicao-vs-vitoria-de-guimaraes/qqzax#4844236",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 67,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1634,
+            "teamName": "Famalicao",
+            "opponentTeamId": 238631,
+            "opponentTeamName": "SC Joao Ver",
+            "isHomeTeam": false,
+            "id": 4979784,
+            "matchDate": {
+                "utcTime": "2025-10-18T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/famalicao-vs-sc-joao-ver/d9cvk7o#4979784",
+            "leagueId": 186,
+            "leagueName": "Taca de Portugal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1634,
+            "teamName": "Famalicao",
+            "opponentTeamId": 158085,
+            "opponentTeamName": "Arouca",
+            "isHomeTeam": false,
+            "id": 4844226,
+            "matchDate": {
+                "utcTime": "2025-10-05T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/famalicao-vs-arouca/5uy3d72#4844226",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 23,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1634,
+            "teamName": "Famalicao",
+            "opponentTeamId": 7841,
+            "opponentTeamName": "Rio Ave",
+            "isHomeTeam": true,
+            "id": 4844218,
+            "matchDate": {
+                "utcTime": "2025-09-28T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/famalicao-vs-rio-ave/qqdd3#4844218",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 26,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1634,
+            "teamName": "Famalicao",
+            "opponentTeamId": 212821,
+            "opponentTeamName": "Casa Pia AC",
+            "isHomeTeam": false,
+            "id": 4844207,
+            "matchDate": {
+                "utcTime": "2025-09-21T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/famalicao-vs-casa-pia-ac/akb3nvd#4844207",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 19,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1634,
+            "teamName": "Famalicao",
+            "opponentTeamId": 9768,
+            "opponentTeamName": "Sporting CP",
+            "isHomeTeam": true,
+            "id": 4844200,
+            "matchDate": {
+                "utcTime": "2025-09-13T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/famalicao-vs-sporting-cp/12pkf3#4844200",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 19,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 1634,
+            "teamName": "Famalicao",
+            "opponentTeamId": 1889,
+            "opponentTeamName": "AVS Futebol SAD",
+            "isHomeTeam": false,
+            "id": 4844188,
+            "matchDate": {
+                "utcTime": "2025-08-30T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/famalicao-vs-avs-futebol-sad/3p37r#4844188",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10167,
+            "teamName": "Parma",
+            "opponentTeamId": 9885,
+            "opponentTeamName": "Juventus",
+            "isHomeTeam": false,
+            "id": 4803042,
+            "matchDate": {
+                "utcTime": "2025-08-24T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/juventus-vs-parma/3bpfv3#4803042",
+            "leagueId": 55,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10167,
+            "teamName": "Parma",
+            "opponentTeamId": 9878,
+            "opponentTeamName": "Pescara",
+            "isHomeTeam": true,
+            "id": 4822785,
+            "matchDate": {
+                "utcTime": "2025-08-17T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/pescara-vs-parma/3bmfkh#4822785",
+            "leagueId": 141,
+            "leagueName": "Coppa Italia",
+            "stage": "1/32",
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 9746,
+            "teamName": "Le Havre",
+            "opponentTeamId": 9848,
+            "opponentTeamName": "Strasbourg",
+            "isHomeTeam": false,
+            "id": 4513022,
+            "matchDate": {
+                "utcTime": "2025-05-17T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/le-havre-vs-strasbourg/36aub3#4513022",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 3,
+            "minutesPlayed": 2,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9746,
+            "teamName": "Le Havre",
+            "opponentTeamId": 8592,
+            "opponentTeamName": "Marseille",
+            "isHomeTeam": true,
+            "id": 4514149,
+            "matchDate": {
+                "utcTime": "2025-05-10T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/marseille-vs-le-havre/2s4945#4514149",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 1,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9746,
+            "teamName": "Le Havre",
+            "opponentTeamId": 9829,
+            "opponentTeamName": "Monaco",
+            "isHomeTeam": true,
+            "id": 4514128,
+            "matchDate": {
+                "utcTime": "2025-04-26T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/le-havre-vs-monaco/362v61#4514128",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 1,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9746,
+            "teamName": "Le Havre",
+            "opponentTeamId": 9847,
+            "opponentTeamName": "Paris Saint-Germain",
+            "isHomeTeam": false,
+            "id": 4514123,
+            "matchDate": {
+                "utcTime": "2025-04-19T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/le-havre-vs-paris-saint-germain/36af6s#4514123",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 11,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9746,
+            "teamName": "Le Havre",
+            "opponentTeamId": 10249,
+            "opponentTeamName": "Montpellier",
+            "isHomeTeam": false,
+            "id": 4514049,
+            "matchDate": {
+                "utcTime": "2025-04-06T17:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/le-havre-vs-montpellier/3b0z2k#4514049",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 74,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9746,
+            "teamName": "Le Havre",
+            "opponentTeamId": 9830,
+            "opponentTeamName": "Nantes",
+            "isHomeTeam": true,
+            "id": 4514039,
+            "matchDate": {
+                "utcTime": "2025-03-30T17:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/le-havre-vs-nantes/363a9u#4514039",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 17,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9746,
+            "teamName": "Le Havre",
+            "opponentTeamId": 9748,
+            "opponentTeamName": "Lyon",
+            "isHomeTeam": false,
+            "id": 4514032,
+            "matchDate": {
+                "utcTime": "2025-03-16T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/le-havre-vs-lyon/354y61#4514032",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 2,
+            "minutesPlayed": 19,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9746,
+            "teamName": "Le Havre",
+            "opponentTeamId": 9853,
+            "opponentTeamName": "Saint-Etienne",
+            "isHomeTeam": true,
+            "id": 4513940,
+            "matchDate": {
+                "utcTime": "2025-03-09T17:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/le-havre-vs-saint-etienne/36cxx1#4513940",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 23,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9746,
+            "teamName": "Le Havre",
+            "opponentTeamId": 8588,
+            "opponentTeamName": "Lens",
+            "isHomeTeam": false,
+            "id": 4513936,
+            "matchDate": {
+                "utcTime": "2025-03-01T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/lens-vs-le-havre/2s2oir#4513936",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 4,
+            "minutesPlayed": 16,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9746,
+            "teamName": "Le Havre",
+            "opponentTeamId": 9941,
+            "opponentTeamName": "Toulouse",
+            "isHomeTeam": true,
+            "id": 4513923,
+            "matchDate": {
+                "utcTime": "2025-02-23T17:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/le-havre-vs-toulouse/37dzsx#4513923",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 4,
+            "minutesPlayed": 65,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9746,
+            "teamName": "Le Havre",
+            "opponentTeamId": 9831,
+            "opponentTeamName": "Nice",
+            "isHomeTeam": true,
+            "id": 4513920,
+            "matchDate": {
+                "utcTime": "2025-02-16T17:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/le-havre-vs-nice/363pdo#4513920",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 81,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9746,
+            "teamName": "Le Havre",
+            "opponentTeamId": 8121,
+            "opponentTeamName": "Angers",
+            "isHomeTeam": false,
+            "id": 4513853,
+            "matchDate": {
+                "utcTime": "2025-02-02T17:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/angers-vs-le-havre/2n1i0k#4513853",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9746,
+            "teamName": "Le Havre",
+            "opponentTeamId": 8521,
+            "opponentTeamName": "Brest",
+            "isHomeTeam": true,
+            "id": 4513842,
+            "matchDate": {
+                "utcTime": "2025-01-26T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/brest-vs-le-havre/2rceek#4513842",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 24,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9746,
+            "teamName": "Le Havre",
+            "opponentTeamId": 9837,
+            "opponentTeamName": "Reims",
+            "isHomeTeam": false,
+            "id": 4513836,
+            "matchDate": {
+                "utcTime": "2025-01-19T17:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/le-havre-vs-reims/366819#4513836",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 78,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9746,
+            "teamName": "Le Havre",
+            "opponentTeamId": 8588,
+            "opponentTeamName": "Lens",
+            "isHomeTeam": true,
+            "id": 4514114,
+            "matchDate": {
+                "utcTime": "2025-01-12T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/lens-vs-le-havre/2s2oir#4514114",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9746,
+            "teamName": "Le Havre",
+            "opponentTeamId": 8592,
+            "opponentTeamName": "Marseille",
+            "isHomeTeam": false,
+            "id": 4514107,
+            "matchDate": {
+                "utcTime": "2025-01-05T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/marseille-vs-le-havre/2s4945#4514107",
+            "leagueId": 53,
+            "leagueName": "Ligue 1",
+            "stage": null,
+            "homeScore": 5,
+            "awayScore": 1,
+            "minutesPlayed": 37,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 1432421,
+                        "teamId": 10167,
+                        "team": "Parma",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        },
+                        "startDate": "2026-07-01T00:00:00",
+                        "endDate": null,
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1432421,
+                        "teamId": 1634,
+                        "team": "Famalicao",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2025-08-28T00:00:00",
+                        "endDate": "2026-06-30T00:00:00",
+                        "active": true,
+                        "role": null,
+                        "appearances": "16",
+                        "goals": "1",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1432421,
+                        "teamId": 10167,
+                        "team": "Parma",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        },
+                        "startDate": "2025-07-01T00:00:00",
+                        "endDate": "2025-08-28T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1432421,
+                        "teamId": 9746,
+                        "team": "Le Havre",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2024-08-28T00:00:00",
+                        "endDate": "2025-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "25",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1432421,
+                        "teamId": 10167,
+                        "team": "Parma",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2024-08-28T00:00:00",
+                        "endDate": "2024-08-28T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1432421,
+                        "teamId": 9746,
+                        "team": "Le Havre",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2023-01-12T00:00:00",
+                        "endDate": "2024-08-28T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "45",
+                        "goals": "2",
+                        "assists": "5",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1432421,
+                        "teamId": 213345,
+                        "team": "Le Havre B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2020-07-01T00:00:00",
+                        "endDate": "2024-08-28T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "22",
+                        "goals": "8",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "16",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 61,
+                                "leagueName": "Liga Portugal",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27181,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "13",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Taça de Portugal",
+                                "seasonName": "2025/2026",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 1634,
+                        "team": "Famalicao",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.9"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 134,
+                                "leagueName": "Coupe de France",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 24294,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            }
+                        ],
+                        "teamId": 9746,
+                        "team": "Le Havre",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "26",
+                        "goals": "0",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 53,
+                                "leagueName": "Ligue 1",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23724,
+                                "goals": "0",
+                                "assists": "2",
+                                "appearances": "26",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            }
+                        ],
+                        "teamId": 9746,
+                        "team": "Le Havre",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "26",
+                        "goals": "1",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.4"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 53,
+                                "leagueName": "Ligue 1",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 20868,
+                                "goals": "0",
+                                "assists": "2",
+                                "appearances": "23",
+                                "rating": {
+                                    "rating": "6.4"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 134,
+                                "leagueName": "Coupe de France",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 22192,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            }
+                        ],
+                        "teamId": 9746,
+                        "team": "Le Havre",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "17",
+                        "goals": "1",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.6"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 110,
+                                "leagueName": "Ligue 2",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 17811,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "17",
+                                "rating": {
+                                    "rating": "6.6"
+                                }
+                            }
+                        ],
+                        "teamId": 9746,
+                        "team": "Le Havre",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "2",
+                        "goals": "2",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "National 3",
+                                "seasonName": "2023/2024",
+                                "tournamentId": -1,
+                                "goals": "2",
+                                "assists": "undefined",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 213345,
+                        "team": "Le Havre B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "5",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "National 3",
+                                "seasonName": "2022/2023",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "undefined",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 213345,
+                        "team": "Le Havre B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2021/2022",
+                        "appearances": "14",
+                        "goals": "4",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "National 3",
+                                "seasonName": "2021/2022",
+                                "tournamentId": -1,
+                                "goals": "4",
+                                "assists": "undefined",
+                                "appearances": "14",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 213345,
+                        "team": "Le Havre B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2020/2021",
+                        "appearances": "1",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "National 3",
+                                "seasonName": "2020/2021",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 213345,
+                        "team": "Le Havre B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            },
+            "national team": {
+                "teamEntries": [
+                    {
+                        "participantId": 1432421,
+                        "teamId": 5757,
+                        "team": "Guadeloupe",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2025-05-16T00:00:00",
+                        "endDate": "2025-06-02T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1432421,
+                        "teamId": 6636,
+                        "team": "France U20",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2023-05-15T00:00:00",
+                        "endDate": "2024-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "8",
+                        "goals": "0",
+                        "assists": "1",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2024",
+                        "appearances": "5",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Tournoi Maurice Revello",
+                                "seasonName": "2024",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 6636,
+                        "team": "France U20",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023",
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "1",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "FIFA U20 World Cup",
+                                "seasonName": "2023",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 6636,
+                        "team": "France U20",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_midfielders",
+        "title": "Stats compared to other midfielders",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.81
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.48
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.22
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.58
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.76
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.18
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "antoine-joujou",
+        "pageurl": "/players/1432421/antoine-joujou",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Antoine Joujou?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Antoine Joujou is 22 years old. Born on Wed Mar 12 2003."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Antoine Joujou?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Antoine Joujou is 189 cm tall. Or 6 ft 2.4 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Antoine Joujou born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Antoine Joujou was born Wed Mar 12 2003 and is now 22 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Antoine Joujou's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Antoine Joujou's preferred foot is left."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Antoine Joujou's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Antoine Joujou's transfer value is estimated to be around €1.7M."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Antoine Joujou from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Antoine Joujou is from France."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Antoine Joujou scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Antoine Joujou has scored 1 goals in the Liga Portugal."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Antoine Joujou",
+            "birthDate": "2003-03-12T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/1432421/antoine-joujou",
+            "nationality": {
+                "@type": "Country",
+                "name": "France"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Famalicao (on loan)"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "189"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "83"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Liga Portugal 2025/2026",
+                    "item": "https://www.fotmob.com/leagues/61/overview/liga-portugal-20252026"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Famalicao (on loan)",
+                    "item": "https://www.fotmob.com/teams/1634/overview/famalicao-loan"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Antoine Joujou",
+                    "item": "https://www.fotmob.com/leagues/1432421/overview/antoine-joujou"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025/2026",
+            "tournaments": [
+                {
+                    "name": "Liga Portugal",
+                    "tournamentId": 61,
+                    "entryId": "0-0"
+                },
+                {
+                    "name": "Taca de Portugal",
+                    "tournamentId": 186,
+                    "entryId": "0-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024/2025",
+            "tournaments": [
+                {
+                    "name": "Ligue 1",
+                    "tournamentId": 53,
+                    "entryId": "1-0"
+                },
+                {
+                    "name": "Coupe de France",
+                    "tournamentId": 134,
+                    "entryId": "1-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023/2024",
+            "tournaments": [
+                {
+                    "name": "Ligue 1",
+                    "tournamentId": 53,
+                    "entryId": "2-0"
+                },
+                {
+                    "name": "Coupe de France",
+                    "tournamentId": 134,
+                    "entryId": "2-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022/2023",
+            "tournaments": [
+                {
+                    "name": "Ligue 2",
+                    "tournamentId": 110,
+                    "entryId": "3-0"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2856654595,
+                "playerName": "Antoine Joujou",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 1634,
+                "playerId": 1432421,
+                "x": 101.5862068968,
+                "y": 52.1982165596,
+                "min": 90,
+                "minAdded": 7,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 104.7155172414,
+                "blockedY": 37.58375,
+                "goalCrossedY": 35.0675,
+                "goalCrossedZ": 1.4254736772,
+                "expectedGoals": 0.028884606435895,
+                "expectedGoalsOnTarget": 0.0414530262351036,
+                "onGoalShot": {
+                    "x": 0.717592592592592,
+                    "y": 0.377109438412698,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 158085,
+                "awayTeamId": 1634,
+                "homeTeamName": "Arouca",
+                "awayTeamName": "Famalicao",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4844226,
+                "matchDate": "2025-10-05T14:30:00Z",
+                "teamColor": "#232949",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2864731841,
+                "playerName": "Antoine Joujou",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 1634,
+                "playerId": 1432421,
+                "x": 94.1929824545,
+                "y": 46.452993627,
+                "min": 5,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.9568965518,
+                "blockedY": 36.745,
+                "goalCrossedY": 33.5425,
+                "goalCrossedZ": 2.0290526216,
+                "expectedGoals": 0.0519577413797379,
+                "expectedGoalsOnTarget": 0.189652696251869,
+                "onGoalShot": {
+                    "x": 1.12103174603175,
+                    "y": 0.536786407830688,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 1634,
+                "awayTeamId": 7844,
+                "homeTeamName": "Famalicao",
+                "awayTeamName": "Vitoria de Guimaraes",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4844236,
+                "matchDate": "2025-10-26T15:30:00Z",
+                "teamColor": "#232949",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2864759021,
+                "playerName": "Antoine Joujou",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 1634,
+                "playerId": 1432421,
+                "x": 89.1,
+                "y": 45.6122292954,
+                "min": 29,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 93.4,
+                "blockedY": 42.4084375,
+                "goalCrossedY": 32.6275,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0239637922495604,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.36309523809524,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 1634,
+                "awayTeamId": 7844,
+                "homeTeamName": "Famalicao",
+                "awayTeamName": "Vitoria de Guimaraes",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4844236,
+                "matchDate": "2025-10-26T15:30:00Z",
+                "teamColor": "#232949",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2864768897,
+                "playerName": "Antoine Joujou",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 1634,
+                "playerId": 1432421,
+                "x": 93.2,
+                "y": 44.1408917151,
+                "min": 39,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 102.4396551726,
+                "blockedY": 36.8975,
+                "goalCrossedY": 33.695,
+                "goalCrossedZ": 0.6934736808,
+                "expectedGoals": 0.0664309337735176,
+                "expectedGoalsOnTarget": 0.051545899361372,
+                "onGoalShot": {
+                    "x": 1.08068783068783,
+                    "y": 0.183458645714286,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 1634,
+                "awayTeamId": 7844,
+                "homeTeamName": "Famalicao",
+                "awayTeamName": "Vitoria de Guimaraes",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4844236,
+                "matchDate": "2025-10-26T15:30:00Z",
+                "teamColor": "#232949",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2867303963,
+                "playerName": "Antoine Joujou",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 1634,
+                "playerId": 1432421,
+                "x": 87.2117647056,
+                "y": 44.2810191037,
+                "min": 23,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 90.5,
+                "blockedY": 42.6396875,
+                "goalCrossedY": 34.305,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0437194816768169,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.919312169312169,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10214,
+                "awayTeamId": 1634,
+                "homeTeamName": "Nacional",
+                "awayTeamName": "Famalicao",
+                "homeScore": 0,
+                "awayScore": 1,
+                "matchId": 4844247,
+                "matchDate": "2025-11-01T15:30:00Z",
+                "teamColor": "#232949",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2867345981,
+                "playerName": "Antoine Joujou",
+                "eventType": "Goal",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 1634,
+                "playerId": 1432421,
+                "x": 101.206896552,
+                "y": 46.3128662384,
+                "min": 45,
+                "minAdded": 2,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 33.5425,
+                "goalCrossedZ": 0.1219999994,
+                "expectedGoals": 0.0412499271333218,
+                "expectedGoalsOnTarget": 0.0853074193000794,
+                "onGoalShot": {
+                    "x": 1.12103174603175,
+                    "y": 0.0322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10214,
+                "awayTeamId": 1634,
+                "homeTeamName": "Nacional",
+                "awayTeamName": "Famalicao",
+                "homeScore": 0,
+                "awayScore": 1,
+                "matchId": 4844247,
+                "matchDate": "2025-11-01T15:30:00Z",
+                "teamColor": "#232949",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2867395179,
+                "playerName": "Antoine Joujou",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 1634,
+                "playerId": 1432421,
+                "x": 101.681034483,
+                "y": 40.385476191,
+                "min": 51,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 31.865,
+                "goalCrossedZ": 6.6354482888,
+                "expectedGoals": 0.170148745179176,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.21790930514318,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.385806638614159
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10214,
+                "awayTeamId": 1634,
+                "homeTeamName": "Nacional",
+                "awayTeamName": "Famalicao",
+                "homeScore": 0,
+                "awayScore": 1,
+                "matchId": 4844247,
+                "matchDate": "2025-11-01T15:30:00Z",
+                "teamColor": "#232949",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2880732413,
+                "playerName": "Antoine Joujou",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 1634,
+                "playerId": 1432421,
+                "x": 100.732758621,
+                "y": 31.56,
+                "min": 90,
+                "minAdded": 5,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 102.2500000002,
+                "blockedY": 31.94125,
+                "goalCrossedY": 34,
+                "goalCrossedZ": 0.160526315,
+                "expectedGoals": 0.266823351383209,
+                "expectedGoalsOnTarget": 0.358537614345551,
+                "onGoalShot": {
+                    "x": 1,
+                    "y": 0.0424672791005291,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 1634,
+                "awayTeamId": 10264,
+                "homeTeamName": "Famalicao",
+                "awayTeamName": "Braga",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4844277,
+                "matchDate": "2025-12-06T20:30:00Z",
+                "teamColor": "#232949",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2883427063,
+                "playerName": "Antoine Joujou",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 1634,
+                "playerId": 1432421,
+                "x": 89.3,
+                "y": 50.5867515907,
+                "min": 90,
+                "minAdded": 1,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.9568965518,
+                "blockedY": 35.90625,
+                "goalCrossedY": 32.55125,
+                "goalCrossedZ": 1.059473679,
+                "expectedGoals": 0.0245545953512192,
+                "expectedGoalsOnTarget": 0.0471344590187073,
+                "onGoalShot": {
+                    "x": 1.3832671957672,
+                    "y": 0.280284042063492,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 1634,
+                "awayTeamId": 7842,
+                "homeTeamName": "Famalicao",
+                "awayTeamName": "Estoril",
+                "homeScore": 4,
+                "awayScore": 0,
+                "matchId": 4844282,
+                "matchDate": "2025-12-14T15:30:00Z",
+                "teamColor": "#232949",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2887758709,
+                "playerName": "Antoine Joujou",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 1634,
+                "playerId": 1432421,
+                "x": 94.9649122793,
+                "y": 42.9865625,
+                "min": 6,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 26.858095238,
+                "goalCrossedZ": 0.1797894728,
+                "expectedGoals": 0.185237765312195,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.0251738827093589,
+                    "zoomRatio": 0.529270569402197
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9780,
+                "awayTeamId": 1634,
+                "homeTeamName": "Alverca",
+                "awayTeamName": "Famalicao",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4844306,
+                "matchDate": "2026-01-04T20:30:00Z",
+                "teamColor": "#232949",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2887759615,
+                "playerName": "Antoine Joujou",
+                "eventType": "Miss",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 1634,
+                "playerId": 1432421,
+                "x": 97.570175438,
+                "y": 40.805714286,
+                "min": 10,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 39.292857144,
+                "goalCrossedZ": 1.3355789408,
+                "expectedGoals": 0.0795999318361282,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.110223024625e-16,
+                    "y": 0.252336102120953,
+                    "zoomRatio": 0.714170040331624
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9780,
+                "awayTeamId": 1634,
+                "homeTeamName": "Alverca",
+                "awayTeamName": "Famalicao",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4844306,
+                "matchDate": "2026-01-04T20:30:00Z",
+                "teamColor": "#232949",
+                "teamColorDark": "#ffffff"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0.26706231454005935,
+                            "percentileRank": 36.95652173913043,
+                            "percentileRankPer90": 77.17391304347827,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.2624154391557597,
+                            "percentileRank": 46.73913043478261,
+                            "percentileRankPer90": 76.08695652173914,
+                            "statFormat": "fraction",
+                            "statValue": "0.98",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.20659940179094716,
+                            "percentileRank": 40.21739130434783,
+                            "percentileRankPer90": 60.86956521739131,
+                            "statFormat": "fraction",
+                            "statValue": "0.77",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.2624154391557597,
+                            "percentileRank": 48.91304347826087,
+                            "percentileRankPer90": 81.52173913043478,
+                            "statFormat": "fraction",
+                            "statValue": "0.98",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 2.937685459940653,
+                            "percentileRank": 43.47826086956522,
+                            "percentileRankPer90": 82.6086956521739,
+                            "statFormat": "number",
+                            "statValue": "11",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 1.6023738872403561,
+                            "percentileRank": 63.04347826086957,
+                            "percentileRankPer90": 95.65217391304348,
+                            "statFormat": "number",
+                            "statValue": "6",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.15247387242246452,
+                            "percentileRank": 42.391304347826086,
+                            "percentileRankPer90": 68.47826086956522,
+                            "statFormat": "fraction",
+                            "statValue": "0.57",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 22.967359050445104,
+                            "percentileRank": 34.78260869565217,
+                            "percentileRankPer90": 65.21739130434783,
+                            "statFormat": "number",
+                            "statValue": "86",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 78.89908256880734,
+                            "percentileRank": 58.69565217391305,
+                            "percentileRankPer90": 58.69565217391305,
+                            "statFormat": "percent",
+                            "statValue": "78.9",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 1.0682492581602374,
+                            "percentileRank": 42.391304347826086,
+                            "percentileRankPer90": 61.95652173913043,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 80,
+                            "percentileRank": 88.04347826086956,
+                            "percentileRankPer90": 88.04347826086956,
+                            "statFormat": "percent",
+                            "statValue": "80.0",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 1.3353115727002969,
+                            "percentileRank": 28.26086956521739,
+                            "percentileRankPer90": 55.434782608695656,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 0.8011869436201781,
+                            "percentileRank": 44.565217391304344,
+                            "percentileRankPer90": 70.65217391304348,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 21.428571428571427,
+                            "percentileRank": 52.17391304347826,
+                            "percentileRankPer90": 52.17391304347826,
+                            "statFormat": "percent",
+                            "statValue": "21.4",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 1.0682492581602374,
+                            "percentileRank": 26.08695652173913,
+                            "percentileRankPer90": 44.565217391304344,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 22.22222222222222,
+                            "percentileRank": 6.521739130434782,
+                            "percentileRankPer90": 6.521739130434782,
+                            "statFormat": "percent",
+                            "statValue": "22.2",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 53.145400593471805,
+                            "percentileRank": 32.608695652173914,
+                            "percentileRankPer90": 71.73913043478261,
+                            "statFormat": "number",
+                            "statValue": "199",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 7.210682492581602,
+                            "percentileRank": 66.30434782608695,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "27",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 1.6023738872403561,
+                            "percentileRank": 60.86956521739131,
+                            "percentileRankPer90": 23.91304347826087,
+                            "statFormat": "number",
+                            "statValue": "6",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 1.0682492581602374,
+                            "percentileRank": 11.956521739130435,
+                            "percentileRankPer90": 22.82608695652174,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 2.6706231454005938,
+                            "percentileRank": 57.608695652173914,
+                            "percentileRankPer90": 94.56521739130434,
+                            "statFormat": "number",
+                            "statValue": "10",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 6.4094955489614245,
+                            "percentileRank": 29.347826086956523,
+                            "percentileRankPer90": 78.26086956521739,
+                            "statFormat": "number",
+                            "statValue": "24",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 46.15384615384615,
+                            "percentileRank": 50,
+                            "percentileRankPer90": 50,
+                            "statFormat": "percent",
+                            "statValue": "46.2",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 1.6023738872403561,
+                            "percentileRank": 60.86956521739131,
+                            "percentileRankPer90": 88.04347826086956,
+                            "statFormat": "number",
+                            "statValue": "6",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 66.66666666666667,
+                            "percentileRank": 93.47826086956522,
+                            "percentileRankPer90": 93.47826086956522,
+                            "statFormat": "percent",
+                            "statValue": "66.7",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 0.8011869436201781,
+                            "percentileRank": 39.130434782608695,
+                            "percentileRankPer90": 78.26086956521739,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 0.5341246290801187,
+                            "percentileRank": 3.260869565217391,
+                            "percentileRankPer90": 7.608695652173914,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 5.074183976261128,
+                            "percentileRank": 38.04347826086957,
+                            "percentileRankPer90": 85.86956521739131,
+                            "statFormat": "number",
+                            "statValue": "19",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 0.8011869436201781,
+                            "percentileRank": 33.69565217391305,
+                            "percentileRankPer90": 73.91304347826086,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Possession won final 3rd"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 0.8011869436201781,
+                            "percentileRank": 69.56521739130434,
+                            "percentileRankPer90": 48.91304347826087,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0.26706231454005935,
+                    "percentileRank": 36.95652173913043,
+                    "percentileRankPer90": 77.17391304347827,
+                    "statFormat": "number",
+                    "statValue": "1",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.469,
+                    "percentileRank": 25,
+                    "percentileRankPer90": 25,
+                    "statFormat": "fraction",
+                    "statValue": "6.47",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 13,
+                    "percentileRank": 46.73913043478261,
+                    "percentileRankPer90": 46.73913043478261,
+                    "statFormat": "number",
+                    "statValue": "13",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 3,
+                    "percentileRank": 11.956521739130435,
+                    "percentileRankPer90": 8.695652173913043,
+                    "statFormat": "number",
+                    "statValue": "3",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 23.91304347826087,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "337",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

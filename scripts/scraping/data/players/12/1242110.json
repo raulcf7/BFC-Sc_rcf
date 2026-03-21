@@ -1,0 +1,2103 @@
+{
+    "id": 1242110,
+    "name": "Henning Matriciani",
+    "birthDate": {
+        "utcTime": "2000-03-14T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2026-06-30T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 10189,
+        "teamName": "Schalke 04",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#083890",
+            "colorAlternate": "#0942ad",
+            "colorAway": "#000000",
+            "colorAwayAlternate": "#ffffff"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Right Back",
+                    "key": "rightback"
+                },
+                "strPosShort": {
+                    "label": "RB",
+                    "key": "rightback_short"
+                },
+                "occurences": 8,
+                "position": "32",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.74
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Center Back",
+                    "key": "centerback"
+                },
+                "strPosShort": {
+                    "label": "CB",
+                    "key": "centerback_short"
+                },
+                "occurences": 5,
+                "position": "33",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.74,
+                    "ratio": 0.49411764705882355
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Left Back",
+                    "key": "leftback"
+                },
+                "strPosShort": {
+                    "label": "LB",
+                    "key": "leftback_short"
+                },
+                "occurences": 2,
+                "position": "38",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.17,
+                    "top": 0.74,
+                    "ratio": 0.3176470588235294
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Right Wing-Back",
+                    "key": "right_wing_back"
+                },
+                "strPosShort": {
+                    "label": "RWB",
+                    "key": "right_wing_back_short"
+                },
+                "occurences": 1,
+                "position": "62",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Defensive Midfielder",
+                    "key": "centerdefensivemidfielder"
+                },
+                "strPosShort": {
+                    "label": "DM",
+                    "key": "centerdefensivemidfielder_short"
+                },
+                "occurences": 1,
+                "position": "63",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            }
+        ],
+        "primaryPosition": {
+            "label": "Right Back",
+            "key": "rightback"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Center Back",
+                "key": "centerback"
+            },
+            {
+                "label": "Left Back",
+                "key": "leftback"
+            }
+        ]
+    },
+    "injuryInformation": {
+        "name": "Gastrointestinal discomfort",
+        "key": "injury_114",
+        "expectedReturn": {
+            "expectedReturnKey": "expected_return_date_a_few_days",
+            "expectedReturnDateParam": null,
+            "expectedReturnFallback": "A few days"
+        },
+        "lastUpdated": {
+            "utcTime": "2025-12-21T00:00:00.000Z",
+            "timezone": null
+        }
+    },
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 185,
+                "key": null,
+                "fallback": "185 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 41,
+                "options": {},
+                "key": null,
+                "fallback": 41
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 25,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "25"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "right",
+                "fallback": "Right"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Germany"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "GER"
+            },
+            "countryCode": "GER"
+        },
+        {
+            "value": {
+                "numberValue": 184411,
+                "key": null,
+                "fallback": "€184.4K"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1782777600000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2026-06-30T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 146,
+        "leagueName": "2. Bundesliga",
+        "season": "2025/2026",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 0
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 0
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 0
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 1
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 12
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 5.86
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 1
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": {
+        "playerTrophies": [
+            {
+                "ccode": "GER",
+                "teamId": 10189,
+                "teamName": "Schalke 04",
+                "tournaments": [
+                    {
+                        "ccode": "GER",
+                        "leagueId": 146,
+                        "leagueName": "2. Bundesliga",
+                        "seasonsWon": [
+                            "2021/2022"
+                        ],
+                        "seasonsRunnerUp": []
+                    }
+                ]
+            }
+        ],
+        "coachTrophies": []
+    },
+    "recentMatches": [
+        {
+            "teamId": 10189,
+            "teamName": "Schalke 04",
+            "opponentTeamId": 8165,
+            "opponentTeamName": "1. FC Nürnberg",
+            "isHomeTeam": true,
+            "id": 4829795,
+            "matchDate": {
+                "utcTime": "2025-12-14T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/1-fc-nurnberg-vs-schalke-04/2saie8#4829795",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10189,
+            "teamName": "Schalke 04",
+            "opponentTeamId": 8194,
+            "opponentTeamName": "Fortuna Düsseldorf",
+            "isHomeTeam": false,
+            "id": 4829782,
+            "matchDate": {
+                "utcTime": "2025-12-05T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fortuna-dusseldorf-vs-schalke-04/2slxga#4829782",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10189,
+            "teamName": "Schalke 04",
+            "opponentTeamId": 8460,
+            "opponentTeamName": "Paderborn",
+            "isHomeTeam": true,
+            "id": 4829777,
+            "matchDate": {
+                "utcTime": "2025-11-28T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/paderborn-vs-schalke-04/2vji41#4829777",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10189,
+            "teamName": "Schalke 04",
+            "opponentTeamId": 8171,
+            "opponentTeamName": "Preussen Münster",
+            "isHomeTeam": false,
+            "id": 4829769,
+            "matchDate": {
+                "utcTime": "2025-11-22T13:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/preussen-munster-vs-schalke-04/2scvdz#4829769",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10189,
+            "teamName": "Schalke 04",
+            "opponentTeamId": 8232,
+            "opponentTeamName": "Elversberg",
+            "isHomeTeam": true,
+            "id": 4829759,
+            "matchDate": {
+                "utcTime": "2025-11-08T13:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/elversberg-vs-schalke-04/2t0x27#4829759",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 12,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10189,
+            "teamName": "Schalke 04",
+            "opponentTeamId": 8262,
+            "opponentTeamName": "Darmstadt",
+            "isHomeTeam": false,
+            "id": 4951162,
+            "matchDate": {
+                "utcTime": "2025-10-29T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/darmstadt-vs-schalke-04/2tcrus#4951162",
+            "leagueId": 209,
+            "leagueName": "DFB Pokal",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10189,
+            "teamName": "Schalke 04",
+            "opponentTeamId": 8262,
+            "opponentTeamName": "Darmstadt",
+            "isHomeTeam": true,
+            "id": 4829741,
+            "matchDate": {
+                "utcTime": "2025-10-24T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/darmstadt-vs-schalke-04/2tcrus#4829741",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10189,
+            "teamName": "Schalke 04",
+            "opponentTeamId": 9904,
+            "opponentTeamName": "Hannover 96",
+            "isHomeTeam": false,
+            "id": 4829729,
+            "matchDate": {
+                "utcTime": "2025-10-17T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/hannover-96-vs-schalke-04/3c72wj#4829729",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10189,
+            "teamName": "Schalke 04",
+            "opponentTeamId": 9912,
+            "opponentTeamName": "Arminia Bielefeld",
+            "isHomeTeam": false,
+            "id": 4829716,
+            "matchDate": {
+                "utcTime": "2025-10-05T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/arminia-bielefeld-vs-schalke-04/3caiyv#4829716",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10189,
+            "teamName": "Schalke 04",
+            "opponentTeamId": 8188,
+            "opponentTeamName": "Magdeburg",
+            "isHomeTeam": false,
+            "id": 4829704,
+            "matchDate": {
+                "utcTime": "2025-09-20T13:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/magdeburg-vs-schalke-04/2sjkcp#4829704",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10189,
+            "teamName": "Schalke 04",
+            "opponentTeamId": 8150,
+            "opponentTeamName": "Holstein Kiel",
+            "isHomeTeam": true,
+            "id": 4829697,
+            "matchDate": {
+                "utcTime": "2025-09-13T13:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/holstein-kiel-vs-schalke-04/2s4m18#4829697",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10189,
+            "teamName": "Schalke 04",
+            "opponentTeamId": 145597,
+            "opponentTeamName": "Lokomotive Leipzig",
+            "isHomeTeam": false,
+            "id": 4810486,
+            "matchDate": {
+                "utcTime": "2025-08-17T15:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/schalke-04-vs-lokomotive-leipzig/5kos7qs#4810486",
+            "leagueId": 209,
+            "leagueName": "DFB Pokal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10189,
+            "teamName": "Schalke 04",
+            "opponentTeamId": 8350,
+            "opponentTeamName": "Kaiserslautern",
+            "isHomeTeam": false,
+            "id": 4829667,
+            "matchDate": {
+                "utcTime": "2025-08-09T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/kaiserslautern-vs-schalke-04/2ubnsg#4829667",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8198,
+            "teamName": "Schalke 04 II",
+            "opponentTeamId": 657648,
+            "opponentTeamName": "SC Paderborn 07 II",
+            "isHomeTeam": true,
+            "id": 4860536,
+            "matchDate": {
+                "utcTime": "2025-08-02T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/schalke-04-ii-vs-sc-paderborn-07-ii/2tu41hgz#4860536",
+            "leagueId": 512,
+            "leagueName": "Regionalliga West",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10189,
+            "teamName": "Schalke 04",
+            "opponentTeamId": 8177,
+            "opponentTeamName": "Hertha BSC",
+            "isHomeTeam": true,
+            "id": 4829621,
+            "matchDate": {
+                "utcTime": "2025-08-01T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/hertha-bsc-vs-schalke-04/2sf8eq#4829621",
+            "leagueId": 146,
+            "leagueName": "2. Bundesliga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 9743,
+            "teamName": "Waldhof Mannheim",
+            "opponentTeamId": 9912,
+            "opponentTeamName": "Arminia Bielefeld",
+            "isHomeTeam": false,
+            "id": 4544421,
+            "matchDate": {
+                "utcTime": "2025-05-17T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/waldhof-mannheim-vs-arminia-bielefeld/370i2c#4544421",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9743,
+            "teamName": "Waldhof Mannheim",
+            "opponentTeamId": 8480,
+            "opponentTeamName": "Dynamo Dresden",
+            "isHomeTeam": true,
+            "id": 4544410,
+            "matchDate": {
+                "utcTime": "2025-05-10T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/dynamo-dresden-vs-waldhof-mannheim/2qv6yf#4544410",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9743,
+            "teamName": "Waldhof Mannheim",
+            "opponentTeamId": 8398,
+            "opponentTeamName": "Energie Cottbus",
+            "isHomeTeam": false,
+            "id": 4544440,
+            "matchDate": {
+                "utcTime": "2025-05-04T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/energie-cottbus-vs-waldhof-mannheim/2pz8iq#4544440",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 4,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9743,
+            "teamName": "Waldhof Mannheim",
+            "opponentTeamId": 8458,
+            "opponentTeamName": "VfB Stuttgart II",
+            "isHomeTeam": true,
+            "id": 4544428,
+            "matchDate": {
+                "utcTime": "2025-04-27T19:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/vfb-stuttgart-ii-vs-waldhof-mannheim/2qmlsk#4544428",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9743,
+            "teamName": "Waldhof Mannheim",
+            "opponentTeamId": 8167,
+            "opponentTeamName": "Hannover 96 II",
+            "isHomeTeam": false,
+            "id": 4544374,
+            "matchDate": {
+                "utcTime": "2025-04-20T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/hannover-96-ii-vs-waldhof-mannheim/2nhzjw#4544374",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9743,
+            "teamName": "Waldhof Mannheim",
+            "opponentTeamId": 9753,
+            "opponentTeamName": "1860 München",
+            "isHomeTeam": true,
+            "id": 4544400,
+            "matchDate": {
+                "utcTime": "2025-04-13T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/waldhof-mannheim-vs-1860-munchen/355s99#4544400",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 9743,
+            "teamName": "Waldhof Mannheim",
+            "opponentTeamId": 8486,
+            "opponentTeamName": "Unterhaching",
+            "isHomeTeam": true,
+            "id": 4544390,
+            "matchDate": {
+                "utcTime": "2025-04-08T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/unterhaching-vs-waldhof-mannheim/2qxjc6#4544390",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9743,
+            "teamName": "Waldhof Mannheim",
+            "opponentTeamId": 8196,
+            "opponentTeamName": "Wehen Wiesbaden",
+            "isHomeTeam": false,
+            "id": 4544350,
+            "matchDate": {
+                "utcTime": "2025-04-05T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/wehen-wiesbaden-vs-waldhof-mannheim/2nt4nh#4544350",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 79,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9743,
+            "teamName": "Waldhof Mannheim",
+            "opponentTeamId": 8395,
+            "opponentTeamName": "Borussia Dortmund II",
+            "isHomeTeam": true,
+            "id": 4544362,
+            "matchDate": {
+                "utcTime": "2025-03-29T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/borussia-dortmund-ii-vs-waldhof-mannheim/2py2j2#4544362",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9743,
+            "teamName": "Waldhof Mannheim",
+            "opponentTeamId": 8319,
+            "opponentTeamName": "Erzgebirge Aue",
+            "isHomeTeam": false,
+            "id": 4544333,
+            "matchDate": {
+                "utcTime": "2025-03-16T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/erzgebirge-aue-vs-waldhof-mannheim/2p4l2w#4544333",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9743,
+            "teamName": "Waldhof Mannheim",
+            "opponentTeamId": 8086,
+            "opponentTeamName": "Sandhausen",
+            "isHomeTeam": true,
+            "id": 4544344,
+            "matchDate": {
+                "utcTime": "2025-03-12T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sandhausen-vs-waldhof-mannheim/2mmyoe#4544344",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9743,
+            "teamName": "Waldhof Mannheim",
+            "opponentTeamId": 8296,
+            "opponentTeamName": "RW Essen",
+            "isHomeTeam": false,
+            "id": 4544303,
+            "matchDate": {
+                "utcTime": "2025-03-09T19:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/rw-essen-vs-waldhof-mannheim/2ovoqb#4544303",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9743,
+            "teamName": "Waldhof Mannheim",
+            "opponentTeamId": 8396,
+            "opponentTeamName": "Alemannia Aachen",
+            "isHomeTeam": true,
+            "id": 4544290,
+            "matchDate": {
+                "utcTime": "2025-03-02T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/alemannia-aachen-vs-waldhof-mannheim/2pygix#4544290",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9743,
+            "teamName": "Waldhof Mannheim",
+            "opponentTeamId": 9775,
+            "opponentTeamName": "VfL Osnabrück",
+            "isHomeTeam": false,
+            "id": 4544324,
+            "matchDate": {
+                "utcTime": "2025-02-23T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/waldhof-mannheim-vs-vfl-osnabruck/35ezf4#4544324",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9743,
+            "teamName": "Waldhof Mannheim",
+            "opponentTeamId": 8294,
+            "opponentTeamName": "Hansa Rostock",
+            "isHomeTeam": true,
+            "id": 4544310,
+            "matchDate": {
+                "utcTime": "2025-02-15T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/hansa-rostock-vs-waldhof-mannheim/2ouww6#4544310",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 5,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9743,
+            "teamName": "Waldhof Mannheim",
+            "opponentTeamId": 8271,
+            "opponentTeamName": "Saarbrücken",
+            "isHomeTeam": false,
+            "id": 4544262,
+            "matchDate": {
+                "utcTime": "2025-02-08T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/saarbrucken-vs-waldhof-mannheim/2om0zk#4544262",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 62,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9743,
+            "teamName": "Waldhof Mannheim",
+            "opponentTeamId": 7783,
+            "opponentTeamName": "SC Verl",
+            "isHomeTeam": true,
+            "id": 4544253,
+            "matchDate": {
+                "utcTime": "2025-02-01T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sc-verl-vs-waldhof-mannheim/2jg5mk#4544253",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9743,
+            "teamName": "Waldhof Mannheim",
+            "opponentTeamId": 276267,
+            "opponentTeamName": "Viktoria Köln 1904",
+            "isHomeTeam": false,
+            "id": 4544281,
+            "matchDate": {
+                "utcTime": "2025-01-24T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/waldhof-mannheim-vs-viktoria-koln-1904/isfenge#4544281",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9743,
+            "teamName": "Waldhof Mannheim",
+            "opponentTeamId": 8234,
+            "opponentTeamName": "Ingolstadt",
+            "isHomeTeam": true,
+            "id": 4544270,
+            "matchDate": {
+                "utcTime": "2025-01-19T19:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/ingolstadt-vs-waldhof-mannheim/2o7r7o#4544270",
+            "leagueId": 208,
+            "leagueName": "3. Liga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 1242110,
+                        "teamId": 8198,
+                        "team": "Schalke 04 II",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2025-08-01T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1242110,
+                        "teamId": 10189,
+                        "team": "Schalke 04",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        },
+                        "startDate": "2025-07-01T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1242110,
+                        "teamId": 9743,
+                        "team": "Waldhof Mannheim",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2024-08-26T00:00:00",
+                        "endDate": "2025-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "33",
+                        "goals": "1",
+                        "assists": "1",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1242110,
+                        "teamId": 10189,
+                        "team": "Schalke 04",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2021-05-14T00:00:00",
+                        "endDate": "2024-08-26T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "63",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1242110,
+                        "teamId": 8198,
+                        "team": "Schalke 04 II",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2020-07-15T00:00:00",
+                        "endDate": "2023-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "38",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1242110,
+                        "teamId": -1,
+                        "team": "SV Lippstadt 08",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2018-11-01T00:00:00",
+                        "endDate": "2020-07-15T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "17",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 512,
+                                "leagueName": "Regionalliga",
+                                "seasonName": "2025/2026",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8198,
+                        "team": "Schalke 04 II",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "5.9"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 146,
+                                "leagueName": "2. Bundesliga",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 26892,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "5.9"
+                                }
+                            }
+                        ],
+                        "teamId": 10189,
+                        "team": "Schalke 04",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "33",
+                        "goals": "1",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 208,
+                                "leagueName": "3. Liga",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23847,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "33",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            }
+                        ],
+                        "teamId": 9743,
+                        "team": "Waldhof Mannheim",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "27",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 146,
+                                "leagueName": "2. Bundesliga",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 20947,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "25",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 209,
+                                "leagueName": "DFB Pokal",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 20948,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            }
+                        ],
+                        "teamId": 10189,
+                        "team": "Schalke 04",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "23",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 54,
+                                "leagueName": "Bundesliga",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 17801,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "22",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 209,
+                                "leagueName": "DFB Pokal",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 17692,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.4"
+                                }
+                            }
+                        ],
+                        "teamId": 10189,
+                        "team": "Schalke 04",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2021/2022",
+                        "appearances": "12",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.6"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 146,
+                                "leagueName": "2. Bundesliga",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16495,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "12",
+                                "rating": {
+                                    "rating": "6.6"
+                                }
+                            }
+                        ],
+                        "teamId": 10189,
+                        "team": "Schalke 04",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2020/2021",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 54,
+                                "leagueName": "Bundesliga",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15481,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            }
+                        ],
+                        "teamId": 10189,
+                        "team": "Schalke 04",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 512,
+                                "leagueName": "Regionalliga",
+                                "seasonName": "2022/2023",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8198,
+                        "team": "Schalke 04 II",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2021/2022",
+                        "appearances": "7",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 512,
+                                "leagueName": "Regionalliga",
+                                "seasonName": "2021/2022",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "7",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8198,
+                        "team": "Schalke 04 II",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2020/2021",
+                        "appearances": "30",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 512,
+                                "leagueName": "Regionalliga",
+                                "seasonName": "2020/2021",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "30",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8198,
+                        "team": "Schalke 04 II",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2019/2020",
+                        "appearances": "15",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 512,
+                                "leagueName": "Regionalliga",
+                                "seasonName": "2019/2020",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "15",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": -1,
+                        "team": "SV Lippstadt 08",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2018/2019",
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 512,
+                                "leagueName": "Regionalliga",
+                                "seasonName": "2018/2019",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": -1,
+                        "team": "SV Lippstadt 08",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            },
+            "national team": {
+                "teamEntries": [
+                    {
+                        "participantId": 1242110,
+                        "teamId": 6638,
+                        "team": "Germany U21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2023-03-17T00:00:00",
+                        "endDate": "2023-09-01T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "4",
+                        "goals": "0",
+                        "assists": "1",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2023",
+                        "appearances": "4",
+                        "goals": "0",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "7.2"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 288,
+                                "leagueName": "EURO U21",
+                                "seasonName": "2023",
+                                "tournamentId": 18334,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "7.2"
+                                }
+                            },
+                            {
+                                "isFriendly": true,
+                                "leagueName": "U21 National Team Friendlies",
+                                "seasonName": "2023",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 6638,
+                        "team": "Germany U21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_fullbacks",
+        "title": "Stats compared to other fullbacks",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.3
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.64
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.8
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.64
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.6
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.19
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "henning-matriciani",
+        "pageurl": "/players/1242110/henning-matriciani",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Henning Matriciani?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Henning Matriciani is 25 years old. Born on Tue Mar 14 2000."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Henning Matriciani?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Henning Matriciani is 185 cm tall. Or 6 ft 0.8 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Henning Matriciani born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Henning Matriciani was born Tue Mar 14 2000 and is now 25 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Henning Matriciani's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Henning Matriciani's preferred foot is right."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Henning Matriciani's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Henning Matriciani's transfer value is estimated to be around €184.4K."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Henning Matriciani from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Henning Matriciani is from Germany."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Henning Matriciani scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Henning Matriciani has scored 0 goals in the 2. Bundesliga."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Henning Matriciani",
+            "birthDate": "2000-03-14T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/1242110/henning-matriciani",
+            "nationality": {
+                "@type": "Country",
+                "name": "Germany"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Schalke 04"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "185"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "79"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "2. Bundesliga 2025/2026",
+                    "item": "https://www.fotmob.com/leagues/146/overview/2-bundesliga-20252026"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Schalke 04",
+                    "item": "https://www.fotmob.com/teams/10189/overview/schalke-04"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Henning Matriciani",
+                    "item": "https://www.fotmob.com/leagues/1242110/overview/henning-matriciani"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025/2026",
+            "tournaments": [
+                {
+                    "name": "2. Bundesliga",
+                    "tournamentId": 146,
+                    "entryId": "0-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024/2025",
+            "tournaments": [
+                {
+                    "name": "3. Liga",
+                    "tournamentId": 208,
+                    "entryId": "1-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023/2024",
+            "tournaments": [
+                {
+                    "name": "2. Bundesliga",
+                    "tournamentId": 146,
+                    "entryId": "2-0"
+                },
+                {
+                    "name": "DFB Pokal",
+                    "tournamentId": 209,
+                    "entryId": "2-1"
+                },
+                {
+                    "name": "EURO U21",
+                    "tournamentId": 288,
+                    "entryId": "2-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022/2023",
+            "tournaments": [
+                {
+                    "name": "Bundesliga",
+                    "tournamentId": 54,
+                    "entryId": "3-0"
+                },
+                {
+                    "name": "DFB Pokal",
+                    "tournamentId": 209,
+                    "entryId": "3-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2021/2022",
+            "tournaments": [
+                {
+                    "name": "2. Bundesliga",
+                    "tournamentId": 146,
+                    "entryId": "4-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2020/2021",
+            "tournaments": [
+                {
+                    "name": "Bundesliga",
+                    "tournamentId": 54,
+                    "entryId": "5-0"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 5.86,
+                    "percentileRank": 8.478260869565217,
+                    "percentileRankPer90": 8.478260869565217,
+                    "statFormat": "fraction",
+                    "statValue": "5.86",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 1,
+                    "percentileRank": 0.8695652173913043,
+                    "percentileRankPer90": 0.8695652173913043,
+                    "statFormat": "number",
+                    "statValue": "1",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 6.739130434782608,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "12",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "shotmap": null,
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

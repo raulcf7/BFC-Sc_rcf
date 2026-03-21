@@ -1,0 +1,2517 @@
+{
+    "id": 1504098,
+    "name": "Julian Contrera",
+    "birthDate": {
+        "utcTime": "2003-05-10T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2027-12-31T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 202757,
+        "teamName": "Sarmiento",
+        "onLoan": true,
+        "teamColors": {
+            "color": "#006028",
+            "colorAlternate": "#006028",
+            "colorAway": "#000000",
+            "colorAwayAlternate": "#ffffff"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Defensive Midfielder",
+                    "key": "centerdefensivemidfielder"
+                },
+                "strPosShort": {
+                    "label": "DM",
+                    "key": "centerdefensivemidfielder_short"
+                },
+                "occurences": 1,
+                "position": "63",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Right Midfielder",
+                    "key": "rightmidfielder"
+                },
+                "strPosShort": {
+                    "label": "RM",
+                    "key": "rightmidfielder_short"
+                },
+                "occurences": 14,
+                "position": "72",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.42
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Central Midfielder",
+                    "key": "centermidfielder"
+                },
+                "strPosShort": {
+                    "label": "CM",
+                    "key": "centermidfielder_short"
+                },
+                "occurences": 3,
+                "position": "73",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.42,
+                    "ratio": 0.30714285714285716
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Left Midfielder",
+                    "key": "leftmidfielder"
+                },
+                "strPosShort": {
+                    "label": "LM",
+                    "key": "leftmidfielder_short"
+                },
+                "occurences": 2,
+                "position": "78",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.17,
+                    "top": 0.42,
+                    "ratio": 0.27142857142857146
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Right Winger",
+                    "key": "rightwinger"
+                },
+                "strPosShort": {
+                    "label": "RW",
+                    "key": "rightwinger_short"
+                },
+                "occurences": 3,
+                "position": "82",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.26,
+                    "ratio": 0.30714285714285716
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Attacking Midfielder",
+                    "key": "centerattackingmidfielder"
+                },
+                "strPosShort": {
+                    "label": "AM",
+                    "key": "centerattackingmidfielder_short"
+                },
+                "occurences": 1,
+                "position": "85",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Left Winger",
+                    "key": "leftwinger"
+                },
+                "strPosShort": {
+                    "label": "LW",
+                    "key": "leftwinger_short"
+                },
+                "occurences": 1,
+                "position": "88",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Striker",
+                    "key": "striker"
+                },
+                "strPosShort": {
+                    "label": "ST",
+                    "key": "striker_short"
+                },
+                "occurences": 3,
+                "position": "104",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.1,
+                    "ratio": 0.30714285714285716
+                }
+            }
+        ],
+        "primaryPosition": {
+            "label": "Right Midfielder",
+            "key": "rightmidfielder"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Central Midfielder",
+                "key": "centermidfielder"
+            },
+            {
+                "label": "Left Midfielder",
+                "key": "leftmidfielder"
+            },
+            {
+                "label": "Right Winger",
+                "key": "rightwinger"
+            },
+            {
+                "label": "Striker",
+                "key": "striker"
+            }
+        ]
+    },
+    "injuryInformation": null,
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 167,
+                "key": null,
+                "fallback": "167 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 19,
+                "options": {},
+                "key": null,
+                "fallback": 19
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 22,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "22"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "right",
+                "fallback": "Right"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Argentina"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "ARG"
+            },
+            "countryCode": "ARG"
+        },
+        {
+            "value": {
+                "numberValue": 1084763,
+                "key": null,
+                "fallback": "€1.1M"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1830211200000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2027-12-31T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 112,
+        "leagueName": "Liga Profesional Clausura",
+        "season": "2025",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 0
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 2
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 15
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 15
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 1080
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 6.53
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 5
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": null,
+    "recentMatches": [
+        {
+            "teamId": 202757,
+            "teamName": "Sarmiento",
+            "opponentTeamId": 10090,
+            "opponentTeamName": "Instituto",
+            "isHomeTeam": true,
+            "id": 4698621,
+            "matchDate": {
+                "utcTime": "2025-11-09T23:20:00.000Z"
+            },
+            "matchPageUrl": "/matches/instituto-vs-sarmiento/aemjxzh#4698621",
+            "leagueId": 112,
+            "leagueName": "Liga Profesional Clausura",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 202757,
+            "teamName": "Sarmiento",
+            "opponentTeamId": 10089,
+            "opponentTeamName": "Club Atletico Platense",
+            "isHomeTeam": false,
+            "id": 4698590,
+            "matchDate": {
+                "utcTime": "2025-11-03T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/club-atletico-platense-vs-sarmiento/aemfdr2#4698590",
+            "leagueId": 112,
+            "leagueName": "Liga Profesional Clausura",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 81,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 202757,
+            "teamName": "Sarmiento",
+            "opponentTeamId": 10084,
+            "opponentTeamName": "Rosario Central",
+            "isHomeTeam": true,
+            "id": 4698487,
+            "matchDate": {
+                "utcTime": "2025-10-24T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/rosario-central-vs-sarmiento/aelskle#4698487",
+            "leagueId": 112,
+            "leagueName": "Liga Profesional Clausura",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 202757,
+            "teamName": "Sarmiento",
+            "opponentTeamId": 10079,
+            "opponentTeamName": "Velez Sarsfield",
+            "isHomeTeam": true,
+            "id": 4698608,
+            "matchDate": {
+                "utcTime": "2025-10-19T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/velez-sarsfield-vs-sarmiento/ael5rgf#4698608",
+            "leagueId": 112,
+            "leagueName": "Liga Profesional Clausura",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 28,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 202757,
+            "teamName": "Sarmiento",
+            "opponentTeamId": 10076,
+            "opponentTeamName": "River Plate",
+            "isHomeTeam": false,
+            "id": 4698579,
+            "matchDate": {
+                "utcTime": "2025-10-13T00:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/river-plate-vs-sarmiento/aeks2s6#4698579",
+            "leagueId": 112,
+            "leagueName": "Liga Profesional Clausura",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 88,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 202757,
+            "teamName": "Sarmiento",
+            "opponentTeamId": 10103,
+            "opponentTeamName": "Gimnasia LP",
+            "isHomeTeam": true,
+            "id": 4698547,
+            "matchDate": {
+                "utcTime": "2025-10-04T19:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/gimnasia-lp-vs-sarmiento/aeo793f#4698547",
+            "leagueId": 112,
+            "leagueName": "Liga Profesional Clausura",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 58,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 202757,
+            "teamName": "Sarmiento",
+            "opponentTeamId": 10101,
+            "opponentTeamName": "Talleres",
+            "isHomeTeam": false,
+            "id": 4698568,
+            "matchDate": {
+                "utcTime": "2025-09-28T02:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/talleres-vs-sarmiento/aeny4lw#4698568",
+            "leagueId": 112,
+            "leagueName": "Liga Profesional Clausura",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 72,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 202757,
+            "teamName": "Sarmiento",
+            "opponentTeamId": 213534,
+            "opponentTeamName": "Barracas Central",
+            "isHomeTeam": false,
+            "id": 4698518,
+            "matchDate": {
+                "utcTime": "2025-09-20T19:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/sarmiento-vs-barracas-central/13t0vxjo#4698518",
+            "leagueId": 112,
+            "leagueName": "Liga Profesional Clausura",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 202757,
+            "teamName": "Sarmiento",
+            "opponentTeamId": 161728,
+            "opponentTeamName": "Aldosivi",
+            "isHomeTeam": true,
+            "id": 4698539,
+            "matchDate": {
+                "utcTime": "2025-09-14T02:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/aldosivi-vs-sarmiento/uijr6wk#4698539",
+            "leagueId": 112,
+            "leagueName": "Liga Profesional Clausura",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 89,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 202757,
+            "teamName": "Sarmiento",
+            "opponentTeamId": 298629,
+            "opponentTeamName": "Deportivo Riestra",
+            "isHomeTeam": false,
+            "id": 4698493,
+            "matchDate": {
+                "utcTime": "2025-08-25T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sarmiento-vs-deportivo-riestra/1lqr9kho#4698493",
+            "leagueId": 112,
+            "leagueName": "Liga Profesional Clausura",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 71,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 202757,
+            "teamName": "Sarmiento",
+            "opponentTeamId": 161727,
+            "opponentTeamName": "Atletico Tucuman",
+            "isHomeTeam": true,
+            "id": 4698449,
+            "matchDate": {
+                "utcTime": "2025-08-19T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/atletico-tucuman-vs-sarmiento/uijjdnz#4698449",
+            "leagueId": 112,
+            "leagueName": "Liga Profesional Clausura",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 202757,
+            "teamName": "Sarmiento",
+            "opponentTeamId": 89395,
+            "opponentTeamName": "San Martin San Juan",
+            "isHomeTeam": false,
+            "id": 4698468,
+            "matchDate": {
+                "utcTime": "2025-08-09T19:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/san-martin-san-juan-vs-sarmiento/jlskb8v#4698468",
+            "leagueId": 112,
+            "leagueName": "Liga Profesional Clausura",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.6",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 202757,
+            "teamName": "Sarmiento",
+            "opponentTeamId": 10082,
+            "opponentTeamName": "Lanus",
+            "isHomeTeam": true,
+            "id": 4698443,
+            "matchDate": {
+                "utcTime": "2025-07-26T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/lanus-vs-sarmiento/aeljg4x#4698443",
+            "leagueId": 112,
+            "leagueName": "Liga Profesional Clausura",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 84,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 202757,
+            "teamName": "Sarmiento",
+            "opponentTeamId": 10227,
+            "opponentTeamName": "Godoy Cruz",
+            "isHomeTeam": false,
+            "id": 4698409,
+            "matchDate": {
+                "utcTime": "2025-07-19T23:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/godoy-cruz-vs-sarmiento/af3x5b5#4698409",
+            "leagueId": 112,
+            "leagueName": "Liga Profesional Clausura",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 84,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 202757,
+            "teamName": "Sarmiento",
+            "opponentTeamId": 10078,
+            "opponentTeamName": "Independiente",
+            "isHomeTeam": true,
+            "id": 4698431,
+            "matchDate": {
+                "utcTime": "2025-07-13T19:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/independiente-vs-sarmiento/ael178b#4698431",
+            "leagueId": 112,
+            "leagueName": "Liga Profesional Clausura",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 65,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 148967,
+            "teamName": "Cerro Largo",
+            "opponentTeamId": 4669,
+            "opponentTeamName": "Plaza Colonia",
+            "isHomeTeam": true,
+            "id": 4810022,
+            "matchDate": {
+                "utcTime": "2025-06-24T01:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/plaza-colonia-vs-cerro-largo/5f6ns9j#4810022",
+            "leagueId": 161,
+            "leagueName": "Liga AUF Uruguaya Intermedio Grp. A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 44,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 148967,
+            "teamName": "Cerro Largo",
+            "opponentTeamId": 1836,
+            "opponentTeamName": "Cerro",
+            "isHomeTeam": false,
+            "id": 4810012,
+            "matchDate": {
+                "utcTime": "2025-06-19T15:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/cerro-vs-cerro-largo/581wrqi#4810012",
+            "leagueId": 161,
+            "leagueName": "Liga AUF Uruguaya Intermedio Grp. A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 83,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 148967,
+            "teamName": "Cerro Largo",
+            "opponentTeamId": 7863,
+            "opponentTeamName": "Montevideo Wanderers",
+            "isHomeTeam": true,
+            "id": 4804637,
+            "matchDate": {
+                "utcTime": "2025-06-13T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/montevideo-wanderers-vs-cerro-largo/5nduwnc#4804637",
+            "leagueId": 161,
+            "leagueName": "Liga AUF Uruguaya Intermedio Grp. A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 70,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 148967,
+            "teamName": "Cerro Largo",
+            "opponentTeamId": 2219,
+            "opponentTeamName": "Liverpool FC",
+            "isHomeTeam": false,
+            "id": 4798728,
+            "matchDate": {
+                "utcTime": "2025-06-07T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/liverpool-fc-vs-cerro-largo/590cas6#4798728",
+            "leagueId": 161,
+            "leagueName": "Liga AUF Uruguaya Intermedio Grp. A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 14,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 148967,
+            "teamName": "Cerro Largo",
+            "opponentTeamId": 161730,
+            "opponentTeamName": "Defensa y Justicia",
+            "isHomeTeam": false,
+            "id": 4757305,
+            "matchDate": {
+                "utcTime": "2025-05-29T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/cerro-largo-vs-defensa-y-justicia/m68pe1r#4757305",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana Grp. B",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 148967,
+            "teamName": "Cerro Largo",
+            "opponentTeamId": 7796,
+            "opponentTeamName": "Defensor Sporting",
+            "isHomeTeam": false,
+            "id": 4792647,
+            "matchDate": {
+                "utcTime": "2025-05-25T01:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/defensor-sporting-vs-cerro-largo/5n7lqku#4792647",
+            "leagueId": 161,
+            "leagueName": "Liga AUF Uruguaya Intermedio Grp. A",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 1,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 148967,
+            "teamName": "Cerro Largo",
+            "opponentTeamId": 2219,
+            "opponentTeamName": "Liverpool FC",
+            "isHomeTeam": false,
+            "id": 4784343,
+            "matchDate": {
+                "utcTime": "2025-05-18T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/liverpool-fc-vs-cerro-largo/590cas6#4784343",
+            "leagueId": 161,
+            "leagueName": "Liga AUF Uruguaya Apertura",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 148967,
+            "teamName": "Cerro Largo",
+            "opponentTeamId": 7733,
+            "opponentTeamName": "Vitoria",
+            "isHomeTeam": true,
+            "id": 4757303,
+            "matchDate": {
+                "utcTime": "2025-05-15T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/vitoria-vs-cerro-largo/5n1q3m3#4757303",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana Grp. B",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 73,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 148967,
+            "teamName": "Cerro Largo",
+            "opponentTeamId": 113053,
+            "opponentTeamName": "Universidad Catolica",
+            "isHomeTeam": true,
+            "id": 4757301,
+            "matchDate": {
+                "utcTime": "2025-05-08T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/universidad-catolica-vs-cerro-largo/frppw35#4757301",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana Grp. B",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 148967,
+            "teamName": "Cerro Largo",
+            "opponentTeamId": 4669,
+            "opponentTeamName": "Plaza Colonia",
+            "isHomeTeam": true,
+            "id": 4722187,
+            "matchDate": {
+                "utcTime": "2025-05-04T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/plaza-colonia-vs-cerro-largo/5f6ns9j#4722187",
+            "leagueId": 161,
+            "leagueName": "Liga AUF Uruguaya Apertura",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 22,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 148967,
+            "teamName": "Cerro Largo",
+            "opponentTeamId": 6043,
+            "opponentTeamName": "Racing",
+            "isHomeTeam": false,
+            "id": 4722175,
+            "matchDate": {
+                "utcTime": "2025-04-28T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/racing-vs-cerro-largo/5iowkta#4722175",
+            "leagueId": 161,
+            "leagueName": "Liga AUF Uruguaya Apertura",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 60,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 148967,
+            "teamName": "Cerro Largo",
+            "opponentTeamId": 6381,
+            "opponentTeamName": "River Plate",
+            "isHomeTeam": true,
+            "id": 4722170,
+            "matchDate": {
+                "utcTime": "2025-04-18T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/river-plate-vs-cerro-largo/5jk4s9r#4722170",
+            "leagueId": 161,
+            "leagueName": "Liga AUF Uruguaya Apertura",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 44,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 148967,
+            "teamName": "Cerro Largo",
+            "opponentTeamId": 188313,
+            "opponentTeamName": "Boston River",
+            "isHomeTeam": false,
+            "id": 4722160,
+            "matchDate": {
+                "utcTime": "2025-04-13T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/cerro-largo-vs-boston-river/q4ofuxl#4722160",
+            "leagueId": 161,
+            "leagueName": "Liga AUF Uruguaya Apertura",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 20,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 148967,
+            "teamName": "Cerro Largo",
+            "opponentTeamId": 113053,
+            "opponentTeamName": "Universidad Catolica",
+            "isHomeTeam": false,
+            "id": 4757298,
+            "matchDate": {
+                "utcTime": "2025-04-11T04:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/universidad-catolica-vs-cerro-largo/frppw35#4757298",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana Grp. B",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 148967,
+            "teamName": "Cerro Largo",
+            "opponentTeamId": 161730,
+            "opponentTeamName": "Defensa y Justicia",
+            "isHomeTeam": true,
+            "id": 4757295,
+            "matchDate": {
+                "utcTime": "2025-04-04T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/cerro-largo-vs-defensa-y-justicia/m68pe1r#4757295",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana Grp. B",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 79,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 148967,
+            "teamName": "Cerro Largo",
+            "opponentTeamId": 8450,
+            "opponentTeamName": "Club Atletico Penarol",
+            "isHomeTeam": false,
+            "id": 4722145,
+            "matchDate": {
+                "utcTime": "2025-03-31T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/club-atletico-penarol-vs-cerro-largo/5owrrlr#4722145",
+            "leagueId": 161,
+            "leagueName": "Liga AUF Uruguaya Apertura",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 69,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 148967,
+            "teamName": "Cerro Largo",
+            "opponentTeamId": 395613,
+            "opponentTeamName": "Montevideo City Torque",
+            "isHomeTeam": true,
+            "id": 4722136,
+            "matchDate": {
+                "utcTime": "2025-03-26T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/cerro-largo-vs-montevideo-city-torque/1w4codfr#4722136",
+            "leagueId": 161,
+            "leagueName": "Liga AUF Uruguaya Apertura",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 46,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 148967,
+            "teamName": "Cerro Largo",
+            "opponentTeamId": 7796,
+            "opponentTeamName": "Defensor Sporting",
+            "isHomeTeam": false,
+            "id": 4722130,
+            "matchDate": {
+                "utcTime": "2025-03-23T01:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/defensor-sporting-vs-cerro-largo/5n7lqku#4722130",
+            "leagueId": 161,
+            "leagueName": "Liga AUF Uruguaya Apertura",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 69,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 148967,
+            "teamName": "Cerro Largo",
+            "opponentTeamId": 7863,
+            "opponentTeamName": "Montevideo Wanderers",
+            "isHomeTeam": false,
+            "id": 4722115,
+            "matchDate": {
+                "utcTime": "2025-03-11T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/montevideo-wanderers-vs-cerro-largo/5nduwnc#4722115",
+            "leagueId": 161,
+            "leagueName": "Liga AUF Uruguaya Apertura",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 69,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 148967,
+            "teamName": "Cerro Largo",
+            "opponentTeamId": 8562,
+            "opponentTeamName": "Danubio",
+            "isHomeTeam": true,
+            "id": 4700286,
+            "matchDate": {
+                "utcTime": "2025-03-06T23:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/danubio-vs-cerro-largo/5p79sif#4700286",
+            "leagueId": 10623,
+            "leagueName": "Copa Sudamericana Qualification",
+            "stage": "final",
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 23,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 148967,
+            "teamName": "Cerro Largo",
+            "opponentTeamId": 1838,
+            "opponentTeamName": "Club Atlético Progreso",
+            "isHomeTeam": true,
+            "id": 4722085,
+            "matchDate": {
+                "utcTime": "2025-02-07T23:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/club-atletico-progreso-vs-cerro-largo/58238gl#4722085",
+            "leagueId": 161,
+            "leagueName": "Liga AUF Uruguaya Apertura",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 1,
+            "minutesPlayed": 76,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 148967,
+            "teamName": "Cerro Largo",
+            "opponentTeamId": 9883,
+            "opponentTeamName": "Juventud de las Piedras",
+            "isHomeTeam": true,
+            "id": 4720059,
+            "matchDate": {
+                "utcTime": "2025-01-31T23:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/juventud-de-las-piedras-vs-cerro-largo/5snor1a#4720059",
+            "leagueId": 161,
+            "leagueName": "Liga AUF Uruguaya Apertura",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 44,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 1504098,
+                        "teamId": 10201,
+                        "team": "Newell's Old Boys",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        },
+                        "startDate": "2027-01-01T00:00:00",
+                        "endDate": null,
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1504098,
+                        "teamId": 202757,
+                        "team": "Sarmiento",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2025-06-30T00:00:00",
+                        "endDate": "2026-12-31T00:00:00",
+                        "active": true,
+                        "role": null,
+                        "appearances": "15",
+                        "goals": "0",
+                        "assists": "2",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1504098,
+                        "teamId": 148967,
+                        "team": "Cerro Largo",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2024-08-09T00:00:00",
+                        "endDate": "2025-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "34",
+                        "goals": "1",
+                        "assists": "1",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1504098,
+                        "teamId": 10201,
+                        "team": "Newell's Old Boys",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2023-04-01T00:00:00",
+                        "endDate": "2025-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "4",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025",
+                        "appearances": "15",
+                        "goals": "0",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 112,
+                                "leagueName": "Liga Profesional",
+                                "seasonName": "2025",
+                                "tournamentId": 24590,
+                                "goals": "0",
+                                "assists": "2",
+                                "appearances": "15",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            }
+                        ],
+                        "teamId": 202757,
+                        "team": "Sarmiento",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2025",
+                        "appearances": "21",
+                        "goals": "1",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.3"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 299,
+                                "leagueName": "Copa Sudamericana",
+                                "seasonName": "2025",
+                                "tournamentId": 25492,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": "6.3"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Liga AUF",
+                                "seasonName": "2025",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "undefined",
+                                "appearances": "16",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 148967,
+                        "team": "Cerro Largo",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2024",
+                        "appearances": "13",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Primera División",
+                                "seasonName": "2024",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "13",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 148967,
+                        "team": "Cerro Largo",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2023",
+                        "appearances": "4",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.2"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 112,
+                                "leagueName": "Liga Profesional",
+                                "seasonName": "2023",
+                                "tournamentId": 18412,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": "6.2"
+                                }
+                            }
+                        ],
+                        "teamId": 10201,
+                        "team": "Newell's Old Boys",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            },
+            "youth": {
+                "teamEntries": [
+                    {
+                        "participantId": 1504098,
+                        "teamId": -1,
+                        "team": "Newell's Old Boys Under 20",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2022-01-21T00:00:00",
+                        "endDate": "2024-01-01T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "3",
+                        "goals": "1",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2022",
+                        "appearances": "3",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 11022,
+                                "leagueName": "Copa Libertadores U20",
+                                "seasonName": "2022",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "undefined",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": -1,
+                        "team": "Newell's Old Boys Under 20",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_midfielders",
+        "title": "Stats compared to other midfielders",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.71
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.42
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.3
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.29
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.06
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "julian-contrera",
+        "pageurl": "/players/1504098/julian-contrera",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Julian Contrera?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Julian Contrera is 22 years old. Born on Sat May 10 2003."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Julian Contrera?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Julian Contrera is 167 cm tall. Or 5 ft 5.7 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Julian Contrera born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Julian Contrera was born Sat May 10 2003 and is now 22 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Julian Contrera's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Julian Contrera's preferred foot is right."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Julian Contrera's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Julian Contrera's transfer value is estimated to be around €1.1M."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Julian Contrera from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Julian Contrera is from Argentina."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Julian Contrera scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Julian Contrera has scored 0 goals in the Liga Profesional Clausura."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Julian Contrera",
+            "birthDate": "2003-05-10T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/1504098/julian-contrera",
+            "nationality": {
+                "@type": "Country",
+                "name": "Argentina"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Sarmiento (on loan)"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "167"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "68"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Liga Profesional Clausura 2025",
+                    "item": "https://www.fotmob.com/leagues/112/overview/liga-profesional-clausura-2025"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Sarmiento (on loan)",
+                    "item": "https://www.fotmob.com/teams/202757/overview/sarmiento-loan"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Julian Contrera",
+                    "item": "https://www.fotmob.com/leagues/1504098/overview/julian-contrera"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025",
+            "tournaments": [
+                {
+                    "name": "Liga Profesional Clausura",
+                    "tournamentId": 112,
+                    "entryId": "0-0"
+                },
+                {
+                    "name": "Liga AUF Uruguaya Apertura",
+                    "tournamentId": 161,
+                    "entryId": "0-1"
+                },
+                {
+                    "name": "Copa Sudamericana",
+                    "tournamentId": 299,
+                    "entryId": "0-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024",
+            "tournaments": [
+                {
+                    "name": "Liga AUF Uruguaya Clausura",
+                    "tournamentId": 161,
+                    "entryId": "1-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023",
+            "tournaments": [
+                {
+                    "name": "Liga Profesional",
+                    "tournamentId": 112,
+                    "entryId": "2-0"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2833240977,
+                "playerName": "Julian Contrera",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "ThrowInSetPiece",
+                "teamId": 202757,
+                "playerId": 1504098,
+                "x": 96.7017543851,
+                "y": 15.8017834404,
+                "min": 31,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 97.2807017537,
+                "blockedY": 17.1329936321,
+                "goalCrossedY": 34.305,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.013390121050179,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.919312169312169,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 89395,
+                "awayTeamId": 202757,
+                "homeTeamName": "San Martin San Juan",
+                "awayTeamName": "Sarmiento",
+                "homeScore": 0,
+                "awayScore": 1,
+                "matchId": 4698468,
+                "matchDate": "2025-08-09T17:30:00Z",
+                "teamColor": "#006028",
+                "teamColorDark": "#006028"
+            },
+            {
+                "id": 2837004191,
+                "playerName": "Julian Contrera",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 202757,
+                "playerId": 1504098,
+                "x": 91.4,
+                "y": 40.217380953,
+                "min": 69,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 94.2894736826,
+                "blockedY": 38.78857143,
+                "goalCrossedY": 34.38125,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.046725444495678,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.899140211640211,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 202757,
+                "awayTeamId": 161727,
+                "homeTeamName": "Sarmiento",
+                "awayTeamName": "Atletico Tucuman",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4698449,
+                "matchDate": "2025-08-18T22:00:00Z",
+                "teamColor": "#006028",
+                "teamColorDark": "#006028"
+            },
+            {
+                "id": 2846003973,
+                "playerName": "Julian Contrera",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 202757,
+                "playerId": 1504098,
+                "x": 96.5087719289,
+                "y": 18.2540127409,
+                "min": 81,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.4827586208,
+                "blockedY": 31.56,
+                "goalCrossedY": 34.22875,
+                "goalCrossedZ": 0.2439999988,
+                "expectedGoals": 0.0269418843090534,
+                "expectedGoalsOnTarget": 0.0181767735630274,
+                "onGoalShot": {
+                    "x": 0.939484126984128,
+                    "y": 0.0645502642328042,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 202757,
+                "awayTeamId": 161728,
+                "homeTeamName": "Sarmiento",
+                "awayTeamName": "Aldosivi",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4698539,
+                "matchDate": "2025-09-14T00:15:00Z",
+                "teamColor": "#006028",
+                "teamColorDark": "#006028"
+            },
+            {
+                "id": 2858769851,
+                "playerName": "Julian Contrera",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FastBreak",
+                "teamId": 202757,
+                "playerId": 1504098,
+                "x": 95.3508771917,
+                "y": 21.2667515958,
+                "min": 68,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 98.2456140347,
+                "blockedY": 24.6298089222,
+                "goalCrossedY": 35.75375,
+                "goalCrossedZ": 0.4045263138,
+                "expectedGoals": 0.268826454877853,
+                "expectedGoalsOnTarget": 0.399777054786682,
+                "onGoalShot": {
+                    "x": 0.536044973544974,
+                    "y": 0.107017543333333,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10076,
+                "awayTeamId": 202757,
+                "homeTeamName": "River Plate",
+                "awayTeamName": "Sarmiento",
+                "homeScore": 0,
+                "awayScore": 1,
+                "matchId": 4698579,
+                "matchDate": "2025-10-12T22:15:00Z",
+                "teamColor": "#006028",
+                "teamColorDark": "#006028"
+            },
+            {
+                "id": 2861626071,
+                "playerName": "Julian Contrera",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 202757,
+                "playerId": 1504098,
+                "x": 82.9354368936,
+                "y": 41.7725,
+                "min": 13,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.8620689656,
+                "blockedY": 34.53375,
+                "goalCrossedY": 35.3725,
+                "goalCrossedZ": 0.0385263156,
+                "expectedGoals": 0.0114606479182839,
+                "expectedGoalsOnTarget": 0.0308584701269865,
+                "onGoalShot": {
+                    "x": 0.636904761904761,
+                    "y": 0.010192146984127,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 202757,
+                "awayTeamId": 10079,
+                "homeTeamName": "Sarmiento",
+                "awayTeamName": "Velez Sarsfield",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4698608,
+                "matchDate": "2025-10-19T18:00:00Z",
+                "teamColor": "#006028",
+                "teamColorDark": "#006028"
+            },
+            {
+                "id": 2868915597,
+                "playerName": "Julian Contrera",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 202757,
+                "playerId": 1504098,
+                "x": 96.0263157884,
+                "y": 25.9384375,
+                "min": 42,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 33.31375,
+                "goalCrossedZ": 6.2704827704,
+                "expectedGoals": 0.243677541613579,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.07411899877244,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.408262026025262
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10089,
+                "awayTeamId": 202757,
+                "homeTeamName": "Club Atletico Platense",
+                "awayTeamName": "Sarmiento",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4698590,
+                "matchDate": "2025-11-03T19:45:00Z",
+                "teamColor": "#006028",
+                "teamColorDark": "#006028"
+            },
+            {
+                "id": 2872014475,
+                "playerName": "Julian Contrera",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 202757,
+                "playerId": 1504098,
+                "x": 82.8228155344,
+                "y": 22.8782165647,
+                "min": 5,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 90.1,
+                "blockedY": 26.111875,
+                "goalCrossedY": 34.22875,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0142290387302637,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.939484126984128,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 202757,
+                "awayTeamId": 10090,
+                "homeTeamName": "Sarmiento",
+                "awayTeamName": "Instituto",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4698621,
+                "matchDate": "2025-11-09T22:20:00Z",
+                "teamColor": "#006028",
+                "teamColorDark": "#006028"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.05158333480358124,
+                            "percentileRank": 59.401709401709404,
+                            "percentileRankPer90": 46.15384615384615,
+                            "statFormat": "fraction",
+                            "statValue": "0.62",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.03870833416779836,
+                            "percentileRank": 53.41880341880342,
+                            "percentileRankPer90": 51.28205128205128,
+                            "statFormat": "fraction",
+                            "statValue": "0.46",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.05158333480358124,
+                            "percentileRank": 60.256410256410255,
+                            "percentileRankPer90": 47.43589743589743,
+                            "statFormat": "fraction",
+                            "statValue": "0.62",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 0.5833333333333334,
+                            "percentileRank": 42.30769230769231,
+                            "percentileRankPer90": 27.350427350427353,
+                            "statFormat": "number",
+                            "statValue": "7",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.25,
+                            "percentileRank": 55.98290598290598,
+                            "percentileRankPer90": 52.13675213675214,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0.16666666666666669,
+                            "percentileRank": 81.19658119658119,
+                            "percentileRankPer90": 85.04273504273505,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.1391493777434031,
+                            "percentileRank": 85.47008547008546,
+                            "percentileRankPer90": 81.62393162393163,
+                            "statFormat": "fraction",
+                            "statValue": "1.67",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 11.333333333333332,
+                            "percentileRank": 28.63247863247863,
+                            "percentileRankPer90": 3.8461538461538463,
+                            "statFormat": "number",
+                            "statValue": "136",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 66.34146341463415,
+                            "percentileRank": 8.11965811965812,
+                            "percentileRankPer90": 8.11965811965812,
+                            "statFormat": "percent",
+                            "statValue": "66.3",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 0.75,
+                            "percentileRank": 34.18803418803419,
+                            "percentileRankPer90": 12.393162393162394,
+                            "statFormat": "number",
+                            "statValue": "9",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 25.714285714285715,
+                            "percentileRank": 7.264957264957266,
+                            "percentileRankPer90": 7.264957264957266,
+                            "statFormat": "percent",
+                            "statValue": "25.7",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 1.1666666666666667,
+                            "percentileRank": 75.64102564102564,
+                            "percentileRankPer90": 70.94017094017094,
+                            "statFormat": "number",
+                            "statValue": "14",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 0.8333333333333333,
+                            "percentileRank": 84.61538461538461,
+                            "percentileRankPer90": 79.05982905982906,
+                            "statFormat": "number",
+                            "statValue": "10",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 20.408163265306122,
+                            "percentileRank": 51.28205128205128,
+                            "percentileRankPer90": 51.28205128205128,
+                            "statFormat": "percent",
+                            "statValue": "20.4",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 0.8333333333333333,
+                            "percentileRank": 67.52136752136752,
+                            "percentileRankPer90": 64.52991452991454,
+                            "statFormat": "number",
+                            "statValue": "10",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 35.714285714285715,
+                            "percentileRank": 26.06837606837607,
+                            "percentileRankPer90": 26.06837606837607,
+                            "statFormat": "percent",
+                            "statValue": "35.7",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 37.25,
+                            "percentileRank": 43.162393162393165,
+                            "percentileRankPer90": 2.9914529914529915,
+                            "statFormat": "number",
+                            "statValue": "447",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 1.3333333333333335,
+                            "percentileRank": 68.37606837606837,
+                            "percentileRankPer90": 64.95726495726495,
+                            "statFormat": "number",
+                            "statValue": "16",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 1.3333333333333335,
+                            "percentileRank": 20.51282051282051,
+                            "percentileRankPer90": 28.205128205128204,
+                            "statFormat": "number",
+                            "statValue": "16",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 1.4166666666666665,
+                            "percentileRank": 70.08547008547008,
+                            "percentileRankPer90": 63.67521367521367,
+                            "statFormat": "number",
+                            "statValue": "17",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 1.75,
+                            "percentileRank": 50.427350427350426,
+                            "percentileRankPer90": 29.48717948717949,
+                            "statFormat": "number",
+                            "statValue": "21",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 4.75,
+                            "percentileRank": 52.13675213675214,
+                            "percentileRankPer90": 29.059829059829063,
+                            "statFormat": "number",
+                            "statValue": "57",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 37.74834437086093,
+                            "percentileRank": 9.82905982905983,
+                            "percentileRankPer90": 9.82905982905983,
+                            "statFormat": "percent",
+                            "statValue": "37.7",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 0.75,
+                            "percentileRank": 44.01709401709402,
+                            "percentileRankPer90": 26.923076923076923,
+                            "statFormat": "number",
+                            "statValue": "9",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 29.032258064516128,
+                            "percentileRank": 15.384615384615385,
+                            "percentileRankPer90": 15.384615384615385,
+                            "statFormat": "percent",
+                            "statValue": "29.0",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 0.41666666666666663,
+                            "percentileRank": 32.9059829059829,
+                            "percentileRankPer90": 13.675213675213676,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 2.4166666666666665,
+                            "percentileRank": 82.05128205128204,
+                            "percentileRankPer90": 86.32478632478633,
+                            "statFormat": "number",
+                            "statValue": "29",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 4.75,
+                            "percentileRank": 55.12820512820513,
+                            "percentileRankPer90": 30.76923076923077,
+                            "statFormat": "number",
+                            "statValue": "57",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 0.5833333333333334,
+                            "percentileRank": 80.34188034188034,
+                            "percentileRankPer90": 84.61538461538461,
+                            "statFormat": "number",
+                            "statValue": "7",
+                            "title": "Possession won final 3rd"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 0.8333333333333333,
+                            "percentileRank": 44.871794871794876,
+                            "percentileRankPer90": 67.52136752136752,
+                            "statFormat": "number",
+                            "statValue": "10",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0.41666666666666663,
+                            "percentileRank": 23.504273504273502,
+                            "percentileRankPer90": 26.495726495726498,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0.16666666666666669,
+                    "percentileRank": 81.19658119658119,
+                    "percentileRankPer90": 85.04273504273505,
+                    "statFormat": "number",
+                    "statValue": "2",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.534666666666666,
+                    "percentileRank": 25.213675213675213,
+                    "percentileRankPer90": 25.213675213675213,
+                    "statFormat": "fraction",
+                    "statValue": "6.53",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 15,
+                    "percentileRank": 38.46153846153847,
+                    "percentileRankPer90": 38.46153846153847,
+                    "statFormat": "number",
+                    "statValue": "15",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 15,
+                    "percentileRank": 67.52136752136752,
+                    "percentileRankPer90": 92.73504273504274,
+                    "statFormat": "number",
+                    "statValue": "15",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 57.26495726495726,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "1080",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

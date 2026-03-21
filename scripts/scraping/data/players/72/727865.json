@@ -1,0 +1,3085 @@
+{
+    "id": 727865,
+    "name": "Keiya Shiihashi",
+    "birthDate": {
+        "utcTime": "1997-06-20T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2026-01-31T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 8006,
+        "teamName": "Nagoya Grampus",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#d70b08",
+            "colorAlternate": "#d70b08",
+            "colorAway": "#000000",
+            "colorAwayAlternate": "#ffffff"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Right Wing-Back",
+                    "key": "right_wing_back"
+                },
+                "strPosShort": {
+                    "label": "RWB",
+                    "key": "right_wing_back_short"
+                },
+                "occurences": 1,
+                "position": "62",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Defensive Midfielder",
+                    "key": "centerdefensivemidfielder"
+                },
+                "strPosShort": {
+                    "label": "DM",
+                    "key": "centerdefensivemidfielder_short"
+                },
+                "occurences": 21,
+                "position": "66",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.58
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Central Midfielder",
+                    "key": "centermidfielder"
+                },
+                "strPosShort": {
+                    "label": "CM",
+                    "key": "centermidfielder_short"
+                },
+                "occurences": 2,
+                "position": "76",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.42,
+                    "ratio": 0.2833333333333333
+                }
+            }
+        ],
+        "primaryPosition": {
+            "label": "Defensive Midfielder",
+            "key": "centerdefensivemidfielder"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Central Midfielder",
+                "key": "centermidfielder"
+            }
+        ]
+    },
+    "injuryInformation": null,
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 177,
+                "key": null,
+                "fallback": "177 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 8,
+                "options": {},
+                "key": null,
+                "fallback": 8
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 28,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "28"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "right",
+                "fallback": "Right"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Japan"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "JPN"
+            },
+            "countryCode": "JPN"
+        },
+        {
+            "value": {
+                "numberValue": 372149,
+                "key": null,
+                "fallback": "€372.1K"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1769817600000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2026-01-31T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 223,
+        "leagueName": "J. League",
+        "season": "2025",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 2
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 1
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 23
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 28
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 2119
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 6.83
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 2
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": {
+        "playerTrophies": [
+            {
+                "ccode": "JPN",
+                "teamId": 8006,
+                "teamName": "Nagoya Grampus",
+                "tournaments": [
+                    {
+                        "ccode": "JPN",
+                        "leagueId": 224,
+                        "leagueName": "J. League Cup",
+                        "seasonsWon": [
+                            "2024"
+                        ],
+                        "seasonsRunnerUp": []
+                    }
+                ]
+            }
+        ],
+        "coachTrophies": []
+    },
+    "recentMatches": [
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 8270,
+            "opponentTeamName": "Avispa Fukuoka",
+            "isHomeTeam": true,
+            "id": 4691299,
+            "matchDate": {
+                "utcTime": "2025-12-06T06:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/nagoya-grampus-vs-avispa-fukuoka/26vaw0#4691299",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 194011,
+            "opponentTeamName": "Machida Zelvia",
+            "isHomeTeam": false,
+            "id": 4691319,
+            "matchDate": {
+                "utcTime": "2025-11-30T06:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/nagoya-grampus-vs-machida-zelvia/9dgxlvb#4691319",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 8699,
+            "opponentTeamName": "Kashiwa Reysol",
+            "isHomeTeam": false,
+            "id": 4691283,
+            "matchDate": {
+                "utcTime": "2025-11-08T08:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/nagoya-grampus-vs-kashiwa-reysol/2b2y1o#4691283",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 14,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 6582,
+            "opponentTeamName": "Gamba Osaka",
+            "isHomeTeam": true,
+            "id": 4691279,
+            "matchDate": {
+                "utcTime": "2025-10-25T07:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/gamba-osaka-vs-nagoya-grampus/1rcybw#4691279",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 4397,
+            "opponentTeamName": "Kashima Antlers",
+            "isHomeTeam": true,
+            "id": 4691238,
+            "matchDate": {
+                "utcTime": "2025-09-27T10:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/kashima-antlers-vs-nagoya-grampus/19swno#4691238",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 4,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 4425,
+            "opponentTeamName": "Albirex Niigata",
+            "isHomeTeam": false,
+            "id": 4691227,
+            "matchDate": {
+                "utcTime": "2025-09-23T07:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/albirex-niigata-vs-nagoya-grampus/1a0cxq#4691227",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 6180,
+            "opponentTeamName": "Shonan Bellmare",
+            "isHomeTeam": true,
+            "id": 4691254,
+            "matchDate": {
+                "utcTime": "2025-09-20T10:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/shonan-bellmare-vs-nagoya-grampus/1nwzjh#4691254",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 164739,
+            "opponentTeamName": "Fagiano Okayama FC",
+            "isHomeTeam": false,
+            "id": 4691246,
+            "matchDate": {
+                "utcTime": "2025-09-13T11:55:00.000Z"
+            },
+            "matchPageUrl": "/matches/nagoya-grampus-vs-fagiano-okayama-fc/6uracnn#4691246",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 6224,
+            "opponentTeamName": "Sanfrecce Hiroshima",
+            "isHomeTeam": true,
+            "id": 4926612,
+            "matchDate": {
+                "utcTime": "2025-08-27T11:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/sanfrecce-hiroshima-vs-nagoya-grampus/1oadxf#4926612",
+            "leagueId": 9011,
+            "leagueName": "Cup",
+            "stage": "1/4",
+            "homeScore": 2,
+            "awayScore": 4,
+            "minutesPlayed": 46,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 6304,
+            "opponentTeamName": "Kawasaki Frontale",
+            "isHomeTeam": true,
+            "id": 4691197,
+            "matchDate": {
+                "utcTime": "2025-08-23T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/kawasaki-frontale-vs-nagoya-grampus/1oyutn#4691197",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 4,
+            "minutesPlayed": 25,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 6244,
+            "opponentTeamName": "Urawa Red Diamonds",
+            "isHomeTeam": false,
+            "id": 4691210,
+            "matchDate": {
+                "utcTime": "2025-08-16T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/urawa-red-diamonds-vs-nagoya-grampus/1oghot#4691210",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 8542,
+            "opponentTeamName": "Kyoto Sanga FC",
+            "isHomeTeam": true,
+            "id": 4691161,
+            "matchDate": {
+                "utcTime": "2025-08-10T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/nagoya-grampus-vs-kyoto-sanga-fc/29izp4#4691161",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 17,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 6581,
+            "opponentTeamName": "Yokohama F.Marinos",
+            "isHomeTeam": false,
+            "id": 4691160,
+            "matchDate": {
+                "utcTime": "2025-07-20T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/yokohama-fmarinos-vs-nagoya-grampus/1rcn2o#4691160",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 80,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 6223,
+            "opponentTeamName": "Tokyo Verdy",
+            "isHomeTeam": true,
+            "id": 4691183,
+            "matchDate": {
+                "utcTime": "2025-07-05T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/tokyo-verdy-vs-nagoya-grampus/1oa2y5#4691183",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 6224,
+            "opponentTeamName": "Sanfrecce Hiroshima",
+            "isHomeTeam": false,
+            "id": 4691159,
+            "matchDate": {
+                "utcTime": "2025-06-28T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sanfrecce-hiroshima-vs-nagoya-grampus/1oadxf#4691159",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 4426,
+            "opponentTeamName": "Shimizu S-Pulse",
+            "isHomeTeam": true,
+            "id": 4691130,
+            "matchDate": {
+                "utcTime": "2025-06-21T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/shimizu-s-pulse-vs-nagoya-grampus/1a0mj2#4691130",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 4688,
+            "opponentTeamName": "Vissel Kobe",
+            "isHomeTeam": false,
+            "id": 4691122,
+            "matchDate": {
+                "utcTime": "2025-06-15T11:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/vissel-kobe-vs-nagoya-grampus/1bz6df#4691122",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 79,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 4425,
+            "opponentTeamName": "Albirex Niigata",
+            "isHomeTeam": true,
+            "id": 4691145,
+            "matchDate": {
+                "utcTime": "2025-05-31T07:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/albirex-niigata-vs-nagoya-grampus/1a0cxq#4691145",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 6244,
+            "opponentTeamName": "Urawa Red Diamonds",
+            "isHomeTeam": true,
+            "id": 4691138,
+            "matchDate": {
+                "utcTime": "2025-05-24T10:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/urawa-red-diamonds-vs-nagoya-grampus/1oghot#4691138",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 77,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 8270,
+            "opponentTeamName": "Avispa Fukuoka",
+            "isHomeTeam": false,
+            "id": 4691104,
+            "matchDate": {
+                "utcTime": "2025-05-17T07:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/nagoya-grampus-vs-avispa-fukuoka/26vaw0#4691104",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 8542,
+            "opponentTeamName": "Kyoto Sanga FC",
+            "isHomeTeam": false,
+            "id": 4691115,
+            "matchDate": {
+                "utcTime": "2025-05-11T07:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/nagoya-grampus-vs-kyoto-sanga-fc/29izp4#4691115",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 78,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 164739,
+            "opponentTeamName": "Fagiano Okayama FC",
+            "isHomeTeam": true,
+            "id": 4691091,
+            "matchDate": {
+                "utcTime": "2025-05-06T08:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/nagoya-grampus-vs-fagiano-okayama-fc/6uracnn#4691091",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 4426,
+            "opponentTeamName": "Shimizu S-Pulse",
+            "isHomeTeam": false,
+            "id": 4691058,
+            "matchDate": {
+                "utcTime": "2025-05-03T07:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/shimizu-s-pulse-vs-nagoya-grampus/1a0mj2#4691058",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.5",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 8699,
+            "opponentTeamName": "Kashiwa Reysol",
+            "isHomeTeam": true,
+            "id": 4691048,
+            "matchDate": {
+                "utcTime": "2025-04-29T07:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/nagoya-grampus-vs-kashiwa-reysol/2b2y1o#4691048",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 4397,
+            "opponentTeamName": "Kashima Antlers",
+            "isHomeTeam": false,
+            "id": 4691062,
+            "matchDate": {
+                "utcTime": "2025-04-25T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/kashima-antlers-vs-nagoya-grampus/19swno#4691062",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 82,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 6224,
+            "opponentTeamName": "Sanfrecce Hiroshima",
+            "isHomeTeam": true,
+            "id": 4691067,
+            "matchDate": {
+                "utcTime": "2025-04-20T07:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sanfrecce-hiroshima-vs-nagoya-grampus/1oadxf#4691067",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 6582,
+            "opponentTeamName": "Gamba Osaka",
+            "isHomeTeam": false,
+            "id": 4691039,
+            "matchDate": {
+                "utcTime": "2025-04-12T07:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/gamba-osaka-vs-nagoya-grampus/1rcybw#4691039",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 74,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 6180,
+            "opponentTeamName": "Shonan Bellmare",
+            "isHomeTeam": false,
+            "id": 4691019,
+            "matchDate": {
+                "utcTime": "2025-04-06T08:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/shonan-bellmare-vs-nagoya-grampus/1nwzjh#4691019",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 6581,
+            "opponentTeamName": "Yokohama F.Marinos",
+            "isHomeTeam": true,
+            "id": 4691034,
+            "matchDate": {
+                "utcTime": "2025-04-02T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/yokohama-fmarinos-vs-nagoya-grampus/1rcn2o#4691034",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 49615,
+            "opponentTeamName": "Yokohama FC",
+            "isHomeTeam": true,
+            "id": 4691008,
+            "matchDate": {
+                "utcTime": "2025-03-29T06:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/nagoya-grampus-vs-yokohama-fc/rge9wt#4691008",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 6223,
+            "opponentTeamName": "Tokyo Verdy",
+            "isHomeTeam": false,
+            "id": 4690976,
+            "matchDate": {
+                "utcTime": "2025-03-15T06:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/tokyo-verdy-vs-nagoya-grampus/1oa2y5#4690976",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 4692,
+            "opponentTeamName": "Cerezo Osaka",
+            "isHomeTeam": false,
+            "id": 4690981,
+            "matchDate": {
+                "utcTime": "2025-03-08T08:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/cerezo-osaka-vs-nagoya-grampus/1c09k5#4690981",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 194011,
+            "opponentTeamName": "Machida Zelvia",
+            "isHomeTeam": true,
+            "id": 4690997,
+            "matchDate": {
+                "utcTime": "2025-03-02T06:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/nagoya-grampus-vs-machida-zelvia/9dgxlvb#4690997",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 4399,
+            "opponentTeamName": "FC Tokyo",
+            "isHomeTeam": false,
+            "id": 4690947,
+            "matchDate": {
+                "utcTime": "2025-02-26T11:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-tokyo-vs-nagoya-grampus/19tfst#4690947",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 75,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 4688,
+            "opponentTeamName": "Vissel Kobe",
+            "isHomeTeam": true,
+            "id": 4690940,
+            "matchDate": {
+                "utcTime": "2025-02-22T06:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/vissel-kobe-vs-nagoya-grampus/1bz6df#4690940",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8006,
+            "teamName": "Nagoya Grampus",
+            "opponentTeamId": 6304,
+            "opponentTeamName": "Kawasaki Frontale",
+            "isHomeTeam": false,
+            "id": 4690964,
+            "matchDate": {
+                "utcTime": "2025-02-15T07:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/kawasaki-frontale-vs-nagoya-grampus/1oyutn#4690964",
+            "leagueId": 223,
+            "leagueName": "J. League",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 0,
+            "minutesPlayed": 33,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 727865,
+                        "teamId": 8006,
+                        "team": "Nagoya Grampus",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2024-01-22T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "77",
+                        "goals": "4",
+                        "assists": "3",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 727865,
+                        "teamId": 8699,
+                        "team": "Kashiwa Reysol",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        },
+                        "startDate": "2021-01-09T00:00:00",
+                        "endDate": "2023-12-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "113",
+                        "goals": "5",
+                        "assists": "3",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 727865,
+                        "teamId": 162192,
+                        "team": "Vegalta Sendai",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2016-01-09T00:00:00",
+                        "endDate": "2021-01-09T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "87",
+                        "goals": "3",
+                        "assists": "1",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025",
+                        "appearances": "33",
+                        "goals": "2",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 223,
+                                "leagueName": "J. League",
+                                "seasonName": "2025",
+                                "tournamentId": 24506,
+                                "goals": "2",
+                                "assists": "1",
+                                "appearances": "28",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 224,
+                                "leagueName": "J. League Cup",
+                                "seasonName": "2025",
+                                "tournamentId": 24613,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Emperor Cup",
+                                "seasonName": "2025",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8006,
+                        "team": "Nagoya Grampus",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024",
+                        "appearances": "44",
+                        "goals": "2",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 223,
+                                "leagueName": "J. League",
+                                "seasonName": "2024",
+                                "tournamentId": 22617,
+                                "goals": "1",
+                                "assists": "2",
+                                "appearances": "34",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 224,
+                                "leagueName": "J. League Cup",
+                                "seasonName": "2024",
+                                "tournamentId": 22828,
+                                "goals": "1",
+                                "assists": "undefined",
+                                "appearances": "9",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Emperor Cup",
+                                "seasonName": "2024",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8006,
+                        "team": "Nagoya Grampus",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023",
+                        "appearances": "40",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.6"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 223,
+                                "leagueName": "J. League",
+                                "seasonName": "2023",
+                                "tournamentId": 18576,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "32",
+                                "rating": {
+                                    "rating": "6.6"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 224,
+                                "leagueName": "J. League Cup",
+                                "seasonName": "2023",
+                                "tournamentId": 18588,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Emperor Cup",
+                                "seasonName": "2023",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "undefined",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8699,
+                        "team": "Kashiwa Reysol",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2022",
+                        "appearances": "37",
+                        "goals": "2",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.7"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 223,
+                                "leagueName": "J. League",
+                                "seasonName": "2022",
+                                "tournamentId": 17202,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "31",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 224,
+                                "leagueName": "J. League Cup",
+                                "seasonName": "2022",
+                                "tournamentId": 17367,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Emperor Cup",
+                                "seasonName": "2022",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "undefined",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8699,
+                        "team": "Kashiwa Reysol",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2021",
+                        "appearances": "36",
+                        "goals": "2",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.6"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 223,
+                                "leagueName": "J. League",
+                                "seasonName": "2021",
+                                "tournamentId": 15979,
+                                "goals": "2",
+                                "assists": "2",
+                                "appearances": "30",
+                                "rating": {
+                                    "rating": "6.6"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 224,
+                                "leagueName": "J. League Cup",
+                                "seasonName": "2021",
+                                "tournamentId": 16024,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Emperor Cup",
+                                "seasonName": "2021",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8699,
+                        "team": "Kashiwa Reysol",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2020",
+                        "appearances": "33",
+                        "goals": "1",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.4"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 223,
+                                "leagueName": "J. League",
+                                "seasonName": "2020",
+                                "tournamentId": 14904,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "33",
+                                "rating": {
+                                    "rating": "6.4"
+                                }
+                            }
+                        ],
+                        "teamId": 162192,
+                        "team": "Vegalta Sendai",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2019",
+                        "appearances": "15",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 223,
+                                "leagueName": "J. League",
+                                "seasonName": "2019",
+                                "tournamentId": 13530,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "12",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 224,
+                                "leagueName": "J. League Cup",
+                                "seasonName": "2019",
+                                "tournamentId": 13574,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Emperor Cup",
+                                "seasonName": "2019",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 162192,
+                        "team": "Vegalta Sendai",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2018",
+                        "appearances": "24",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 223,
+                                "leagueName": "J. League",
+                                "seasonName": "2018",
+                                "tournamentId": 12436,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "17",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 224,
+                                "leagueName": "J. League Cup",
+                                "seasonName": "2018",
+                                "tournamentId": 12474,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Emperor Cup",
+                                "seasonName": "2018",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 162192,
+                        "team": "Vegalta Sendai",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2017",
+                        "appearances": "15",
+                        "goals": "2",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 223,
+                                "leagueName": "J. League",
+                                "seasonName": "2017",
+                                "tournamentId": 11193,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "9",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 224,
+                                "leagueName": "J. League Cup",
+                                "seasonName": "2017",
+                                "tournamentId": 11225,
+                                "goals": "1",
+                                "assists": "undefined",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 162192,
+                        "team": "Vegalta Sendai",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            },
+            "national team": {
+                "teamEntries": [
+                    {
+                        "participantId": 727865,
+                        "teamId": 5915,
+                        "team": "Japan U21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2018-05-15T00:00:00",
+                        "endDate": "2022-09-24T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 727865,
+                        "teamId": 620748,
+                        "team": "Japan U22",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2019-05-23T00:00:00",
+                        "endDate": "2019-09-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2018",
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Tournoi Maurice Revello",
+                                "seasonName": "2018",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5915,
+                        "team": "Japan U21",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2019",
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Tournoi Maurice Revello",
+                                "seasonName": "2019",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 620748,
+                        "team": "Japan U22",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_midfielders",
+        "title": "Stats compared to other midfielders",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.22
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.91
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.53
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.54
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.18
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.22
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "keiya-shiihashi",
+        "pageurl": "/players/727865/keiya-shiihashi",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Keiya Shiihashi?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Keiya Shiihashi is 28 years old. Born on Fri Jun 20 1997."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Keiya Shiihashi?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Keiya Shiihashi is 177 cm tall. Or 5 ft 9.7 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Keiya Shiihashi born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Keiya Shiihashi was born Fri Jun 20 1997 and is now 28 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Keiya Shiihashi's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Keiya Shiihashi's preferred foot is right."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Keiya Shiihashi's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Keiya Shiihashi's transfer value is estimated to be around €372.1K."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Keiya Shiihashi from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Keiya Shiihashi is from Japan."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Keiya Shiihashi scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Keiya Shiihashi has scored 2 goals in the J. League."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Keiya Shiihashi",
+            "birthDate": "1997-06-20T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/727865/keiya-shiihashi",
+            "nationality": {
+                "@type": "Country",
+                "name": "Japan"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Nagoya Grampus"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "177"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "69"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "J. League 2025",
+                    "item": "https://www.fotmob.com/leagues/223/overview/j-league-2025"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Nagoya Grampus",
+                    "item": "https://www.fotmob.com/teams/8006/overview/nagoya-grampus"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Keiya Shiihashi",
+                    "item": "https://www.fotmob.com/leagues/727865/overview/keiya-shiihashi"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025",
+            "tournaments": [
+                {
+                    "name": "J. League",
+                    "tournamentId": 223,
+                    "entryId": "0-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024",
+            "tournaments": [
+                {
+                    "name": "J. League",
+                    "tournamentId": 223,
+                    "entryId": "1-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023",
+            "tournaments": [
+                {
+                    "name": "J. League",
+                    "tournamentId": 223,
+                    "entryId": "2-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022",
+            "tournaments": [
+                {
+                    "name": "J. League",
+                    "tournamentId": 223,
+                    "entryId": "3-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2021",
+            "tournaments": [
+                {
+                    "name": "J. League",
+                    "tournamentId": 223,
+                    "entryId": "4-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2020",
+            "tournaments": [
+                {
+                    "name": "J. League",
+                    "tournamentId": 223,
+                    "entryId": "5-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2019",
+            "tournaments": [
+                {
+                    "name": "J. League",
+                    "tournamentId": 223,
+                    "entryId": "6-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2018",
+            "tournaments": [
+                {
+                    "name": "J. League",
+                    "tournamentId": 223,
+                    "entryId": "7-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2017",
+            "tournaments": [
+                {
+                    "name": "J. League",
+                    "tournamentId": 223,
+                    "entryId": "8-0"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2776170211,
+                "playerName": "Keiya Shiihashi",
+                "eventType": "Miss",
+                "shotType": "Header",
+                "situation": "FromCorner",
+                "teamId": 8006,
+                "playerId": 727865,
+                "x": 97.9561403504,
+                "y": 38.620476192,
+                "min": 70,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 35.60125,
+                "goalCrossedZ": 5.9142069072,
+                "expectedGoals": 0.0451496839523315,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.816637384951102,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.432856009295758
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6304,
+                "awayTeamId": 8006,
+                "homeTeamName": "Kawasaki Frontale",
+                "awayTeamName": "Nagoya Grampus",
+                "homeScore": 4,
+                "awayScore": 0,
+                "matchId": 4690964,
+                "matchDate": "2025-02-15T06:00:00Z",
+                "teamColor": "#d70b08",
+                "teamColorDark": "#d70b08"
+            },
+            {
+                "id": 2781203903,
+                "playerName": "Keiya Shiihashi",
+                "eventType": "Miss",
+                "shotType": "Header",
+                "situation": "ThrowInSetPiece",
+                "teamId": 8006,
+                "playerId": 727865,
+                "x": 97.0877192975,
+                "y": 28.454999999,
+                "min": 42,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 37.756,
+                "goalCrossedZ": 6.513793116,
+                "expectedGoals": 0.0415559038519859,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.609483140399752,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.393012174997054
+                },
+                "box": "InsideBox",
+                "homeTeamId": 4399,
+                "awayTeamId": 8006,
+                "homeTeamName": "FC Tokyo",
+                "awayTeamName": "Nagoya Grampus",
+                "homeScore": 3,
+                "awayScore": 1,
+                "matchId": 4690947,
+                "matchDate": "2025-02-26T10:00:00Z",
+                "teamColor": "#d70b08",
+                "teamColorDark": "#d70b08"
+            },
+            {
+                "id": 2781218199,
+                "playerName": "Keiya Shiihashi",
+                "eventType": "Goal",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 8006,
+                "playerId": 727865,
+                "x": 103.2931034484,
+                "y": 31.48375,
+                "min": 64,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 31.94125,
+                "goalCrossedZ": 1.1814736784,
+                "expectedGoals": 0.76022332906723,
+                "expectedGoalsOnTarget": 0.979011952877045,
+                "onGoalShot": {
+                    "x": 1.54464285714286,
+                    "y": 0.312559174179894,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 4399,
+                "awayTeamId": 8006,
+                "homeTeamName": "FC Tokyo",
+                "awayTeamName": "Nagoya Grampus",
+                "homeScore": 3,
+                "awayScore": 1,
+                "matchId": 4690947,
+                "matchDate": "2025-02-26T10:00:00Z",
+                "teamColor": "#d70b08",
+                "teamColorDark": "#d70b08"
+            },
+            {
+                "id": 2788106877,
+                "playerName": "Keiya Shiihashi",
+                "eventType": "AttemptSaved",
+                "shotType": "Header",
+                "situation": "SetPiece",
+                "teamId": 8006,
+                "playerId": 727865,
+                "x": 95.640350876,
+                "y": 37.355,
+                "min": 41,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 97.2807017537,
+                "blockedY": 37.2025,
+                "goalCrossedY": 34.915,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0515448674559593,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.757936507936506,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6223,
+                "awayTeamId": 8006,
+                "homeTeamName": "Tokyo Verdy",
+                "awayTeamName": "Nagoya Grampus",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4690976,
+                "matchDate": "2025-03-15T05:00:00Z",
+                "teamColor": "#d70b08",
+                "teamColorDark": "#d70b08"
+            },
+            {
+                "id": 2794910787,
+                "playerName": "Keiya Shiihashi",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8006,
+                "playerId": 727865,
+                "x": 93.6,
+                "y": 44.8415286581,
+                "min": 2,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 97.0877192975,
+                "blockedY": 42.5240625,
+                "goalCrossedY": 33.2375,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0435410737991333,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.20171957671958,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8006,
+                "awayTeamId": 6581,
+                "homeTeamName": "Nagoya Grampus",
+                "awayTeamName": "Yokohama F.Marinos",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4691034,
+                "matchDate": "2025-04-02T10:00:00Z",
+                "teamColor": "#d70b08",
+                "teamColorDark": "#d70b08"
+            },
+            {
+                "id": 2794938747,
+                "playerName": "Keiya Shiihashi",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8006,
+                "playerId": 727865,
+                "x": 82.7101941752,
+                "y": 34.99125,
+                "min": 56,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 50.9370700622,
+                "goalCrossedZ": 0.1797894728,
+                "expectedGoals": 0.0236383359879255,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.0106151460754273,
+                    "zoomRatio": 0.223179096863759
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8006,
+                "awayTeamId": 6581,
+                "homeTeamName": "Nagoya Grampus",
+                "awayTeamName": "Yokohama F.Marinos",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4691034,
+                "matchDate": "2025-04-02T10:00:00Z",
+                "teamColor": "#d70b08",
+                "teamColorDark": "#d70b08"
+            },
+            {
+                "id": 2805672315,
+                "playerName": "Keiya Shiihashi",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "FromCorner",
+                "teamId": 8006,
+                "playerId": 727865,
+                "x": 83.2733009712,
+                "y": 25.418125,
+                "min": 34,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 47.0135031814,
+                "goalCrossedZ": 2.7685517248,
+                "expectedGoals": 0.0155873503535986,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.212744538208362,
+                    "zoomRatio": 0.290467520337083
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 4397,
+                "awayTeamId": 8006,
+                "homeTeamName": "Kashima Antlers",
+                "awayTeamName": "Nagoya Grampus",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4691062,
+                "matchDate": "2025-04-25T10:00:00Z",
+                "teamColor": "#d70b08",
+                "teamColorDark": "#d70b08"
+            },
+            {
+                "id": 2809105603,
+                "playerName": "Keiya Shiihashi",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8006,
+                "playerId": 727865,
+                "x": 78.3179611664,
+                "y": 35.14375,
+                "min": 33,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 102.4396551726,
+                "blockedY": 34.305,
+                "goalCrossedY": 33.00875,
+                "goalCrossedZ": 1.6245263078,
+                "expectedGoals": 0.0294130146503448,
+                "expectedGoalsOnTarget": 0.0496709793806076,
+                "onGoalShot": {
+                    "x": 1.26223544973545,
+                    "y": 0.429768864497354,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 4426,
+                "awayTeamId": 8006,
+                "homeTeamName": "Shimizu S-Pulse",
+                "awayTeamName": "Nagoya Grampus",
+                "homeScore": 0,
+                "awayScore": 3,
+                "matchId": 4691058,
+                "matchDate": "2025-05-03T05:00:00Z",
+                "teamColor": "#d70b08",
+                "teamColorDark": "#d70b08"
+            },
+            {
+                "id": 2809111701,
+                "playerName": "Keiya Shiihashi",
+                "eventType": "Goal",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8006,
+                "playerId": 727865,
+                "x": 91.7,
+                "y": 39.040714287,
+                "min": 50,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 35.44875,
+                "goalCrossedZ": 1.7850526228,
+                "expectedGoals": 0.241586968302727,
+                "expectedGoalsOnTarget": 0.52580463886261,
+                "onGoalShot": {
+                    "x": 0.616732804232803,
+                    "y": 0.472236143597884,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 4426,
+                "awayTeamId": 8006,
+                "homeTeamName": "Shimizu S-Pulse",
+                "awayTeamName": "Nagoya Grampus",
+                "homeScore": 0,
+                "awayScore": 3,
+                "matchId": 4691058,
+                "matchDate": "2025-05-03T05:00:00Z",
+                "teamColor": "#d70b08",
+                "teamColorDark": "#d70b08"
+            },
+            {
+                "id": 2813261325,
+                "playerName": "Keiya Shiihashi",
+                "eventType": "AttemptSaved",
+                "shotType": "Header",
+                "situation": "SetPiece",
+                "teamId": 8006,
+                "playerId": 727865,
+                "x": 93.8,
+                "y": 37.684,
+                "min": 29,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.1982758622,
+                "blockedY": 34,
+                "goalCrossedY": 34.7625,
+                "goalCrossedZ": 1.059473679,
+                "expectedGoals": 0.0344797261059284,
+                "expectedGoalsOnTarget": 0.0489195510745048,
+                "onGoalShot": {
+                    "x": 0.798280423280423,
+                    "y": 0.280284042063492,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8542,
+                "awayTeamId": 8006,
+                "homeTeamName": "Kyoto Sanga FC",
+                "awayTeamName": "Nagoya Grampus",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4691115,
+                "matchDate": "2025-05-11T05:00:00Z",
+                "teamColor": "#d70b08",
+                "teamColorDark": "#d70b08"
+            },
+            {
+                "id": 2813262663,
+                "playerName": "Keiya Shiihashi",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8006,
+                "playerId": 727865,
+                "x": 86.1382352936,
+                "y": 35.29625,
+                "min": 33,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 89.8,
+                "blockedY": 34.38125,
+                "goalCrossedY": 33.5425,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0545231476426125,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.12103174603175,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8542,
+                "awayTeamId": 8006,
+                "homeTeamName": "Kyoto Sanga FC",
+                "awayTeamName": "Nagoya Grampus",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4691115,
+                "matchDate": "2025-05-11T05:00:00Z",
+                "teamColor": "#d70b08",
+                "teamColorDark": "#d70b08"
+            },
+            {
+                "id": 2820253413,
+                "playerName": "Keiya Shiihashi",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "SetPiece",
+                "teamId": 8006,
+                "playerId": 727865,
+                "x": 91.4,
+                "y": 41.8303125,
+                "min": 50,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 94.0964912264,
+                "blockedY": 40.46952381,
+                "goalCrossedY": 36.51625,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0444606132805347,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.334325396825397,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8006,
+                "awayTeamId": 4425,
+                "homeTeamName": "Nagoya Grampus",
+                "awayTeamName": "Albirex Niigata",
+                "homeScore": 3,
+                "awayScore": 0,
+                "matchId": 4691145,
+                "matchDate": "2025-05-31T05:00:00Z",
+                "teamColor": "#d70b08",
+                "teamColorDark": "#d70b08"
+            },
+            {
+                "id": 2822823271,
+                "playerName": "Keiya Shiihashi",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8006,
+                "playerId": 727865,
+                "x": 76.966504856,
+                "y": 42.92875,
+                "min": 58,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.103448276,
+                "blockedY": 35.0675,
+                "goalCrossedY": 36.44,
+                "goalCrossedZ": 0.0385263156,
+                "expectedGoals": 0.0217467211186886,
+                "expectedGoalsOnTarget": 0.047170277684927,
+                "onGoalShot": {
+                    "x": 0.354497354497353,
+                    "y": 0.010192146984127,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 4688,
+                "awayTeamId": 8006,
+                "homeTeamName": "Vissel Kobe",
+                "awayTeamName": "Nagoya Grampus",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4691122,
+                "matchDate": "2025-06-15T09:00:00Z",
+                "teamColor": "#d70b08",
+                "teamColorDark": "#d70b08"
+            },
+            {
+                "id": 2823590385,
+                "playerName": "Keiya Shiihashi",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8006,
+                "playerId": 727865,
+                "x": 89.7,
+                "y": 34.1525,
+                "min": 51,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 42.1771875,
+                "goalCrossedZ": 0.5329473658,
+                "expectedGoals": 0.0902087241411209,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.0651748985577254,
+                    "zoomRatio": 0.462261627240417
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8006,
+                "awayTeamId": 4426,
+                "homeTeamName": "Nagoya Grampus",
+                "awayTeamName": "Shimizu S-Pulse",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4691130,
+                "matchDate": "2025-06-21T10:00:00Z",
+                "teamColor": "#d70b08",
+                "teamColorDark": "#d70b08"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0.08494572911750826,
+                            "percentileRank": 66.98113207547169,
+                            "percentileRankPer90": 62.264150943396224,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.06360736023766525,
+                            "percentileRank": 69.81132075471697,
+                            "percentileRankPer90": 53.77358490566038,
+                            "statFormat": "fraction",
+                            "statValue": "1.50",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.07010570839363879,
+                            "percentileRank": 75.47169811320755,
+                            "percentileRankPer90": 65.09433962264151,
+                            "statFormat": "fraction",
+                            "statValue": "1.65",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.06360736023766525,
+                            "percentileRank": 69.81132075471697,
+                            "percentileRankPer90": 53.77358490566038,
+                            "statFormat": "fraction",
+                            "statValue": "1.50",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 0.5946201038225578,
+                            "percentileRank": 47.16981132075472,
+                            "percentileRankPer90": 12.264150943396226,
+                            "statFormat": "number",
+                            "statValue": "14",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.21236432279377065,
+                            "percentileRank": 65.09433962264151,
+                            "percentileRankPer90": 47.16981132075472,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0.04247286455875413,
+                            "percentileRank": 39.62264150943396,
+                            "percentileRankPer90": 46.22641509433962,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.06180057158836952,
+                            "percentileRank": 58.490566037735846,
+                            "percentileRankPer90": 33.0188679245283,
+                            "statFormat": "fraction",
+                            "statValue": "1.46",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 30.28315243039169,
+                            "percentileRank": 63.20754716981132,
+                            "percentileRankPer90": 29.245283018867923,
+                            "statFormat": "number",
+                            "statValue": "713",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 75.44973544973546,
+                            "percentileRank": 13.20754716981132,
+                            "percentileRankPer90": 13.20754716981132,
+                            "statFormat": "percent",
+                            "statValue": "75.4",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 1.911278905143936,
+                            "percentileRank": 84.90566037735849,
+                            "percentileRankPer90": 66.98113207547169,
+                            "statFormat": "number",
+                            "statValue": "45",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 34.883720930232556,
+                            "percentileRank": 28.30188679245283,
+                            "percentileRankPer90": 28.30188679245283,
+                            "statFormat": "percent",
+                            "statValue": "34.9",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 0.5521472392638037,
+                            "percentileRank": 52.83018867924528,
+                            "percentileRankPer90": 27.358490566037734,
+                            "statFormat": "number",
+                            "statValue": "13",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 0.08494572911750826,
+                            "percentileRank": 32.075471698113205,
+                            "percentileRankPer90": 29.245283018867923,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 33.333333333333336,
+                            "percentileRank": 76.41509433962264,
+                            "percentileRankPer90": 76.41509433962264,
+                            "statFormat": "percent",
+                            "statValue": "33.3",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 0.2973100519112789,
+                            "percentileRank": 43.39622641509434,
+                            "percentileRankPer90": 24.528301886792452,
+                            "statFormat": "number",
+                            "statValue": "7",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 58.333333333333336,
+                            "percentileRank": 67.9245283018868,
+                            "percentileRankPer90": 67.9245283018868,
+                            "statFormat": "percent",
+                            "statValue": "58.3",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 51.05238319962246,
+                            "percentileRank": 66.98113207547169,
+                            "percentileRankPer90": 23.58490566037736,
+                            "statFormat": "number",
+                            "statValue": "1202",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 0.8494572911750826,
+                            "percentileRank": 57.54716981132076,
+                            "percentileRankPer90": 36.79245283018868,
+                            "statFormat": "number",
+                            "statValue": "20",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 0.3822557810287872,
+                            "percentileRank": 56.60377358490566,
+                            "percentileRankPer90": 84.90566037735849,
+                            "statFormat": "number",
+                            "statValue": "9",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 0.6795658329400661,
+                            "percentileRank": 50.943396226415096,
+                            "percentileRankPer90": 20.754716981132077,
+                            "statFormat": "number",
+                            "statValue": "16",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 1.2741859367626238,
+                            "percentileRank": 61.32075471698113,
+                            "percentileRankPer90": 21.69811320754717,
+                            "statFormat": "number",
+                            "statValue": "30",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 4.034922133081642,
+                            "percentileRank": 73.58490566037736,
+                            "percentileRankPer90": 33.9622641509434,
+                            "statFormat": "number",
+                            "statValue": "95",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 56.21301775147929,
+                            "percentileRank": 79.24528301886792,
+                            "percentileRankPer90": 79.24528301886792,
+                            "statFormat": "percent",
+                            "statValue": "56.2",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 1.7838603114676737,
+                            "percentileRank": 91.50943396226415,
+                            "percentileRankPer90": 80.18867924528303,
+                            "statFormat": "number",
+                            "statValue": "42",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 62.6865671641791,
+                            "percentileRank": 93.39622641509435,
+                            "percentileRankPer90": 93.39622641509435,
+                            "statFormat": "percent",
+                            "statValue": "62.7",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 1.0618216139688532,
+                            "percentileRank": 66.98113207547169,
+                            "percentileRankPer90": 45.28301886792453,
+                            "statFormat": "number",
+                            "statValue": "25",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "blocked_shots",
+                            "per90": 0.33978291647003306,
+                            "percentileRank": 76.41509433962264,
+                            "percentileRankPer90": 68.86792452830188,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Blocked scoring attempt"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 1.1042944785276074,
+                            "percentileRank": 71.69811320754717,
+                            "percentileRankPer90": 41.509433962264154,
+                            "statFormat": "number",
+                            "statValue": "26",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 3.6101934874941013,
+                            "percentileRank": 66.0377358490566,
+                            "percentileRankPer90": 22.641509433962266,
+                            "statFormat": "number",
+                            "statValue": "85",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 0.1274185936762624,
+                            "percentileRank": 20.754716981132077,
+                            "percentileRankPer90": 10.377358490566039,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Possession won final 3rd"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 0.4672015101462954,
+                            "percentileRank": 42.45283018867924,
+                            "percentileRankPer90": 77.35849056603774,
+                            "statFormat": "number",
+                            "statValue": "11",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0.08494572911750826,
+                            "percentileRank": 39.62264150943396,
+                            "percentileRankPer90": 65.09433962264151,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0.08494572911750826,
+                    "percentileRank": 66.98113207547169,
+                    "percentileRankPer90": 62.264150943396224,
+                    "statFormat": "number",
+                    "statValue": "2",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0.04247286455875413,
+                    "percentileRank": 39.62264150943396,
+                    "percentileRankPer90": 46.22641509433962,
+                    "statFormat": "number",
+                    "statValue": "1",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.831428571428572,
+                    "percentileRank": 62.264150943396224,
+                    "percentileRankPer90": 62.264150943396224,
+                    "statFormat": "fraction",
+                    "statValue": "6.83",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 28,
+                    "percentileRank": 61.32075471698113,
+                    "percentileRankPer90": 61.32075471698113,
+                    "statFormat": "number",
+                    "statValue": "28",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 23,
+                    "percentileRank": 72.64150943396226,
+                    "percentileRankPer90": 34.90566037735849,
+                    "statFormat": "number",
+                    "statValue": "23",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 78.30188679245283,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "2119",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

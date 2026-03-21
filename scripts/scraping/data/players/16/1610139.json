@@ -1,0 +1,546 @@
+{
+    "id": 1610139,
+    "name": "Reda Laalaoui",
+    "birthDate": {
+        "utcTime": "2005-05-11T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2029-06-30T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 10001,
+        "teamName": "Westerlo",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#006098",
+            "colorAlternate": "#E3DA33",
+            "colorAway": "#CB1721",
+            "colorAwayAlternate": "#ffffff"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Right Midfielder",
+                    "key": "rightmidfielder"
+                },
+                "strPosShort": {
+                    "label": "RM",
+                    "key": "rightmidfielder_short"
+                },
+                "occurences": 1,
+                "position": "72",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Central Midfielder",
+                    "key": "centermidfielder"
+                },
+                "strPosShort": {
+                    "label": "CM",
+                    "key": "centermidfielder_short"
+                },
+                "occurences": 3,
+                "position": "73",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.42
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Right Winger",
+                    "key": "rightwinger"
+                },
+                "strPosShort": {
+                    "label": "RW",
+                    "key": "rightwinger_short"
+                },
+                "occurences": 1,
+                "position": "83",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Attacking Midfielder",
+                    "key": "centerattackingmidfielder"
+                },
+                "strPosShort": {
+                    "label": "AM",
+                    "key": "centerattackingmidfielder_short"
+                },
+                "occurences": 2,
+                "position": "85",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.26,
+                    "ratio": 0.45
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Left Winger",
+                    "key": "leftwinger"
+                },
+                "strPosShort": {
+                    "label": "LW",
+                    "key": "leftwinger_short"
+                },
+                "occurences": 1,
+                "position": "87",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            }
+        ],
+        "primaryPosition": {
+            "label": "Central Midfielder",
+            "key": "centermidfielder"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Attacking Midfielder",
+                "key": "centerattackingmidfielder"
+            }
+        ]
+    },
+    "injuryInformation": {
+        "name": "Injured",
+        "key": "injury_6",
+        "expectedReturn": {
+            "expectedReturnKey": "expected_return_date_doubtful",
+            "expectedReturnDateParam": null,
+            "expectedReturnFallback": "Doubtful"
+        },
+        "lastUpdated": {
+            "utcTime": "2025-05-18T00:00:00.000Z",
+            "timezone": null
+        }
+    },
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 190,
+                "key": null,
+                "fallback": "190 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 20,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "20"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Morocco"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "MAR"
+            },
+            "countryCode": "MAR"
+        },
+        {
+            "value": {
+                "numberValue": 1444034,
+                "key": null,
+                "fallback": "€1.4M"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1877472000000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2029-06-30T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 530,
+        "leagueName": "Botola Pro",
+        "season": "2024/2025",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 4
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 3
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 12
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 23
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 1051
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 3
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": null,
+    "recentMatches": [
+        {
+            "teamId": 102036,
+            "teamName": "FUS Rabat",
+            "opponentTeamId": 102044,
+            "opponentTeamName": "MAT Tetouan",
+            "isHomeTeam": true,
+            "id": 4774372,
+            "matchDate": {
+                "utcTime": "2025-04-23T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fus-rabat-vs-mat-tetouan/9kedw38#4774372",
+            "leagueId": 530,
+            "leagueName": "Botola Pro",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 72,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 102036,
+            "teamName": "FUS Rabat",
+            "opponentTeamId": 102043,
+            "opponentTeamName": "MAS Fes",
+            "isHomeTeam": false,
+            "id": 4769237,
+            "matchDate": {
+                "utcTime": "2025-04-12T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fus-rabat-vs-mas-fes/9ke9imb#4769237",
+            "leagueId": 530,
+            "leagueName": "Botola Pro",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 59,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 102036,
+            "teamName": "FUS Rabat",
+            "opponentTeamId": 619281,
+            "opponentTeamName": "Salmi",
+            "isHomeTeam": true,
+            "id": 4743232,
+            "matchDate": {
+                "utcTime": "2025-03-15T23:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fus-rabat-vs-salmi/3bien7yo#4743232",
+            "leagueId": 530,
+            "leagueName": "Botola Pro",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 2,
+            "minutesPlayed": 77,
+            "goals": 1,
+            "assists": 2,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "teamId": 10001,
+                        "team": "Westerlo",
+                        "teamGender": null,
+                        "role": null,
+                        "showTeamGender": false,
+                        "startDate": 1757289600000,
+                        "endDate": "",
+                        "active": true,
+                        "transferType": null
+                    },
+                    {
+                        "teamId": 102036,
+                        "team": "FUS Rabat",
+                        "teamGender": null,
+                        "role": null,
+                        "showTeamGender": false,
+                        "startDate": 1693526400000,
+                        "endDate": 1757289600000,
+                        "active": false,
+                        "transferType": null
+                    }
+                ],
+                "seasonEntries": null
+            },
+            "national team": {
+                "teamEntries": [],
+                "seasonEntries": null
+            }
+        },
+        "fullCareer": false
+    },
+    "traits": null,
+    "meta": {
+        "seopath": "reda-laalaoui",
+        "pageurl": "/players/1610139/reda-laalaoui",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Reda Laalaoui?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Reda Laalaoui is 20 years old. Born on Wed May 11 2005."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Reda Laalaoui?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Reda Laalaoui is 190 cm tall. Or 6 ft 2.8 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Reda Laalaoui born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Reda Laalaoui was born Wed May 11 2005 and is now 20 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Reda Laalaoui's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Reda Laalaoui's transfer value is estimated to be around €1.4M."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Reda Laalaoui from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Reda Laalaoui is from Morocco."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Reda Laalaoui",
+            "birthDate": "2005-05-11T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/1610139/reda-laalaoui",
+            "nationality": {
+                "@type": "Country",
+                "name": "Morocco"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Westerlo"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "190"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "83"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Botola Pro 2024/2025",
+                    "item": "https://www.fotmob.com/leagues/530/overview/botola-pro-20242025"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Westerlo",
+                    "item": "https://www.fotmob.com/teams/10001/overview/westerlo"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Reda Laalaoui",
+                    "item": "https://www.fotmob.com/leagues/1610139/overview/reda-laalaoui"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2024/2025",
+            "tournaments": [
+                {
+                    "name": "Botola Pro",
+                    "tournamentId": 530,
+                    "entryId": "0-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023/2024",
+            "tournaments": [
+                {
+                    "name": "Botola Pro",
+                    "tournamentId": 530,
+                    "entryId": "1-0"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card"
+        ],
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0.3425309229305424,
+                    "percentileRank": 100,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "4",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0.25689819219790677,
+                    "percentileRank": 100,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "3",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 100,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "1051",
+                    "title": "Minutes"
+                },
+                {
+                    "localizedTitleId": "yellow_cards",
+                    "per90": 0.25689819219790677,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "3",
+                    "title": "Yellow cards"
+                },
+                {
+                    "localizedTitleId": "red_cards",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Red cards"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "shotmap": null,
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

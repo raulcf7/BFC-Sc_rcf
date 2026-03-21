@@ -1,0 +1,2110 @@
+{
+    "id": 1289121,
+    "name": "Olaf Kobacki",
+    "birthDate": {
+        "utcTime": "2001-07-10T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2028-06-30T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 10163,
+        "teamName": "Sheffield Wednesday",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#0033A0",
+            "colorAlternate": "#184ec3",
+            "colorAway": "#ECB442",
+            "colorAwayAlternate": "#ffffff"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Left Wing-Back",
+                    "key": "left_wing_back"
+                },
+                "strPosShort": {
+                    "label": "LWB",
+                    "key": "left_wing_back_short"
+                },
+                "occurences": 2,
+                "position": "68",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.17,
+                    "top": 0.58
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Right Midfielder",
+                    "key": "rightmidfielder"
+                },
+                "strPosShort": {
+                    "label": "RM",
+                    "key": "rightmidfielder_short"
+                },
+                "occurences": 1,
+                "position": "71",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Left Midfielder",
+                    "key": "leftmidfielder"
+                },
+                "strPosShort": {
+                    "label": "LM",
+                    "key": "leftmidfielder_short"
+                },
+                "occurences": 1,
+                "position": "78",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            }
+        ],
+        "primaryPosition": {
+            "label": "Left Wing-Back",
+            "key": "left_wing_back"
+        },
+        "nonPrimaryPositions": []
+    },
+    "injuryInformation": {
+        "name": "Groin injury",
+        "key": "injury_47",
+        "expectedReturn": {
+            "expectedReturnKey": "expected_return_date_mid",
+            "expectedReturnDateParam": "January 2026",
+            "expectedReturnFallback": "Mid January 2026"
+        },
+        "lastUpdated": {
+            "utcTime": "2025-09-16T00:00:00.000Z",
+            "timezone": null
+        }
+    },
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 178,
+                "key": null,
+                "fallback": "178 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 19,
+                "options": {},
+                "key": null,
+                "fallback": 19
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 24,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "24"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "right",
+                "fallback": "Right"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Poland"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "POL"
+            },
+            "countryCode": "POL"
+        },
+        {
+            "value": {
+                "numberValue": 692123,
+                "key": null,
+                "fallback": "€692.1K"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1845936000000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2028-06-30T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 48,
+        "leagueName": "Championship",
+        "season": "2025/2026",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 0
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 0
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 2
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 4
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 213
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 6.61
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 0
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": {
+        "playerTrophies": [
+            {
+                "ccode": "ITA",
+                "teamId": 1087188,
+                "teamName": "Atalanta U19",
+                "tournaments": [
+                    {
+                        "ccode": "ITA",
+                        "leagueId": -1,
+                        "leagueName": "Super Cup Primavera",
+                        "seasonsWon": [
+                            "2020/2021"
+                        ],
+                        "seasonsRunnerUp": []
+                    },
+                    {
+                        "ccode": "ITA",
+                        "leagueId": 9908,
+                        "leagueName": "Campionato Primavera 1",
+                        "seasonsWon": [
+                            "2019/2020"
+                        ],
+                        "seasonsRunnerUp": [
+                            "2020/2021"
+                        ]
+                    }
+                ]
+            }
+        ],
+        "coachTrophies": []
+    },
+    "recentMatches": [
+        {
+            "teamId": 10163,
+            "teamName": "Sheffield Wednesday",
+            "opponentTeamId": 10005,
+            "opponentTeamName": "Grimsby Town",
+            "isHomeTeam": true,
+            "id": 4945942,
+            "matchDate": {
+                "utcTime": "2025-09-16T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/grimsby-town-vs-sheffield-wednesday/3d3g3b#4945942",
+            "leagueId": 133,
+            "leagueName": "EFL Cup",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 37,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10163,
+            "teamName": "Sheffield Wednesday",
+            "opponentTeamId": 8427,
+            "opponentTeamName": "Bristol City",
+            "isHomeTeam": true,
+            "id": 4825086,
+            "matchDate": {
+                "utcTime": "2025-09-13T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/bristol-city-vs-sheffield-wednesday/2uvyf0#4825086",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10163,
+            "teamName": "Sheffield Wednesday",
+            "opponentTeamId": 10003,
+            "opponentTeamName": "Swansea City",
+            "isHomeTeam": true,
+            "id": 4825078,
+            "matchDate": {
+                "utcTime": "2025-08-30T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/swansea-city-vs-sheffield-wednesday/3d2kyw#4825078",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 80,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10163,
+            "teamName": "Sheffield Wednesday",
+            "opponentTeamId": 9841,
+            "opponentTeamName": "Wrexham",
+            "isHomeTeam": false,
+            "id": 4825068,
+            "matchDate": {
+                "utcTime": "2025-08-23T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/wrexham-vs-sheffield-wednesday/3b4u17#4825068",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 89,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10163,
+            "teamName": "Sheffield Wednesday",
+            "opponentTeamId": 10194,
+            "opponentTeamName": "Stoke City",
+            "isHomeTeam": true,
+            "id": 4825053,
+            "matchDate": {
+                "utcTime": "2025-08-16T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sheffield-wednesday-vs-stoke-city/3fdj4x#4825053",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 24,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10163,
+            "teamName": "Sheffield Wednesday",
+            "opponentTeamId": 8559,
+            "opponentTeamName": "Bolton Wanderers",
+            "isHomeTeam": false,
+            "id": 4828263,
+            "matchDate": {
+                "utcTime": "2025-08-13T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/bolton-wanderers-vs-sheffield-wednesday/2wcqpu#4828263",
+            "leagueId": 133,
+            "leagueName": "EFL Cup",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 3,
+            "minutesPlayed": 81,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.9",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 10163,
+            "teamName": "Sheffield Wednesday",
+            "opponentTeamId": 8197,
+            "opponentTeamName": "Leicester City",
+            "isHomeTeam": false,
+            "id": 4825030,
+            "matchDate": {
+                "utcTime": "2025-08-10T17:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/leicester-city-vs-sheffield-wednesday/2scvep#4825030",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 20,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10163,
+            "teamName": "Sheffield Wednesday",
+            "opponentTeamId": 9817,
+            "opponentTeamName": "Watford",
+            "isHomeTeam": false,
+            "id": 4520614,
+            "matchDate": {
+                "utcTime": "2025-05-03T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/watford-vs-sheffield-wednesday/3aujs7#4520614",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 19,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10163,
+            "teamName": "Sheffield Wednesday",
+            "opponentTeamId": 8462,
+            "opponentTeamName": "Portsmouth",
+            "isHomeTeam": true,
+            "id": 4520569,
+            "matchDate": {
+                "utcTime": "2025-04-26T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/portsmouth-vs-sheffield-wednesday/2v9wz3#4520569",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10163,
+            "teamName": "Sheffield Wednesday",
+            "opponentTeamId": 8549,
+            "opponentTeamName": "Middlesbrough",
+            "isHomeTeam": true,
+            "id": 4520580,
+            "matchDate": {
+                "utcTime": "2025-04-21T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/middlesbrough-vs-sheffield-wednesday/2w8qa9#4520580",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10163,
+            "teamName": "Sheffield Wednesday",
+            "opponentTeamId": 10194,
+            "opponentTeamName": "Stoke City",
+            "isHomeTeam": false,
+            "id": 4520548,
+            "matchDate": {
+                "utcTime": "2025-04-18T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sheffield-wednesday-vs-stoke-city/3fdj4x#4520548",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10163,
+            "teamName": "Sheffield Wednesday",
+            "opponentTeamId": 8655,
+            "opponentTeamName": "Blackburn Rovers",
+            "isHomeTeam": false,
+            "id": 4520517,
+            "matchDate": {
+                "utcTime": "2025-04-08T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/blackburn-rovers-vs-sheffield-wednesday/2xfd76#4520517",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 15,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10163,
+            "teamName": "Sheffield Wednesday",
+            "opponentTeamId": 8344,
+            "opponentTeamName": "Cardiff City",
+            "isHomeTeam": false,
+            "id": 4520544,
+            "matchDate": {
+                "utcTime": "2025-03-29T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/cardiff-city-vs-sheffield-wednesday/2tyyey#4520544",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10163,
+            "teamName": "Sheffield Wednesday",
+            "opponentTeamId": 8657,
+            "opponentTeamName": "Sheffield United",
+            "isHomeTeam": true,
+            "id": 4520499,
+            "matchDate": {
+                "utcTime": "2025-03-16T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/sheffield-united-vs-sheffield-wednesday/2xg68r#4520499",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10163,
+            "teamName": "Sheffield Wednesday",
+            "opponentTeamId": 9850,
+            "opponentTeamName": "Norwich City",
+            "isHomeTeam": false,
+            "id": 4520489,
+            "matchDate": {
+                "utcTime": "2025-03-11T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/norwich-city-vs-sheffield-wednesday/3b8ozp#4520489",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 3,
+            "minutesPlayed": 1,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10163,
+            "teamName": "Sheffield Wednesday",
+            "opponentTeamId": 8401,
+            "opponentTeamName": "Plymouth Argyle",
+            "isHomeTeam": false,
+            "id": 4520449,
+            "matchDate": {
+                "utcTime": "2025-03-08T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/plymouth-argyle-vs-sheffield-wednesday/2ullp7#4520449",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 20,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10163,
+            "teamName": "Sheffield Wednesday",
+            "opponentTeamId": 8472,
+            "opponentTeamName": "Sunderland",
+            "isHomeTeam": true,
+            "id": 4520464,
+            "matchDate": {
+                "utcTime": "2025-02-28T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sunderland-vs-sheffield-wednesday/2vdwqi#4520464",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10163,
+            "teamName": "Sheffield Wednesday",
+            "opponentTeamId": 8659,
+            "opponentTeamName": "West Bromwich Albion",
+            "isHomeTeam": false,
+            "id": 4520390,
+            "matchDate": {
+                "utcTime": "2025-02-08T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/west-bromwich-albion-vs-sheffield-wednesday/2xgzag#4520390",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10163,
+            "teamName": "Sheffield Wednesday",
+            "opponentTeamId": 10172,
+            "opponentTeamName": "Queens Park Rangers",
+            "isHomeTeam": false,
+            "id": 4520406,
+            "matchDate": {
+                "utcTime": "2025-01-25T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sheffield-wednesday-vs-queens-park-rangers/3f3xqc#4520406",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10163,
+            "teamName": "Sheffield Wednesday",
+            "opponentTeamId": 8427,
+            "opponentTeamName": "Bristol City",
+            "isHomeTeam": true,
+            "id": 4520360,
+            "matchDate": {
+                "utcTime": "2025-01-22T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/bristol-city-vs-sheffield-wednesday/2uvyf0#4520360",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10163,
+            "teamName": "Sheffield Wednesday",
+            "opponentTeamId": 8463,
+            "opponentTeamName": "Leeds United",
+            "isHomeTeam": false,
+            "id": 4520383,
+            "matchDate": {
+                "utcTime": "2025-01-19T13:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/leeds-united-vs-sheffield-wednesday/2vabci#4520383",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10163,
+            "teamName": "Sheffield Wednesday",
+            "opponentTeamId": 8669,
+            "opponentTeamName": "Coventry City",
+            "isHomeTeam": false,
+            "id": 4684091,
+            "matchDate": {
+                "utcTime": "2025-01-11T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/coventry-city-vs-sheffield-wednesday/2xl0kl#4684091",
+            "leagueId": 132,
+            "leagueName": "FA Cup",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 44,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 1289121,
+                        "teamId": 10163,
+                        "team": "Sheffield Wednesday",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2024-07-03T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "21",
+                        "goals": "0",
+                        "assists": "2",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1289121,
+                        "teamId": 8322,
+                        "team": "Arka Gdynia",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        },
+                        "startDate": "2023-07-01T00:00:00",
+                        "endDate": "2024-07-03T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "37",
+                        "goals": "16",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1289121,
+                        "teamId": 8048,
+                        "team": "Miedź Legnica",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2022-07-05T00:00:00",
+                        "endDate": "2023-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "25",
+                        "goals": "1",
+                        "assists": "4",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1289121,
+                        "teamId": 8322,
+                        "team": "Arka Gdynia",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2021-08-12T00:00:00",
+                        "endDate": "2022-07-05T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "28",
+                        "goals": "6",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "6",
+                        "goals": "0",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.9"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 48,
+                                "leagueName": "Championship",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27195,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": "6.6"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 133,
+                                "leagueName": "EFL Cup",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27199,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "7.3"
+                                }
+                            }
+                        ],
+                        "teamId": 10163,
+                        "team": "Sheffield Wednesday",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "15",
+                        "goals": "0",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.6"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 48,
+                                "leagueName": "Championship",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23744,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "12",
+                                "rating": {
+                                    "rating": "6.3"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 132,
+                                "leagueName": "FA Cup",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 24289,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 133,
+                                "leagueName": "EFL Cup",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23747,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "7.9"
+                                }
+                            }
+                        ],
+                        "teamId": 10163,
+                        "team": "Sheffield Wednesday",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "37",
+                        "goals": "16",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 197,
+                                "leagueName": "I Liga",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 20959,
+                                "goals": "15",
+                                "assists": "undefined",
+                                "appearances": "34",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Cup",
+                                "seasonName": "2023/2024",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "undefined",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8322,
+                        "team": "Arka Gdynia",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "25",
+                        "goals": "1",
+                        "assists": "4",
+                        "rating": {
+                            "rating": "6.6"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 196,
+                                "leagueName": "Ekstraklasa",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 17716,
+                                "goals": "1",
+                                "assists": "4",
+                                "appearances": "24",
+                                "rating": {
+                                    "rating": "6.6"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Cup",
+                                "seasonName": "2022/2023",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8048,
+                        "team": "Miedź Legnica",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2021/2022",
+                        "appearances": "28",
+                        "goals": "6",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 197,
+                                "leagueName": "I Liga",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16538,
+                                "goals": "6",
+                                "assists": "undefined",
+                                "appearances": "27",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Cup",
+                                "seasonName": "2021/2022",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8322,
+                        "team": "Arka Gdynia",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    }
+                ]
+            },
+            "youth": {
+                "teamEntries": [
+                    {
+                        "participantId": 1289121,
+                        "teamId": 1087188,
+                        "team": "Atalanta U19",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2020-02-29T00:00:00",
+                        "endDate": "2021-08-12T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2019/2020",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9741,
+                                "leagueName": "UEFA Youth League",
+                                "seasonName": "2019/2020",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 1087188,
+                        "team": "Atalanta U19",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            },
+            "national team": {
+                "teamEntries": [
+                    {
+                        "participantId": 1289121,
+                        "teamId": 67323,
+                        "team": "Poland U20",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2022-03-10T00:00:00",
+                        "endDate": "2022-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1289121,
+                        "teamId": 313968,
+                        "team": "Poland U17",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2017-10-16T00:00:00",
+                        "endDate": "2018-10-20T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "6",
+                        "goals": "1",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2018",
+                        "appearances": "6",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 301,
+                                "leagueName": "UEFA U17 Championship",
+                                "seasonName": "2018",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 313968,
+                        "team": "Poland U17",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_att_mid_wingers",
+        "title": "Stats compared to other attacking midfielders/wingers",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.3
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.86
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 1
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.45
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.26
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "olaf-kobacki",
+        "pageurl": "/players/1289121/olaf-kobacki",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Olaf Kobacki?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Olaf Kobacki is 24 years old. Born on Tue Jul 10 2001."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Olaf Kobacki?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Olaf Kobacki is 178 cm tall. Or 5 ft 10.1 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Olaf Kobacki born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Olaf Kobacki was born Tue Jul 10 2001 and is now 24 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Olaf Kobacki's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Olaf Kobacki's preferred foot is right."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Olaf Kobacki's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Olaf Kobacki's transfer value is estimated to be around €692.1K."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Olaf Kobacki from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Olaf Kobacki is from Poland."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Olaf Kobacki scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Olaf Kobacki has scored 0 goals in the Championship."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Olaf Kobacki",
+            "birthDate": "2001-07-10T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/1289121/olaf-kobacki",
+            "nationality": {
+                "@type": "Country",
+                "name": "Poland"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Sheffield Wednesday"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "178"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "71"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Championship 2025/2026",
+                    "item": "https://www.fotmob.com/leagues/48/overview/championship-20252026"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Sheffield Wednesday",
+                    "item": "https://www.fotmob.com/teams/10163/overview/sheffield-wednesday"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Olaf Kobacki",
+                    "item": "https://www.fotmob.com/leagues/1289121/overview/olaf-kobacki"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025/2026",
+            "tournaments": [
+                {
+                    "name": "Championship",
+                    "tournamentId": 48,
+                    "entryId": "0-0"
+                },
+                {
+                    "name": "EFL Cup",
+                    "tournamentId": 133,
+                    "entryId": "0-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024/2025",
+            "tournaments": [
+                {
+                    "name": "Championship",
+                    "tournamentId": 48,
+                    "entryId": "1-0"
+                },
+                {
+                    "name": "FA Cup",
+                    "tournamentId": 132,
+                    "entryId": "1-1"
+                },
+                {
+                    "name": "EFL Cup",
+                    "tournamentId": 133,
+                    "entryId": "1-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023/2024",
+            "tournaments": [
+                {
+                    "name": "I Liga",
+                    "tournamentId": 197,
+                    "entryId": "2-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022/2023",
+            "tournaments": [
+                {
+                    "name": "Ekstraklasa",
+                    "tournamentId": 196,
+                    "entryId": "3-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2021/2022",
+            "tournaments": [
+                {
+                    "name": "I Liga",
+                    "tournamentId": 197,
+                    "entryId": "4-0"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2838293171,
+                "playerName": "Olaf Kobacki",
+                "eventType": "Miss",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 10163,
+                "playerId": 1289121,
+                "x": 98.0526315785,
+                "y": 36.05875,
+                "min": 45,
+                "minAdded": 2,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 33.77125,
+                "goalCrossedZ": 3.7417931072,
+                "expectedGoals": 0.24466472864151,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.04140277949161,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.684163962746636
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9841,
+                "awayTeamId": 10163,
+                "homeTeamName": "Wrexham",
+                "awayTeamName": "Sheffield Wednesday",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4825068,
+                "matchDate": "2025-08-23T14:00:00Z",
+                "teamColor": "#0033A0",
+                "teamColorDark": "#184ec3"
+            },
+            {
+                "id": 2838345259,
+                "playerName": "Olaf Kobacki",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10163,
+                "playerId": 1289121,
+                "x": 100.732758621,
+                "y": 41.7725,
+                "min": 67,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 101.8706896554,
+                "blockedY": 40.46952381,
+                "goalCrossedY": 34.38125,
+                "goalCrossedZ": 0.2054736832,
+                "expectedGoals": 0.16610124707222,
+                "expectedGoalsOnTarget": 0.325339674949646,
+                "onGoalShot": {
+                    "x": 0.899140211640211,
+                    "y": 0.0543581172486773,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9841,
+                "awayTeamId": 10163,
+                "homeTeamName": "Wrexham",
+                "awayTeamName": "Sheffield Wednesday",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4825068,
+                "matchDate": "2025-08-23T14:00:00Z",
+                "teamColor": "#0033A0",
+                "teamColorDark": "#184ec3"
+            },
+            {
+                "id": 2838355165,
+                "playerName": "Olaf Kobacki",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 10163,
+                "playerId": 1289121,
+                "x": 86.4602941172,
+                "y": 33.085,
+                "min": 73,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 39.62904762,
+                "goalCrossedZ": 6.8787586344,
+                "expectedGoals": 0.0391668863594532,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.445791710767398,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.372160172505209
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9841,
+                "awayTeamId": 10163,
+                "homeTeamName": "Wrexham",
+                "awayTeamName": "Sheffield Wednesday",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4825068,
+                "matchDate": "2025-08-23T14:00:00Z",
+                "teamColor": "#0033A0",
+                "teamColorDark": "#184ec3"
+            },
+            {
+                "id": 2841019073,
+                "playerName": "Olaf Kobacki",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "FastBreak",
+                "teamId": 10163,
+                "playerId": 1289121,
+                "x": 77.3043689336,
+                "y": 32.3225,
+                "min": 42,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 37.684,
+                "goalCrossedZ": 3.7417931072,
+                "expectedGoals": 0.0507228337228298,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.333211629958041,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.684163962746636
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10163,
+                "awayTeamId": 10003,
+                "homeTeamName": "Sheffield Wednesday",
+                "awayTeamName": "Swansea City",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4825078,
+                "matchDate": "2025-08-30T14:00:00Z",
+                "teamColor": "#0033A0",
+                "teamColorDark": "#184ec3"
+            },
+            {
+                "id": 2841073719,
+                "playerName": "Olaf Kobacki",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10163,
+                "playerId": 1289121,
+                "x": 87.8558823528,
+                "y": 46.1727388498,
+                "min": 64,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 25.99625,
+                "goalCrossedZ": 4.8280000072,
+                "expectedGoals": 0.0641625970602036,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.60321724281743,
+                    "zoomRatio": 0.472278619397158
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10163,
+                "awayTeamId": 10003,
+                "homeTeamName": "Sheffield Wednesday",
+                "awayTeamName": "Swansea City",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4825078,
+                "matchDate": "2025-08-30T14:00:00Z",
+                "teamColor": "#0033A0",
+                "teamColorDark": "#184ec3"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.23864789747856033,
+                            "percentileRank": 67.32673267326733,
+                            "percentileRankPer90": 100,
+                            "statFormat": "fraction",
+                            "statValue": "0.56",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.13745070763037237,
+                            "percentileRank": 61.386138613861384,
+                            "percentileRankPer90": 92.07920792079209,
+                            "statFormat": "fraction",
+                            "statValue": "0.33",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.23864789747856033,
+                            "percentileRank": 67.32673267326733,
+                            "percentileRankPer90": 100,
+                            "statFormat": "fraction",
+                            "statValue": "0.56",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 2.112676056338028,
+                            "percentileRank": 41.584158415841586,
+                            "percentileRankPer90": 98.01980198019803,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.4225352112676056,
+                            "percentileRank": 33.663366336633665,
+                            "percentileRankPer90": 90.0990099009901,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.012811537517208448,
+                            "percentileRank": 1.9801980198019802,
+                            "percentileRankPer90": 3.9603960396039604,
+                            "statFormat": "fraction",
+                            "statValue": "0.03",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 19.43661971830986,
+                            "percentileRank": 5.9405940594059405,
+                            "percentileRankPer90": 8.91089108910891,
+                            "statFormat": "number",
+                            "statValue": "46",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 75.40983606557377,
+                            "percentileRank": 33.663366336633665,
+                            "percentileRankPer90": 33.663366336633665,
+                            "statFormat": "percent",
+                            "statValue": "75.4",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 0.4225352112676056,
+                            "percentileRank": 4.9504950495049505,
+                            "percentileRankPer90": 8.91089108910891,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 25,
+                            "percentileRank": 18.81188118811881,
+                            "percentileRankPer90": 18.81188118811881,
+                            "statFormat": "percent",
+                            "statValue": "25.0",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 0.4225352112676056,
+                            "percentileRank": 1.9801980198019802,
+                            "percentileRankPer90": 19.801980198019802,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Chances created"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 2.535211267605634,
+                            "percentileRank": 59.4059405940594,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "6",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 40,
+                            "percentileRank": 32.67326732673268,
+                            "percentileRankPer90": 32.67326732673268,
+                            "statFormat": "percent",
+                            "statValue": "40.0",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 49.01408450704225,
+                            "percentileRank": 5.9405940594059405,
+                            "percentileRankPer90": 9.900990099009901,
+                            "statFormat": "number",
+                            "statValue": "116",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 2.112676056338028,
+                            "percentileRank": 24.752475247524753,
+                            "percentileRankPer90": 72.27722772277228,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 1.267605633802817,
+                            "percentileRank": 57.42574257425742,
+                            "percentileRankPer90": 9.900990099009901,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 0.8450704225352113,
+                            "percentileRank": 16.831683168316832,
+                            "percentileRankPer90": 53.46534653465347,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 3.380281690140845,
+                            "percentileRank": 22.772277227722775,
+                            "percentileRankPer90": 93.06930693069307,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 7.605633802816901,
+                            "percentileRank": 22.772277227722775,
+                            "percentileRankPer90": 90.0990099009901,
+                            "statFormat": "number",
+                            "statValue": "18",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 47.36842105263158,
+                            "percentileRank": 20.792079207920793,
+                            "percentileRankPer90": 20.792079207920793,
+                            "statFormat": "percent",
+                            "statValue": "47.4",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 0.8450704225352113,
+                            "percentileRank": 3.9603960396039604,
+                            "percentileRankPer90": 19.801980198019802,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 50,
+                            "percentileRank": 43.56435643564357,
+                            "percentileRankPer90": 43.56435643564357,
+                            "statFormat": "percent",
+                            "statValue": "50.0",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 0.8450704225352113,
+                            "percentileRank": 13.861386138613863,
+                            "percentileRankPer90": 38.613861386138616,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 0.8450704225352113,
+                            "percentileRank": 10.891089108910892,
+                            "percentileRankPer90": 42.57425742574257,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 4.225352112676056,
+                            "percentileRank": 12.871287128712872,
+                            "percentileRankPer90": 61.386138613861384,
+                            "statFormat": "number",
+                            "statValue": "10",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 1.6901408450704225,
+                            "percentileRank": 61.386138613861384,
+                            "percentileRankPer90": 2.9702970297029703,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.6075,
+                    "percentileRank": 28.71287128712871,
+                    "percentileRankPer90": 28.71287128712871,
+                    "statFormat": "fraction",
+                    "statValue": "6.61",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 4,
+                    "percentileRank": 5.9405940594059405,
+                    "percentileRankPer90": 5.9405940594059405,
+                    "statFormat": "number",
+                    "statValue": "4",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 2,
+                    "percentileRank": 4.9504950495049505,
+                    "percentileRankPer90": 8.91089108910891,
+                    "statFormat": "number",
+                    "statValue": "2",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 12.871287128712872,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "213",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

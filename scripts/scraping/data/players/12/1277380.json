@@ -1,0 +1,3525 @@
+{
+    "id": 1277380,
+    "name": "Yaser Asprilla",
+    "birthDate": {
+        "utcTime": "2003-11-19T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2030-06-30T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 7732,
+        "teamName": "Girona",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#CF152D",
+            "colorAlternate": "#CF152D",
+            "colorAway": "#FEB400",
+            "colorAwayAlternate": "#FFFFFF"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Right Midfielder",
+                    "key": "rightmidfielder"
+                },
+                "strPosShort": {
+                    "label": "RM",
+                    "key": "rightmidfielder_short"
+                },
+                "occurences": 1,
+                "position": "71",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Left Midfielder",
+                    "key": "leftmidfielder"
+                },
+                "strPosShort": {
+                    "label": "LM",
+                    "key": "leftmidfielder_short"
+                },
+                "occurences": 2,
+                "position": "78",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.17,
+                    "top": 0.42,
+                    "ratio": 0.3111111111111111
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Right Winger",
+                    "key": "rightwinger"
+                },
+                "strPosShort": {
+                    "label": "RW",
+                    "key": "rightwinger_short"
+                },
+                "occurences": 8,
+                "position": "83",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.26
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Attacking Midfielder",
+                    "key": "centerattackingmidfielder"
+                },
+                "strPosShort": {
+                    "label": "AM",
+                    "key": "centerattackingmidfielder_short"
+                },
+                "occurences": 2,
+                "position": "85",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.26,
+                    "ratio": 0.3111111111111111
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Left Winger",
+                    "key": "leftwinger"
+                },
+                "strPosShort": {
+                    "label": "LW",
+                    "key": "leftwinger_short"
+                },
+                "occurences": 3,
+                "position": "87",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.17,
+                    "top": 0.26,
+                    "ratio": 0.3666666666666667
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Striker",
+                    "key": "striker"
+                },
+                "strPosShort": {
+                    "label": "ST",
+                    "key": "striker_short"
+                },
+                "occurences": 2,
+                "position": "104",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.1,
+                    "ratio": 0.3111111111111111
+                }
+            }
+        ],
+        "primaryPosition": {
+            "label": "Right Winger",
+            "key": "rightwinger"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Left Midfielder",
+                "key": "leftmidfielder"
+            },
+            {
+                "label": "Attacking Midfielder",
+                "key": "centerattackingmidfielder"
+            },
+            {
+                "label": "Left Winger",
+                "key": "leftwinger"
+            },
+            {
+                "label": "Striker",
+                "key": "striker"
+            }
+        ]
+    },
+    "injuryInformation": null,
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 185,
+                "key": null,
+                "fallback": "185 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 10,
+                "options": {},
+                "key": null,
+                "fallback": 10
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 22,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "22"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "left",
+                "fallback": "Left"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Colombia"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "COL"
+            },
+            "countryCode": "COL"
+        },
+        {
+            "value": {
+                "numberValue": 18139132,
+                "key": null,
+                "fallback": "€18.1M"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1909008000000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2030-06-30T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 87,
+        "leagueName": "LaLiga",
+        "season": "2025/2026",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 0
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 0
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 6
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 14
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 588
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 6.39
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 0
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": {
+        "playerTrophies": [],
+        "coachTrophies": []
+    },
+    "recentMatches": [
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 8661,
+            "opponentTeamName": "Mallorca",
+            "isHomeTeam": false,
+            "id": 4837288,
+            "matchDate": {
+                "utcTime": "2026-01-04T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-mallorca/2809vm#4837288",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 9906,
+            "opponentTeamName": "Atletico Madrid",
+            "isHomeTeam": true,
+            "id": 4837276,
+            "matchDate": {
+                "utcTime": "2025-12-21T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-atletico-madrid/2kmd87#4837276",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 8560,
+            "opponentTeamName": "Real Sociedad",
+            "isHomeTeam": false,
+            "id": 4837268,
+            "matchDate": {
+                "utcTime": "2025-12-12T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-real-sociedad/270w5m#4837268",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 13,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 10268,
+            "opponentTeamName": "Elche",
+            "isHomeTeam": false,
+            "id": 4837252,
+            "matchDate": {
+                "utcTime": "2025-12-07T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-elche/2ogkws#4837252",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 66,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 7859,
+            "opponentTeamName": "Ourense",
+            "isHomeTeam": false,
+            "id": 5057227,
+            "matchDate": {
+                "utcTime": "2025-12-03T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-ourense/20dcnz#5057227",
+            "leagueId": 138,
+            "leagueName": "Copa del Rey",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 8633,
+            "opponentTeamName": "Real Madrid",
+            "isHomeTeam": true,
+            "id": 4837242,
+            "matchDate": {
+                "utcTime": "2025-11-30T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-real-madrid/27qfz8#4837242",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 18,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 8603,
+            "opponentTeamName": "Real Betis",
+            "isHomeTeam": false,
+            "id": 4837231,
+            "matchDate": {
+                "utcTime": "2025-11-23T16:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-real-betis/27fxgz#4837231",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 24,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8258,
+            "teamName": "Colombia",
+            "opponentTeamId": 6716,
+            "opponentTeamName": "Australia",
+            "isHomeTeam": true,
+            "id": 5031708,
+            "matchDate": {
+                "utcTime": "2025-11-19T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/australia-vs-colombia/1ur91f#5031708",
+            "leagueId": 114,
+            "leagueName": "Friendlies",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 81,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8258,
+            "teamName": "Colombia",
+            "opponentTeamId": 5820,
+            "opponentTeamName": "New Zealand",
+            "isHomeTeam": true,
+            "id": 5031702,
+            "matchDate": {
+                "utcTime": "2025-11-16T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/new-zealand-vs-colombia/1n0a0z#5031702",
+            "leagueId": 114,
+            "leagueName": "Friendlies",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 26,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 9866,
+            "opponentTeamName": "Deportivo Alaves",
+            "isHomeTeam": true,
+            "id": 4837225,
+            "matchDate": {
+                "utcTime": "2025-11-08T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-deportivo-alaves/2k79ez#4837225",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 8305,
+            "opponentTeamName": "Getafe",
+            "isHomeTeam": false,
+            "id": 4837214,
+            "matchDate": {
+                "utcTime": "2025-10-31T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-getafe/24kjcg#4837214",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 189741,
+            "opponentTeamName": "Constancia",
+            "isHomeTeam": false,
+            "id": 4996008,
+            "matchDate": {
+                "utcTime": "2025-10-28T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-constancia/8ygjnet#4996008",
+            "leagueId": 138,
+            "leagueName": "Copa del Rey",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 3,
+            "minutesPlayed": 75,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 8670,
+            "opponentTeamName": "Real Oviedo",
+            "isHomeTeam": true,
+            "id": 4837201,
+            "matchDate": {
+                "utcTime": "2025-10-25T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-real-oviedo/283frd#4837201",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 3,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 8634,
+            "opponentTeamName": "Barcelona",
+            "isHomeTeam": false,
+            "id": 4837192,
+            "matchDate": {
+                "utcTime": "2025-10-18T16:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-barcelona/27qslv#4837192",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 22,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8258,
+            "teamName": "Colombia",
+            "opponentTeamId": 5810,
+            "opponentTeamName": "Canada",
+            "isHomeTeam": false,
+            "id": 4928660,
+            "matchDate": {
+                "utcTime": "2025-10-15T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/canada-vs-colombia/1mx9fo#4928660",
+            "leagueId": 114,
+            "leagueName": "Friendlies",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 30,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8258,
+            "teamName": "Colombia",
+            "opponentTeamId": 6710,
+            "opponentTeamName": "Mexico",
+            "isHomeTeam": false,
+            "id": 4928673,
+            "matchDate": {
+                "utcTime": "2025-10-12T03:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/mexico-vs-colombia/1upbq6#4928673",
+            "leagueId": 114,
+            "leagueName": "Friendlies",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 4,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 10267,
+            "opponentTeamName": "Valencia",
+            "isHomeTeam": true,
+            "id": 4837182,
+            "matchDate": {
+                "utcTime": "2025-10-04T16:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-valencia/2og70s#4837182",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 83,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 8558,
+            "opponentTeamName": "Espanyol",
+            "isHomeTeam": true,
+            "id": 4837178,
+            "matchDate": {
+                "utcTime": "2025-09-26T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-espanyol/27070h#4837178",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 21,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 8315,
+            "opponentTeamName": "Athletic Club",
+            "isHomeTeam": false,
+            "id": 4837160,
+            "matchDate": {
+                "utcTime": "2025-09-23T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-athletic-club/24nz4z#4837160",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 14,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 8581,
+            "opponentTeamName": "Levante",
+            "isHomeTeam": true,
+            "id": 4837153,
+            "matchDate": {
+                "utcTime": "2025-09-20T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-levante/2788ca#4837153",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 4,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 9910,
+            "opponentTeamName": "Celta Vigo",
+            "isHomeTeam": false,
+            "id": 4837141,
+            "matchDate": {
+                "utcTime": "2025-09-14T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-celta-vigo/2knvod#4837141",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 8302,
+            "opponentTeamName": "Sevilla",
+            "isHomeTeam": true,
+            "id": 4837133,
+            "matchDate": {
+                "utcTime": "2025-08-30T19:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-sevilla/24ji81#4837133",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 10205,
+            "opponentTeamName": "Villarreal",
+            "isHomeTeam": false,
+            "id": 4837128,
+            "matchDate": {
+                "utcTime": "2025-08-24T19:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-villarreal/2nsbf1#4837128",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 5,
+            "awayScore": 0,
+            "minutesPlayed": 12,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 8370,
+            "opponentTeamName": "Rayo Vallecano",
+            "isHomeTeam": true,
+            "id": 4837112,
+            "matchDate": {
+                "utcTime": "2025-08-15T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-rayo-vallecano/256xdj#4837112",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 9875,
+            "opponentTeamName": "Napoli",
+            "isHomeTeam": false,
+            "id": 4877505,
+            "matchDate": {
+                "utcTime": "2025-08-09T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-napoli/2kannz#4877505",
+            "leagueId": 489,
+            "leagueName": "Club Friendlies",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 65,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 8602,
+            "opponentTeamName": "Wolverhampton Wanderers",
+            "isHomeTeam": true,
+            "id": 4809792,
+            "matchDate": {
+                "utcTime": "2025-08-03T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-wolverhampton-wanderers/27fkv7#4809792",
+            "leagueId": 489,
+            "leagueName": "Club Friendlies",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 83,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 9906,
+            "opponentTeamName": "Atletico Madrid",
+            "isHomeTeam": true,
+            "id": 4507132,
+            "matchDate": {
+                "utcTime": "2025-05-25T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-atletico-madrid/2kmd87#4507132",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 4,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 8560,
+            "opponentTeamName": "Real Sociedad",
+            "isHomeTeam": false,
+            "id": 4507121,
+            "matchDate": {
+                "utcTime": "2025-05-18T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-real-sociedad/270w5m#4507121",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 10281,
+            "opponentTeamName": "Real Valladolid",
+            "isHomeTeam": false,
+            "id": 4507112,
+            "matchDate": {
+                "utcTime": "2025-05-13T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-real-valladolid/2olljb#4507112",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 71,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 10205,
+            "opponentTeamName": "Villarreal",
+            "isHomeTeam": true,
+            "id": 4507100,
+            "matchDate": {
+                "utcTime": "2025-05-10T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-villarreal/2nsbf1#4507100",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 24,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 8661,
+            "opponentTeamName": "Mallorca",
+            "isHomeTeam": true,
+            "id": 4507086,
+            "matchDate": {
+                "utcTime": "2025-05-05T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-mallorca/2809vm#4507086",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 6,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 7854,
+            "opponentTeamName": "Leganes",
+            "isHomeTeam": false,
+            "id": 4507084,
+            "matchDate": {
+                "utcTime": "2025-04-24T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-leganes/20boip#4507084",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 8603,
+            "opponentTeamName": "Real Betis",
+            "isHomeTeam": true,
+            "id": 4507071,
+            "matchDate": {
+                "utcTime": "2025-04-21T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-real-betis/27fxgz#4507071",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 57,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 8371,
+            "opponentTeamName": "Osasuna",
+            "isHomeTeam": false,
+            "id": 4507061,
+            "matchDate": {
+                "utcTime": "2025-04-13T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-osasuna/2579sv#4507061",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 39,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 9866,
+            "opponentTeamName": "Deportivo Alaves",
+            "isHomeTeam": true,
+            "id": 4507053,
+            "matchDate": {
+                "utcTime": "2025-04-05T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-deportivo-alaves/2k79ez#4507053",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 8634,
+            "opponentTeamName": "Barcelona",
+            "isHomeTeam": false,
+            "id": 4507036,
+            "matchDate": {
+                "utcTime": "2025-03-30T16:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-barcelona/27qslv#4507036",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 1,
+            "minutesPlayed": 59,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 10267,
+            "opponentTeamName": "Valencia",
+            "isHomeTeam": true,
+            "id": 4507026,
+            "matchDate": {
+                "utcTime": "2025-03-15T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-valencia/2og70s#4507026",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 5,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 8558,
+            "opponentTeamName": "Espanyol",
+            "isHomeTeam": false,
+            "id": 4507022,
+            "matchDate": {
+                "utcTime": "2025-03-10T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-espanyol/27070h#4507022",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 9910,
+            "opponentTeamName": "Celta Vigo",
+            "isHomeTeam": true,
+            "id": 4507010,
+            "matchDate": {
+                "utcTime": "2025-03-01T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-celta-vigo/2knvod#4507010",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 6,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 8633,
+            "opponentTeamName": "Real Madrid",
+            "isHomeTeam": false,
+            "id": 4507002,
+            "matchDate": {
+                "utcTime": "2025-02-23T16:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-real-madrid/27qfz8#4507002",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 24,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 8305,
+            "opponentTeamName": "Getafe",
+            "isHomeTeam": true,
+            "id": 4506990,
+            "matchDate": {
+                "utcTime": "2025-02-14T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-getafe/24kjcg#4506990",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 21,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 8315,
+            "opponentTeamName": "Athletic Club",
+            "isHomeTeam": false,
+            "id": 4506975,
+            "matchDate": {
+                "utcTime": "2025-02-08T16:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-athletic-club/24nz4z#4506975",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 23,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 8306,
+            "opponentTeamName": "Las Palmas",
+            "isHomeTeam": true,
+            "id": 4506967,
+            "matchDate": {
+                "utcTime": "2025-02-03T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-las-palmas/24kvpz#4506967",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 24,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 9825,
+            "opponentTeamName": "Arsenal",
+            "isHomeTeam": true,
+            "id": 4621607,
+            "matchDate": {
+                "utcTime": "2025-01-29T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-arsenal/2jrtag#4621607",
+            "leagueId": 42,
+            "leagueName": "Champions League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 57,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 8370,
+            "opponentTeamName": "Rayo Vallecano",
+            "isHomeTeam": false,
+            "id": 4506962,
+            "matchDate": {
+                "utcTime": "2025-01-26T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-rayo-vallecano/256xdj#4506962",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 54,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 8564,
+            "opponentTeamName": "Milan",
+            "isHomeTeam": false,
+            "id": 4621622,
+            "matchDate": {
+                "utcTime": "2025-01-22T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-milan/272ag8#4621622",
+            "leagueId": 42,
+            "leagueName": "Champions League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 18,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7732,
+            "teamName": "Girona",
+            "opponentTeamId": 8302,
+            "opponentTeamName": "Sevilla",
+            "isHomeTeam": true,
+            "id": 4506945,
+            "matchDate": {
+                "utcTime": "2025-01-18T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/girona-vs-sevilla/24ji81#4506945",
+            "leagueId": 87,
+            "leagueName": "LaLiga",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 69,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 1277380,
+                        "teamId": 7732,
+                        "team": "Girona",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2024-08-23T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "50",
+                        "goals": "4",
+                        "assists": "1",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1277380,
+                        "teamId": 9817,
+                        "team": "Watford",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        },
+                        "startDate": "2022-07-01T00:00:00",
+                        "endDate": "2024-08-23T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "86",
+                        "goals": "7",
+                        "assists": "10",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1277380,
+                        "teamId": 4402,
+                        "team": "Envigado",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2022-02-05T00:00:00",
+                        "endDate": "2022-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "18",
+                        "goals": "1",
+                        "assists": "2",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1277380,
+                        "teamId": 9817,
+                        "team": "Watford",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2022-01-02T00:00:00",
+                        "endDate": "2022-02-04T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1277380,
+                        "teamId": 4402,
+                        "team": "Envigado",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2020-09-18T00:00:00",
+                        "endDate": "2021-12-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "22",
+                        "goals": "5",
+                        "assists": "1",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "16",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 87,
+                                "leagueName": "LaLiga",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27233,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "14",
+                                "rating": {
+                                    "rating": "6.4"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 138,
+                                "leagueName": "Copa del Rey",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 28392,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "7.6"
+                                }
+                            }
+                        ],
+                        "teamId": 7732,
+                        "team": "Girona",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "34",
+                        "goals": "3",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.7"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 87,
+                                "leagueName": "LaLiga",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23686,
+                                "goals": "3",
+                                "assists": "1",
+                                "appearances": "27",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 42,
+                                "leagueName": "Champions League",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 24110,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Copa Catalunya",
+                                "seasonName": "2024/2025",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 7732,
+                        "team": "Girona",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "47",
+                        "goals": "6",
+                        "assists": "8",
+                        "rating": {
+                            "rating": "7.1"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 48,
+                                "leagueName": "Championship",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 20721,
+                                "goals": "6",
+                                "assists": "7",
+                                "appearances": "44",
+                                "rating": {
+                                    "rating": "7.1"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 132,
+                                "leagueName": "FA Cup",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 21876,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "6.6"
+                                }
+                            }
+                        ],
+                        "teamId": 9817,
+                        "team": "Watford",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "39",
+                        "goals": "1",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 48,
+                                "leagueName": "Championship",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 17834,
+                                "goals": "1",
+                                "assists": "2",
+                                "appearances": "37",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 132,
+                                "leagueName": "FA Cup",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 17927,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "5.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 133,
+                                "leagueName": "EFL Cup",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 17837,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            }
+                        ],
+                        "teamId": 9817,
+                        "team": "Watford",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2022",
+                        "appearances": "18",
+                        "goals": "1",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 274,
+                                "leagueName": "Primera A",
+                                "seasonName": "2022",
+                                "tournamentId": 17283,
+                                "goals": "1",
+                                "assists": "2",
+                                "appearances": "18",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            }
+                        ],
+                        "teamId": 4402,
+                        "team": "Envigado",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2021",
+                        "appearances": "20",
+                        "goals": "5",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.9"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 274,
+                                "leagueName": "Primera A",
+                                "seasonName": "2021",
+                                "tournamentId": 15987,
+                                "goals": "5",
+                                "assists": "1",
+                                "appearances": "20",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            }
+                        ],
+                        "teamId": 4402,
+                        "team": "Envigado",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2020",
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "5.6"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 274,
+                                "leagueName": "Primera A",
+                                "seasonName": "2020",
+                                "tournamentId": 14864,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "5.6"
+                                }
+                            }
+                        ],
+                        "teamId": 4402,
+                        "team": "Envigado",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            },
+            "national team": {
+                "teamEntries": [
+                    {
+                        "participantId": 1277380,
+                        "teamId": 8258,
+                        "team": "Colombia",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2022-01-07T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "11",
+                        "goals": "2",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1277380,
+                        "teamId": 5873,
+                        "team": "Colombia U20",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2023-05-01T00:00:00",
+                        "endDate": "2023-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "4",
+                        "goals": "2",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1277380,
+                        "teamId": -1,
+                        "team": "Colombia Under 19",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2022-05-18T00:00:00",
+                        "endDate": "2022-05-29T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2026",
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "CONMEBOL World Cup Qualifiers",
+                                "seasonName": "2026",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8258,
+                        "team": "Colombia",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2025",
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.9"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2025",
+                                "tournamentId": 24481,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            }
+                        ],
+                        "teamId": 8258,
+                        "team": "Colombia",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024",
+                        "appearances": "3",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.6"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 44,
+                                "leagueName": "Copa America",
+                                "seasonName": "2024",
+                                "tournamentId": 22518,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.2"
+                                }
+                            },
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2024",
+                                "tournamentId": 22275,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            }
+                        ],
+                        "teamId": 8258,
+                        "team": "Colombia",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "5.9"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2023",
+                                "tournamentId": 18498,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "5.9"
+                                }
+                            }
+                        ],
+                        "teamId": 8258,
+                        "team": "Colombia",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022",
+                        "appearances": "2",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "7.4"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2022",
+                                "tournamentId": 17169,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "7.4"
+                                }
+                            }
+                        ],
+                        "teamId": 8258,
+                        "team": "Colombia",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023",
+                        "appearances": "4",
+                        "goals": "2",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "FIFA U20 World Cup",
+                                "seasonName": "2023",
+                                "tournamentId": -1,
+                                "goals": "2",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5873,
+                        "team": "Colombia U20",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_att_mid_wingers",
+        "title": "Stats compared to other attacking midfielders/wingers",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.8
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.2
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.46
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.24
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.65
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.53
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "yaser-asprilla",
+        "pageurl": "/players/1277380/yaser-asprilla",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Yaser Asprilla?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yaser Asprilla is 22 years old. Born on Wed Nov 19 2003."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Yaser Asprilla?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yaser Asprilla is 185 cm tall. Or 6 ft 0.8 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Yaser Asprilla born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yaser Asprilla was born Wed Nov 19 2003 and is now 22 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Yaser Asprilla's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yaser Asprilla's preferred foot is left."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Yaser Asprilla's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yaser Asprilla's transfer value is estimated to be around €18.1M."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Yaser Asprilla from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yaser Asprilla is from Colombia."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Yaser Asprilla scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yaser Asprilla has scored 0 goals in the LaLiga."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Yaser Asprilla",
+            "birthDate": "2003-11-19T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/1277380/yaser-asprilla",
+            "nationality": {
+                "@type": "Country",
+                "name": "Colombia"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Girona"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "185"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "75"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "LaLiga 2025/2026",
+                    "item": "https://www.fotmob.com/leagues/87/overview/laliga-20252026"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Girona",
+                    "item": "https://www.fotmob.com/teams/7732/overview/girona"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Yaser Asprilla",
+                    "item": "https://www.fotmob.com/leagues/1277380/overview/yaser-asprilla"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025/2026",
+            "tournaments": [
+                {
+                    "name": "LaLiga",
+                    "tournamentId": 87,
+                    "entryId": "0-0"
+                },
+                {
+                    "name": "Copa del Rey",
+                    "tournamentId": 138,
+                    "entryId": "0-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024/2025",
+            "tournaments": [
+                {
+                    "name": "LaLiga",
+                    "tournamentId": 87,
+                    "entryId": "1-0"
+                },
+                {
+                    "name": "Champions League",
+                    "tournamentId": 42,
+                    "entryId": "1-1"
+                },
+                {
+                    "name": "Copa America",
+                    "tournamentId": 44,
+                    "entryId": "1-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023/2024",
+            "tournaments": [
+                {
+                    "name": "Championship",
+                    "tournamentId": 48,
+                    "entryId": "2-0"
+                },
+                {
+                    "name": "FA Cup",
+                    "tournamentId": 132,
+                    "entryId": "2-1"
+                },
+                {
+                    "name": "World Cup U20",
+                    "tournamentId": 296,
+                    "entryId": "2-2"
+                },
+                {
+                    "name": "World Cup CONMEBOL qualification",
+                    "tournamentId": 10199,
+                    "entryId": "2-3"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022/2023",
+            "tournaments": [
+                {
+                    "name": "Championship",
+                    "tournamentId": 48,
+                    "entryId": "3-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022",
+            "tournaments": [
+                {
+                    "name": "Primera A Apertura",
+                    "tournamentId": 274,
+                    "entryId": "4-0"
+                },
+                {
+                    "name": "FA Cup",
+                    "tournamentId": 132,
+                    "entryId": "4-1"
+                },
+                {
+                    "name": "EFL Cup",
+                    "tournamentId": 133,
+                    "entryId": "4-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2021",
+            "tournaments": [
+                {
+                    "name": "Primera A Clausura",
+                    "tournamentId": 274,
+                    "entryId": "5-0"
+                },
+                {
+                    "name": "Primera A Apertura",
+                    "tournamentId": 274,
+                    "entryId": "5-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2020",
+            "tournaments": [
+                {
+                    "name": "Primera A Liguilla Grp. A",
+                    "tournamentId": 274,
+                    "entryId": "6-0"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2835072079,
+                "playerName": "Yaser Asprilla",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 7732,
+                "playerId": 1277380,
+                "x": 80.1199029136,
+                "y": 23.8591082849,
+                "min": 28,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 86.1382352936,
+                "blockedY": 25.765,
+                "goalCrossedY": 33.39,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0323357507586479,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.16137566137566,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 7732,
+                "awayTeamId": 8370,
+                "homeTeamName": "Girona",
+                "awayTeamName": "Rayo Vallecano",
+                "homeScore": 1,
+                "awayScore": 3,
+                "matchId": 4837112,
+                "matchDate": "2025-08-15T17:00:00Z",
+                "teamColor": "#CF152D",
+                "teamColorDark": "#CF152D"
+            },
+            {
+                "id": 2839360821,
+                "playerName": "Yaser Asprilla",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 7732,
+                "playerId": 1277380,
+                "x": 96.8947368413,
+                "y": 15.6616560518,
+                "min": 81,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 104.051724138,
+                "blockedY": 32.24625,
+                "goalCrossedY": 32.9325,
+                "goalCrossedZ": 0.2439999988,
+                "expectedGoals": 0.0124415839090943,
+                "expectedGoalsOnTarget": 0.029798636212945,
+                "onGoalShot": {
+                    "x": 1.28240740740741,
+                    "y": 0.0645502642328042,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10205,
+                "awayTeamId": 7732,
+                "homeTeamName": "Villarreal",
+                "awayTeamName": "Girona",
+                "homeScore": 5,
+                "awayScore": 0,
+                "matchId": 4837128,
+                "matchDate": "2025-08-24T17:30:00Z",
+                "teamColor": "#CF152D",
+                "teamColorDark": "#CF152D"
+            },
+            {
+                "id": 2839363705,
+                "playerName": "Yaser Asprilla",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 7732,
+                "playerId": 1277380,
+                "x": 90.5,
+                "y": 17.6234394922,
+                "min": 83,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.9568965518,
+                "blockedY": 32.24625,
+                "goalCrossedY": 33.2375,
+                "goalCrossedZ": 0.0834736838,
+                "expectedGoals": 0.016287649050355,
+                "expectedGoalsOnTarget": 0.0172868445515633,
+                "onGoalShot": {
+                    "x": 1.20171957671958,
+                    "y": 0.0220829851322751,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10205,
+                "awayTeamId": 7732,
+                "homeTeamName": "Villarreal",
+                "awayTeamName": "Girona",
+                "homeScore": 5,
+                "awayScore": 0,
+                "matchId": 4837128,
+                "matchDate": "2025-08-24T17:30:00Z",
+                "teamColor": "#CF152D",
+                "teamColorDark": "#CF152D"
+            },
+            {
+                "id": 2841254475,
+                "playerName": "Yaser Asprilla",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 7732,
+                "playerId": 1277380,
+                "x": 83.8364077672,
+                "y": 20.9864968186,
+                "min": 12,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 95.640350876,
+                "blockedY": 27.950714285,
+                "goalCrossedY": 34.1525,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0207727197557688,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.959656084656084,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 7732,
+                "awayTeamId": 8302,
+                "homeTeamName": "Girona",
+                "awayTeamName": "Sevilla",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4837133,
+                "matchDate": "2025-08-30T17:30:00Z",
+                "teamColor": "#CF152D",
+                "teamColorDark": "#CF152D"
+            },
+            {
+                "id": 2841272941,
+                "playerName": "Yaser Asprilla",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 7732,
+                "playerId": 1277380,
+                "x": 85.6014705876,
+                "y": 18.8145222953,
+                "min": 27,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 40.889761905,
+                "goalCrossedZ": 1.0723157842,
+                "expectedGoals": 0.0195665210485458,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": -2.22044604925e-16,
+                    "y": 0.155639019023546,
+                    "zoomRatio": 0.548640149270877
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 7732,
+                "awayTeamId": 8302,
+                "homeTeamName": "Girona",
+                "awayTeamName": "Sevilla",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4837133,
+                "matchDate": "2025-08-30T17:30:00Z",
+                "teamColor": "#CF152D",
+                "teamColorDark": "#CF152D"
+            },
+            {
+                "id": 2841337347,
+                "playerName": "Yaser Asprilla",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "IndividualPlay",
+                "teamId": 7732,
+                "playerId": 1277380,
+                "x": 94.7719298231,
+                "y": 19.7954140155,
+                "min": 54,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 97.1842105256,
+                "blockedY": 22.8782165647,
+                "goalCrossedY": 32.9325,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0349352024495602,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.28240740740741,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 7732,
+                "awayTeamId": 8302,
+                "homeTeamName": "Girona",
+                "awayTeamName": "Sevilla",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4837133,
+                "matchDate": "2025-08-30T17:30:00Z",
+                "teamColor": "#CF152D",
+                "teamColorDark": "#CF152D"
+            },
+            {
+                "id": 2841345581,
+                "playerName": "Yaser Asprilla",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "SetPiece",
+                "teamId": 7732,
+                "playerId": 1277380,
+                "x": 74.714077672,
+                "y": 28.454999999,
+                "min": 60,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.8620689656,
+                "blockedY": 33.00875,
+                "goalCrossedY": 36.5925,
+                "goalCrossedZ": 0.8925263114,
+                "expectedGoals": 0.0160355195403099,
+                "expectedGoalsOnTarget": 0.125995129346848,
+                "onGoalShot": {
+                    "x": 0.314153439153439,
+                    "y": 0.236118071798942,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 7732,
+                "awayTeamId": 8302,
+                "homeTeamName": "Girona",
+                "awayTeamName": "Sevilla",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4837133,
+                "matchDate": "2025-08-30T17:30:00Z",
+                "teamColor": "#CF152D",
+                "teamColorDark": "#CF152D"
+            },
+            {
+                "id": 2846192739,
+                "playerName": "Yaser Asprilla",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "FastBreak",
+                "teamId": 7732,
+                "playerId": 1277380,
+                "x": 82.7101941752,
+                "y": 21.9673885388,
+                "min": 23,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 41.31,
+                "goalCrossedZ": 5.9142069072,
+                "expectedGoals": 0.0308456812053919,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.162916024351325,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.432856009295758
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9910,
+                "awayTeamId": 7732,
+                "homeTeamName": "Celta Vigo",
+                "awayTeamName": "Girona",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4837141,
+                "matchDate": "2025-09-14T12:00:00Z",
+                "teamColor": "#CF152D",
+                "teamColorDark": "#CF152D"
+            },
+            {
+                "id": 2846288919,
+                "playerName": "Yaser Asprilla",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 7732,
+                "playerId": 1277380,
+                "x": 94.1929824545,
+                "y": 48.0644585959,
+                "min": 83,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 104.4310344828,
+                "blockedY": 37.27875,
+                "goalCrossedY": 36.82125,
+                "goalCrossedZ": 0.0834736838,
+                "expectedGoals": 0.0546761080622673,
+                "expectedGoalsOnTarget": 0.0798994526267052,
+                "onGoalShot": {
+                    "x": 0.253637566137564,
+                    "y": 0.0220829851322751,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9910,
+                "awayTeamId": 7732,
+                "homeTeamName": "Celta Vigo",
+                "awayTeamName": "Girona",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4837141,
+                "matchDate": "2025-09-14T12:00:00Z",
+                "teamColor": "#CF152D",
+                "teamColorDark": "#CF152D"
+            },
+            {
+                "id": 2848409325,
+                "playerName": "Yaser Asprilla",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 7732,
+                "playerId": 1277380,
+                "x": 90.3,
+                "y": 40.637619048,
+                "min": 17,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 94.3859649107,
+                "blockedY": 37.94809524,
+                "goalCrossedY": 31.865,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0949223786592484,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.56481481481482,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 7732,
+                "awayTeamId": 8581,
+                "homeTeamName": "Girona",
+                "awayTeamName": "Levante",
+                "homeScore": 0,
+                "awayScore": 4,
+                "matchId": 4837153,
+                "matchDate": "2025-09-20T12:00:00Z",
+                "teamColor": "#CF152D",
+                "teamColorDark": "#CF152D"
+            },
+            {
+                "id": 2848431369,
+                "playerName": "Yaser Asprilla",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "FreeKick",
+                "teamId": 7732,
+                "playerId": 1277380,
+                "x": 83.4985436896,
+                "y": 30.4925,
+                "min": 42,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 35.22,
+                "goalCrossedZ": 4.2197241432,
+                "expectedGoals": 0.118177317082882,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.804194928814277,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.606674728755762
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 7732,
+                "awayTeamId": 8581,
+                "homeTeamName": "Girona",
+                "awayTeamName": "Levante",
+                "homeScore": 0,
+                "awayScore": 4,
+                "matchId": 4837153,
+                "matchDate": "2025-09-20T12:00:00Z",
+                "teamColor": "#CF152D",
+                "teamColorDark": "#CF152D"
+            },
+            {
+                "id": 2851625917,
+                "playerName": "Yaser Asprilla",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 7732,
+                "playerId": 1277380,
+                "x": 81.0208737872,
+                "y": 41.5990625,
+                "min": 82,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 88.9,
+                "blockedY": 37.05,
+                "goalCrossedY": 22.7380891761,
+                "goalCrossedZ": 0.2696842092,
+                "expectedGoals": 0.0281566604971886,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.0239465765105933,
+                    "zoomRatio": 0.33564463962706
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 7732,
+                "awayTeamId": 8558,
+                "homeTeamName": "Girona",
+                "awayTeamName": "Espanyol",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4837178,
+                "matchDate": "2025-09-26T19:00:00Z",
+                "teamColor": "#CF152D",
+                "teamColorDark": "#CF152D"
+            },
+            {
+                "id": 2875904415,
+                "playerName": "Yaser Asprilla",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 7732,
+                "playerId": 1277380,
+                "x": 86.6749999996,
+                "y": 25.8228125,
+                "min": 76,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 95.7368421041,
+                "blockedY": 30.22,
+                "goalCrossedY": 34.305,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0526459664106369,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.919312169312169,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8603,
+                "awayTeamId": 7732,
+                "homeTeamName": "Real Betis",
+                "awayTeamName": "Girona",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4837231,
+                "matchDate": "2025-11-23T15:15:00Z",
+                "teamColor": "#CF152D",
+                "teamColorDark": "#CF152D"
+            },
+            {
+                "id": 2880923591,
+                "playerName": "Yaser Asprilla",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 7732,
+                "playerId": 1277380,
+                "x": 80.345145632,
+                "y": 42.2928125,
+                "min": 45,
+                "minAdded": 0,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 25.3025,
+                "goalCrossedZ": 0.4430526294,
+                "expectedGoals": 0.0184491351246834,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.0509402275826387,
+                    "zoomRatio": 0.434607645875252
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10268,
+                "awayTeamId": 7732,
+                "homeTeamName": "Elche",
+                "awayTeamName": "Girona",
+                "homeScore": 3,
+                "awayScore": 0,
+                "matchId": 4837252,
+                "matchDate": "2025-12-07T13:00:00Z",
+                "teamColor": "#CF152D",
+                "teamColorDark": "#CF152D"
+            },
+            {
+                "id": 2880960125,
+                "playerName": "Yaser Asprilla",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 7732,
+                "playerId": 1277380,
+                "x": 84.7373786408,
+                "y": 17.0629299378,
+                "min": 64,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.9568965518,
+                "blockedY": 32.09375,
+                "goalCrossedY": 30.41625,
+                "goalCrossedZ": 0.1219999994,
+                "expectedGoals": 0.0187314637005329,
+                "expectedGoalsOnTarget": 0.0771012082695961,
+                "onGoalShot": {
+                    "x": 1.94808201058201,
+                    "y": 0.0322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10268,
+                "awayTeamId": 7732,
+                "homeTeamName": "Elche",
+                "awayTeamName": "Girona",
+                "homeScore": 3,
+                "awayScore": 0,
+                "matchId": 4837252,
+                "matchDate": "2025-12-07T13:00:00Z",
+                "teamColor": "#CF152D",
+                "teamColorDark": "#CF152D"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.08876020811042008,
+                            "percentileRank": 30.120481927710845,
+                            "percentileRankPer90": 27.710843373493976,
+                            "statFormat": "fraction",
+                            "statValue": "0.58",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.050525510189484577,
+                            "percentileRank": 26.506024096385545,
+                            "percentileRankPer90": 26.506024096385545,
+                            "statFormat": "fraction",
+                            "statValue": "0.33",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.08876020811042008,
+                            "percentileRank": 30.120481927710845,
+                            "percentileRankPer90": 27.710843373493976,
+                            "statFormat": "fraction",
+                            "statValue": "0.58",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 2.295918367346939,
+                            "percentileRank": 49.39759036144578,
+                            "percentileRankPer90": 73.49397590361446,
+                            "statFormat": "number",
+                            "statValue": "15",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.7653061224489797,
+                            "percentileRank": 44.57831325301205,
+                            "percentileRankPer90": 56.62650602409639,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.21276447845965013,
+                            "percentileRank": 63.85542168674698,
+                            "percentileRankPer90": 73.49397590361446,
+                            "statFormat": "fraction",
+                            "statValue": "1.39",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 19.285714285714285,
+                            "percentileRank": 30.120481927710845,
+                            "percentileRankPer90": 25.301204819277107,
+                            "statFormat": "number",
+                            "statValue": "126",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 85.13513513513513,
+                            "percentileRank": 77.10843373493977,
+                            "percentileRankPer90": 77.10843373493977,
+                            "statFormat": "percent",
+                            "statValue": "85.1",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 1.5306122448979593,
+                            "percentileRank": 59.036144578313255,
+                            "percentileRankPer90": 69.87951807228916,
+                            "statFormat": "number",
+                            "statValue": "10",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 83.33333333333333,
+                            "percentileRank": 93.97590361445783,
+                            "percentileRankPer90": 93.97590361445783,
+                            "statFormat": "percent",
+                            "statValue": "83.3",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 1.8367346938775508,
+                            "percentileRank": 53.01204819277109,
+                            "percentileRankPer90": 60.24096385542169,
+                            "statFormat": "number",
+                            "statValue": "12",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 1.5306122448979593,
+                            "percentileRank": 81.92771084337349,
+                            "percentileRankPer90": 83.13253012048193,
+                            "statFormat": "number",
+                            "statValue": "10",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 28.571428571428573,
+                            "percentileRank": 71.08433734939759,
+                            "percentileRankPer90": 71.08433734939759,
+                            "statFormat": "percent",
+                            "statValue": "28.6",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 1.8367346938775508,
+                            "percentileRank": 62.65060240963856,
+                            "percentileRankPer90": 74.69879518072288,
+                            "statFormat": "number",
+                            "statValue": "12",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 57.142857142857146,
+                            "percentileRank": 84.33734939759037,
+                            "percentileRankPer90": 84.33734939759037,
+                            "statFormat": "percent",
+                            "statValue": "57.1",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 45.45918367346938,
+                            "percentileRank": 34.93975903614458,
+                            "percentileRankPer90": 24.096385542168676,
+                            "statFormat": "number",
+                            "statValue": "297",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 3.36734693877551,
+                            "percentileRank": 39.75903614457831,
+                            "percentileRankPer90": 39.75903614457831,
+                            "statFormat": "number",
+                            "statValue": "22",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 1.5306122448979593,
+                            "percentileRank": 43.373493975903614,
+                            "percentileRankPer90": 30.120481927710845,
+                            "statFormat": "number",
+                            "statValue": "10",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 0.9183673469387754,
+                            "percentileRank": 25.301204819277107,
+                            "percentileRankPer90": 19.27710843373494,
+                            "statFormat": "number",
+                            "statValue": "6",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 1.2244897959183674,
+                            "percentileRank": 37.34939759036144,
+                            "percentileRankPer90": 39.75903614457831,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 4.285714285714286,
+                            "percentileRank": 39.75903614457831,
+                            "percentileRankPer90": 32.53012048192771,
+                            "statFormat": "number",
+                            "statValue": "28",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 45.90163934426229,
+                            "percentileRank": 56.62650602409639,
+                            "percentileRankPer90": 56.62650602409639,
+                            "statFormat": "percent",
+                            "statValue": "45.9",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 0.30612244897959184,
+                            "percentileRank": 27.710843373493976,
+                            "percentileRankPer90": 31.32530120481928,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 28.571428571428573,
+                            "percentileRank": 32.53012048192771,
+                            "percentileRankPer90": 32.53012048192771,
+                            "statFormat": "percent",
+                            "statValue": "28.6",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 0.7653061224489797,
+                            "percentileRank": 71.08433734939759,
+                            "percentileRankPer90": 85.54216867469879,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "blocked_shots",
+                            "per90": 0.15306122448979592,
+                            "percentileRank": 63.85542168674698,
+                            "percentileRankPer90": 81.92771084337349,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Blocked scoring attempt"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 1.2244897959183674,
+                            "percentileRank": 46.98795180722892,
+                            "percentileRankPer90": 54.21686746987952,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 3.6734693877551017,
+                            "percentileRank": 37.34939759036144,
+                            "percentileRankPer90": 39.75903614457831,
+                            "statFormat": "number",
+                            "statValue": "24",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 0.6122448979591837,
+                            "percentileRank": 44.57831325301205,
+                            "percentileRankPer90": 54.21686746987952,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Possession won final 3rd"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 0.15306122448979592,
+                            "percentileRank": 78.3132530120482,
+                            "percentileRankPer90": 87.95180722891565,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.390714285714286,
+                    "percentileRank": 21.686746987951807,
+                    "percentileRankPer90": 21.686746987951807,
+                    "statFormat": "fraction",
+                    "statValue": "6.39",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 14,
+                    "percentileRank": 51.80722891566265,
+                    "percentileRankPer90": 51.80722891566265,
+                    "statFormat": "number",
+                    "statValue": "14",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 6,
+                    "percentileRank": 37.34939759036144,
+                    "percentileRankPer90": 28.915662650602407,
+                    "statFormat": "number",
+                    "statValue": "6",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 39.75903614457831,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "588",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

@@ -30,8 +30,8 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
-.env*
+# env files (now tracking for private repo)
+# .env*
 
 # vercel
 .vercel
@@ -41,13 +41,13 @@ yarn-error.log*
 next-env.d.ts
 find_results.txt
 
-# scraped data
-/scripts/scraping/data/
-/scripts/scraping/*.json
-!/scripts/scraping/league_mapping.json
+# scraped data (now tracking)
+# /scripts/scraping/data/
+# /scripts/scraping/*.json
+# !/scripts/scraping/league_mapping.json
 
-# scraped images
-/public/assets/images/leagues/
-/public/assets/images/countries/
-/public/assets/images/teams/
-/public/assets/images/players/
+# scraped images (now tracking)
+# /public/assets/images/leagues/
+# /public/assets/images/countries/
+# /public/assets/images/teams/
+# /public/assets/images/players/

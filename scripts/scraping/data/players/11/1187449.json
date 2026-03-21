@@ -1,0 +1,3312 @@
+{
+    "id": 1187449,
+    "name": "Florian Bianchini",
+    "birthDate": {
+        "utcTime": "2001-06-25T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2028-06-30T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 8462,
+        "teamName": "Portsmouth",
+        "onLoan": true,
+        "teamColors": {
+            "color": "#0056A1",
+            "colorAlternate": "#0056A1",
+            "colorAway": "#000000",
+            "colorAwayAlternate": "#FFFFFF"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Right Winger",
+                    "key": "rightwinger"
+                },
+                "strPosShort": {
+                    "label": "RW",
+                    "key": "rightwinger_short"
+                },
+                "occurences": 4,
+                "position": "83",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.26
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Left Winger",
+                    "key": "leftwinger"
+                },
+                "strPosShort": {
+                    "label": "LW",
+                    "key": "leftwinger_short"
+                },
+                "occurences": 3,
+                "position": "87",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.17,
+                    "top": 0.26,
+                    "ratio": 0.5
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Striker",
+                    "key": "striker"
+                },
+                "strPosShort": {
+                    "label": "ST",
+                    "key": "striker_short"
+                },
+                "occurences": 3,
+                "position": "115",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.1,
+                    "ratio": 0.5
+                }
+            }
+        ],
+        "primaryPosition": {
+            "label": "Right Winger",
+            "key": "rightwinger"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Left Winger",
+                "key": "leftwinger"
+            },
+            {
+                "label": "Striker",
+                "key": "striker"
+            }
+        ]
+    },
+    "injuryInformation": {
+        "name": "Knee injury",
+        "key": "injury_14",
+        "expectedReturn": {
+            "expectedReturnKey": "expected_return_date_early",
+            "expectedReturnDateParam": "February 2026",
+            "expectedReturnFallback": "Early February 2026"
+        },
+        "lastUpdated": {
+            "utcTime": "2025-12-17T00:00:00.000Z",
+            "timezone": null
+        }
+    },
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 182,
+                "key": null,
+                "fallback": "182 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 11,
+                "options": {},
+                "key": null,
+                "fallback": 11
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 24,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "24"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "right",
+                "fallback": "Right"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "France"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "FRA"
+            },
+            "countryCode": "FRA"
+        },
+        {
+            "value": {
+                "numberValue": 1635064,
+                "key": null,
+                "fallback": "€1.6M"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1845936000000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2028-06-30T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 48,
+        "leagueName": "Championship",
+        "season": "2025/2026",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 0
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 1
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 6
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 10
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 513
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 6.45
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 0
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": null,
+    "recentMatches": [
+        {
+            "teamId": 8462,
+            "teamName": "Portsmouth",
+            "opponentTeamId": 8427,
+            "opponentTeamName": "Bristol City",
+            "isHomeTeam": true,
+            "id": 4825244,
+            "matchDate": {
+                "utcTime": "2025-11-29T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/bristol-city-vs-portsmouth/2cx6oz#4825244",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8462,
+            "teamName": "Portsmouth",
+            "opponentTeamId": 8657,
+            "opponentTeamName": "Sheffield United",
+            "isHomeTeam": false,
+            "id": 4825228,
+            "matchDate": {
+                "utcTime": "2025-11-26T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/portsmouth-vs-sheffield-united/2f90m9#4825228",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 74,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8462,
+            "teamName": "Portsmouth",
+            "opponentTeamId": 10004,
+            "opponentTeamName": "Millwall",
+            "isHomeTeam": true,
+            "id": 4825221,
+            "matchDate": {
+                "utcTime": "2025-11-22T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/portsmouth-vs-millwall/2tipnl#4825221",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 80,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8462,
+            "teamName": "Portsmouth",
+            "opponentTeamId": 8667,
+            "opponentTeamName": "Hull City",
+            "isHomeTeam": false,
+            "id": 4825202,
+            "matchDate": {
+                "utcTime": "2025-11-08T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/portsmouth-vs-hull-city/2fcorc#4825202",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8462,
+            "teamName": "Portsmouth",
+            "opponentTeamId": 9841,
+            "opponentTeamName": "Wrexham",
+            "isHomeTeam": true,
+            "id": 4825197,
+            "matchDate": {
+                "utcTime": "2025-11-05T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/portsmouth-vs-wrexham/2rqiep#4825197",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8462,
+            "teamName": "Portsmouth",
+            "opponentTeamId": 8658,
+            "opponentTeamName": "Birmingham City",
+            "isHomeTeam": false,
+            "id": 4825177,
+            "matchDate": {
+                "utcTime": "2025-11-01T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/portsmouth-vs-birmingham-city/2f9dtu#4825177",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8462,
+            "teamName": "Portsmouth",
+            "opponentTeamId": 10194,
+            "opponentTeamName": "Stoke City",
+            "isHomeTeam": true,
+            "id": 4825173,
+            "matchDate": {
+                "utcTime": "2025-10-25T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/portsmouth-vs-stoke-city/2vmav2#4825173",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8462,
+            "teamName": "Portsmouth",
+            "opponentTeamId": 8669,
+            "opponentTeamName": "Coventry City",
+            "isHomeTeam": true,
+            "id": 4825159,
+            "matchDate": {
+                "utcTime": "2025-10-21T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/portsmouth-vs-coventry-city/2fdf73#4825159",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 16,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8462,
+            "teamName": "Portsmouth",
+            "opponentTeamId": 8197,
+            "opponentTeamName": "Leicester City",
+            "isHomeTeam": false,
+            "id": 4825144,
+            "matchDate": {
+                "utcTime": "2025-10-18T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/leicester-city-vs-portsmouth/2amhqk#4825144",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 16,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8462,
+            "teamName": "Portsmouth",
+            "opponentTeamId": 8549,
+            "opponentTeamName": "Middlesbrough",
+            "isHomeTeam": true,
+            "id": 4825135,
+            "matchDate": {
+                "utcTime": "2025-10-04T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/portsmouth-vs-middlesbrough/2e5ier#4825135",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8462,
+            "teamName": "Portsmouth",
+            "opponentTeamId": 9817,
+            "opponentTeamName": "Watford",
+            "isHomeTeam": true,
+            "id": 4825127,
+            "matchDate": {
+                "utcTime": "2025-10-01T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/portsmouth-vs-watford/2rh3np#4825127",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8462,
+            "teamName": "Portsmouth",
+            "opponentTeamId": 9902,
+            "opponentTeamName": "Ipswich Town",
+            "isHomeTeam": false,
+            "id": 4825107,
+            "matchDate": {
+                "utcTime": "2025-09-27T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/portsmouth-vs-ipswich-town/2sehec#4825107",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 16,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8462,
+            "teamName": "Portsmouth",
+            "opponentTeamId": 10163,
+            "opponentTeamName": "Sheffield Wednesday",
+            "isHomeTeam": true,
+            "id": 4825102,
+            "matchDate": {
+                "utcTime": "2025-09-20T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/portsmouth-vs-sheffield-wednesday/2v9wz3#4825102",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8462,
+            "teamName": "Portsmouth",
+            "opponentTeamId": 8466,
+            "opponentTeamName": "Southampton",
+            "isHomeTeam": false,
+            "id": 4825087,
+            "matchDate": {
+                "utcTime": "2025-09-14T13:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/portsmouth-vs-southampton/2dbbj6#4825087",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8462,
+            "teamName": "Portsmouth",
+            "opponentTeamId": 8411,
+            "opponentTeamName": "Preston North End",
+            "isHomeTeam": true,
+            "id": 4825076,
+            "matchDate": {
+                "utcTime": "2025-08-30T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/preston-north-end-vs-portsmouth/2crea3#4825076",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 64,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8462,
+            "teamName": "Portsmouth",
+            "opponentTeamId": 8659,
+            "opponentTeamName": "West Bromwich Albion",
+            "isHomeTeam": false,
+            "id": 4825067,
+            "matchDate": {
+                "utcTime": "2025-08-23T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/portsmouth-vs-west-bromwich-albion/2f9r1g#4825067",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 57,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8462,
+            "teamName": "Portsmouth",
+            "opponentTeamId": 9850,
+            "opponentTeamName": "Norwich City",
+            "isHomeTeam": true,
+            "id": 4825051,
+            "matchDate": {
+                "utcTime": "2025-08-16T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/portsmouth-vs-norwich-city/2ru1jy#4825051",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 33,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8462,
+            "teamName": "Portsmouth",
+            "opponentTeamId": 9798,
+            "opponentTeamName": "Reading",
+            "isHomeTeam": true,
+            "id": 4828282,
+            "matchDate": {
+                "utcTime": "2025-08-12T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/portsmouth-vs-reading/2r9nso#4828282",
+            "leagueId": 133,
+            "leagueName": "EFL Cup",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 29,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8462,
+            "teamName": "Portsmouth",
+            "opponentTeamId": 8653,
+            "opponentTeamName": "Oxford United",
+            "isHomeTeam": false,
+            "id": 4825025,
+            "matchDate": {
+                "utcTime": "2025-08-09T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/portsmouth-vs-oxford-united/2f7js7#4825025",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 67,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10003,
+            "teamName": "Swansea City",
+            "opponentTeamId": 8653,
+            "opponentTeamName": "Oxford United",
+            "isHomeTeam": true,
+            "id": 4520589,
+            "matchDate": {
+                "utcTime": "2025-05-03T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/oxford-united-vs-swansea-city/2vmb0d#4520589",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 3,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10003,
+            "teamName": "Swansea City",
+            "opponentTeamId": 10004,
+            "opponentTeamName": "Millwall",
+            "isHomeTeam": false,
+            "id": 4520587,
+            "matchDate": {
+                "utcTime": "2025-04-26T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/swansea-city-vs-millwall/3b64gw#4520587",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 4,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10003,
+            "teamName": "Swansea City",
+            "opponentTeamId": 10172,
+            "opponentTeamName": "Queens Park Rangers",
+            "isHomeTeam": false,
+            "id": 4520595,
+            "matchDate": {
+                "utcTime": "2025-04-21T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/swansea-city-vs-queens-park-rangers/3d6h1w#4520595",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10003,
+            "teamName": "Swansea City",
+            "opponentTeamId": 8667,
+            "opponentTeamName": "Hull City",
+            "isHomeTeam": true,
+            "id": 4520623,
+            "matchDate": {
+                "utcTime": "2025-04-18T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/hull-city-vs-swansea-city/2vrwms#4520623",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 6,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10003,
+            "teamName": "Swansea City",
+            "opponentTeamId": 8472,
+            "opponentTeamName": "Sunderland",
+            "isHomeTeam": false,
+            "id": 4520621,
+            "matchDate": {
+                "utcTime": "2025-04-12T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sunderland-vs-swansea-city/2tm9xm#4520621",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 5,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10003,
+            "teamName": "Swansea City",
+            "opponentTeamId": 8401,
+            "opponentTeamName": "Plymouth Argyle",
+            "isHomeTeam": true,
+            "id": 4520619,
+            "matchDate": {
+                "utcTime": "2025-04-09T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/plymouth-argyle-vs-swansea-city/2su7nv#4520619",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 14,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10003,
+            "teamName": "Swansea City",
+            "opponentTeamId": 10170,
+            "opponentTeamName": "Derby County",
+            "isHomeTeam": true,
+            "id": 4520617,
+            "matchDate": {
+                "utcTime": "2025-04-05T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/swansea-city-vs-derby-county/3d5lx1#4520617",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10003,
+            "teamName": "Swansea City",
+            "opponentTeamId": 8463,
+            "opponentTeamName": "Leeds United",
+            "isHomeTeam": false,
+            "id": 4520516,
+            "matchDate": {
+                "utcTime": "2025-03-29T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/leeds-united-vs-swansea-city/2tipnm#4520516",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 1,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10003,
+            "teamName": "Swansea City",
+            "opponentTeamId": 8191,
+            "opponentTeamName": "Burnley",
+            "isHomeTeam": true,
+            "id": 4520543,
+            "matchDate": {
+                "utcTime": "2025-03-15T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/burnley-vs-swansea-city/2qjuay#4520543",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10003,
+            "teamName": "Swansea City",
+            "opponentTeamId": 9817,
+            "opponentTeamName": "Watford",
+            "isHomeTeam": false,
+            "id": 4520541,
+            "matchDate": {
+                "utcTime": "2025-03-12T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/watford-vs-swansea-city/38yaxj#4520541",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 16,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10003,
+            "teamName": "Swansea City",
+            "opponentTeamId": 8549,
+            "opponentTeamName": "Middlesbrough",
+            "isHomeTeam": true,
+            "id": 4520539,
+            "matchDate": {
+                "utcTime": "2025-03-08T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/middlesbrough-vs-swansea-city/2ugtz5#4520539",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 16,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10003,
+            "teamName": "Swansea City",
+            "opponentTeamId": 8411,
+            "opponentTeamName": "Preston North End",
+            "isHomeTeam": false,
+            "id": 4520537,
+            "matchDate": {
+                "utcTime": "2025-03-04T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/preston-north-end-vs-swansea-city/2sy5pw#4520537",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 14,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10003,
+            "teamName": "Swansea City",
+            "opponentTeamId": 8655,
+            "opponentTeamName": "Blackburn Rovers",
+            "isHomeTeam": true,
+            "id": 4520535,
+            "matchDate": {
+                "utcTime": "2025-02-22T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/blackburn-rovers-vs-swansea-city/2vn3sy#4520535",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 9,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10003,
+            "teamName": "Swansea City",
+            "opponentTeamId": 10194,
+            "opponentTeamName": "Stoke City",
+            "isHomeTeam": false,
+            "id": 4520533,
+            "matchDate": {
+                "utcTime": "2025-02-15T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/swansea-city-vs-stoke-city/3dfzqp#4520533",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 22,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10003,
+            "teamName": "Swansea City",
+            "opponentTeamId": 10163,
+            "opponentTeamName": "Sheffield Wednesday",
+            "isHomeTeam": true,
+            "id": 4520531,
+            "matchDate": {
+                "utcTime": "2025-02-12T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/swansea-city-vs-sheffield-wednesday/3d2kyw#4520531",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 26,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10003,
+            "teamName": "Swansea City",
+            "opponentTeamId": 8427,
+            "opponentTeamName": "Bristol City",
+            "isHomeTeam": false,
+            "id": 4520528,
+            "matchDate": {
+                "utcTime": "2025-02-09T13:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/bristol-city-vs-swansea-city/2t4h64#4520528",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 20,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10003,
+            "teamName": "Swansea City",
+            "opponentTeamId": 8669,
+            "opponentTeamName": "Coventry City",
+            "isHomeTeam": true,
+            "id": 4520527,
+            "matchDate": {
+                "utcTime": "2025-02-01T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/coventry-city-vs-swansea-city/2vspg5#4520527",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 59,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10003,
+            "teamName": "Swansea City",
+            "opponentTeamId": 9850,
+            "opponentTeamName": "Norwich City",
+            "isHomeTeam": false,
+            "id": 4520505,
+            "matchDate": {
+                "utcTime": "2025-01-25T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/norwich-city-vs-swansea-city/39cc2d#4520505",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 5,
+            "awayScore": 1,
+            "minutesPlayed": 69,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10003,
+            "teamName": "Swansea City",
+            "opponentTeamId": 8657,
+            "opponentTeamName": "Sheffield United",
+            "isHomeTeam": true,
+            "id": 4520483,
+            "matchDate": {
+                "utcTime": "2025-01-21T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/sheffield-united-vs-swansea-city/2vnwln#4520483",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10003,
+            "teamName": "Swansea City",
+            "opponentTeamId": 8344,
+            "opponentTeamName": "Cardiff City",
+            "isHomeTeam": false,
+            "id": 4520481,
+            "matchDate": {
+                "utcTime": "2025-01-18T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/cardiff-city-vs-swansea-city/2s7rey#4520481",
+            "leagueId": 48,
+            "leagueName": "Championship",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 35,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10003,
+            "teamName": "Swansea City",
+            "opponentTeamId": 8466,
+            "opponentTeamName": "Southampton",
+            "isHomeTeam": false,
+            "id": 4684070,
+            "matchDate": {
+                "utcTime": "2025-01-12T17:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/southampton-vs-swansea-city/2tjwep#4684070",
+            "leagueId": 132,
+            "leagueName": "FA Cup",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 1187449,
+                        "teamId": 10003,
+                        "team": "Swansea City",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        },
+                        "startDate": "2026-07-01T00:00:00",
+                        "endDate": null,
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1187449,
+                        "teamId": 8462,
+                        "team": "Portsmouth",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2025-07-31T00:00:00",
+                        "endDate": "2026-06-30T00:00:00",
+                        "active": true,
+                        "role": null,
+                        "appearances": "11",
+                        "goals": "0",
+                        "assists": "1",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1187449,
+                        "teamId": 10003,
+                        "team": "Swansea City",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2024-08-23T00:00:00",
+                        "endDate": "2025-07-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "38",
+                        "goals": "3",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1187449,
+                        "teamId": 583299,
+                        "team": "SC Bastia B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2023-09-21T00:00:00",
+                        "endDate": "2024-08-23T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1187449,
+                        "teamId": 7794,
+                        "team": "SC Bastia",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        },
+                        "startDate": "2023-07-01T00:00:00",
+                        "endDate": "2024-08-23T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "30",
+                        "goals": "5",
+                        "assists": "5",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1187449,
+                        "teamId": 9854,
+                        "team": "Chateauroux",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2022-09-01T00:00:00",
+                        "endDate": "2023-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "20",
+                        "goals": "3",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1187449,
+                        "teamId": 8587,
+                        "team": "Amiens",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        },
+                        "startDate": "2022-07-01T00:00:00",
+                        "endDate": "2022-08-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1187449,
+                        "teamId": -1,
+                        "team": "US Avranches Mont-Saint-Michel II",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2022-04-22T00:00:00",
+                        "endDate": "2022-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1187449,
+                        "teamId": 4107,
+                        "team": "Avranches",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2021-07-01T00:00:00",
+                        "endDate": "2022-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "31",
+                        "goals": "3",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1187449,
+                        "teamId": 8587,
+                        "team": "Amiens",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2020-09-18T00:00:00",
+                        "endDate": "2021-07-01T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "18",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1187449,
+                        "teamId": 583298,
+                        "team": "Amiens B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2018-07-01T00:00:00",
+                        "endDate": "2021-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "13",
+                        "goals": "6",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "11",
+                        "goals": "0",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.4"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 48,
+                                "leagueName": "Championship",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27195,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "10",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 133,
+                                "leagueName": "EFL Cup",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27199,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.0"
+                                }
+                            }
+                        ],
+                        "teamId": 8462,
+                        "team": "Portsmouth",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "38",
+                        "goals": "3",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.3"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 48,
+                                "leagueName": "Championship",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23744,
+                                "goals": "3",
+                                "assists": "0",
+                                "appearances": "36",
+                                "rating": {
+                                    "rating": "6.2"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 132,
+                                "leagueName": "FA Cup",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 24289,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.6"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 133,
+                                "leagueName": "EFL Cup",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23747,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.3"
+                                }
+                            }
+                        ],
+                        "teamId": 10003,
+                        "team": "Swansea City",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "National 3",
+                                "seasonName": "2023/2024",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 583299,
+                        "team": "SC Bastia B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 110,
+                                "leagueName": "Ligue 2",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23725,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            }
+                        ],
+                        "teamId": 7794,
+                        "team": "SC Bastia",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "29",
+                        "goals": "5",
+                        "assists": "5",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 110,
+                                "leagueName": "Ligue 2",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 20971,
+                                "goals": "5",
+                                "assists": "5",
+                                "appearances": "28",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 134,
+                                "leagueName": "Coupe de France",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 22192,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 7794,
+                        "team": "SC Bastia",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "20",
+                        "goals": "3",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 134,
+                                "leagueName": "Coupe de France",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 18310,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "National 1",
+                                "seasonName": "2022/2023",
+                                "tournamentId": -1,
+                                "goals": "2",
+                                "assists": "undefined",
+                                "appearances": "17",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9854,
+                        "team": "Chateauroux",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "5.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 110,
+                                "leagueName": "Ligue 2",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 17811,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "5.8"
+                                }
+                            }
+                        ],
+                        "teamId": 8587,
+                        "team": "Amiens",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2021/2022",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "National 3",
+                                "seasonName": "2021/2022",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": -1,
+                        "team": "US Avranches Mont-Saint-Michel II",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2021/2022",
+                        "appearances": "31",
+                        "goals": "3",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "National 1",
+                                "seasonName": "2021/2022",
+                                "tournamentId": -1,
+                                "goals": "3",
+                                "assists": "undefined",
+                                "appearances": "31",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 4107,
+                        "team": "Avranches",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2020/2021",
+                        "appearances": "18",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.0"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 110,
+                                "leagueName": "Ligue 2",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15294,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "16",
+                                "rating": {
+                                    "rating": "6.0"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 134,
+                                "leagueName": "Coupe de France",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15769,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8587,
+                        "team": "Amiens",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2020/2021",
+                        "appearances": "3",
+                        "goals": "5",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "National 3",
+                                "seasonName": "2020/2021",
+                                "tournamentId": -1,
+                                "goals": "5",
+                                "assists": "undefined",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 583298,
+                        "team": "Amiens B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2019/2020",
+                        "appearances": "8",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "National 3",
+                                "seasonName": "2019/2020",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "undefined",
+                                "appearances": "8",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 583298,
+                        "team": "Amiens B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2018/2019",
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "National 3",
+                                "seasonName": "2018/2019",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 583298,
+                        "team": "Amiens B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            },
+            "national team": {
+                "teamEntries": [
+                    {
+                        "participantId": 1187449,
+                        "teamId": 5961,
+                        "team": "France U19",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2019-10-08T00:00:00",
+                        "endDate": "2021-09-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2020",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 287,
+                                "leagueName": "UEFA U19 Championship",
+                                "seasonName": "2020",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5961,
+                        "team": "France U19",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2019",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueName": "U19 National Team Friendlies",
+                                "seasonName": "2019",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5961,
+                        "team": "France U19",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_att_mid_wingers",
+        "title": "Stats compared to other attacking midfielders/wingers",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.16
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.97
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.63
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.12
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.24
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.26
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "florian-bianchini",
+        "pageurl": "/players/1187449/florian-bianchini",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Florian Bianchini?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Florian Bianchini is 24 years old. Born on Mon Jun 25 2001."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Florian Bianchini?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Florian Bianchini is 182 cm tall. Or 5 ft 11.7 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Florian Bianchini born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Florian Bianchini was born Mon Jun 25 2001 and is now 24 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Florian Bianchini's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Florian Bianchini's preferred foot is right."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Florian Bianchini's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Florian Bianchini's transfer value is estimated to be around €1.6M."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Florian Bianchini from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Florian Bianchini is from France."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Florian Bianchini scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Florian Bianchini has scored 0 goals in the Championship."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Florian Bianchini",
+            "birthDate": "2001-06-25T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/1187449/florian-bianchini",
+            "nationality": {
+                "@type": "Country",
+                "name": "France"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Portsmouth (on loan)"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "182"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "76"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Championship 2025/2026",
+                    "item": "https://www.fotmob.com/leagues/48/overview/championship-20252026"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Portsmouth (on loan)",
+                    "item": "https://www.fotmob.com/teams/8462/overview/portsmouth-loan"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Florian Bianchini",
+                    "item": "https://www.fotmob.com/leagues/1187449/overview/florian-bianchini"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025/2026",
+            "tournaments": [
+                {
+                    "name": "Championship",
+                    "tournamentId": 48,
+                    "entryId": "0-0"
+                },
+                {
+                    "name": "EFL Cup",
+                    "tournamentId": 133,
+                    "entryId": "0-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024/2025",
+            "tournaments": [
+                {
+                    "name": "Championship",
+                    "tournamentId": 48,
+                    "entryId": "1-0"
+                },
+                {
+                    "name": "Ligue 2",
+                    "tournamentId": 110,
+                    "entryId": "1-1"
+                },
+                {
+                    "name": "FA Cup",
+                    "tournamentId": 132,
+                    "entryId": "1-2"
+                },
+                {
+                    "name": "EFL Cup",
+                    "tournamentId": 133,
+                    "entryId": "1-3"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023/2024",
+            "tournaments": [
+                {
+                    "name": "Ligue 2",
+                    "tournamentId": 110,
+                    "entryId": "2-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022/2023",
+            "tournaments": [
+                {
+                    "name": "Ligue 2",
+                    "tournamentId": 110,
+                    "entryId": "3-0"
+                },
+                {
+                    "name": "National",
+                    "tournamentId": 8970,
+                    "entryId": "3-1"
+                },
+                {
+                    "name": "Coupe de France",
+                    "tournamentId": 134,
+                    "entryId": "3-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2021/2022",
+            "tournaments": [
+                {
+                    "name": "National",
+                    "tournamentId": 8970,
+                    "entryId": "4-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2020/2021",
+            "tournaments": [
+                {
+                    "name": "Ligue 2",
+                    "tournamentId": 110,
+                    "entryId": "5-0"
+                },
+                {
+                    "name": "Coupe de France",
+                    "tournamentId": 134,
+                    "entryId": "5-1"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2832949291,
+                "playerName": "Florian Bianchini",
+                "eventType": "Miss",
+                "shotType": "Header",
+                "situation": "FastBreak",
+                "teamId": 8462,
+                "playerId": 1187449,
+                "x": 101.3017241382,
+                "y": 37.744,
+                "min": 2,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 43.16,
+                "goalCrossedZ": 1.6951578864,
+                "expectedGoals": 0.228233367204666,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.185060904628821,
+                    "zoomRatio": 0.412663755458516
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8653,
+                "awayTeamId": 8462,
+                "homeTeamName": "Oxford United",
+                "awayTeamName": "Portsmouth",
+                "homeScore": 0,
+                "awayScore": 1,
+                "matchId": 4825025,
+                "matchDate": "2025-08-09T14:00:00Z",
+                "teamColor": "#0056A1",
+                "teamColorDark": "#0056A1"
+            },
+            {
+                "id": 2832979995,
+                "playerName": "Florian Bianchini",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FastBreak",
+                "teamId": 8462,
+                "playerId": 1187449,
+                "x": 93.6,
+                "y": 38.620476192,
+                "min": 21,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 101.9655172416,
+                "blockedY": 35.22,
+                "goalCrossedY": 34.83875,
+                "goalCrossedZ": 0.3659999982,
+                "expectedGoals": 0.183803647756577,
+                "expectedGoalsOnTarget": 0.212235778570175,
+                "onGoalShot": {
+                    "x": 0.778108465608464,
+                    "y": 0.0968253963492064,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8653,
+                "awayTeamId": 8462,
+                "homeTeamName": "Oxford United",
+                "awayTeamName": "Portsmouth",
+                "homeScore": 0,
+                "awayScore": 1,
+                "matchId": 4825025,
+                "matchDate": "2025-08-09T14:00:00Z",
+                "teamColor": "#0056A1",
+                "teamColorDark": "#0056A1"
+            },
+            {
+                "id": 2838251139,
+                "playerName": "Florian Bianchini",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8462,
+                "playerId": 1187449,
+                "x": 92.9,
+                "y": 30.645,
+                "min": 20,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 98.3421052628,
+                "blockedY": 31.78875,
+                "goalCrossedY": 35.525,
+                "goalCrossedZ": 0.5265263132,
+                "expectedGoals": 0.573532521724701,
+                "expectedGoalsOnTarget": 0.618965029716492,
+                "onGoalShot": {
+                    "x": 0.596560846560845,
+                    "y": 0.139292675449735,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8659,
+                "awayTeamId": 8462,
+                "homeTeamName": "West Bromwich Albion",
+                "awayTeamName": "Portsmouth",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4825067,
+                "matchDate": "2025-08-23T14:00:00Z",
+                "teamColor": "#0056A1",
+                "teamColorDark": "#0056A1"
+            },
+            {
+                "id": 2838281803,
+                "playerName": "Florian Bianchini",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8462,
+                "playerId": 1187449,
+                "x": 81.5839805832,
+                "y": 20.9164331243,
+                "min": 40,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.6724137932,
+                "blockedY": 32.3225,
+                "goalCrossedY": 33.31375,
+                "goalCrossedZ": 0.2439999988,
+                "expectedGoals": 0.0140308178961277,
+                "expectedGoalsOnTarget": 0.0136030754074454,
+                "onGoalShot": {
+                    "x": 1.18154761904762,
+                    "y": 0.0645502642328042,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8659,
+                "awayTeamId": 8462,
+                "homeTeamName": "West Bromwich Albion",
+                "awayTeamName": "Portsmouth",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4825067,
+                "matchDate": "2025-08-23T14:00:00Z",
+                "teamColor": "#0056A1",
+                "teamColorDark": "#0056A1"
+            },
+            {
+                "id": 2848671945,
+                "playerName": "Florian Bianchini",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 8462,
+                "playerId": 1187449,
+                "x": 77.6422330112,
+                "y": 37.756,
+                "min": 72,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 81.5839805832,
+                "blockedY": 37.58375,
+                "goalCrossedY": 32.9325,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.00915385317057371,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.28240740740741,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8462,
+                "awayTeamId": 10163,
+                "homeTeamName": "Portsmouth",
+                "awayTeamName": "Sheffield Wednesday",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4825102,
+                "matchDate": "2025-09-20T14:00:00Z",
+                "teamColor": "#0056A1",
+                "teamColorDark": "#0056A1"
+            },
+            {
+                "id": 2848686839,
+                "playerName": "Florian Bianchini",
+                "eventType": "Miss",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 8462,
+                "playerId": 1187449,
+                "x": 97.6666666661,
+                "y": 47.2236942643,
+                "min": 79,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 51.6377070052,
+                "goalCrossedZ": 0.9824210478,
+                "expectedGoals": 0.0107981581240892,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": -2.22044604925e-16,
+                    "y": 0.0557000435209838,
+                    "zoomRatio": 0.214313572557111
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8462,
+                "awayTeamId": 10163,
+                "homeTeamName": "Portsmouth",
+                "awayTeamName": "Sheffield Wednesday",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4825102,
+                "matchDate": "2025-09-20T14:00:00Z",
+                "teamColor": "#0056A1",
+                "teamColorDark": "#0056A1"
+            },
+            {
+                "id": 2860848627,
+                "playerName": "Florian Bianchini",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FastBreak",
+                "teamId": 8462,
+                "playerId": 1187449,
+                "x": 98.2456140347,
+                "y": 30.95,
+                "min": 79,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.577586207,
+                "blockedY": 32.9325,
+                "goalCrossedY": 31.4075,
+                "goalCrossedZ": 0.2054736832,
+                "expectedGoals": 0.42525789141655,
+                "expectedGoalsOnTarget": 0.861318647861481,
+                "onGoalShot": {
+                    "x": 1.68584656084656,
+                    "y": 0.0543581172486773,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8197,
+                "awayTeamId": 8462,
+                "homeTeamName": "Leicester City",
+                "awayTeamName": "Portsmouth",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4825144,
+                "matchDate": "2025-10-18T18:45:00Z",
+                "teamColor": "#0056A1",
+                "teamColorDark": "#0056A1"
+            },
+            {
+                "id": 2860849245,
+                "playerName": "Florian Bianchini",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 8462,
+                "playerId": 1187449,
+                "x": 82.4849514568,
+                "y": 26.69,
+                "min": 80,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 102.8189655174,
+                "blockedY": 32.9325,
+                "goalCrossedY": 31.78875,
+                "goalCrossedZ": 1.1814736784,
+                "expectedGoals": 0.0122540593147278,
+                "expectedGoalsOnTarget": 0.0500776916742325,
+                "onGoalShot": {
+                    "x": 1.58498677248677,
+                    "y": 0.312559174179894,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8197,
+                "awayTeamId": 8462,
+                "homeTeamName": "Leicester City",
+                "awayTeamName": "Portsmouth",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4825144,
+                "matchDate": "2025-10-18T18:45:00Z",
+                "teamColor": "#0056A1",
+                "teamColorDark": "#0056A1"
+            },
+            {
+                "id": 2860862179,
+                "playerName": "Florian Bianchini",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8462,
+                "playerId": 1187449,
+                "x": 102.8189655174,
+                "y": 41.8303125,
+                "min": 90,
+                "minAdded": 4,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 41.5990625,
+                "goalCrossedZ": 2.1382105158,
+                "expectedGoals": 0.14069476723671,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.281378198402763,
+                    "zoomRatio": 0.497429781634248
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8197,
+                "awayTeamId": 8462,
+                "homeTeamName": "Leicester City",
+                "awayTeamName": "Portsmouth",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4825144,
+                "matchDate": "2025-10-18T18:45:00Z",
+                "teamColor": "#0056A1",
+                "teamColorDark": "#0056A1"
+            },
+            {
+                "id": 2862380947,
+                "playerName": "Florian Bianchini",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8462,
+                "playerId": 1187449,
+                "x": 93.7,
+                "y": 47.7141401244,
+                "min": 87,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 27.950714285,
+                "goalCrossedZ": 5.0626206976,
+                "expectedGoals": 0.048307366669178,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.80923912603708,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.505666956486312
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8462,
+                "awayTeamId": 8669,
+                "homeTeamName": "Portsmouth",
+                "awayTeamName": "Coventry City",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4825159,
+                "matchDate": "2025-10-21T18:45:00Z",
+                "teamColor": "#0056A1",
+                "teamColorDark": "#0056A1"
+            },
+            {
+                "id": 2875063785,
+                "playerName": "Florian Bianchini",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8462,
+                "playerId": 1187449,
+                "x": 82.9354368936,
+                "y": 24.5597452279,
+                "min": 40,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 86.1382352936,
+                "blockedY": 25.7071875,
+                "goalCrossedY": 34.305,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0159893594682217,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.919312169312169,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8462,
+                "awayTeamId": 10004,
+                "homeTeamName": "Portsmouth",
+                "awayTeamName": "Millwall",
+                "homeScore": 3,
+                "awayScore": 1,
+                "matchId": 4825221,
+                "matchDate": "2025-11-22T15:00:00Z",
+                "teamColor": "#0056A1",
+                "teamColorDark": "#0056A1"
+            },
+            {
+                "id": 2875178761,
+                "playerName": "Florian Bianchini",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8462,
+                "playerId": 1187449,
+                "x": 91.5,
+                "y": 22.1775796217,
+                "min": 77,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 94,
+                "blockedY": 24.0692993678,
+                "goalCrossedY": 32.70375,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.034500852227211,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.34292328042328,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8462,
+                "awayTeamId": 10004,
+                "homeTeamName": "Portsmouth",
+                "awayTeamName": "Millwall",
+                "homeScore": 3,
+                "awayScore": 1,
+                "matchId": 4825221,
+                "matchDate": "2025-11-22T15:00:00Z",
+                "teamColor": "#0056A1",
+                "teamColorDark": "#0056A1"
+            },
+            {
+                "id": 2876915913,
+                "playerName": "Florian Bianchini",
+                "eventType": "Miss",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 8462,
+                "playerId": 1187449,
+                "x": 100.9224137934,
+                "y": 44.5612738809,
+                "min": 12,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 34.4575,
+                "goalCrossedZ": 5.7925517344,
+                "expectedGoals": 0.0184732377529144,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.946510400934146,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.441946851298199
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8657,
+                "awayTeamId": 8462,
+                "homeTeamName": "Sheffield United",
+                "awayTeamName": "Portsmouth",
+                "homeScore": 3,
+                "awayScore": 0,
+                "matchId": 4825228,
+                "matchDate": "2025-11-26T19:45:00Z",
+                "teamColor": "#0056A1",
+                "teamColorDark": "#0056A1"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.29999998577854087,
+                            "percentileRank": 50.76923076923077,
+                            "percentileRankPer90": 81.53846153846153,
+                            "statFormat": "fraction",
+                            "statValue": "1.71",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.2993859742817126,
+                            "percentileRank": 55.38461538461539,
+                            "percentileRankPer90": 78.46153846153847,
+                            "statFormat": "fraction",
+                            "statValue": "1.71",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.29999998577854087,
+                            "percentileRank": 52.307692307692314,
+                            "percentileRankPer90": 83.07692307692308,
+                            "statFormat": "fraction",
+                            "statValue": "1.71",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 2.280701754385965,
+                            "percentileRank": 40.76923076923077,
+                            "percentileRankPer90": 64.61538461538461,
+                            "statFormat": "number",
+                            "statValue": "13",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.8771929824561403,
+                            "percentileRank": 44.61538461538462,
+                            "percentileRankPer90": 78.46153846153847,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0.17543859649122806,
+                            "percentileRank": 41.53846153846154,
+                            "percentileRankPer90": 72.3076923076923,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.12128973216341253,
+                            "percentileRank": 36.92307692307693,
+                            "percentileRankPer90": 53.07692307692308,
+                            "statFormat": "fraction",
+                            "statValue": "0.69",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 16.31578947368421,
+                            "percentileRank": 26.923076923076923,
+                            "percentileRankPer90": 29.230769230769234,
+                            "statFormat": "number",
+                            "statValue": "93",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 76.85950413223141,
+                            "percentileRank": 50,
+                            "percentileRankPer90": 50,
+                            "statFormat": "percent",
+                            "statValue": "76.9",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 0.8771929824561403,
+                            "percentileRank": 40,
+                            "percentileRankPer90": 60.76923076923077,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 100,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "percent",
+                            "statValue": "100.0",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 0.8771929824561403,
+                            "percentileRank": 20,
+                            "percentileRankPer90": 20.76923076923077,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 0.8771929824561403,
+                            "percentileRank": 55.38461538461539,
+                            "percentileRankPer90": 75.38461538461539,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 18.51851851851852,
+                            "percentileRank": 46.92307692307692,
+                            "percentileRankPer90": 46.92307692307692,
+                            "statFormat": "percent",
+                            "statValue": "18.5",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 0.8771929824561403,
+                            "percentileRank": 28.46153846153846,
+                            "percentileRankPer90": 47.69230769230769,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 29.41176470588235,
+                            "percentileRank": 22.30769230769231,
+                            "percentileRankPer90": 22.30769230769231,
+                            "statFormat": "percent",
+                            "statValue": "29.4",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 47.01754385964912,
+                            "percentileRank": 32.30769230769231,
+                            "percentileRankPer90": 49.23076923076923,
+                            "statFormat": "number",
+                            "statValue": "268",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 4.2105263157894735,
+                            "percentileRank": 40,
+                            "percentileRankPer90": 71.53846153846153,
+                            "statFormat": "number",
+                            "statValue": "24",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 2.280701754385965,
+                            "percentileRank": 37.69230769230769,
+                            "percentileRankPer90": 10,
+                            "statFormat": "number",
+                            "statValue": "13",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 1.5789473684210527,
+                            "percentileRank": 42.30769230769231,
+                            "percentileRankPer90": 61.53846153846154,
+                            "statFormat": "number",
+                            "statValue": "9",
+                            "title": "Fouls won"
+                        },
+                        {
+                            "localizedTitleId": "penalty_won_title",
+                            "per90": 0.17543859649122806,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Penalties awarded"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 2.280701754385965,
+                            "percentileRank": 50.76923076923077,
+                            "percentileRankPer90": 87.6923076923077,
+                            "statFormat": "number",
+                            "statValue": "13",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 6.842105263157895,
+                            "percentileRank": 44.61538461538462,
+                            "percentileRankPer90": 93.07692307692308,
+                            "statFormat": "number",
+                            "statValue": "39",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 41.48936170212766,
+                            "percentileRank": 41.53846153846154,
+                            "percentileRankPer90": 41.53846153846154,
+                            "statFormat": "percent",
+                            "statValue": "41.5",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 2.1052631578947367,
+                            "percentileRank": 69.23076923076923,
+                            "percentileRankPer90": 88.46153846153845,
+                            "statFormat": "number",
+                            "statValue": "12",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 46.15384615384615,
+                            "percentileRank": 77.6923076923077,
+                            "percentileRankPer90": 77.6923076923077,
+                            "statFormat": "percent",
+                            "statValue": "46.2",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 0.17543859649122806,
+                            "percentileRank": 10,
+                            "percentileRankPer90": 19.230769230769234,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "blocked_shots",
+                            "per90": 0.17543859649122806,
+                            "percentileRank": 47.69230769230769,
+                            "percentileRankPer90": 75.38461538461539,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Blocked scoring attempt"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 1.4035087719298245,
+                            "percentileRank": 30.76923076923077,
+                            "percentileRankPer90": 60.76923076923077,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 3.6842105263157894,
+                            "percentileRank": 28.46153846153846,
+                            "percentileRankPer90": 46.15384615384615,
+                            "statFormat": "number",
+                            "statValue": "21",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 1.0526315789473684,
+                            "percentileRank": 59.23076923076923,
+                            "percentileRankPer90": 93.84615384615384,
+                            "statFormat": "number",
+                            "statValue": "6",
+                            "title": "Possession won final 3rd"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 1.4035087719298245,
+                            "percentileRank": 36.15384615384615,
+                            "percentileRankPer90": 5.384615384615385,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0.17543859649122806,
+                    "percentileRank": 41.53846153846154,
+                    "percentileRankPer90": 72.3076923076923,
+                    "statFormat": "number",
+                    "statValue": "1",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.446,
+                    "percentileRank": 23.846153846153847,
+                    "percentileRankPer90": 23.846153846153847,
+                    "statFormat": "fraction",
+                    "statValue": "6.45",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 10,
+                    "percentileRank": 19.230769230769234,
+                    "percentileRankPer90": 19.230769230769234,
+                    "statFormat": "number",
+                    "statValue": "10",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 6,
+                    "percentileRank": 30.76923076923077,
+                    "percentileRankPer90": 58.46153846153847,
+                    "statFormat": "number",
+                    "statValue": "6",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 28.46153846153846,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "513",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

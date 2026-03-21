@@ -1,0 +1,3529 @@
+{
+    "id": 1106599,
+    "name": "Thibo Somers",
+    "birthDate": {
+        "utcTime": "1999-03-16T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2028-06-30T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 9988,
+        "teamName": "Royal Antwerp",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#DB2823",
+            "colorAlternate": "#DB2823",
+            "colorAway": "#000000",
+            "colorAwayAlternate": "#ffffff"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Right Wing-Back",
+                    "key": "right_wing_back"
+                },
+                "strPosShort": {
+                    "label": "RWB",
+                    "key": "right_wing_back_short"
+                },
+                "occurences": 8,
+                "position": "51",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.58,
+                    "ratio": 0.3951219512195122
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Defensive Midfielder",
+                    "key": "centerdefensivemidfielder"
+                },
+                "strPosShort": {
+                    "label": "DM",
+                    "key": "centerdefensivemidfielder_short"
+                },
+                "occurences": 1,
+                "position": "67",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Right Midfielder",
+                    "key": "rightmidfielder"
+                },
+                "strPosShort": {
+                    "label": "RM",
+                    "key": "rightmidfielder_short"
+                },
+                "occurences": 6,
+                "position": "71",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.42,
+                    "ratio": 0.3463414634146341
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Right Winger",
+                    "key": "rightwinger"
+                },
+                "strPosShort": {
+                    "label": "RW",
+                    "key": "rightwinger_short"
+                },
+                "occurences": 3,
+                "position": "82",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.26,
+                    "ratio": 0.2731707317073171
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Attacking Midfielder",
+                    "key": "centerattackingmidfielder"
+                },
+                "strPosShort": {
+                    "label": "AM",
+                    "key": "centerattackingmidfielder_short"
+                },
+                "occurences": 17,
+                "position": "84",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.26
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Striker",
+                    "key": "striker"
+                },
+                "strPosShort": {
+                    "label": "ST",
+                    "key": "striker_short"
+                },
+                "occurences": 6,
+                "position": "104",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.1,
+                    "ratio": 0.3463414634146341
+                }
+            }
+        ],
+        "primaryPosition": {
+            "label": "Attacking Midfielder",
+            "key": "centerattackingmidfielder"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Right Wing-Back",
+                "key": "right_wing_back"
+            },
+            {
+                "label": "Right Midfielder",
+                "key": "rightmidfielder"
+            },
+            {
+                "label": "Right Winger",
+                "key": "rightwinger"
+            },
+            {
+                "label": "Striker",
+                "key": "striker"
+            }
+        ]
+    },
+    "injuryInformation": null,
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 183,
+                "key": null,
+                "fallback": "183 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 24,
+                "options": {},
+                "key": null,
+                "fallback": 24
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 26,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "26"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "right",
+                "fallback": "Right"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Belgium"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "BEL"
+            },
+            "countryCode": "BEL"
+        },
+        {
+            "value": {
+                "numberValue": 2007343,
+                "key": null,
+                "fallback": "€2M"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1845936000000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2028-06-30T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 40,
+        "leagueName": "Belgian Pro League",
+        "season": "2025/2026",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 3
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 0
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 20
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 20
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 1791
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 7.04
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 2
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": null,
+    "recentMatches": [
+        {
+            "teamId": 9988,
+            "teamName": "Royal Antwerp",
+            "opponentTeamId": 10000,
+            "opponentTeamName": "Zulte Waregem",
+            "isHomeTeam": true,
+            "id": 4818470,
+            "matchDate": {
+                "utcTime": "2025-12-27T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/royal-antwerp-vs-zulte-waregem/3axz9y#4818470",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9988,
+            "teamName": "Royal Antwerp",
+            "opponentTeamId": 8635,
+            "opponentTeamName": "Anderlecht",
+            "isHomeTeam": true,
+            "id": 4818461,
+            "matchDate": {
+                "utcTime": "2025-12-21T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/anderlecht-vs-royal-antwerp/2v95es#4818461",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 89,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9988,
+            "teamName": "Royal Antwerp",
+            "opponentTeamId": 9991,
+            "opponentTeamName": "Gent",
+            "isHomeTeam": false,
+            "id": 4818458,
+            "matchDate": {
+                "utcTime": "2025-12-14T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/royal-antwerp-vs-gent/3au4i1#4818458",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9988,
+            "teamName": "Royal Antwerp",
+            "opponentTeamId": 9987,
+            "opponentTeamName": "Genk",
+            "isHomeTeam": true,
+            "id": 4818445,
+            "matchDate": {
+                "utcTime": "2025-12-07T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/genk-vs-royal-antwerp/3aseu8#4818445",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 82,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9988,
+            "teamName": "Royal Antwerp",
+            "opponentTeamId": 9997,
+            "opponentTeamName": "St.Truiden",
+            "isHomeTeam": true,
+            "id": 5035737,
+            "matchDate": {
+                "utcTime": "2025-12-03T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/royal-antwerp-vs-sttruiden/3awp0m#5035737",
+            "leagueId": 149,
+            "leagueName": "Cup",
+            "stage": "1/8",
+            "homeScore": 3,
+            "awayScore": 3,
+            "minutesPlayed": 61,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9988,
+            "teamName": "Royal Antwerp",
+            "opponentTeamId": 8342,
+            "opponentTeamName": "Club Brugge",
+            "isHomeTeam": false,
+            "id": 4818439,
+            "matchDate": {
+                "utcTime": "2025-11-30T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/club-brugge-vs-royal-antwerp/2s144j#4818439",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9988,
+            "teamName": "Royal Antwerp",
+            "opponentTeamId": 7947,
+            "opponentTeamName": "FCV Dender EH",
+            "isHomeTeam": true,
+            "id": 4818429,
+            "matchDate": {
+                "utcTime": "2025-11-23T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fcv-dender-eh-vs-royal-antwerp/2nrlh8#4818429",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9988,
+            "teamName": "Royal Antwerp",
+            "opponentTeamId": 1218969,
+            "opponentTeamName": "RAAL La Louviere",
+            "isHomeTeam": true,
+            "id": 4818422,
+            "matchDate": {
+                "utcTime": "2025-11-08T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/royal-antwerp-vs-raal-la-louviere/9mx3p0tz#4818422",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9988,
+            "teamName": "Royal Antwerp",
+            "opponentTeamId": 9997,
+            "opponentTeamName": "St.Truiden",
+            "isHomeTeam": false,
+            "id": 4818418,
+            "matchDate": {
+                "utcTime": "2025-11-02T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/royal-antwerp-vs-sttruiden/3awp0m#4818418",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9988,
+            "teamName": "Royal Antwerp",
+            "opponentTeamId": 6351,
+            "opponentTeamName": "Eupen",
+            "isHomeTeam": true,
+            "id": 4995798,
+            "matchDate": {
+                "utcTime": "2025-10-29T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/eupen-vs-royal-antwerp/27hcyq#4995798",
+            "leagueId": 149,
+            "leagueName": "Cup",
+            "stage": "1/16",
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9988,
+            "teamName": "Royal Antwerp",
+            "opponentTeamId": 8342,
+            "opponentTeamName": "Club Brugge",
+            "isHomeTeam": true,
+            "id": 4818405,
+            "matchDate": {
+                "utcTime": "2025-10-26T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/club-brugge-vs-royal-antwerp/2s144j#4818405",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9988,
+            "teamName": "Royal Antwerp",
+            "opponentTeamId": 9985,
+            "opponentTeamName": "Standard Liege",
+            "isHomeTeam": false,
+            "id": 4818402,
+            "matchDate": {
+                "utcTime": "2025-10-20T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/standard-liege-vs-royal-antwerp/3ark0j#4818402",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9988,
+            "teamName": "Royal Antwerp",
+            "opponentTeamId": 9984,
+            "opponentTeamName": "Cercle Brugge",
+            "isHomeTeam": true,
+            "id": 4818390,
+            "matchDate": {
+                "utcTime": "2025-10-04T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/cercle-brugge-vs-royal-antwerp/3ar4lq#4818390",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9988,
+            "teamName": "Royal Antwerp",
+            "opponentTeamId": 10000,
+            "opponentTeamName": "Zulte Waregem",
+            "isHomeTeam": false,
+            "id": 4818388,
+            "matchDate": {
+                "utcTime": "2025-09-27T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/royal-antwerp-vs-zulte-waregem/3axz9y#4818388",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9988,
+            "teamName": "Royal Antwerp",
+            "opponentTeamId": 8635,
+            "opponentTeamName": "Anderlecht",
+            "isHomeTeam": false,
+            "id": 4818373,
+            "matchDate": {
+                "utcTime": "2025-09-20T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/anderlecht-vs-royal-antwerp/2v95es#4818373",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 9988,
+            "teamName": "Royal Antwerp",
+            "opponentTeamId": 9991,
+            "opponentTeamName": "Gent",
+            "isHomeTeam": true,
+            "id": 4818369,
+            "matchDate": {
+                "utcTime": "2025-09-14T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/royal-antwerp-vs-gent/3au4i1#4818369",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9988,
+            "teamName": "Royal Antwerp",
+            "opponentTeamId": 10001,
+            "opponentTeamName": "Westerlo",
+            "isHomeTeam": false,
+            "id": 4818359,
+            "matchDate": {
+                "utcTime": "2025-08-30T18:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/royal-antwerp-vs-westerlo/3ayep7#4818359",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9988,
+            "teamName": "Royal Antwerp",
+            "opponentTeamId": 8203,
+            "opponentTeamName": "KV Mechelen",
+            "isHomeTeam": true,
+            "id": 4818353,
+            "matchDate": {
+                "utcTime": "2025-08-24T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/kv-mechelen-vs-royal-antwerp/2qipks#4818353",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9988,
+            "teamName": "Royal Antwerp",
+            "opponentTeamId": 9986,
+            "opponentTeamName": "Sporting Charleroi",
+            "isHomeTeam": false,
+            "id": 4818347,
+            "matchDate": {
+                "utcTime": "2025-08-17T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/sporting-charleroi-vs-royal-antwerp/3arzfd#4818347",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9988,
+            "teamName": "Royal Antwerp",
+            "opponentTeamId": 1773,
+            "opponentTeamName": "OH Leuven",
+            "isHomeTeam": true,
+            "id": 4818340,
+            "matchDate": {
+                "utcTime": "2025-08-10T19:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/oh-leuven-vs-royal-antwerp/156ovh#4818340",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9988,
+            "teamName": "Royal Antwerp",
+            "opponentTeamId": 9987,
+            "opponentTeamName": "Genk",
+            "isHomeTeam": false,
+            "id": 4818329,
+            "matchDate": {
+                "utcTime": "2025-08-03T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/genk-vs-royal-antwerp/3aseu8#4818329",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9988,
+            "teamName": "Royal Antwerp",
+            "opponentTeamId": 7978,
+            "opponentTeamName": "Union St.Gilloise",
+            "isHomeTeam": true,
+            "id": 4818040,
+            "matchDate": {
+                "utcTime": "2025-07-25T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/union-stgilloise-vs-royal-antwerp/2o3iv1#4818040",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9984,
+            "teamName": "Cercle Brugge",
+            "opponentTeamId": 274583,
+            "opponentTeamName": "Patro Eisden",
+            "isHomeTeam": true,
+            "id": 4787645,
+            "matchDate": {
+                "utcTime": "2025-05-23T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/cercle-brugge-vs-patro-eisden/ilmb3h0#4787645",
+            "leagueId": 41,
+            "leagueName": "First Division A Qualification",
+            "stage": "final",
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 82,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9984,
+            "teamName": "Cercle Brugge",
+            "opponentTeamId": 274583,
+            "opponentTeamName": "Patro Eisden",
+            "isHomeTeam": false,
+            "id": 4787644,
+            "matchDate": {
+                "utcTime": "2025-05-18T19:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/cercle-brugge-vs-patro-eisden/ilmb3h0#4787644",
+            "leagueId": 41,
+            "leagueName": "First Division A Qualification",
+            "stage": "final",
+            "homeScore": 1,
+            "awayScore": 5,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9984,
+            "teamName": "Cercle Brugge",
+            "opponentTeamId": 583877,
+            "opponentTeamName": "Beerschot",
+            "isHomeTeam": false,
+            "id": 4756314,
+            "matchDate": {
+                "utcTime": "2025-05-10T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/cercle-brugge-vs-beerschot/2909r3xr#4756314",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League Playoff Relegation Group",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9984,
+            "teamName": "Cercle Brugge",
+            "opponentTeamId": 8571,
+            "opponentTeamName": "Kortrijk",
+            "isHomeTeam": true,
+            "id": 4756312,
+            "matchDate": {
+                "utcTime": "2025-05-03T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/kortrijk-vs-cercle-brugge/2ui216#4756312",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League Playoff Relegation Group",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9984,
+            "teamName": "Cercle Brugge",
+            "opponentTeamId": 9997,
+            "opponentTeamName": "St.Truiden",
+            "isHomeTeam": true,
+            "id": 4756311,
+            "matchDate": {
+                "utcTime": "2025-04-26T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/cercle-brugge-vs-sttruiden/3auzc8#4756311",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League Playoff Relegation Group",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9984,
+            "teamName": "Cercle Brugge",
+            "opponentTeamId": 9997,
+            "opponentTeamName": "St.Truiden",
+            "isHomeTeam": false,
+            "id": 4756309,
+            "matchDate": {
+                "utcTime": "2025-04-12T18:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/cercle-brugge-vs-sttruiden/3auzc8#4756309",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League Playoff Relegation Group",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9984,
+            "teamName": "Cercle Brugge",
+            "opponentTeamId": 583877,
+            "opponentTeamName": "Beerschot",
+            "isHomeTeam": true,
+            "id": 4756306,
+            "matchDate": {
+                "utcTime": "2025-04-05T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/cercle-brugge-vs-beerschot/2909r3xr#4756306",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League Playoff Relegation Group",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9984,
+            "teamName": "Cercle Brugge",
+            "opponentTeamId": 8571,
+            "opponentTeamName": "Kortrijk",
+            "isHomeTeam": false,
+            "id": 4756305,
+            "matchDate": {
+                "utcTime": "2025-03-30T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/kortrijk-vs-cercle-brugge/2ui216#4756305",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League Playoff Relegation Group",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 83,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9984,
+            "teamName": "Cercle Brugge",
+            "opponentTeamId": 8635,
+            "opponentTeamName": "Anderlecht",
+            "isHomeTeam": false,
+            "id": 4499834,
+            "matchDate": {
+                "utcTime": "2025-03-16T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/anderlecht-vs-cercle-brugge/2v7jxm#4499834",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9984,
+            "teamName": "Cercle Brugge",
+            "opponentTeamId": 1957,
+            "opponentTeamName": "Jagiellonia Bialystok",
+            "isHomeTeam": true,
+            "id": 4737734,
+            "matchDate": {
+                "utcTime": "2025-03-13T18:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/jagiellonia-bialystok-vs-cercle-brugge/16gewv#4737734",
+            "leagueId": 10216,
+            "leagueName": "Conference League Final Stage",
+            "stage": "1/8",
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9984,
+            "teamName": "Cercle Brugge",
+            "opponentTeamId": 8342,
+            "opponentTeamName": "Club Brugge",
+            "isHomeTeam": true,
+            "id": 4499808,
+            "matchDate": {
+                "utcTime": "2025-03-09T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/club-brugge-vs-cercle-brugge/2rzjjx#4499808",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9984,
+            "teamName": "Cercle Brugge",
+            "opponentTeamId": 1957,
+            "opponentTeamName": "Jagiellonia Bialystok",
+            "isHomeTeam": false,
+            "id": 4737733,
+            "matchDate": {
+                "utcTime": "2025-03-06T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/jagiellonia-bialystok-vs-cercle-brugge/16gewv#4737733",
+            "leagueId": 10216,
+            "leagueName": "Conference League Final Stage",
+            "stage": "1/8",
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9984,
+            "teamName": "Cercle Brugge",
+            "opponentTeamId": 9988,
+            "opponentTeamName": "Royal Antwerp",
+            "isHomeTeam": true,
+            "id": 4499801,
+            "matchDate": {
+                "utcTime": "2025-03-01T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/cercle-brugge-vs-royal-antwerp/3ar4lq#4499801",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9984,
+            "teamName": "Cercle Brugge",
+            "opponentTeamId": 8571,
+            "opponentTeamName": "Kortrijk",
+            "isHomeTeam": false,
+            "id": 4499793,
+            "matchDate": {
+                "utcTime": "2025-02-23T19:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/kortrijk-vs-cercle-brugge/2ui216#4499793",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9984,
+            "teamName": "Cercle Brugge",
+            "opponentTeamId": 10001,
+            "opponentTeamName": "Westerlo",
+            "isHomeTeam": true,
+            "id": 4499823,
+            "matchDate": {
+                "utcTime": "2025-02-16T19:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/cercle-brugge-vs-westerlo/3awp09#4499823",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9984,
+            "teamName": "Cercle Brugge",
+            "opponentTeamId": 9987,
+            "opponentTeamName": "Genk",
+            "isHomeTeam": false,
+            "id": 4499813,
+            "matchDate": {
+                "utcTime": "2025-02-08T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/cercle-brugge-vs-genk/3aqp6x#4499813",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9984,
+            "teamName": "Cercle Brugge",
+            "opponentTeamId": 9985,
+            "opponentTeamName": "Standard Liege",
+            "isHomeTeam": true,
+            "id": 4499762,
+            "matchDate": {
+                "utcTime": "2025-02-01T18:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/cercle-brugge-vs-standard-liege/3apude#4499762",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9984,
+            "teamName": "Cercle Brugge",
+            "opponentTeamId": 9986,
+            "opponentTeamName": "Sporting Charleroi",
+            "isHomeTeam": false,
+            "id": 4499768,
+            "matchDate": {
+                "utcTime": "2025-01-25T18:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/cercle-brugge-vs-sporting-charleroi/3aq9s5#4499768",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9984,
+            "teamName": "Cercle Brugge",
+            "opponentTeamId": 7947,
+            "opponentTeamName": "FCV Dender EH",
+            "isHomeTeam": false,
+            "id": 4499761,
+            "matchDate": {
+                "utcTime": "2025-01-18T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fcv-dender-eh-vs-cercle-brugge/2nq24i#4499761",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9984,
+            "teamName": "Cercle Brugge",
+            "opponentTeamId": 8203,
+            "opponentTeamName": "KV Mechelen",
+            "isHomeTeam": true,
+            "id": 4499787,
+            "matchDate": {
+                "utcTime": "2025-01-12T19:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/kv-mechelen-vs-cercle-brugge/2qh5fm#4499787",
+            "leagueId": 40,
+            "leagueName": "Belgian Pro League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 1106599,
+                        "teamId": 9988,
+                        "team": "Royal Antwerp",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2025-07-18T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "22",
+                        "goals": "3",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1106599,
+                        "teamId": 9984,
+                        "team": "Cercle Brugge",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2019-10-20T00:00:00",
+                        "endDate": "2025-07-18T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "189",
+                        "goals": "31",
+                        "assists": "16",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "22",
+                        "goals": "3",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "7.0"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 40,
+                                "leagueName": "First Division A",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27152,
+                                "goals": "3",
+                                "assists": "0",
+                                "appearances": "20",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 149,
+                                "leagueName": "Cup",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 28666,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9988,
+                        "team": "Royal Antwerp",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "53",
+                        "goals": "9",
+                        "assists": "3",
+                        "rating": {
+                            "rating": "6.9"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 40,
+                                "leagueName": "First Division A",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23650,
+                                "goals": "6",
+                                "assists": "2",
+                                "appearances": "36",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 149,
+                                "leagueName": "Cup",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 24183,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 73,
+                                "leagueName": "Europa League",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 24112,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10216,
+                                "leagueName": "Conference League",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 24113,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "9",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Play-offs 1/2",
+                                "seasonName": "2024/2025",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9984,
+                        "team": "Cercle Brugge",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "36",
+                        "goals": "7",
+                        "assists": "5",
+                        "rating": {
+                            "rating": "7.1"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 40,
+                                "leagueName": "First Division A",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 20957,
+                                "goals": "7",
+                                "assists": "5",
+                                "appearances": "35",
+                                "rating": {
+                                    "rating": "7.1"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 149,
+                                "leagueName": "Cup",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 22004,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9984,
+                        "team": "Cercle Brugge",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "39",
+                        "goals": "7",
+                        "assists": "7",
+                        "rating": {
+                            "rating": "7.3"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 40,
+                                "leagueName": "First Division A",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 17862,
+                                "goals": "7",
+                                "assists": "7",
+                                "appearances": "37",
+                                "rating": {
+                                    "rating": "7.3"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 149,
+                                "leagueName": "Cup",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 18288,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9984,
+                        "team": "Cercle Brugge",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2021/2022",
+                        "appearances": "25",
+                        "goals": "6",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.7"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 40,
+                                "leagueName": "First Division A",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16419,
+                                "goals": "5",
+                                "assists": "0",
+                                "appearances": "24",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 149,
+                                "leagueName": "Cup",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16843,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9984,
+                        "team": "Cercle Brugge",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2020/2021",
+                        "appearances": "23",
+                        "goals": "1",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.1"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 40,
+                                "leagueName": "First Division A",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15312,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "21",
+                                "rating": {
+                                    "rating": "6.1"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 149,
+                                "leagueName": "Cup",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15704,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9984,
+                        "team": "Cercle Brugge",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2019/2020",
+                        "appearances": "13",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.2"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 40,
+                                "leagueName": "First Division A",
+                                "seasonName": "2019/2020",
+                                "tournamentId": 14160,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "13",
+                                "rating": {
+                                    "rating": "6.2"
+                                }
+                            }
+                        ],
+                        "teamId": 9984,
+                        "team": "Cercle Brugge",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_att_mid_wingers",
+        "title": "Stats compared to other attacking midfielders/wingers",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.19
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.97
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.94
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.49
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.27
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.38
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "thibo-somers",
+        "pageurl": "/players/1106599/thibo-somers",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Thibo Somers?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Thibo Somers is 26 years old. Born on Tue Mar 16 1999."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Thibo Somers?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Thibo Somers is 183 cm tall. Or 6 ft 0 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Thibo Somers born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Thibo Somers was born Tue Mar 16 1999 and is now 26 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Thibo Somers's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Thibo Somers's preferred foot is right."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Thibo Somers's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Thibo Somers's transfer value is estimated to be around €2M."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Thibo Somers from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Thibo Somers is from Belgium."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Thibo Somers scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Thibo Somers has scored 3 goals in the Belgian Pro League."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Thibo Somers",
+            "birthDate": "1999-03-16T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/1106599/thibo-somers",
+            "nationality": {
+                "@type": "Country",
+                "name": "Belgium"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Royal Antwerp"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "183"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "75"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Belgian Pro League 2025/2026",
+                    "item": "https://www.fotmob.com/leagues/40/overview/belgian-pro-league-20252026"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Royal Antwerp",
+                    "item": "https://www.fotmob.com/teams/9988/overview/royal-antwerp"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Thibo Somers",
+                    "item": "https://www.fotmob.com/leagues/1106599/overview/thibo-somers"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025/2026",
+            "tournaments": [
+                {
+                    "name": "Belgian Pro League",
+                    "tournamentId": 40,
+                    "entryId": "0-0"
+                },
+                {
+                    "name": "Cup",
+                    "tournamentId": 149,
+                    "entryId": "0-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024/2025",
+            "tournaments": [
+                {
+                    "name": "Belgian Pro League",
+                    "tournamentId": 40,
+                    "entryId": "1-0"
+                },
+                {
+                    "name": "Conference League Qualification qualification",
+                    "tournamentId": 10615,
+                    "entryId": "1-1"
+                },
+                {
+                    "name": "Europa League Qualification qualification",
+                    "tournamentId": 10613,
+                    "entryId": "1-2"
+                },
+                {
+                    "name": "Conference League",
+                    "tournamentId": 10216,
+                    "entryId": "1-3"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023/2024",
+            "tournaments": [
+                {
+                    "name": "Belgian Pro League",
+                    "tournamentId": 40,
+                    "entryId": "2-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022/2023",
+            "tournaments": [
+                {
+                    "name": "Belgian Pro League",
+                    "tournamentId": 40,
+                    "entryId": "3-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2021/2022",
+            "tournaments": [
+                {
+                    "name": "First Division A",
+                    "tournamentId": 40,
+                    "entryId": "4-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2020/2021",
+            "tournaments": [
+                {
+                    "name": "First Division A",
+                    "tournamentId": 40,
+                    "entryId": "5-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2019/2020",
+            "tournaments": [
+                {
+                    "name": "First Division A",
+                    "tournamentId": 40,
+                    "entryId": "6-0"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2829192463,
+                "playerName": "Thibo Somers",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "FastBreak",
+                "teamId": 9988,
+                "playerId": 1106599,
+                "x": 90.5,
+                "y": 27.278333333,
+                "min": 35,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 92.6,
+                "blockedY": 28.454999999,
+                "goalCrossedY": 34.38125,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0859359577298164,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.899140211640211,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9988,
+                "awayTeamId": 7978,
+                "homeTeamName": "Royal Antwerp",
+                "awayTeamName": "Union St.Gilloise",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4818040,
+                "matchDate": "2025-07-25T18:45:00Z",
+                "teamColor": "#DB2823",
+                "teamColorDark": "#DB2823"
+            },
+            {
+                "id": 2836451689,
+                "playerName": "Thibo Somers",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9988,
+                "playerId": 1106599,
+                "x": 92.7,
+                "y": 26.1696875,
+                "min": 19,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.1982758622,
+                "blockedY": 31.78875,
+                "goalCrossedY": 32.24625,
+                "goalCrossedZ": 0.9374736796,
+                "expectedGoals": 0.115541718900204,
+                "expectedGoalsOnTarget": 0.142381981015205,
+                "onGoalShot": {
+                    "x": 1.46395502645503,
+                    "y": 0.24800890994709,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9986,
+                "awayTeamId": 9988,
+                "homeTeamName": "Sporting Charleroi",
+                "awayTeamName": "Royal Antwerp",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4818347,
+                "matchDate": "2025-08-17T16:30:00Z",
+                "teamColor": "#DB2823",
+                "teamColorDark": "#DB2823"
+            },
+            {
+                "id": 2836515205,
+                "playerName": "Thibo Somers",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9988,
+                "playerId": 1106599,
+                "x": 93,
+                "y": 20.7062420414,
+                "min": 78,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.2931034484,
+                "blockedY": 31.1025,
+                "goalCrossedY": 35.22,
+                "goalCrossedZ": 0.3274736826,
+                "expectedGoals": 0.0322530828416348,
+                "expectedGoalsOnTarget": 0.0727092698216438,
+                "onGoalShot": {
+                    "x": 0.677248677248676,
+                    "y": 0.0866332493650794,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9986,
+                "awayTeamId": 9988,
+                "homeTeamName": "Sporting Charleroi",
+                "awayTeamName": "Royal Antwerp",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4818347,
+                "matchDate": "2025-08-17T16:30:00Z",
+                "teamColor": "#DB2823",
+                "teamColorDark": "#DB2823"
+            },
+            {
+                "id": 2839001033,
+                "playerName": "Thibo Somers",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 9988,
+                "playerId": 1106599,
+                "x": 102.155172414,
+                "y": 37.5075,
+                "min": 27,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 34.99125,
+                "goalCrossedZ": 1.380526309,
+                "expectedGoals": 0.590972006320953,
+                "expectedGoalsOnTarget": 0.972076296806336,
+                "onGoalShot": {
+                    "x": 0.73776455026455,
+                    "y": 0.36521860026455,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9988,
+                "awayTeamId": 8203,
+                "homeTeamName": "Royal Antwerp",
+                "awayTeamName": "KV Mechelen",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4818353,
+                "matchDate": "2025-08-24T11:30:00Z",
+                "teamColor": "#DB2823",
+                "teamColorDark": "#DB2823"
+            },
+            {
+                "id": 2841183749,
+                "playerName": "Thibo Somers",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9988,
+                "playerId": 1106599,
+                "x": 77.529611652,
+                "y": 26.69,
+                "min": 24,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.2931034484,
+                "blockedY": 33.00875,
+                "goalCrossedY": 31.17875,
+                "goalCrossedZ": 0.449473682,
+                "expectedGoals": 0.0272542554885149,
+                "expectedGoalsOnTarget": 0.141736224293709,
+                "onGoalShot": {
+                    "x": 1.74636243386244,
+                    "y": 0.118908381481481,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10001,
+                "awayTeamId": 9988,
+                "homeTeamName": "Westerlo",
+                "awayTeamName": "Royal Antwerp",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4818359,
+                "matchDate": "2025-08-30T16:15:00Z",
+                "teamColor": "#DB2823",
+                "teamColorDark": "#DB2823"
+            },
+            {
+                "id": 2846225907,
+                "playerName": "Thibo Somers",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 9988,
+                "playerId": 1106599,
+                "x": 85.81617647,
+                "y": 27.950714285,
+                "min": 69,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 88.9,
+                "blockedY": 29.043333332,
+                "goalCrossedY": 34,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0491064675152302,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9988,
+                "awayTeamId": 9991,
+                "homeTeamName": "Royal Antwerp",
+                "awayTeamName": "Gent",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4818369,
+                "matchDate": "2025-09-14T11:30:00Z",
+                "teamColor": "#DB2823",
+                "teamColorDark": "#DB2823"
+            },
+            {
+                "id": 2846251787,
+                "playerName": "Thibo Somers",
+                "eventType": "Miss",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 9988,
+                "playerId": 1106599,
+                "x": 97.1842105256,
+                "y": 30.22,
+                "min": 86,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 32.55125,
+                "goalCrossedZ": 4.9409655248,
+                "expectedGoals": 0.0620791018009186,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.19857738659363,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.518117357255518
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9988,
+                "awayTeamId": 9991,
+                "homeTeamName": "Royal Antwerp",
+                "awayTeamName": "Gent",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4818369,
+                "matchDate": "2025-09-14T11:30:00Z",
+                "teamColor": "#DB2823",
+                "teamColorDark": "#DB2823"
+            },
+            {
+                "id": 2846266359,
+                "playerName": "Thibo Somers",
+                "eventType": "AttemptSaved",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 9988,
+                "playerId": 1106599,
+                "x": 92.1,
+                "y": 30.292,
+                "min": 90,
+                "minAdded": 7,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 102.3448275864,
+                "blockedY": 34.53375,
+                "goalCrossedY": 35.22,
+                "goalCrossedZ": 1.3419999934,
+                "expectedGoals": 0.0272123664617538,
+                "expectedGoalsOnTarget": 0.0349837355315685,
+                "onGoalShot": {
+                    "x": 0.677248677248676,
+                    "y": 0.355026453280423,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9988,
+                "awayTeamId": 9991,
+                "homeTeamName": "Royal Antwerp",
+                "awayTeamName": "Gent",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4818369,
+                "matchDate": "2025-09-14T11:30:00Z",
+                "teamColor": "#DB2823",
+                "teamColorDark": "#DB2823"
+            },
+            {
+                "id": 2846269127,
+                "playerName": "Thibo Somers",
+                "eventType": "AttemptSaved",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 9988,
+                "playerId": 1106599,
+                "x": 95.9298245603,
+                "y": 37.355,
+                "min": 90,
+                "minAdded": 9,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.577586207,
+                "blockedY": 34.68625,
+                "goalCrossedY": 35.22,
+                "goalCrossedZ": 0.1219999994,
+                "expectedGoals": 0.0827120840549469,
+                "expectedGoalsOnTarget": 0.102049395442009,
+                "onGoalShot": {
+                    "x": 0.677248677248676,
+                    "y": 0.0322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9988,
+                "awayTeamId": 9991,
+                "homeTeamName": "Royal Antwerp",
+                "awayTeamName": "Gent",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4818369,
+                "matchDate": "2025-09-14T11:30:00Z",
+                "teamColor": "#DB2823",
+                "teamColorDark": "#DB2823"
+            },
+            {
+                "id": 2848950247,
+                "playerName": "Thibo Somers",
+                "eventType": "Post",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9988,
+                "playerId": 1106599,
+                "x": 99.8793103452,
+                "y": 23.0183439533,
+                "min": 43,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 30.292,
+                "goalCrossedZ": 0.3659999982,
+                "expectedGoals": 0.0930582508444786,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.98095238095238,
+                    "y": 0.0968253963492064,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8635,
+                "awayTeamId": 9988,
+                "homeTeamName": "Anderlecht",
+                "awayTeamName": "Royal Antwerp",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4818373,
+                "matchDate": "2025-09-20T18:45:00Z",
+                "teamColor": "#DB2823",
+                "teamColorDark": "#DB2823"
+            },
+            {
+                "id": 2852128501,
+                "playerName": "Thibo Somers",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 9988,
+                "playerId": 1106599,
+                "x": 94.1929824545,
+                "y": 25.0134375,
+                "min": 71,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 28.791190475,
+                "goalCrossedZ": 0.5329473658,
+                "expectedGoals": 0.0447502993047237,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.102316539555168,
+                    "zoomRatio": 0.725693650700349
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10000,
+                "awayTeamId": 9988,
+                "homeTeamName": "Zulte Waregem",
+                "awayTeamName": "Royal Antwerp",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4818388,
+                "matchDate": "2025-09-27T14:00:00Z",
+                "teamColor": "#DB2823",
+                "teamColorDark": "#DB2823"
+            },
+            {
+                "id": 2852187117,
+                "playerName": "Thibo Somers",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9988,
+                "playerId": 1106599,
+                "x": 91.5,
+                "y": 45.4020382125,
+                "min": 90,
+                "minAdded": 6,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 39.460952382,
+                "goalCrossedZ": 0.9824210478,
+                "expectedGoals": 0.0559459142386913,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.179899215206158,
+                    "zoomRatio": 0.692186954872445
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10000,
+                "awayTeamId": 9988,
+                "homeTeamName": "Zulte Waregem",
+                "awayTeamName": "Royal Antwerp",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4818388,
+                "matchDate": "2025-09-27T14:00:00Z",
+                "teamColor": "#DB2823",
+                "teamColorDark": "#DB2823"
+            },
+            {
+                "id": 2855930695,
+                "playerName": "Thibo Somers",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 9988,
+                "playerId": 1106599,
+                "x": 102.5344827588,
+                "y": 22.247643316,
+                "min": 37,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 28.539047618,
+                "goalCrossedZ": 1.1622105206,
+                "expectedGoals": 0.0489406771957874,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.212821947400749,
+                    "zoomRatio": 0.692186954872445
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9988,
+                "awayTeamId": 9984,
+                "homeTeamName": "Royal Antwerp",
+                "awayTeamName": "Cercle Brugge",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4818390,
+                "matchDate": "2025-10-04T18:45:00Z",
+                "teamColor": "#DB2823",
+                "teamColorDark": "#DB2823"
+            },
+            {
+                "id": 2859947811,
+                "playerName": "Thibo Somers",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9988,
+                "playerId": 1106599,
+                "x": 98.6315789471,
+                "y": 35.29625,
+                "min": 59,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 101.0172413796,
+                "blockedY": 34,
+                "goalCrossedY": 33.61875,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.222567737102509,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.10085978835979,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9985,
+                "awayTeamId": 9988,
+                "homeTeamName": "Standard Liege",
+                "awayTeamName": "Royal Antwerp",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4818402,
+                "matchDate": "2025-10-20T13:00:00Z",
+                "teamColor": "#DB2823",
+                "teamColorDark": "#DB2823"
+            },
+            {
+                "id": 2871014307,
+                "playerName": "Thibo Somers",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 9988,
+                "playerId": 1106599,
+                "x": 90.1,
+                "y": 19.5151592383,
+                "min": 8,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 42.1771875,
+                "goalCrossedZ": 2.3179999886,
+                "expectedGoals": 0.030653964728117,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.283471546739022,
+                    "zoomRatio": 0.462261627240417
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9988,
+                "awayTeamId": 1218969,
+                "homeTeamName": "Royal Antwerp",
+                "awayTeamName": "RAAL La Louviere",
+                "homeScore": 3,
+                "awayScore": 1,
+                "matchId": 4818422,
+                "matchDate": "2025-11-08T19:45:00Z",
+                "teamColor": "#DB2823",
+                "teamColorDark": "#DB2823"
+            },
+            {
+                "id": 2878382193,
+                "playerName": "Thibo Somers",
+                "eventType": "AttemptSaved",
+                "shotType": "Header",
+                "situation": "SetPiece",
+                "teamId": 9988,
+                "playerId": 1106599,
+                "x": 96.0263157884,
+                "y": 36.44,
+                "min": 6,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 104.8103448276,
+                "blockedY": 34.1525,
+                "goalCrossedY": 32.0175,
+                "goalCrossedZ": 1.829999991,
+                "expectedGoals": 0.05093889310956,
+                "expectedGoalsOnTarget": 0.252318024635315,
+                "onGoalShot": {
+                    "x": 1.5244708994709,
+                    "y": 0.484126981746032,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8342,
+                "awayTeamId": 9988,
+                "homeTeamName": "Club Brugge",
+                "awayTeamName": "Royal Antwerp",
+                "homeScore": 0,
+                "awayScore": 1,
+                "matchId": 4818439,
+                "matchDate": "2025-11-30T12:30:00Z",
+                "teamColor": "#DB2823",
+                "teamColorDark": "#DB2823"
+            },
+            {
+                "id": 2878387925,
+                "playerName": "Thibo Somers",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9988,
+                "playerId": 1106599,
+                "x": 101.7758620692,
+                "y": 41.057857143,
+                "min": 17,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 40.637619048,
+                "goalCrossedZ": 0.0898947364,
+                "expectedGoals": 0.146654278039932,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": -2.22044604925e-16,
+                    "y": 0.0135432202044024,
+                    "zoomRatio": 0.569481311395682
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8342,
+                "awayTeamId": 9988,
+                "homeTeamName": "Club Brugge",
+                "awayTeamName": "Royal Antwerp",
+                "homeScore": 0,
+                "awayScore": 1,
+                "matchId": 4818439,
+                "matchDate": "2025-11-30T12:30:00Z",
+                "teamColor": "#DB2823",
+                "teamColorDark": "#DB2823"
+            },
+            {
+                "id": 2878388959,
+                "playerName": "Thibo Somers",
+                "eventType": "Post",
+                "shotType": "Header",
+                "situation": "FromCorner",
+                "teamId": 9988,
+                "playerId": 1106599,
+                "x": 98.4385964909,
+                "y": 30.645,
+                "min": 19,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 30.292,
+                "goalCrossedZ": 2.3950526198,
+                "expectedGoals": 0.0885724052786827,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.98095238095238,
+                    "y": 0.633611804179894,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8342,
+                "awayTeamId": 9988,
+                "homeTeamName": "Club Brugge",
+                "awayTeamName": "Royal Antwerp",
+                "homeScore": 0,
+                "awayScore": 1,
+                "matchId": 4818439,
+                "matchDate": "2025-11-30T12:30:00Z",
+                "teamColor": "#DB2823",
+                "teamColorDark": "#DB2823"
+            },
+            {
+                "id": 2878426057,
+                "playerName": "Thibo Somers",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "FromCorner",
+                "teamId": 9988,
+                "playerId": 1106599,
+                "x": 101.5862068968,
+                "y": 28.202857142,
+                "min": 56,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 32.55125,
+                "goalCrossedZ": 5.5492413888,
+                "expectedGoals": 0.108226113021374,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.17681047776085,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.461324318161187
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8342,
+                "awayTeamId": 9988,
+                "homeTeamName": "Club Brugge",
+                "awayTeamName": "Royal Antwerp",
+                "homeScore": 0,
+                "awayScore": 1,
+                "matchId": 4818439,
+                "matchDate": "2025-11-30T12:30:00Z",
+                "teamColor": "#DB2823",
+                "teamColorDark": "#DB2823"
+            },
+            {
+                "id": 2881142397,
+                "playerName": "Thibo Somers",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9988,
+                "playerId": 1106599,
+                "x": 92.2,
+                "y": 23.7189808963,
+                "min": 8,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 31.865,
+                "goalCrossedZ": 1.9070526222,
+                "expectedGoals": 0.0822167322039604,
+                "expectedGoalsOnTarget": 0.182058811187744,
+                "onGoalShot": {
+                    "x": 1.56481481481482,
+                    "y": 0.504511275714286,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9988,
+                "awayTeamId": 9987,
+                "homeTeamName": "Royal Antwerp",
+                "awayTeamName": "Genk",
+                "homeScore": 3,
+                "awayScore": 0,
+                "matchId": 4818445,
+                "matchDate": "2025-12-07T17:30:00Z",
+                "teamColor": "#DB2823",
+                "teamColorDark": "#DB2823"
+            },
+            {
+                "id": 2883215573,
+                "playerName": "Thibo Somers",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9988,
+                "playerId": 1106599,
+                "x": 95.640350876,
+                "y": 20.5661146528,
+                "min": 38,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.9568965518,
+                "blockedY": 33.8475,
+                "goalCrossedY": 34.4575,
+                "goalCrossedZ": 0.0385263156,
+                "expectedGoals": 0.0542635321617126,
+                "expectedGoalsOnTarget": 0.0469245873391628,
+                "onGoalShot": {
+                    "x": 0.878968253968253,
+                    "y": 0.010192146984127,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9991,
+                "awayTeamId": 9988,
+                "homeTeamName": "Gent",
+                "awayTeamName": "Royal Antwerp",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4818458,
+                "matchDate": "2025-12-14T12:30:00Z",
+                "teamColor": "#DB2823",
+                "teamColorDark": "#DB2823"
+            },
+            {
+                "id": 2885489171,
+                "playerName": "Thibo Somers",
+                "eventType": "Goal",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 9988,
+                "playerId": 1106599,
+                "x": 98.6315789471,
+                "y": 30.22,
+                "min": 19,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 31.56,
+                "goalCrossedZ": 0.9374736796,
+                "expectedGoals": 0.177605867385864,
+                "expectedGoalsOnTarget": 0.725818514823914,
+                "onGoalShot": {
+                    "x": 1.64550264550265,
+                    "y": 0.24800890994709,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9988,
+                "awayTeamId": 8635,
+                "homeTeamName": "Royal Antwerp",
+                "awayTeamName": "Anderlecht",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4818461,
+                "matchDate": "2025-12-21T17:30:00Z",
+                "teamColor": "#DB2823",
+                "teamColorDark": "#DB2823"
+            },
+            {
+                "id": 2885525421,
+                "playerName": "Thibo Somers",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 9988,
+                "playerId": 1106599,
+                "x": 90.8,
+                "y": 27.446428571,
+                "min": 54,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 101.3965517244,
+                "blockedY": 68,
+                "goalCrossedY": 67.8032227487,
+                "goalCrossedZ": 2.407894725,
+                "expectedGoals": 0.0511910319328308,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.0712326970390006,
+                    "zoomRatio": 0.111823657409865
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9988,
+                "awayTeamId": 8635,
+                "homeTeamName": "Royal Antwerp",
+                "awayTeamName": "Anderlecht",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4818461,
+                "matchDate": "2025-12-21T17:30:00Z",
+                "teamColor": "#DB2823",
+                "teamColorDark": "#DB2823"
+            },
+            {
+                "id": 2885528373,
+                "playerName": "Thibo Somers",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9988,
+                "playerId": 1106599,
+                "x": 95.7368421041,
+                "y": 12.5937440832,
+                "min": 59,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.8620689656,
+                "blockedY": 30.244,
+                "goalCrossedY": 32.70375,
+                "goalCrossedZ": 2.2345263048,
+                "expectedGoals": 0.0186350699514151,
+                "expectedGoalsOnTarget": 0.0797512605786324,
+                "onGoalShot": {
+                    "x": 1.34292328042328,
+                    "y": 0.591144525079365,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9988,
+                "awayTeamId": 8635,
+                "homeTeamName": "Royal Antwerp",
+                "awayTeamName": "Anderlecht",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4818461,
+                "matchDate": "2025-12-21T17:30:00Z",
+                "teamColor": "#DB2823",
+                "teamColorDark": "#DB2823"
+            },
+            {
+                "id": 2885529155,
+                "playerName": "Thibo Somers",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9988,
+                "playerId": 1106599,
+                "x": 94,
+                "y": 24.1393630621,
+                "min": 61,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 97.8596491223,
+                "blockedY": 27.026190476,
+                "goalCrossedY": 33.2375,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0781110897660256,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.20171957671958,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9988,
+                "awayTeamId": 8635,
+                "homeTeamName": "Royal Antwerp",
+                "awayTeamName": "Anderlecht",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4818461,
+                "matchDate": "2025-12-21T17:30:00Z",
+                "teamColor": "#DB2823",
+                "teamColorDark": "#DB2823"
+            },
+            {
+                "id": 2885529205,
+                "playerName": "Thibo Somers",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9988,
+                "playerId": 1106599,
+                "x": 93.8,
+                "y": 25.8228125,
+                "min": 61,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 99.784482759,
+                "blockedY": 30.41625,
+                "goalCrossedY": 31.94125,
+                "goalCrossedZ": 1.990526306,
+                "expectedGoals": 0.381208539009094,
+                "expectedGoalsOnTarget": 0.805268704891205,
+                "onGoalShot": {
+                    "x": 1.54464285714286,
+                    "y": 0.526594260846561,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9988,
+                "awayTeamId": 8635,
+                "homeTeamName": "Royal Antwerp",
+                "awayTeamName": "Anderlecht",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4818461,
+                "matchDate": "2025-12-21T17:30:00Z",
+                "teamColor": "#DB2823",
+                "teamColorDark": "#DB2823"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0.15075376884422112,
+                            "percentileRank": 95.3125,
+                            "percentileRankPer90": 85.9375,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.14104522053320803,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 84.375,
+                            "statFormat": "fraction",
+                            "statValue": "2.81",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.17879397425819282,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 92.1875,
+                            "statFormat": "fraction",
+                            "statValue": "3.56",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.14104522053320803,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 84.375,
+                            "statFormat": "fraction",
+                            "statValue": "2.81",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 1.306532663316583,
+                            "percentileRank": 96.875,
+                            "percentileRankPer90": 84.375,
+                            "statFormat": "number",
+                            "statValue": "26",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.6030150753768845,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 90.625,
+                            "statFormat": "number",
+                            "statValue": "12",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.09563233984175638,
+                            "percentileRank": 78.125,
+                            "percentileRankPer90": 40.625,
+                            "statFormat": "fraction",
+                            "statValue": "1.90",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 14.874371859296483,
+                            "percentileRank": 56.25,
+                            "percentileRankPer90": 4.6875,
+                            "statFormat": "number",
+                            "statValue": "296",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 71.32530120481928,
+                            "percentileRank": 10.9375,
+                            "percentileRankPer90": 10.9375,
+                            "statFormat": "percent",
+                            "statValue": "71.3",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 0.8542713567839195,
+                            "percentileRank": 53.125,
+                            "percentileRankPer90": 7.8125,
+                            "statFormat": "number",
+                            "statValue": "17",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 53.125,
+                            "percentileRank": 75,
+                            "percentileRankPer90": 75,
+                            "statFormat": "percent",
+                            "statValue": "53.1",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 0.8542713567839195,
+                            "percentileRank": 76.5625,
+                            "percentileRankPer90": 50,
+                            "statFormat": "number",
+                            "statValue": "17",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 0.35175879396984927,
+                            "percentileRank": 57.8125,
+                            "percentileRankPer90": 28.125,
+                            "statFormat": "number",
+                            "statValue": "7",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 16.666666666666668,
+                            "percentileRank": 28.125,
+                            "percentileRankPer90": 28.125,
+                            "statFormat": "percent",
+                            "statValue": "16.7",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 0.10050251256281408,
+                            "percentileRank": 17.1875,
+                            "percentileRankPer90": 9.375,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 22.22222222222222,
+                            "percentileRank": 9.375,
+                            "percentileRankPer90": 9.375,
+                            "statFormat": "percent",
+                            "statValue": "22.2",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 44.62311557788945,
+                            "percentileRank": 73.4375,
+                            "percentileRankPer90": 6.25,
+                            "statFormat": "number",
+                            "statValue": "888",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 3.1658291457286434,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 78.125,
+                            "statFormat": "number",
+                            "statValue": "63",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 0.4020100502512563,
+                            "percentileRank": 20.3125,
+                            "percentileRankPer90": 65.625,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 0.8542713567839195,
+                            "percentileRank": 82.8125,
+                            "percentileRankPer90": 43.75,
+                            "statFormat": "number",
+                            "statValue": "17",
+                            "title": "Fouls won"
+                        },
+                        {
+                            "localizedTitleId": "penalty_won_title",
+                            "per90": 0.05025125628140704,
+                            "percentileRank": 89.0625,
+                            "percentileRankPer90": 89.0625,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Penalties awarded"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 2.613065326633166,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 81.25,
+                            "statFormat": "number",
+                            "statValue": "52",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 4.974874371859297,
+                            "percentileRank": 95.3125,
+                            "percentileRankPer90": 56.25,
+                            "statFormat": "number",
+                            "statValue": "99",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 49.5,
+                            "percentileRank": 35.9375,
+                            "percentileRankPer90": 35.9375,
+                            "statFormat": "percent",
+                            "statValue": "49.5",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 1.407035175879397,
+                            "percentileRank": 93.75,
+                            "percentileRankPer90": 62.5,
+                            "statFormat": "number",
+                            "statValue": "28",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 35,
+                            "percentileRank": 20.3125,
+                            "percentileRankPer90": 20.3125,
+                            "statFormat": "percent",
+                            "statValue": "35.0",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 0.6532663316582915,
+                            "percentileRank": 64.0625,
+                            "percentileRankPer90": 15.625,
+                            "statFormat": "number",
+                            "statValue": "13",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "blocked_shots",
+                            "per90": 0.15075376884422112,
+                            "percentileRank": 59.375,
+                            "percentileRankPer90": 40.625,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Blocked scoring attempt"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 1.0050251256281406,
+                            "percentileRank": 93.75,
+                            "percentileRankPer90": 54.6875,
+                            "statFormat": "number",
+                            "statValue": "20",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 2.1608040201005023,
+                            "percentileRank": 59.375,
+                            "percentileRankPer90": 6.25,
+                            "statFormat": "number",
+                            "statValue": "43",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 0.15075376884422112,
+                            "percentileRank": 57.8125,
+                            "percentileRankPer90": 35.9375,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Possession won final 3rd"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 0.7537688442211055,
+                            "percentileRank": 9.375,
+                            "percentileRankPer90": 39.0625,
+                            "statFormat": "number",
+                            "statValue": "15",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0.10050251256281408,
+                            "percentileRank": 21.875,
+                            "percentileRankPer90": 71.875,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0.15075376884422112,
+                    "percentileRank": 95.3125,
+                    "percentileRankPer90": 85.9375,
+                    "statFormat": "number",
+                    "statValue": "3",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 7.041,
+                    "percentileRank": 67.1875,
+                    "percentileRankPer90": 67.1875,
+                    "statFormat": "fraction",
+                    "statValue": "7.04",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 20,
+                    "percentileRank": 100,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "20",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 20,
+                    "percentileRank": 100,
+                    "percentileRankPer90": 43.75,
+                    "statFormat": "number",
+                    "statValue": "20",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 100,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "1791",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

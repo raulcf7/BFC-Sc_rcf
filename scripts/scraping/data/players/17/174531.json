@@ -1,0 +1,5165 @@
+{
+    "id": 174531,
+    "name": "Dudu",
+    "birthDate": {
+        "utcTime": "1992-01-07T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2027-12-31T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 10272,
+        "teamName": "Atletico MG",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#101010",
+            "colorAlternate": "#f8f8f8",
+            "colorAway": "#C79C0F",
+            "colorAwayAlternate": "#C79C0F"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Right Midfielder",
+                    "key": "rightmidfielder"
+                },
+                "strPosShort": {
+                    "label": "RM",
+                    "key": "rightmidfielder_short"
+                },
+                "occurences": 1,
+                "position": "72",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Left Midfielder",
+                    "key": "leftmidfielder"
+                },
+                "strPosShort": {
+                    "label": "LM",
+                    "key": "leftmidfielder_short"
+                },
+                "occurences": 1,
+                "position": "78",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Right Winger",
+                    "key": "rightwinger"
+                },
+                "strPosShort": {
+                    "label": "RW",
+                    "key": "rightwinger_short"
+                },
+                "occurences": 2,
+                "position": "83",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.26,
+                    "ratio": 0.26666666666666666
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Attacking Midfielder",
+                    "key": "centerattackingmidfielder"
+                },
+                "strPosShort": {
+                    "label": "AM",
+                    "key": "centerattackingmidfielder_short"
+                },
+                "occurences": 12,
+                "position": "84",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.26,
+                    "ratio": 0.6000000000000001
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Left Winger",
+                    "key": "leftwinger"
+                },
+                "strPosShort": {
+                    "label": "LW",
+                    "key": "leftwinger_short"
+                },
+                "occurences": 12,
+                "position": "88",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.17,
+                    "top": 0.26
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Striker",
+                    "key": "striker"
+                },
+                "strPosShort": {
+                    "label": "ST",
+                    "key": "striker_short"
+                },
+                "occurences": 2,
+                "position": "104",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.1,
+                    "ratio": 0.26666666666666666
+                }
+            }
+        ],
+        "primaryPosition": {
+            "label": "Left Winger",
+            "key": "leftwinger"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Right Winger",
+                "key": "rightwinger"
+            },
+            {
+                "label": "Attacking Midfielder",
+                "key": "centerattackingmidfielder"
+            },
+            {
+                "label": "Striker",
+                "key": "striker"
+            }
+        ]
+    },
+    "injuryInformation": null,
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 165,
+                "key": null,
+                "fallback": "165 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 92,
+                "options": {},
+                "key": null,
+                "fallback": 92
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 33,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "33"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "right",
+                "fallback": "Right"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Brazil"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "BRA"
+            },
+            "countryCode": "BRA"
+        },
+        {
+            "value": {
+                "numberValue": 1530497,
+                "key": null,
+                "fallback": "€1.5M"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1830211200000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2027-12-31T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 10273,
+        "leagueName": "Mineiro",
+        "season": "2025",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 1
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 0
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 7
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 9
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 584
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 6.863333333333333
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 0
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": {
+        "playerTrophies": [
+            {
+                "ccode": "BRA",
+                "teamId": 10283,
+                "teamName": "Palmeiras",
+                "tournaments": [
+                    {
+                        "ccode": "INT",
+                        "leagueId": -1,
+                        "leagueName": "Florida Cup",
+                        "seasonsWon": [
+                            "2020"
+                        ],
+                        "seasonsRunnerUp": []
+                    },
+                    {
+                        "ccode": "INT",
+                        "leagueId": 45,
+                        "leagueName": "Copa Libertadores",
+                        "seasonsWon": [
+                            "2021"
+                        ],
+                        "seasonsRunnerUp": []
+                    },
+                    {
+                        "ccode": "INT",
+                        "leagueId": 491,
+                        "leagueName": "Recopa Sudamericana",
+                        "seasonsWon": [
+                            "2022"
+                        ],
+                        "seasonsRunnerUp": []
+                    },
+                    {
+                        "ccode": "BRA",
+                        "leagueId": -1,
+                        "leagueName": "Supercopa do Brasil",
+                        "seasonsWon": [
+                            "2023"
+                        ],
+                        "seasonsRunnerUp": [
+                            "2024"
+                        ]
+                    },
+                    {
+                        "ccode": "BRA",
+                        "leagueId": 10244,
+                        "leagueName": "Paulista A1",
+                        "seasonsWon": [
+                            "2024",
+                            "2023",
+                            "2022"
+                        ],
+                        "seasonsRunnerUp": [
+                            "2021",
+                            "2018",
+                            "2015"
+                        ]
+                    },
+                    {
+                        "ccode": "BRA",
+                        "leagueId": 9067,
+                        "leagueName": "Cup",
+                        "seasonsWon": [
+                            "2015"
+                        ],
+                        "seasonsRunnerUp": []
+                    },
+                    {
+                        "ccode": "BRA",
+                        "leagueId": 268,
+                        "leagueName": "Serie A",
+                        "seasonsWon": [
+                            "2023",
+                            "2022",
+                            "2018",
+                            "2016"
+                        ],
+                        "seasonsRunnerUp": [
+                            "2024",
+                            "2017"
+                        ]
+                    }
+                ]
+            },
+            {
+                "ccode": "BRA",
+                "teamId": 9781,
+                "teamName": "Cruzeiro",
+                "tournaments": [
+                    {
+                        "ccode": "BRA",
+                        "leagueId": 10273,
+                        "leagueName": "Mineiro",
+                        "seasonsWon": [
+                            "2011",
+                            "2009"
+                        ],
+                        "seasonsRunnerUp": []
+                    }
+                ]
+            },
+            {
+                "ccode": "QAT",
+                "teamId": 203826,
+                "teamName": "Al-Duhail SC",
+                "tournaments": [
+                    {
+                        "ccode": "QAT",
+                        "leagueId": -1,
+                        "leagueName": "Stars League",
+                        "seasonsWon": [
+                            "2019/2020"
+                        ],
+                        "seasonsRunnerUp": [
+                            "2020/2021"
+                        ]
+                    }
+                ]
+            },
+            {
+                "ccode": "INT",
+                "teamId": 5864,
+                "teamName": "Brazil U20",
+                "tournaments": [
+                    {
+                        "ccode": "INT",
+                        "leagueId": -1,
+                        "leagueName": "FIFA U20 World Cup",
+                        "seasonsWon": [
+                            "2011 Colombia"
+                        ],
+                        "seasonsRunnerUp": []
+                    }
+                ]
+            }
+        ],
+        "coachTrophies": []
+    },
+    "recentMatches": [
+        {
+            "teamId": 10272,
+            "teamName": "Atletico MG",
+            "opponentTeamId": 10276,
+            "opponentTeamName": "Vasco da Gama",
+            "isHomeTeam": true,
+            "id": 4732830,
+            "matchDate": {
+                "utcTime": "2025-12-07T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/atletico-mg-vs-vasco-da-gama/3hp9hq#4732830",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 5,
+            "awayScore": 0,
+            "minutesPlayed": 78,
+            "goals": 2,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10272,
+            "teamName": "Atletico MG",
+            "opponentTeamId": 10283,
+            "opponentTeamName": "Palmeiras",
+            "isHomeTeam": true,
+            "id": 4732790,
+            "matchDate": {
+                "utcTime": "2025-12-04T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/atletico-mg-vs-palmeiras/3hsci5#4732790",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10272,
+            "teamName": "Atletico MG",
+            "opponentTeamId": 8287,
+            "opponentTeamName": "Fortaleza",
+            "isHomeTeam": false,
+            "id": 4732803,
+            "matchDate": {
+                "utcTime": "2025-11-30T22:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fortaleza-vs-atletico-mg/2ujlzz#4732803",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10272,
+            "teamName": "Atletico MG",
+            "opponentTeamId": 9770,
+            "opponentTeamName": "Flamengo",
+            "isHomeTeam": true,
+            "id": 4732810,
+            "matchDate": {
+                "utcTime": "2025-11-26T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/flamengo-vs-atletico-mg/3bl535#4732810",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 67,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10272,
+            "teamName": "Atletico MG",
+            "opponentTeamId": 10082,
+            "opponentTeamName": "Lanus",
+            "isHomeTeam": false,
+            "id": 4892782,
+            "matchDate": {
+                "utcTime": "2025-11-22T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/lanus-vs-atletico-mg/3fc82r#4892782",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana Final Stage",
+            "stage": "final",
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 94,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10272,
+            "teamName": "Atletico MG",
+            "opponentTeamId": 109705,
+            "opponentTeamName": "Red Bull Bragantino",
+            "isHomeTeam": false,
+            "id": 4732819,
+            "matchDate": {
+                "utcTime": "2025-11-16T23:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/atletico-mg-vs-red-bull-bragantino/3b15h2e#4732819",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 80,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10272,
+            "teamName": "Atletico MG",
+            "opponentTeamId": 8287,
+            "opponentTeamName": "Fortaleza",
+            "isHomeTeam": true,
+            "id": 4732630,
+            "matchDate": {
+                "utcTime": "2025-11-13T00:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fortaleza-vs-atletico-mg/2ujlzz#4732630",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 3,
+            "minutesPlayed": 86,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10272,
+            "teamName": "Atletico MG",
+            "opponentTeamId": 6305,
+            "opponentTeamName": "Sport Recife",
+            "isHomeTeam": false,
+            "id": 4732784,
+            "matchDate": {
+                "utcTime": "2025-11-08T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sport-recife-vs-atletico-mg/29t8le#4732784",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 4,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10272,
+            "teamName": "Atletico MG",
+            "opponentTeamId": 7877,
+            "opponentTeamName": "Bahia",
+            "isHomeTeam": true,
+            "id": 4732770,
+            "matchDate": {
+                "utcTime": "2025-11-06T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/bahia-vs-atletico-mg/2q2b38#4732770",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 75,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10272,
+            "teamName": "Atletico MG",
+            "opponentTeamId": 8702,
+            "opponentTeamName": "Internacional",
+            "isHomeTeam": false,
+            "id": 4732761,
+            "matchDate": {
+                "utcTime": "2025-11-02T22:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/internacional-vs-atletico-mg/2z6jtb#4732761",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 20,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10272,
+            "teamName": "Atletico MG",
+            "opponentTeamId": 192875,
+            "opponentTeamName": "Independiente del Valle",
+            "isHomeTeam": true,
+            "id": 4892780,
+            "matchDate": {
+                "utcTime": "2025-10-29T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/atletico-mg-vs-independiente-del-valle/9h9c2y5#4892780",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana Final Stage",
+            "stage": "1/2",
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 75,
+            "goals": 0,
+            "assists": 2,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.7",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 10272,
+            "teamName": "Atletico MG",
+            "opponentTeamId": 172341,
+            "opponentTeamName": "Ceara",
+            "isHomeTeam": true,
+            "id": 4732750,
+            "matchDate": {
+                "utcTime": "2025-10-25T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/atletico-mg-vs-ceara/7nra29o#4732750",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 64,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10272,
+            "teamName": "Atletico MG",
+            "opponentTeamId": 192875,
+            "opponentTeamName": "Independiente del Valle",
+            "isHomeTeam": false,
+            "id": 4892781,
+            "matchDate": {
+                "utcTime": "2025-10-22T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/atletico-mg-vs-independiente-del-valle/9h9c2y5#4892781",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana Final Stage",
+            "stage": "1/2",
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 28,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10272,
+            "teamName": "Atletico MG",
+            "opponentTeamId": 9808,
+            "opponentTeamName": "Corinthians",
+            "isHomeTeam": false,
+            "id": 4732848,
+            "matchDate": {
+                "utcTime": "2025-10-18T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/corinthians-vs-atletico-mg/3c1hc8#4732848",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 24,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10272,
+            "teamName": "Atletico MG",
+            "opponentTeamId": 9781,
+            "opponentTeamName": "Cruzeiro",
+            "isHomeTeam": true,
+            "id": 4732740,
+            "matchDate": {
+                "utcTime": "2025-10-16T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/cruzeiro-vs-atletico-mg/3bpv98#4732740",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 69,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10272,
+            "teamName": "Atletico MG",
+            "opponentTeamId": 6305,
+            "opponentTeamName": "Sport Recife",
+            "isHomeTeam": true,
+            "id": 4732610,
+            "matchDate": {
+                "utcTime": "2025-10-09T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sport-recife-vs-atletico-mg/29t8le#4732610",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 59,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10272,
+            "teamName": "Atletico MG",
+            "opponentTeamId": 9863,
+            "opponentTeamName": "Fluminense",
+            "isHomeTeam": false,
+            "id": 4732725,
+            "matchDate": {
+                "utcTime": "2025-10-04T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-atletico-mg/3cp6qb#4732725",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10272,
+            "teamName": "Atletico MG",
+            "opponentTeamId": 10274,
+            "opponentTeamName": "Juventude",
+            "isHomeTeam": true,
+            "id": 4732841,
+            "matchDate": {
+                "utcTime": "2025-10-01T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/atletico-mg-vs-juventude/3hods5#4732841",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 11,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10272,
+            "teamName": "Atletico MG",
+            "opponentTeamId": 163782,
+            "opponentTeamName": "Mirassol",
+            "isHomeTeam": true,
+            "id": 4732720,
+            "matchDate": {
+                "utcTime": "2025-09-28T02:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/atletico-mg-vs-mirassol/6yiio7f#4732720",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10272,
+            "teamName": "Atletico MG",
+            "opponentTeamId": 5983,
+            "opponentTeamName": "Bolivar",
+            "isHomeTeam": true,
+            "id": 4892772,
+            "matchDate": {
+                "utcTime": "2025-09-25T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/bolivar-vs-atletico-mg/26nxjz#4892772",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana Final Stage",
+            "stage": "1/4",
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10272,
+            "teamName": "Atletico MG",
+            "opponentTeamId": 8517,
+            "opponentTeamName": "Botafogo RJ",
+            "isHomeTeam": false,
+            "id": 4732706,
+            "matchDate": {
+                "utcTime": "2025-09-20T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/botafogo-rj-vs-atletico-mg/2x3obo#4732706",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10272,
+            "teamName": "Atletico MG",
+            "opponentTeamId": 5983,
+            "opponentTeamName": "Bolivar",
+            "isHomeTeam": false,
+            "id": 4892773,
+            "matchDate": {
+                "utcTime": "2025-09-18T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/bolivar-vs-atletico-mg/26nxjz#4892773",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana Final Stage",
+            "stage": "1/4",
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10272,
+            "teamName": "Atletico MG",
+            "opponentTeamId": 8514,
+            "opponentTeamName": "Santos FC",
+            "isHomeTeam": true,
+            "id": 4732700,
+            "matchDate": {
+                "utcTime": "2025-09-14T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/santos-fc-vs-atletico-mg/2x2gtx#4732700",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 1,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10272,
+            "teamName": "Atletico MG",
+            "opponentTeamId": 9781,
+            "opponentTeamName": "Cruzeiro",
+            "isHomeTeam": false,
+            "id": 4926087,
+            "matchDate": {
+                "utcTime": "2025-09-12T00:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/cruzeiro-vs-atletico-mg/3bpv98#4926087",
+            "leagueId": 9067,
+            "leagueName": "Cup",
+            "stage": "1/4",
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10272,
+            "teamName": "Atletico MG",
+            "opponentTeamId": 7733,
+            "opponentTeamName": "Vitoria",
+            "isHomeTeam": false,
+            "id": 4732692,
+            "matchDate": {
+                "utcTime": "2025-08-31T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/vitoria-vs-atletico-mg/2oiid8#4732692",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 59,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10272,
+            "teamName": "Atletico MG",
+            "opponentTeamId": 9781,
+            "opponentTeamName": "Cruzeiro",
+            "isHomeTeam": true,
+            "id": 4926083,
+            "matchDate": {
+                "utcTime": "2025-08-28T00:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/cruzeiro-vs-atletico-mg/3bpv98#4926083",
+            "leagueId": 9067,
+            "leagueName": "Cup",
+            "stage": "1/4",
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 62,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10272,
+            "teamName": "Atletico MG",
+            "opponentTeamId": 10227,
+            "opponentTeamName": "Godoy Cruz",
+            "isHomeTeam": true,
+            "id": 4892676,
+            "matchDate": {
+                "utcTime": "2025-08-15T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/godoy-cruz-vs-atletico-mg/3h3pi6#4892676",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana Final Stage",
+            "stage": "1/8",
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 36,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10272,
+            "teamName": "Atletico MG",
+            "opponentTeamId": 9770,
+            "opponentTeamName": "Flamengo",
+            "isHomeTeam": true,
+            "id": 4799841,
+            "matchDate": {
+                "utcTime": "2025-08-07T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/flamengo-vs-atletico-mg/3bl535#4799841",
+            "leagueId": 9067,
+            "leagueName": "Cup",
+            "stage": "1/8",
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 17,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10272,
+            "teamName": "Atletico MG",
+            "opponentTeamId": 9770,
+            "opponentTeamName": "Flamengo",
+            "isHomeTeam": false,
+            "id": 4799840,
+            "matchDate": {
+                "utcTime": "2025-08-01T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/flamengo-vs-atletico-mg/3bl535#4799840",
+            "leagueId": 9067,
+            "leagueName": "Cup",
+            "stage": "1/8",
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10272,
+            "teamName": "Atletico MG",
+            "opponentTeamId": 4401,
+            "opponentTeamName": "Bucaramanga",
+            "isHomeTeam": true,
+            "id": 4798246,
+            "matchDate": {
+                "utcTime": "2025-07-25T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/bucaramanga-vs-atletico-mg/1s3j56#4798246",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana Final Stage",
+            "stage": "1/16",
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 61,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10272,
+            "teamName": "Atletico MG",
+            "opponentTeamId": 4401,
+            "opponentTeamName": "Bucaramanga",
+            "isHomeTeam": false,
+            "id": 4798238,
+            "matchDate": {
+                "utcTime": "2025-07-18T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/bucaramanga-vs-atletico-mg/1s3j56#4798238",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana Final Stage",
+            "stage": "1/16",
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 63,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10272,
+            "teamName": "Atletico MG",
+            "opponentTeamId": 7877,
+            "opponentTeamName": "Bahia",
+            "isHomeTeam": false,
+            "id": 4732602,
+            "matchDate": {
+                "utcTime": "2025-07-13T02:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/bahia-vs-atletico-mg/2q2b38#4732602",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 62,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10272,
+            "teamName": "Atletico MG",
+            "opponentTeamId": 8702,
+            "opponentTeamName": "Internacional",
+            "isHomeTeam": true,
+            "id": 4732590,
+            "matchDate": {
+                "utcTime": "2025-06-13T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/internacional-vs-atletico-mg/2z6jtb#4732590",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 77,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9781,
+            "teamName": "Cruzeiro",
+            "opponentTeamId": 6455,
+            "opponentTeamName": "Palestino",
+            "isHomeTeam": false,
+            "id": 4757341,
+            "matchDate": {
+                "utcTime": "2025-04-25T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/palestino-vs-cruzeiro/26heb7#4757341",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana Grp. E",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 63,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9781,
+            "teamName": "Cruzeiro",
+            "opponentTeamId": 109705,
+            "opponentTeamName": "Red Bull Bragantino",
+            "isHomeTeam": false,
+            "id": 4732519,
+            "matchDate": {
+                "utcTime": "2025-04-21T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/cruzeiro-vs-red-bull-bragantino/3a23aja#4732519",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 20,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9781,
+            "teamName": "Cruzeiro",
+            "opponentTeamId": 7877,
+            "opponentTeamName": "Bahia",
+            "isHomeTeam": true,
+            "id": 4732510,
+            "matchDate": {
+                "utcTime": "2025-04-18T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/bahia-vs-cruzeiro/2ktxhg#4732510",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 11,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9781,
+            "teamName": "Cruzeiro",
+            "opponentTeamId": 10277,
+            "opponentTeamName": "Sao Paulo",
+            "isHomeTeam": false,
+            "id": 4732498,
+            "matchDate": {
+                "utcTime": "2025-04-13T22:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/cruzeiro-vs-sao-paulo/3bs0ms#4732498",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 24,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9781,
+            "teamName": "Cruzeiro",
+            "opponentTeamId": 304929,
+            "opponentTeamName": "Mushuc Runa",
+            "isHomeTeam": true,
+            "id": 4757339,
+            "matchDate": {
+                "utcTime": "2025-04-10T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/cruzeiro-vs-mushuc-runa/mqzqlaq#4757339",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana Grp. E",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 82,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9781,
+            "teamName": "Cruzeiro",
+            "opponentTeamId": 8702,
+            "opponentTeamName": "Internacional",
+            "isHomeTeam": false,
+            "id": 4732491,
+            "matchDate": {
+                "utcTime": "2025-04-06T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/internacional-vs-cruzeiro/2tph0j#4732491",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 76,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9781,
+            "teamName": "Cruzeiro",
+            "opponentTeamId": 10096,
+            "opponentTeamName": "Union",
+            "isHomeTeam": false,
+            "id": 4757338,
+            "matchDate": {
+                "utcTime": "2025-04-02T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/cruzeiro-vs-union/39mjw4#4757338",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana Grp. E",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 25,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9781,
+            "teamName": "Cruzeiro",
+            "opponentTeamId": 163782,
+            "opponentTeamName": "Mirassol",
+            "isHomeTeam": true,
+            "id": 4732480,
+            "matchDate": {
+                "utcTime": "2025-03-29T22:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/cruzeiro-vs-mirassol/6x3m8fz#4732480",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 83,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9781,
+            "teamName": "Cruzeiro",
+            "opponentTeamId": 1757,
+            "opponentTeamName": "America MG",
+            "isHomeTeam": false,
+            "id": 4731934,
+            "matchDate": {
+                "utcTime": "2025-02-22T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/america-mg-vs-cruzeiro/13n04g#4731934",
+            "leagueId": 10273,
+            "leagueName": "Mineiro Playoff",
+            "stage": "1/2",
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 80,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9781,
+            "teamName": "Cruzeiro",
+            "opponentTeamId": 1757,
+            "opponentTeamName": "America MG",
+            "isHomeTeam": true,
+            "id": 4731932,
+            "matchDate": {
+                "utcTime": "2025-02-16T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/america-mg-vs-cruzeiro/13n04g#4731932",
+            "leagueId": 10273,
+            "leagueName": "Mineiro Playoff",
+            "stage": "1/2",
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 76,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9781,
+            "teamName": "Cruzeiro",
+            "opponentTeamId": 197805,
+            "opponentTeamName": "Democrata GV",
+            "isHomeTeam": false,
+            "id": 4686535,
+            "matchDate": {
+                "utcTime": "2025-02-12T23:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/cruzeiro-vs-democrata-gv/9wbzfc8#4686535",
+            "leagueId": 10273,
+            "leagueName": "Mineiro",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 33,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9781,
+            "teamName": "Cruzeiro",
+            "opponentTeamId": 10272,
+            "opponentTeamName": "Atletico MG",
+            "isHomeTeam": true,
+            "id": 4686532,
+            "matchDate": {
+                "utcTime": "2025-02-09T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/cruzeiro-vs-atletico-mg/3bpv98#4686532",
+            "leagueId": 10273,
+            "leagueName": "Mineiro",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 77,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9781,
+            "teamName": "Cruzeiro",
+            "opponentTeamId": 1757,
+            "opponentTeamName": "America MG",
+            "isHomeTeam": false,
+            "id": 4686525,
+            "matchDate": {
+                "utcTime": "2025-02-06T02:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/america-mg-vs-cruzeiro/13n04g#4686525",
+            "leagueId": 10273,
+            "leagueName": "Mineiro",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 68,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9781,
+            "teamName": "Cruzeiro",
+            "opponentTeamId": 197808,
+            "opponentTeamName": "Uberlandia",
+            "isHomeTeam": true,
+            "id": 4686520,
+            "matchDate": {
+                "utcTime": "2025-02-02T22:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/cruzeiro-vs-uberlandia/9wccrv8#4686520",
+            "leagueId": 10273,
+            "leagueName": "Mineiro",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 45,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9781,
+            "teamName": "Cruzeiro",
+            "opponentTeamId": 1593280,
+            "opponentTeamName": "Itabirito",
+            "isHomeTeam": false,
+            "id": 4686515,
+            "matchDate": {
+                "utcTime": "2025-01-30T23:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/cruzeiro-vs-itabirito/ge9y4m7g#4686515",
+            "leagueId": 10273,
+            "leagueName": "Mineiro",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 4,
+            "minutesPlayed": 74,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9781,
+            "teamName": "Cruzeiro",
+            "opponentTeamId": 104815,
+            "opponentTeamName": "Betim EC",
+            "isHomeTeam": true,
+            "id": 4686507,
+            "matchDate": {
+                "utcTime": "2025-01-25T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/cruzeiro-vs-betim-ec/30lc7m7#4686507",
+            "leagueId": 10273,
+            "leagueName": "Mineiro",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 67,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9781,
+            "teamName": "Cruzeiro",
+            "opponentTeamId": 1221604,
+            "opponentTeamName": "Athletic Club",
+            "isHomeTeam": false,
+            "id": 4686499,
+            "matchDate": {
+                "utcTime": "2025-01-22T23:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/cruzeiro-vs-athletic-club/9oahzptm#4686499",
+            "leagueId": 10273,
+            "leagueName": "Mineiro",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 64,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 174531,
+                        "teamId": 10272,
+                        "team": "Atletico MG",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        },
+                        "startDate": "2025-05-06T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "26",
+                        "goals": "4",
+                        "assists": "4",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 174531,
+                        "teamId": 9781,
+                        "team": "Cruzeiro",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        },
+                        "startDate": "2025-01-03T00:00:00",
+                        "endDate": "2025-05-06T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "17",
+                        "goals": "2",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 174531,
+                        "teamId": 10283,
+                        "team": "Palmeiras",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        },
+                        "startDate": "2021-05-16T00:00:00",
+                        "endDate": "2024-12-12T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "157",
+                        "goals": "18",
+                        "assists": "22",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 174531,
+                        "teamId": 203826,
+                        "team": "Al-Duhail SC",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2020-08-03T00:00:00",
+                        "endDate": "2021-05-15T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "35",
+                        "goals": "15",
+                        "assists": "17",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 174531,
+                        "teamId": 10283,
+                        "team": "Palmeiras",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2015-01-12T00:00:00",
+                        "endDate": "2020-07-20T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "295",
+                        "goals": "70",
+                        "assists": "73",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 174531,
+                        "teamId": 8688,
+                        "team": "Dynamo Kyiv",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        },
+                        "startDate": "2015-01-01T00:00:00",
+                        "endDate": "2015-01-10T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 174531,
+                        "teamId": 9769,
+                        "team": "Gremio",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2014-02-12T00:00:00",
+                        "endDate": "2014-12-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "53",
+                        "goals": "8",
+                        "assists": "5",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 174531,
+                        "teamId": 8688,
+                        "team": "Dynamo Kyiv",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2011-09-01T00:00:00",
+                        "endDate": "2014-02-11T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "32",
+                        "goals": "4",
+                        "assists": "4",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 174531,
+                        "teamId": 9781,
+                        "team": "Cruzeiro",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        },
+                        "startDate": "2010-12-01T00:00:00",
+                        "endDate": "2011-08-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "18",
+                        "goals": "2",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 174531,
+                        "teamId": 9767,
+                        "team": "Coritiba",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2010-05-01T00:00:00",
+                        "endDate": "2010-11-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "21",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 174531,
+                        "teamId": 9781,
+                        "team": "Cruzeiro",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2009-03-15T00:00:00",
+                        "endDate": "2010-05-01T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "7",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025",
+                        "appearances": "26",
+                        "goals": "4",
+                        "assists": "4",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2025",
+                                "tournamentId": 25077,
+                                "goals": "3",
+                                "assists": "2",
+                                "appearances": "18",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9067,
+                                "leagueName": "Cup",
+                                "seasonName": "2025",
+                                "tournamentId": 25050,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "6.1"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 299,
+                                "leagueName": "Copa Sudamericana",
+                                "seasonName": "2025",
+                                "tournamentId": 25492,
+                                "goals": "1",
+                                "assists": "2",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": "7.1"
+                                }
+                            }
+                        ],
+                        "teamId": 10272,
+                        "team": "Atletico MG",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2025",
+                        "appearances": "17",
+                        "goals": "2",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.9"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2025",
+                                "tournamentId": 25077,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10273,
+                                "leagueName": "Mineiro",
+                                "seasonName": "2025",
+                                "tournamentId": 24448,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "9",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 299,
+                                "leagueName": "Copa Sudamericana",
+                                "seasonName": "2025",
+                                "tournamentId": 25492,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "7.1"
+                                }
+                            }
+                        ],
+                        "teamId": 9781,
+                        "team": "Cruzeiro",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2024",
+                        "appearances": "19",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2024",
+                                "tournamentId": 22978,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "18",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9067,
+                                "leagueName": "Cup",
+                                "seasonName": "2024",
+                                "tournamentId": 22863,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 10283,
+                        "team": "Palmeiras",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2023",
+                        "appearances": "42",
+                        "goals": "3",
+                        "assists": "7",
+                        "rating": {
+                            "rating": "7.2"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2023",
+                                "tournamentId": 18982,
+                                "goals": "3",
+                                "assists": "3",
+                                "appearances": "14",
+                                "rating": {
+                                    "rating": "7.6"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10244,
+                                "leagueName": "Paulista A1",
+                                "seasonName": "2023",
+                                "tournamentId": 18672,
+                                "goals": "0",
+                                "assists": "2",
+                                "appearances": "14",
+                                "rating": {
+                                    "rating": "7.2"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9067,
+                                "leagueName": "Cup",
+                                "seasonName": "2023",
+                                "tournamentId": 18819,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 45,
+                                "leagueName": "Copa Libertadores",
+                                "seasonName": "2023",
+                                "tournamentId": 18580,
+                                "goals": "0",
+                                "assists": "2",
+                                "appearances": "8",
+                                "rating": {
+                                    "rating": "7.2"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Supercopa do Brasil",
+                                "seasonName": "2023",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 10283,
+                        "team": "Palmeiras",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2022",
+                        "appearances": "66",
+                        "goals": "10",
+                        "assists": "12",
+                        "rating": {
+                            "rating": "7.4"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2022",
+                                "tournamentId": 17409,
+                                "goals": "7",
+                                "assists": "8",
+                                "appearances": "38",
+                                "rating": {
+                                    "rating": "7.4"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10244,
+                                "leagueName": "Paulista A1",
+                                "seasonName": "2022",
+                                "tournamentId": 17384,
+                                "goals": "2",
+                                "assists": "1",
+                                "appearances": "12",
+                                "rating": {
+                                    "rating": "7.4"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9067,
+                                "leagueName": "Cup",
+                                "seasonName": "2022",
+                                "tournamentId": 17319,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": "7.3"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 45,
+                                "leagueName": "Copa Libertadores",
+                                "seasonName": "2022",
+                                "tournamentId": 17180,
+                                "goals": "1",
+                                "assists": "3",
+                                "appearances": "10",
+                                "rating": {
+                                    "rating": "7.4"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 491,
+                                "leagueName": "Recopa Sudamericana",
+                                "seasonName": "2022",
+                                "tournamentId": 17162,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "7.5"
+                                }
+                            }
+                        ],
+                        "teamId": 10283,
+                        "team": "Palmeiras",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2021",
+                        "appearances": "30",
+                        "goals": "5",
+                        "assists": "3",
+                        "rating": {
+                            "rating": "7.2"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2021",
+                                "tournamentId": 16201,
+                                "goals": "2",
+                                "assists": "2",
+                                "appearances": "21",
+                                "rating": {
+                                    "rating": "7.2"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 45,
+                                "leagueName": "Copa Libertadores",
+                                "seasonName": "2021",
+                                "tournamentId": 16073,
+                                "goals": "2",
+                                "assists": "0",
+                                "appearances": "7",
+                                "rating": {
+                                    "rating": "7.1"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 78,
+                                "leagueName": "FIFA Club World Cup",
+                                "seasonName": "2021",
+                                "tournamentId": 17092,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "7.3"
+                                }
+                            }
+                        ],
+                        "teamId": 10283,
+                        "team": "Palmeiras",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2020/2021",
+                        "appearances": "35",
+                        "goals": "15",
+                        "assists": "17",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 535,
+                                "leagueName": "Qatar Stars League",
+                                "seasonName": "2020/2021",
+                                "tournamentId": -1,
+                                "goals": "14",
+                                "assists": "10",
+                                "appearances": "22",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 11017,
+                                "leagueName": "QSL Cup",
+                                "seasonName": "2020/2021",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 11018,
+                                "leagueName": "Emir Cup",
+                                "seasonName": "2021",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "3",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 11016,
+                                "leagueName": "Qatar Cup",
+                                "seasonName": "2021",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "2",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 525,
+                                "leagueName": "AFC Champions League Elite",
+                                "seasonName": "2020",
+                                "tournamentId": 14825,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 78,
+                                "leagueName": "FIFA Club World Cup",
+                                "seasonName": "2020",
+                                "tournamentId": 15855,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "7.8"
+                                }
+                            }
+                        ],
+                        "teamId": 203826,
+                        "team": "Al-Duhail SC",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2020",
+                        "appearances": "10",
+                        "goals": "2",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "7.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10244,
+                                "leagueName": "Paulista A1",
+                                "seasonName": "2020",
+                                "tournamentId": -1,
+                                "goals": "2",
+                                "assists": "1",
+                                "appearances": "8",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 45,
+                                "leagueName": "Copa Libertadores",
+                                "seasonName": "2020",
+                                "tournamentId": 14833,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "7.5"
+                                }
+                            }
+                        ],
+                        "teamId": 10283,
+                        "team": "Palmeiras",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2019",
+                        "appearances": "64",
+                        "goals": "13",
+                        "assists": "17",
+                        "rating": {
+                            "rating": "7.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2019",
+                                "tournamentId": 13680,
+                                "goals": "9",
+                                "assists": "11",
+                                "appearances": "36",
+                                "rating": {
+                                    "rating": "7.5"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10244,
+                                "leagueName": "Paulista A1",
+                                "seasonName": "2019",
+                                "tournamentId": -1,
+                                "goals": "2",
+                                "assists": "2",
+                                "appearances": "14",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9067,
+                                "leagueName": "Cup",
+                                "seasonName": "2019",
+                                "tournamentId": 13450,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 45,
+                                "leagueName": "Copa Libertadores",
+                                "seasonName": "2019",
+                                "tournamentId": 13462,
+                                "goals": "2",
+                                "assists": "3",
+                                "appearances": "10",
+                                "rating": {
+                                    "rating": "7.4"
+                                }
+                            }
+                        ],
+                        "teamId": 10283,
+                        "team": "Palmeiras",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2018",
+                        "appearances": "64",
+                        "goals": "14",
+                        "assists": "18",
+                        "rating": {
+                            "rating": "7.7"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2018",
+                                "tournamentId": 12515,
+                                "goals": "7",
+                                "assists": "14",
+                                "appearances": "31",
+                                "rating": {
+                                    "rating": "7.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10244,
+                                "leagueName": "Paulista A1",
+                                "seasonName": "2018",
+                                "tournamentId": 17385,
+                                "goals": "4",
+                                "assists": "2",
+                                "appearances": "17",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9067,
+                                "leagueName": "Cup",
+                                "seasonName": "2018",
+                                "tournamentId": 12345,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 45,
+                                "leagueName": "Copa Libertadores",
+                                "seasonName": "2018",
+                                "tournamentId": 12373,
+                                "goals": "2",
+                                "assists": "1",
+                                "appearances": "11",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 10283,
+                        "team": "Palmeiras",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2017",
+                        "appearances": "51",
+                        "goals": "16",
+                        "assists": "11",
+                        "rating": {
+                            "rating": "7.6"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2017",
+                                "tournamentId": 11289,
+                                "goals": "9",
+                                "assists": "5",
+                                "appearances": "26",
+                                "rating": {
+                                    "rating": "7.6"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10244,
+                                "leagueName": "Paulista A1",
+                                "seasonName": "2017",
+                                "tournamentId": -1,
+                                "goals": "4",
+                                "assists": "5",
+                                "appearances": "14",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9067,
+                                "leagueName": "Cup",
+                                "seasonName": "2017",
+                                "tournamentId": 11104,
+                                "goals": "2",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 45,
+                                "leagueName": "Copa Libertadores",
+                                "seasonName": "2017",
+                                "tournamentId": 11119,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "7",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 10283,
+                        "team": "Palmeiras",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2016",
+                        "appearances": "51",
+                        "goals": "9",
+                        "assists": "12",
+                        "rating": {
+                            "rating": "5.9"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2016",
+                                "tournamentId": 10271,
+                                "goals": "6",
+                                "assists": "10",
+                                "appearances": "33",
+                                "rating": {
+                                    "rating": "5.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10244,
+                                "leagueName": "Paulista A1",
+                                "seasonName": "2016",
+                                "tournamentId": -1,
+                                "goals": "3",
+                                "assists": "0",
+                                "appearances": "12",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9067,
+                                "leagueName": "Cup",
+                                "seasonName": "2016",
+                                "tournamentId": 10136,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 45,
+                                "leagueName": "Copa Libertadores",
+                                "seasonName": "2016",
+                                "tournamentId": 10089,
+                                "goals": "0",
+                                "assists": "2",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 10283,
+                        "team": "Palmeiras",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2015",
+                        "appearances": "55",
+                        "goals": "16",
+                        "assists": "13",
+                        "rating": {
+                            "rating": "6.2"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2015",
+                                "tournamentId": 9339,
+                                "goals": "10",
+                                "assists": "7",
+                                "appearances": "28",
+                                "rating": {
+                                    "rating": "6.2"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10244,
+                                "leagueName": "Paulista A1",
+                                "seasonName": "2015",
+                                "tournamentId": -1,
+                                "goals": "3",
+                                "assists": "4",
+                                "appearances": "16",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9067,
+                                "leagueName": "Cup",
+                                "seasonName": "2015",
+                                "tournamentId": 9291,
+                                "goals": "3",
+                                "assists": "2",
+                                "appearances": "11",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 10283,
+                        "team": "Palmeiras",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2014",
+                        "appearances": "53",
+                        "goals": "8",
+                        "assists": "5",
+                        "rating": {
+                            "rating": "7.2"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2014",
+                                "tournamentId": 8378,
+                                "goals": "3",
+                                "assists": "5",
+                                "appearances": "35",
+                                "rating": {
+                                    "rating": "7.2"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10274,
+                                "leagueName": "Gaúcho",
+                                "seasonName": "2014",
+                                "tournamentId": -1,
+                                "goals": "3",
+                                "assists": "undefined",
+                                "appearances": "10",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9067,
+                                "leagueName": "Cup",
+                                "seasonName": "2014",
+                                "tournamentId": 8528,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 45,
+                                "leagueName": "Copa Libertadores",
+                                "seasonName": "2014",
+                                "tournamentId": 8241,
+                                "goals": "2",
+                                "assists": "0",
+                                "appearances": "7",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9769,
+                        "team": "Gremio",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2013/2014",
+                        "appearances": "11",
+                        "goals": "1",
+                        "assists": "1",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 441,
+                                "leagueName": "Premier League",
+                                "seasonName": "2013/2014",
+                                "tournamentId": 7770,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "7",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 442,
+                                "leagueName": "Cup",
+                                "seasonName": "2013/2014",
+                                "tournamentId": 8130,
+                                "goals": "1",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 73,
+                                "leagueName": "Europa League",
+                                "seasonName": "2013/2014",
+                                "tournamentId": 7780,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8688,
+                        "team": "Dynamo Kyiv",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2012/2013",
+                        "appearances": "15",
+                        "goals": "1",
+                        "assists": "3",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 441,
+                                "leagueName": "Premier League",
+                                "seasonName": "2012/2013",
+                                "tournamentId": 6911,
+                                "goals": "1",
+                                "assists": "3",
+                                "appearances": "13",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 42,
+                                "leagueName": "Champions League",
+                                "seasonName": "2012/2013",
+                                "tournamentId": 6981,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8688,
+                        "team": "Dynamo Kyiv",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2011/2012",
+                        "appearances": "6",
+                        "goals": "2",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 441,
+                                "leagueName": "Premier League",
+                                "seasonName": "2011/2012",
+                                "tournamentId": 6113,
+                                "goals": "1",
+                                "assists": "undefined",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 442,
+                                "leagueName": "Cup",
+                                "seasonName": "2011/2012",
+                                "tournamentId": 6492,
+                                "goals": "1",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 73,
+                                "leagueName": "Europa League",
+                                "seasonName": "2011/2012",
+                                "tournamentId": 6132,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8688,
+                        "team": "Dynamo Kyiv",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2011",
+                        "appearances": "18",
+                        "goals": "2",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2011",
+                                "tournamentId": 5989,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10273,
+                                "leagueName": "Mineiro",
+                                "seasonName": "2011",
+                                "tournamentId": -1,
+                                "goals": "2",
+                                "assists": "undefined",
+                                "appearances": "8",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 45,
+                                "leagueName": "Copa Libertadores",
+                                "seasonName": "2011",
+                                "tournamentId": 5818,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9781,
+                        "team": "Cruzeiro",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2010",
+                        "appearances": "21",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 8814,
+                                "leagueName": "Serie B",
+                                "seasonName": "2010",
+                                "tournamentId": 5128,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "21",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9767,
+                        "team": "Coritiba",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2010",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10273,
+                                "leagueName": "Mineiro",
+                                "seasonName": "2010",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9781,
+                        "team": "Cruzeiro",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2009",
+                        "appearances": "6",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2009",
+                                "tournamentId": 4260,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9781,
+                        "team": "Cruzeiro",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            },
+            "national team": {
+                "teamEntries": [
+                    {
+                        "participantId": 174531,
+                        "teamId": 8256,
+                        "team": "Brazil",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2011-11-01T00:00:00",
+                        "endDate": "2017-05-19T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "3",
+                        "goals": "1",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 174531,
+                        "teamId": 5864,
+                        "team": "Brazil U20",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2011-07-01T00:00:00",
+                        "endDate": "2013-01-01T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "7",
+                        "goals": "3",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2017",
+                        "appearances": "1",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2017",
+                                "tournamentId": 10882,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8256,
+                        "team": "Brazil",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2011",
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": true,
+                                "leagueId": 114,
+                                "leagueName": "Friendlies",
+                                "seasonName": "2011",
+                                "tournamentId": 5834,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8256,
+                        "team": "Brazil",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2011",
+                        "appearances": "7",
+                        "goals": "3",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "FIFA U20 World Cup",
+                                "seasonName": "2011",
+                                "tournamentId": -1,
+                                "goals": "3",
+                                "assists": "undefined",
+                                "appearances": "7",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5864,
+                        "team": "Brazil U20",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_att_mid_wingers",
+        "title": "Stats compared to other attacking midfielders/wingers",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.72
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.16
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.04
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.52
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.2
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.12
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "dudu",
+        "pageurl": "/players/174531/dudu",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Dudu?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Dudu is 33 years old. Born on Tue Jan 07 1992."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Dudu?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Dudu is 165 cm tall. Or 5 ft 5 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Dudu born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Dudu was born Tue Jan 07 1992 and is now 33 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Dudu's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Dudu's preferred foot is right."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Dudu's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Dudu's transfer value is estimated to be around €1.5M."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Dudu from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Dudu is from Brazil."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Dudu scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Dudu has scored 1 goals in the Mineiro Playoff."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Dudu",
+            "birthDate": "1992-01-07T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/174531/dudu",
+            "nationality": {
+                "@type": "Country",
+                "name": "Brazil"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Atletico MG"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "165"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "69"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Mineiro 2025",
+                    "item": "https://www.fotmob.com/leagues/10273/overview/mineiro-2025"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Atletico MG",
+                    "item": "https://www.fotmob.com/teams/10272/overview/atletico-mg"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Dudu",
+                    "item": "https://www.fotmob.com/leagues/174531/overview/dudu"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025",
+            "tournaments": [
+                {
+                    "name": "Serie A",
+                    "tournamentId": 268,
+                    "entryId": "0-0"
+                },
+                {
+                    "name": "Mineiro",
+                    "tournamentId": 10273,
+                    "entryId": "0-1"
+                },
+                {
+                    "name": "Copa Sudamericana",
+                    "tournamentId": 299,
+                    "entryId": "0-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024",
+            "tournaments": [
+                {
+                    "name": "Serie A",
+                    "tournamentId": 268,
+                    "entryId": "1-0"
+                },
+                {
+                    "name": "Cup",
+                    "tournamentId": 9067,
+                    "entryId": "1-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023",
+            "tournaments": [
+                {
+                    "name": "Serie A",
+                    "tournamentId": 268,
+                    "entryId": "2-0"
+                },
+                {
+                    "name": "Paulista A1",
+                    "tournamentId": 10244,
+                    "entryId": "2-1"
+                },
+                {
+                    "name": "Cup",
+                    "tournamentId": 9067,
+                    "entryId": "2-2"
+                },
+                {
+                    "name": "Copa Libertadores",
+                    "tournamentId": 45,
+                    "entryId": "2-3"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022",
+            "tournaments": [
+                {
+                    "name": "Serie A",
+                    "tournamentId": 268,
+                    "entryId": "3-0"
+                },
+                {
+                    "name": "Paulista A1",
+                    "tournamentId": 10244,
+                    "entryId": "3-1"
+                },
+                {
+                    "name": "Cup",
+                    "tournamentId": 9067,
+                    "entryId": "3-2"
+                },
+                {
+                    "name": "Copa Libertadores",
+                    "tournamentId": 45,
+                    "entryId": "3-3"
+                },
+                {
+                    "name": "Recopa Sudamericana",
+                    "tournamentId": 491,
+                    "entryId": "3-4"
+                }
+            ]
+        },
+        {
+            "seasonName": "2021",
+            "tournaments": [
+                {
+                    "name": "Serie A",
+                    "tournamentId": 268,
+                    "entryId": "4-0"
+                },
+                {
+                    "name": "Copa Libertadores",
+                    "tournamentId": 45,
+                    "entryId": "4-1"
+                },
+                {
+                    "name": "FIFA Club World Cup",
+                    "tournamentId": 78,
+                    "entryId": "4-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2020/2021",
+            "tournaments": [
+                {
+                    "name": "Qatar Stars League",
+                    "tournamentId": 535,
+                    "entryId": "5-0"
+                },
+                {
+                    "name": "Copa Libertadores",
+                    "tournamentId": 45,
+                    "entryId": "5-1"
+                },
+                {
+                    "name": "FIFA Club World Cup",
+                    "tournamentId": 78,
+                    "entryId": "5-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2019",
+            "tournaments": [
+                {
+                    "name": "Serie A",
+                    "tournamentId": 268,
+                    "entryId": "6-0"
+                },
+                {
+                    "name": "Copa Libertadores",
+                    "tournamentId": 45,
+                    "entryId": "6-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2018",
+            "tournaments": [
+                {
+                    "name": "Serie A",
+                    "tournamentId": 268,
+                    "entryId": "7-0"
+                },
+                {
+                    "name": "Copa Libertadores",
+                    "tournamentId": 45,
+                    "entryId": "7-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2017",
+            "tournaments": [
+                {
+                    "name": "Serie A",
+                    "tournamentId": 268,
+                    "entryId": "8-0"
+                },
+                {
+                    "name": "Copa Libertadores",
+                    "tournamentId": 45,
+                    "entryId": "8-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2016",
+            "tournaments": [
+                {
+                    "name": "Serie A",
+                    "tournamentId": 268,
+                    "entryId": "9-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2012/2013",
+            "tournaments": [
+                {
+                    "name": "Champions League",
+                    "tournamentId": 42,
+                    "entryId": "10-0"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2793168877,
+                "playerName": "Dudu",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9781,
+                "playerId": 174531,
+                "x": 98.8245614033,
+                "y": 36.5925,
+                "min": 14,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 32.0175,
+                "goalCrossedZ": 0.2054736832,
+                "expectedGoals": 0.56330406665802,
+                "expectedGoalsOnTarget": 0.899673819541931,
+                "onGoalShot": {
+                    "x": 1.5244708994709,
+                    "y": 0.0543581172486773,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9781,
+                "awayTeamId": 163782,
+                "homeTeamName": "Cruzeiro",
+                "awayTeamName": "Mirassol",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4732480,
+                "matchDate": "2025-03-29T21:30:00Z",
+                "teamColor": "#294492",
+                "teamColorDark": "#3f54a5"
+            },
+            {
+                "id": 2797657469,
+                "playerName": "Dudu",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FastBreak",
+                "teamId": 9781,
+                "playerId": 174531,
+                "x": 83.2733009712,
+                "y": 30.304,
+                "min": 63,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 86.5676470584,
+                "blockedY": 30.56875,
+                "goalCrossedY": 33.31375,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0621026754379272,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.18154761904762,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8702,
+                "awayTeamId": 9781,
+                "homeTeamName": "Internacional",
+                "awayTeamName": "Cruzeiro",
+                "homeScore": 3,
+                "awayScore": 0,
+                "matchId": 4732491,
+                "matchDate": "2025-04-06T21:30:00Z",
+                "teamColor": "#294492",
+                "teamColorDark": "#3f54a5"
+            },
+            {
+                "id": 2842375655,
+                "playerName": "Dudu",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10272,
+                "playerId": 174531,
+                "x": 91.4,
+                "y": 20.4259872642,
+                "min": 37,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 95.7368421041,
+                "blockedY": 24.349554145,
+                "goalCrossedY": 32.78,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0638933852314949,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.32275132275132,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 7733,
+                "awayTeamId": 10272,
+                "homeTeamName": "Vitoria",
+                "awayTeamName": "Atletico MG",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4732692,
+                "matchDate": "2025-08-31T21:30:00Z",
+                "teamColor": "#101010",
+                "teamColorDark": "#f8f8f8"
+            },
+            {
+                "id": 2846690563,
+                "playerName": "Dudu",
+                "eventType": "Miss",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 10272,
+                "playerId": 174531,
+                "x": 97.3771929818,
+                "y": 30.72125,
+                "min": 90,
+                "minAdded": 12,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 25.2446875,
+                "goalCrossedZ": 3.0118620704,
+                "expectedGoals": 0.0755747929215431,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.34400394850555,
+                    "zoomRatio": 0.431737873433986
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10272,
+                "awayTeamId": 8514,
+                "homeTeamName": "Atletico MG",
+                "awayTeamName": "Santos FC",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4732700,
+                "matchDate": "2025-09-14T19:00:00Z",
+                "teamColor": "#101010",
+                "teamColorDark": "#f8f8f8"
+            },
+            {
+                "id": 2857731213,
+                "playerName": "Dudu",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10272,
+                "playerId": 174531,
+                "x": 93.9,
+                "y": 47.2937579586,
+                "min": 54,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 97.3771929818,
+                "blockedY": 43.650445855,
+                "goalCrossedY": 35.83,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0306242052465677,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.515873015873016,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10272,
+                "awayTeamId": 6305,
+                "homeTeamName": "Atletico MG",
+                "awayTeamName": "Sport Recife",
+                "homeScore": 3,
+                "awayScore": 1,
+                "matchId": 4732610,
+                "matchDate": "2025-10-08T22:00:00Z",
+                "teamColor": "#101010",
+                "teamColorDark": "#f8f8f8"
+            },
+            {
+                "id": 2859565995,
+                "playerName": "Dudu",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FastBreak",
+                "teamId": 10272,
+                "playerId": 174531,
+                "x": 87.1044117644,
+                "y": 50.5867515907,
+                "min": 16,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 88.1779411764,
+                "blockedY": 49.8861146477,
+                "goalCrossedY": 36.8975,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0171498283743858,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.233465608465608,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10272,
+                "awayTeamId": 9781,
+                "homeTeamName": "Atletico MG",
+                "awayTeamName": "Cruzeiro",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4732740,
+                "matchDate": "2025-10-16T00:30:00Z",
+                "teamColor": "#101010",
+                "teamColorDark": "#f8f8f8"
+            },
+            {
+                "id": 2859574605,
+                "playerName": "Dudu",
+                "eventType": "Post",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 10272,
+                "playerId": 174531,
+                "x": 100.1637931038,
+                "y": 46.7332484042,
+                "min": 64,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 37.708,
+                "goalCrossedZ": 0.5714736814,
+                "expectedGoals": 0.0677149966359138,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.0190476190476195,
+                    "y": 0.151183513597884,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10272,
+                "awayTeamId": 9781,
+                "homeTeamName": "Atletico MG",
+                "awayTeamName": "Cruzeiro",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4732740,
+                "matchDate": "2025-10-16T00:30:00Z",
+                "teamColor": "#101010",
+                "teamColorDark": "#f8f8f8"
+            },
+            {
+                "id": 2860939301,
+                "playerName": "Dudu",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10272,
+                "playerId": 174531,
+                "x": 87.2117647056,
+                "y": 32.0175,
+                "min": 73,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 102.9137931036,
+                "blockedY": 33.695,
+                "goalCrossedY": 34,
+                "goalCrossedZ": 0.0385263156,
+                "expectedGoals": 0.0458943694829941,
+                "expectedGoalsOnTarget": 0.0229852832853794,
+                "onGoalShot": {
+                    "x": 1,
+                    "y": 0.010192146984127,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9808,
+                "awayTeamId": 10272,
+                "homeTeamName": "Corinthians",
+                "awayTeamName": "Atletico MG",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4732848,
+                "matchDate": "2025-10-18T21:30:00Z",
+                "teamColor": "#101010",
+                "teamColorDark": "#f8f8f8"
+            },
+            {
+                "id": 2869645409,
+                "playerName": "Dudu",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 10272,
+                "playerId": 174531,
+                "x": 93.5,
+                "y": 19.445095544,
+                "min": 25,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 97.0877192975,
+                "blockedY": 24.349554145,
+                "goalCrossedY": 35.14375,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.034674197435379,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.697420634920634,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10272,
+                "awayTeamId": 7877,
+                "homeTeamName": "Atletico MG",
+                "awayTeamName": "Bahia",
+                "homeScore": 3,
+                "awayScore": 0,
+                "matchId": 4732770,
+                "matchDate": "2025-11-05T23:00:00Z",
+                "teamColor": "#101010",
+                "teamColorDark": "#f8f8f8"
+            },
+            {
+                "id": 2869645777,
+                "playerName": "Dudu",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 10272,
+                "playerId": 174531,
+                "x": 92.3,
+                "y": 16.1521019119,
+                "min": 26,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 94.8684210512,
+                "blockedY": 19.1648407668,
+                "goalCrossedY": 31.02625,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0313422083854675,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.78670634920635,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10272,
+                "awayTeamId": 7877,
+                "homeTeamName": "Atletico MG",
+                "awayTeamName": "Bahia",
+                "homeScore": 3,
+                "awayScore": 0,
+                "matchId": 4732770,
+                "matchDate": "2025-11-05T23:00:00Z",
+                "teamColor": "#101010",
+                "teamColorDark": "#f8f8f8"
+            },
+            {
+                "id": 2871020679,
+                "playerName": "Dudu",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10272,
+                "playerId": 174531,
+                "x": 84.5121359224,
+                "y": 47.7141401244,
+                "min": 48,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 24.84,
+                "goalCrossedZ": 6.513793116,
+                "expectedGoals": 0.0194400101900101,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.95237870978122,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.393012174997054
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 6305,
+                "awayTeamId": 10272,
+                "homeTeamName": "Sport Recife",
+                "awayTeamName": "Atletico MG",
+                "homeScore": 2,
+                "awayScore": 4,
+                "matchId": 4732784,
+                "matchDate": "2025-11-08T19:00:00Z",
+                "teamColor": "#101010",
+                "teamColorDark": "#f8f8f8"
+            },
+            {
+                "id": 2871032499,
+                "playerName": "Dudu",
+                "eventType": "Miss",
+                "shotType": "OtherBodyParts",
+                "situation": "FastBreak",
+                "teamId": 10272,
+                "playerId": 174531,
+                "x": 96.0263157884,
+                "y": 30.22,
+                "min": 60,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 42.46625,
+                "goalCrossedZ": 0.7127368386,
+                "expectedGoals": 0.087084487080574,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.0841856593651262,
+                    "zoomRatio": 0.446478665288646
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6305,
+                "awayTeamId": 10272,
+                "homeTeamName": "Sport Recife",
+                "awayTeamName": "Atletico MG",
+                "homeScore": 2,
+                "awayScore": 4,
+                "matchId": 4732784,
+                "matchDate": "2025-11-08T19:00:00Z",
+                "teamColor": "#101010",
+                "teamColorDark": "#f8f8f8"
+            },
+            {
+                "id": 2871048479,
+                "playerName": "Dudu",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "FastBreak",
+                "teamId": 10272,
+                "playerId": 174531,
+                "x": 86.5676470584,
+                "y": 44.1408917151,
+                "min": 77,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 28.791190475,
+                "goalCrossedZ": 5.9142069072,
+                "expectedGoals": 0.0738811120390892,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.59647209105112,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.432856009295758
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 6305,
+                "awayTeamId": 10272,
+                "homeTeamName": "Sport Recife",
+                "awayTeamName": "Atletico MG",
+                "homeScore": 2,
+                "awayScore": 4,
+                "matchId": 4732784,
+                "matchDate": "2025-11-08T19:00:00Z",
+                "teamColor": "#101010",
+                "teamColorDark": "#f8f8f8"
+            },
+            {
+                "id": 2872818151,
+                "playerName": "Dudu",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10272,
+                "playerId": 174531,
+                "x": 91,
+                "y": 36.44,
+                "min": 61,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 31.7125,
+                "goalCrossedZ": 0.8154736802,
+                "expectedGoals": 0.260777086019516,
+                "expectedGoalsOnTarget": 0.639351725578308,
+                "onGoalShot": {
+                    "x": 1.60515873015873,
+                    "y": 0.215733777830688,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10272,
+                "awayTeamId": 8287,
+                "homeTeamName": "Atletico MG",
+                "awayTeamName": "Fortaleza",
+                "homeScore": 3,
+                "awayScore": 3,
+                "matchId": 4732630,
+                "matchDate": "2025-11-12T23:30:00Z",
+                "teamColor": "#101010",
+                "teamColorDark": "#f8f8f8"
+            },
+            {
+                "id": 2872819735,
+                "playerName": "Dudu",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "FastBreak",
+                "teamId": 10272,
+                "playerId": 174531,
+                "x": 91.2,
+                "y": 48.9752866218,
+                "min": 84,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 93.1,
+                "blockedY": 47.2937579586,
+                "goalCrossedY": 36.745,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.026174359023571,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.273809523809523,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10272,
+                "awayTeamId": 8287,
+                "homeTeamName": "Atletico MG",
+                "awayTeamName": "Fortaleza",
+                "homeScore": 3,
+                "awayScore": 3,
+                "matchId": 4732630,
+                "matchDate": "2025-11-12T23:30:00Z",
+                "teamColor": "#101010",
+                "teamColorDark": "#f8f8f8"
+            },
+            {
+                "id": 2873706789,
+                "playerName": "Dudu",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10272,
+                "playerId": 174531,
+                "x": 88.8,
+                "y": 45.1217834353,
+                "min": 13,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 92.1,
+                "blockedY": 43.044375,
+                "goalCrossedY": 34.4575,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0407340377569199,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.878968253968253,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 109705,
+                "awayTeamId": 10272,
+                "homeTeamName": "Red Bull Bragantino",
+                "awayTeamName": "Atletico MG",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4732819,
+                "matchDate": "2025-11-16T22:00:00Z",
+                "teamColor": "#101010",
+                "teamColorDark": "#f8f8f8"
+            },
+            {
+                "id": 2873710107,
+                "playerName": "Dudu",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 10272,
+                "playerId": 174531,
+                "x": 97.3771929818,
+                "y": 20.4259872642,
+                "min": 52,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.2931034484,
+                "blockedY": 30.304,
+                "goalCrossedY": 32.70375,
+                "goalCrossedZ": 0.1219999994,
+                "expectedGoals": 0.0617825835943222,
+                "expectedGoalsOnTarget": 0.0823179334402084,
+                "onGoalShot": {
+                    "x": 1.34292328042328,
+                    "y": 0.0322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 109705,
+                "awayTeamId": 10272,
+                "homeTeamName": "Red Bull Bragantino",
+                "awayTeamName": "Atletico MG",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4732819,
+                "matchDate": "2025-11-16T22:00:00Z",
+                "teamColor": "#101010",
+                "teamColorDark": "#f8f8f8"
+            },
+            {
+                "id": 2876765531,
+                "playerName": "Dudu",
+                "eventType": "AttemptSaved",
+                "shotType": "Header",
+                "situation": "FastBreak",
+                "teamId": 10272,
+                "playerId": 174531,
+                "x": 97.7631578942,
+                "y": 40.049285715,
+                "min": 19,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 104.3362068966,
+                "blockedY": 35.0675,
+                "goalCrossedY": 33.8475,
+                "goalCrossedZ": 1.5025263084,
+                "expectedGoals": 0.0803162828087807,
+                "expectedGoalsOnTarget": 0.0505267605185509,
+                "onGoalShot": {
+                    "x": 1.04034391534392,
+                    "y": 0.397493732380952,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10272,
+                "awayTeamId": 9770,
+                "homeTeamName": "Atletico MG",
+                "awayTeamName": "Flamengo",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4732810,
+                "matchDate": "2025-11-26T00:30:00Z",
+                "teamColor": "#101010",
+                "teamColorDark": "#f8f8f8"
+            },
+            {
+                "id": 2876770423,
+                "playerName": "Dudu",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 10272,
+                "playerId": 174531,
+                "x": 94.8684210512,
+                "y": 48.1345222902,
+                "min": 48,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 39.881190477,
+                "goalCrossedZ": 6.3921379432,
+                "expectedGoals": 0.0361439473927021,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.376886339658402,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.40049198292464
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10272,
+                "awayTeamId": 9770,
+                "homeTeamName": "Atletico MG",
+                "awayTeamName": "Flamengo",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4732810,
+                "matchDate": "2025-11-26T00:30:00Z",
+                "teamColor": "#101010",
+                "teamColorDark": "#f8f8f8"
+            },
+            {
+                "id": 2879738317,
+                "playerName": "Dudu",
+                "eventType": "Miss",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 10272,
+                "playerId": 174531,
+                "x": 101.681034483,
+                "y": 38.956666668,
+                "min": 19,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 35.83,
+                "goalCrossedZ": 4.7063448344,
+                "expectedGoals": 0.134803012013435,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.736660800903026,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.543946542397029
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10272,
+                "awayTeamId": 10283,
+                "homeTeamName": "Atletico MG",
+                "awayTeamName": "Palmeiras",
+                "homeScore": 0,
+                "awayScore": 3,
+                "matchId": 4732790,
+                "matchDate": "2025-12-04T00:30:00Z",
+                "teamColor": "#101010",
+                "teamColorDark": "#f8f8f8"
+            },
+            {
+                "id": 2879741917,
+                "playerName": "Dudu",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10272,
+                "playerId": 174531,
+                "x": 91.2,
+                "y": 49.5357961762,
+                "min": 38,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 94,
+                "blockedY": 46.5931210156,
+                "goalCrossedY": 34.4575,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0285120867192745,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.878968253968253,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10272,
+                "awayTeamId": 10283,
+                "homeTeamName": "Atletico MG",
+                "awayTeamName": "Palmeiras",
+                "homeScore": 0,
+                "awayScore": 3,
+                "matchId": 4732790,
+                "matchDate": "2025-12-04T00:30:00Z",
+                "teamColor": "#101010",
+                "teamColorDark": "#f8f8f8"
+            },
+            {
+                "id": 2879745587,
+                "playerName": "Dudu",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10272,
+                "playerId": 174531,
+                "x": 84.6247572816,
+                "y": 43.5103184664,
+                "min": 55,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 104.1465517242,
+                "blockedY": 34.38125,
+                "goalCrossedY": 36.97375,
+                "goalCrossedZ": 0.2825263144,
+                "expectedGoals": 0.0339335612952709,
+                "expectedGoalsOnTarget": 0.239292055368423,
+                "onGoalShot": {
+                    "x": 0.21329365079365,
+                    "y": 0.0747424112169312,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10272,
+                "awayTeamId": 10283,
+                "homeTeamName": "Atletico MG",
+                "awayTeamName": "Palmeiras",
+                "homeScore": 0,
+                "awayScore": 3,
+                "matchId": 4732790,
+                "matchDate": "2025-12-04T00:30:00Z",
+                "teamColor": "#101010",
+                "teamColorDark": "#f8f8f8"
+            },
+            {
+                "id": 2879745735,
+                "playerName": "Dudu",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10272,
+                "playerId": 174531,
+                "x": 76.7412621376,
+                "y": 38.200238097,
+                "min": 56,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 32.0175,
+                "goalCrossedZ": 5.7925517344,
+                "expectedGoals": 0.0192571971565485,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.2317882626187,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.441946851298199
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10272,
+                "awayTeamId": 10283,
+                "homeTeamName": "Atletico MG",
+                "awayTeamName": "Palmeiras",
+                "homeScore": 0,
+                "awayScore": 3,
+                "matchId": 4732790,
+                "matchDate": "2025-12-04T00:30:00Z",
+                "teamColor": "#101010",
+                "teamColorDark": "#f8f8f8"
+            },
+            {
+                "id": 2881223363,
+                "playerName": "Dudu",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FastBreak",
+                "teamId": 10272,
+                "playerId": 174531,
+                "x": 77.529611652,
+                "y": 35.60125,
+                "min": 11,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 87.426470588,
+                "blockedY": 35.3725,
+                "goalCrossedY": 34.915,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0555325821042061,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.757936507936506,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10272,
+                "awayTeamId": 10276,
+                "homeTeamName": "Atletico MG",
+                "awayTeamName": "Vasco da Gama",
+                "homeScore": 5,
+                "awayScore": 0,
+                "matchId": 4732830,
+                "matchDate": "2025-12-07T19:00:00Z",
+                "teamColor": "#101010",
+                "teamColorDark": "#f8f8f8"
+            },
+            {
+                "id": 2881264367,
+                "playerName": "Dudu",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10272,
+                "playerId": 174531,
+                "x": 95.640350876,
+                "y": 45.1217834353,
+                "min": 49,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 33.31375,
+                "goalCrossedZ": 0.1219999994,
+                "expectedGoals": 0.113456346094608,
+                "expectedGoalsOnTarget": 0.280421495437622,
+                "onGoalShot": {
+                    "x": 1.18154761904762,
+                    "y": 0.0322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10272,
+                "awayTeamId": 10276,
+                "homeTeamName": "Atletico MG",
+                "awayTeamName": "Vasco da Gama",
+                "homeScore": 5,
+                "awayScore": 0,
+                "matchId": 4732830,
+                "matchDate": "2025-12-07T19:00:00Z",
+                "teamColor": "#101010",
+                "teamColorDark": "#f8f8f8"
+            },
+            {
+                "id": 2881278195,
+                "playerName": "Dudu",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10272,
+                "playerId": 174531,
+                "x": 97.0877192975,
+                "y": 35.14375,
+                "min": 69,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 32.70375,
+                "goalCrossedZ": 1.0979999946,
+                "expectedGoals": 0.229237928986549,
+                "expectedGoalsOnTarget": 0.327009797096252,
+                "onGoalShot": {
+                    "x": 1.34292328042328,
+                    "y": 0.290476189047619,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10272,
+                "awayTeamId": 10276,
+                "homeTeamName": "Atletico MG",
+                "awayTeamName": "Vasco da Gama",
+                "homeScore": 5,
+                "awayScore": 0,
+                "matchId": 4732830,
+                "matchDate": "2025-12-07T19:00:00Z",
+                "teamColor": "#101010",
+                "teamColorDark": "#f8f8f8"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0.2832415420928403,
+                            "percentileRank": 79.35483870967742,
+                            "percentileRankPer90": 81.93548387096774,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.16239654164348036,
+                            "percentileRank": 60.64516129032258,
+                            "percentileRankPer90": 45.16129032258064,
+                            "statFormat": "fraction",
+                            "statValue": "2.29",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.1799716750624422,
+                            "percentileRank": 62.58064516129033,
+                            "percentileRankPer90": 52.903225806451616,
+                            "statFormat": "fraction",
+                            "statValue": "2.54",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.16239654164348036,
+                            "percentileRank": 62.58064516129033,
+                            "percentileRankPer90": 49.67741935483871,
+                            "statFormat": "fraction",
+                            "statValue": "2.29",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 1.841070023603462,
+                            "percentileRank": 64.51612903225806,
+                            "percentileRankPer90": 38.70967741935484,
+                            "statFormat": "number",
+                            "statValue": "26",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.5664830841856806,
+                            "percentileRank": 58.70967741935483,
+                            "percentileRankPer90": 37.41935483870968,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0.14162077104642015,
+                            "percentileRank": 51.61290322580645,
+                            "percentileRankPer90": 52.25806451612903,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.16465496585464776,
+                            "percentileRank": 70.96774193548387,
+                            "percentileRankPer90": 58.06451612903226,
+                            "statFormat": "fraction",
+                            "statValue": "2.33",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 22.092840283241543,
+                            "percentileRank": 62.58064516129033,
+                            "percentileRankPer90": 37.41935483870968,
+                            "statFormat": "number",
+                            "statValue": "312",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 77.61194029850746,
+                            "percentileRank": 21.29032258064516,
+                            "percentileRankPer90": 21.29032258064516,
+                            "statFormat": "percent",
+                            "statValue": "77.6",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 1.2745869394177813,
+                            "percentileRank": 74.19354838709677,
+                            "percentileRankPer90": 71.61290322580646,
+                            "statFormat": "number",
+                            "statValue": "18",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 66.66666666666667,
+                            "percentileRank": 67.74193548387096,
+                            "percentileRankPer90": 67.74193548387096,
+                            "statFormat": "percent",
+                            "statValue": "66.7",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 2.053501180173092,
+                            "percentileRank": 76.77419354838709,
+                            "percentileRankPer90": 76.77419354838709,
+                            "statFormat": "number",
+                            "statValue": "29",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 0.7081038552321007,
+                            "percentileRank": 67.0967741935484,
+                            "percentileRankPer90": 52.25806451612903,
+                            "statFormat": "number",
+                            "statValue": "10",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 34.48275862068966,
+                            "percentileRank": 80.64516129032258,
+                            "percentileRankPer90": 80.64516129032258,
+                            "statFormat": "percent",
+                            "statValue": "34.5",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 1.2745869394177813,
+                            "percentileRank": 61.935483870967744,
+                            "percentileRankPer90": 44.516129032258064,
+                            "statFormat": "number",
+                            "statValue": "18",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 39.130434782608695,
+                            "percentileRank": 21.29032258064516,
+                            "percentileRankPer90": 21.29032258064516,
+                            "statFormat": "percent",
+                            "statValue": "39.1",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 47.65538945712038,
+                            "percentileRank": 65.80645161290323,
+                            "percentileRankPer90": 32.25806451612903,
+                            "statFormat": "number",
+                            "statValue": "673",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 5.381589299763966,
+                            "percentileRank": 85.80645161290322,
+                            "percentileRankPer90": 89.6774193548387,
+                            "statFormat": "number",
+                            "statValue": "76",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 1.7702596380802518,
+                            "percentileRank": 20,
+                            "percentileRankPer90": 25.806451612903224,
+                            "statFormat": "number",
+                            "statValue": "25",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 1.911880409126672,
+                            "percentileRank": 69.03225806451613,
+                            "percentileRankPer90": 51.61290322580645,
+                            "statFormat": "number",
+                            "statValue": "27",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 0.7081038552321007,
+                            "percentileRank": 38.70967741935484,
+                            "percentileRankPer90": 14.193548387096774,
+                            "statFormat": "number",
+                            "statValue": "10",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 4.248623131392605,
+                            "percentileRank": 56.12903225806451,
+                            "percentileRankPer90": 20.64516129032258,
+                            "statFormat": "number",
+                            "statValue": "60",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 45.80152671755725,
+                            "percentileRank": 40,
+                            "percentileRankPer90": 40,
+                            "statFormat": "percent",
+                            "statValue": "45.8",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 0.35405192761605037,
+                            "percentileRank": 41.935483870967744,
+                            "percentileRankPer90": 25.806451612903224,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 35.714285714285715,
+                            "percentileRank": 45.806451612903224,
+                            "percentileRankPer90": 45.806451612903224,
+                            "statFormat": "percent",
+                            "statValue": "35.7",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 0.2832415420928403,
+                            "percentileRank": 42.58064516129032,
+                            "percentileRankPer90": 28.387096774193548,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 0.6372934697088907,
+                            "percentileRank": 35.483870967741936,
+                            "percentileRankPer90": 10.967741935483872,
+                            "statFormat": "number",
+                            "statValue": "9",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 2.761605035405193,
+                            "percentileRank": 52.25806451612903,
+                            "percentileRankPer90": 10.32258064516129,
+                            "statFormat": "number",
+                            "statValue": "39",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 0.4956726986624705,
+                            "percentileRank": 58.06451612903226,
+                            "percentileRankPer90": 40,
+                            "statFormat": "number",
+                            "statValue": "7",
+                            "title": "Possession won final 3rd"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 0.21243115656963021,
+                            "percentileRank": 74.83870967741936,
+                            "percentileRankPer90": 94.19354838709677,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0.07081038552321008,
+                            "percentileRank": 50.967741935483865,
+                            "percentileRankPer90": 71.61290322580646,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0.2832415420928403,
+                    "percentileRank": 79.35483870967742,
+                    "percentileRankPer90": 81.93548387096774,
+                    "statFormat": "number",
+                    "statValue": "4",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0.14162077104642015,
+                    "percentileRank": 51.61290322580645,
+                    "percentileRankPer90": 52.25806451612903,
+                    "statFormat": "number",
+                    "statValue": "2",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.7672727272727276,
+                    "percentileRank": 60.64516129032258,
+                    "percentileRankPer90": 60.64516129032258,
+                    "statFormat": "fraction",
+                    "statValue": "6.77",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 23,
+                    "percentileRank": 58.70967741935483,
+                    "percentileRankPer90": 58.70967741935483,
+                    "statFormat": "number",
+                    "statValue": "23",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 16,
+                    "percentileRank": 72.90322580645162,
+                    "percentileRankPer90": 83.22580645161291,
+                    "statFormat": "number",
+                    "statValue": "16",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 69.03225806451613,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "1271",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

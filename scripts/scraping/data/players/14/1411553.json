@@ -1,0 +1,2456 @@
+{
+    "id": 1411553,
+    "name": "Hugo Picard",
+    "birthDate": {
+        "utcTime": "2003-05-09T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2028-12-31T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 6001,
+        "teamName": "Columbus Crew",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#000000",
+            "colorAlternate": "#F8DD52",
+            "colorAway": "#eace38",
+            "colorAwayAlternate": "#ffffff"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Right Midfielder",
+                    "key": "rightmidfielder"
+                },
+                "strPosShort": {
+                    "label": "RM",
+                    "key": "rightmidfielder_short"
+                },
+                "occurences": 1,
+                "position": "72",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Central Midfielder",
+                    "key": "centermidfielder"
+                },
+                "strPosShort": {
+                    "label": "CM",
+                    "key": "centermidfielder_short"
+                },
+                "occurences": 1,
+                "position": "77",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Left Midfielder",
+                    "key": "leftmidfielder"
+                },
+                "strPosShort": {
+                    "label": "LM",
+                    "key": "leftmidfielder_short"
+                },
+                "occurences": 15,
+                "position": "78",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.17,
+                    "top": 0.42
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Attacking Midfielder",
+                    "key": "centerattackingmidfielder"
+                },
+                "strPosShort": {
+                    "label": "AM",
+                    "key": "centerattackingmidfielder_short"
+                },
+                "occurences": 5,
+                "position": "84",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.26,
+                    "ratio": 0.3851851851851852
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Left Winger",
+                    "key": "leftwinger"
+                },
+                "strPosShort": {
+                    "label": "LW",
+                    "key": "leftwinger_short"
+                },
+                "occurences": 2,
+                "position": "87",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.17,
+                    "top": 0.26,
+                    "ratio": 0.2740740740740741
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Striker",
+                    "key": "striker"
+                },
+                "strPosShort": {
+                    "label": "ST",
+                    "key": "striker_short"
+                },
+                "occurences": 3,
+                "position": "104",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.1,
+                    "ratio": 0.3111111111111111
+                }
+            }
+        ],
+        "primaryPosition": {
+            "label": "Left Midfielder",
+            "key": "leftmidfielder"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Attacking Midfielder",
+                "key": "centerattackingmidfielder"
+            },
+            {
+                "label": "Left Winger",
+                "key": "leftwinger"
+            },
+            {
+                "label": "Striker",
+                "key": "striker"
+            }
+        ]
+    },
+    "injuryInformation": null,
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 168,
+                "key": null,
+                "fallback": "168 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 30,
+                "options": {},
+                "key": null,
+                "fallback": 30
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 22,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "22"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "right",
+                "fallback": "Right"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "France"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "FRA"
+            },
+            "countryCode": "FRA"
+        },
+        {
+            "value": {
+                "numberValue": 3647281,
+                "key": null,
+                "fallback": "€3.6M"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1861833600000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2028-12-31T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 130,
+        "leagueName": "Major League Soccer",
+        "season": "2025",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 0
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 0
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 8
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 11
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 772
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 6.845000000000001
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 1
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": null,
+    "recentMatches": [
+        {
+            "teamId": 6001,
+            "teamName": "Columbus Crew",
+            "opponentTeamId": 722265,
+            "opponentTeamName": "FC Cincinnati",
+            "isHomeTeam": false,
+            "id": 5039015,
+            "matchDate": {
+                "utcTime": "2025-11-09T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/columbus-crew-vs-fc-cincinnati/3dtpct4g#5039015",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer Playoff",
+            "stage": "1/8",
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6001,
+            "teamName": "Columbus Crew",
+            "opponentTeamId": 722265,
+            "opponentTeamName": "FC Cincinnati",
+            "isHomeTeam": true,
+            "id": 5020539,
+            "matchDate": {
+                "utcTime": "2025-11-03T00:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/columbus-crew-vs-fc-cincinnati/3dtpct4g#5020539",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer Playoff",
+            "stage": "1/8",
+            "homeScore": 4,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6001,
+            "teamName": "Columbus Crew",
+            "opponentTeamId": 722265,
+            "opponentTeamName": "FC Cincinnati",
+            "isHomeTeam": false,
+            "id": 5020538,
+            "matchDate": {
+                "utcTime": "2025-10-27T23:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/columbus-crew-vs-fc-cincinnati/3dtpct4g#5020538",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer Playoff",
+            "stage": "1/8",
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6001,
+            "teamName": "Columbus Crew",
+            "opponentTeamId": 6514,
+            "opponentTeamName": "New York Red Bulls",
+            "isHomeTeam": true,
+            "id": 4694743,
+            "matchDate": {
+                "utcTime": "2025-10-19T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/columbus-crew-vs-new-york-red-bulls/1ams94#4694743",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6001,
+            "teamName": "Columbus Crew",
+            "opponentTeamId": 267810,
+            "opponentTeamName": "Orlando City",
+            "isHomeTeam": false,
+            "id": 4694730,
+            "matchDate": {
+                "utcTime": "2025-10-05T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/columbus-crew-vs-orlando-city/h7yf3vz#4694730",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6001,
+            "teamName": "Columbus Crew",
+            "opponentTeamId": 6397,
+            "opponentTeamName": "Chicago Fire FC",
+            "isHomeTeam": false,
+            "id": 4694716,
+            "matchDate": {
+                "utcTime": "2025-09-28T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/columbus-crew-vs-chicago-fire-fc/19rjkm#4694716",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6001,
+            "teamName": "Columbus Crew",
+            "opponentTeamId": 56453,
+            "opponentTeamName": "Toronto FC",
+            "isHomeTeam": true,
+            "id": 4694697,
+            "matchDate": {
+                "utcTime": "2025-09-21T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/columbus-crew-vs-toronto-fc/w95g2m#4694697",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6001,
+            "teamName": "Columbus Crew",
+            "opponentTeamId": 546238,
+            "opponentTeamName": "New York City FC",
+            "isHomeTeam": false,
+            "id": 4694617,
+            "matchDate": {
+                "utcTime": "2025-09-18T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/columbus-crew-vs-new-york-city-fc/1y1t6fkp#4694617",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 71,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6001,
+            "teamName": "Columbus Crew",
+            "opponentTeamId": 773958,
+            "opponentTeamName": "Atlanta United",
+            "isHomeTeam": false,
+            "id": 4694678,
+            "matchDate": {
+                "utcTime": "2025-09-14T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/columbus-crew-vs-atlanta-united/3vqeh91m#4694678",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 5,
+            "minutesPlayed": 48,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6001,
+            "teamName": "Columbus Crew",
+            "opponentTeamId": 6514,
+            "opponentTeamName": "New York Red Bulls",
+            "isHomeTeam": false,
+            "id": 4694663,
+            "matchDate": {
+                "utcTime": "2025-08-31T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/columbus-crew-vs-new-york-red-bulls/1ams94#4694663",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 16,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6001,
+            "teamName": "Columbus Crew",
+            "opponentTeamId": 6580,
+            "opponentTeamName": "New England Revolution",
+            "isHomeTeam": true,
+            "id": 4694646,
+            "matchDate": {
+                "utcTime": "2025-08-24T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/columbus-crew-vs-new-england-revolution/1b4jcj#4694646",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 6001,
+            "teamName": "Columbus Crew",
+            "opponentTeamId": 56453,
+            "opponentTeamName": "Toronto FC",
+            "isHomeTeam": false,
+            "id": 4694636,
+            "matchDate": {
+                "utcTime": "2025-08-17T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/columbus-crew-vs-toronto-fc/w95g2m#4694636",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 7,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6001,
+            "teamName": "Columbus Crew",
+            "opponentTeamId": 1841,
+            "opponentTeamName": "Leon",
+            "isHomeTeam": true,
+            "id": 4736056,
+            "matchDate": {
+                "utcTime": "2025-08-06T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/leon-vs-columbus-crew/ib9c4#4736056",
+            "leagueId": 10043,
+            "leagueName": "Leagues Cup",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 6001,
+            "teamName": "Columbus Crew",
+            "opponentTeamId": 7847,
+            "opponentTeamName": "Puebla",
+            "isHomeTeam": true,
+            "id": 4736038,
+            "matchDate": {
+                "utcTime": "2025-08-02T01:10:00.000Z"
+            },
+            "matchPageUrl": "/matches/columbus-crew-vs-puebla/1l3fmb#4736038",
+            "leagueId": 10043,
+            "leagueName": "Leagues Cup",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 6001,
+            "teamName": "Columbus Crew",
+            "opponentTeamId": 6618,
+            "opponentTeamName": "Toluca",
+            "isHomeTeam": false,
+            "id": 4736021,
+            "matchDate": {
+                "utcTime": "2025-07-30T01:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/columbus-crew-vs-toluca/1besu4#4736021",
+            "leagueId": 10043,
+            "leagueName": "Leagues Cup",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 9747,
+            "teamName": "Guingamp",
+            "opponentTeamId": 47214,
+            "opponentTeamName": "Dunkerque",
+            "isHomeTeam": false,
+            "id": 4787019,
+            "matchDate": {
+                "utcTime": "2025-05-14T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/guingamp-vs-dunkerque/qtvv10#4787019",
+            "leagueId": 9666,
+            "leagueName": "Ligue 1 Qualification",
+            "stage": "1/4",
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9747,
+            "teamName": "Guingamp",
+            "opponentTeamId": 6355,
+            "opponentTeamName": "Pau",
+            "isHomeTeam": false,
+            "id": 4513049,
+            "matchDate": {
+                "utcTime": "2025-05-10T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/pau-vs-guingamp/256yfs#4513049",
+            "leagueId": 110,
+            "leagueName": "Ligue 2",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 1,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9747,
+            "teamName": "Guingamp",
+            "opponentTeamId": 7794,
+            "opponentTeamName": "SC Bastia",
+            "isHomeTeam": true,
+            "id": 4513715,
+            "matchDate": {
+                "utcTime": "2025-05-02T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sc-bastia-vs-guingamp/2jlski#4513715",
+            "leagueId": 110,
+            "leagueName": "Ligue 2",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9747,
+            "teamName": "Guingamp",
+            "opponentTeamId": 6482,
+            "opponentTeamName": "Martigues",
+            "isHomeTeam": true,
+            "id": 4513709,
+            "matchDate": {
+                "utcTime": "2025-04-25T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/martigues-vs-guingamp/26eylu#4513709",
+            "leagueId": 110,
+            "leagueName": "Ligue 2",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.5",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 9747,
+            "teamName": "Guingamp",
+            "opponentTeamId": 8587,
+            "opponentTeamName": "Amiens",
+            "isHomeTeam": false,
+            "id": 4513735,
+            "matchDate": {
+                "utcTime": "2025-04-18T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/amiens-vs-guingamp/2s2ois#4513735",
+            "leagueId": 110,
+            "leagueName": "Ligue 2",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 75,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9747,
+            "teamName": "Guingamp",
+            "opponentTeamId": 8689,
+            "opponentTeamName": "Lorient",
+            "isHomeTeam": true,
+            "id": 4513685,
+            "matchDate": {
+                "utcTime": "2025-04-12T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/lorient-vs-guingamp/2t6vj1#4513685",
+            "leagueId": 110,
+            "leagueName": "Ligue 2",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 77,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9747,
+            "teamName": "Guingamp",
+            "opponentTeamId": 47214,
+            "opponentTeamName": "Dunkerque",
+            "isHomeTeam": false,
+            "id": 4513680,
+            "matchDate": {
+                "utcTime": "2025-04-07T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/guingamp-vs-dunkerque/qtvv10#4513680",
+            "leagueId": 110,
+            "leagueName": "Ligue 2",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 75,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9747,
+            "teamName": "Guingamp",
+            "opponentTeamId": 7853,
+            "opponentTeamName": "Laval",
+            "isHomeTeam": true,
+            "id": 4513675,
+            "matchDate": {
+                "utcTime": "2025-03-29T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/laval-vs-guingamp/2k80hf#4513675",
+            "leagueId": 110,
+            "leagueName": "Ligue 2",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9747,
+            "teamName": "Guingamp",
+            "opponentTeamId": 10242,
+            "opponentTeamName": "Troyes",
+            "isHomeTeam": false,
+            "id": 4583390,
+            "matchDate": {
+                "utcTime": "2025-03-14T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/guingamp-vs-troyes/3ayeii#4583390",
+            "leagueId": 110,
+            "leagueName": "Ligue 2",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 26,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9747,
+            "teamName": "Guingamp",
+            "opponentTeamId": 8311,
+            "opponentTeamName": "Clermont Foot",
+            "isHomeTeam": true,
+            "id": 4513656,
+            "matchDate": {
+                "utcTime": "2025-03-07T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/clermont-foot-vs-guingamp/2p31ca#4513656",
+            "leagueId": 110,
+            "leagueName": "Ligue 2",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 63,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9747,
+            "teamName": "Guingamp",
+            "opponentTeamId": 6390,
+            "opponentTeamName": "Red Star",
+            "isHomeTeam": false,
+            "id": 4513651,
+            "matchDate": {
+                "utcTime": "2025-03-01T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/red-star-vs-guingamp/25j1s0#4513651",
+            "leagueId": 110,
+            "leagueName": "Ligue 2",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 32,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9747,
+            "teamName": "Guingamp",
+            "opponentTeamId": 7826,
+            "opponentTeamName": "Cannes",
+            "isHomeTeam": false,
+            "id": 4728081,
+            "matchDate": {
+                "utcTime": "2025-02-25T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/cannes-vs-guingamp/2jxu36#4728081",
+            "leagueId": 134,
+            "leagueName": "Coupe de France",
+            "stage": "1/4",
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 74,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9747,
+            "teamName": "Guingamp",
+            "opponentTeamId": 9855,
+            "opponentTeamName": "Grenoble",
+            "isHomeTeam": false,
+            "id": 4513668,
+            "matchDate": {
+                "utcTime": "2025-02-21T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/guingamp-vs-grenoble/36e7ai#4513668",
+            "leagueId": 110,
+            "leagueName": "Ligue 2",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.4",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 9747,
+            "teamName": "Guingamp",
+            "opponentTeamId": 8550,
+            "opponentTeamName": "Metz",
+            "isHomeTeam": true,
+            "id": 4513638,
+            "matchDate": {
+                "utcTime": "2025-02-15T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/metz-vs-guingamp/2ro5m0#4513638",
+            "leagueId": 110,
+            "leagueName": "Ligue 2",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 82,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9747,
+            "teamName": "Guingamp",
+            "opponentTeamId": 8576,
+            "opponentTeamName": "AC Ajaccio",
+            "isHomeTeam": false,
+            "id": 4513648,
+            "matchDate": {
+                "utcTime": "2025-02-08T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/ac-ajaccio-vs-guingamp/2rycy9#4513648",
+            "leagueId": 110,
+            "leagueName": "Ligue 2",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 77,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9747,
+            "teamName": "Guingamp",
+            "opponentTeamId": 9941,
+            "opponentTeamName": "Toulouse",
+            "isHomeTeam": false,
+            "id": 4715237,
+            "matchDate": {
+                "utcTime": "2025-02-05T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/guingamp-vs-toulouse/37eezt#4715237",
+            "leagueId": 134,
+            "leagueName": "Coupe de France",
+            "stage": "1/8",
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 65,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9747,
+            "teamName": "Guingamp",
+            "opponentTeamId": 6379,
+            "opponentTeamName": "Paris FC",
+            "isHomeTeam": true,
+            "id": 4513603,
+            "matchDate": {
+                "utcTime": "2025-02-01T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/paris-fc-vs-guingamp/25f8us#4513603",
+            "leagueId": 110,
+            "leagueName": "Ligue 2",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9747,
+            "teamName": "Guingamp",
+            "opponentTeamId": 7819,
+            "opponentTeamName": "Caen",
+            "isHomeTeam": false,
+            "id": 4513604,
+            "matchDate": {
+                "utcTime": "2025-01-24T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/caen-vs-guingamp/2jv76s#4513604",
+            "leagueId": 110,
+            "leagueName": "Ligue 2",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9747,
+            "teamName": "Guingamp",
+            "opponentTeamId": 4120,
+            "opponentTeamName": "Rodez",
+            "isHomeTeam": true,
+            "id": 4513623,
+            "matchDate": {
+                "utcTime": "2025-01-17T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/rodez-vs-guingamp/1l9491#4513623",
+            "leagueId": 110,
+            "leagueName": "Ligue 2",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9747,
+            "teamName": "Guingamp",
+            "opponentTeamId": 9874,
+            "opponentTeamName": "Sochaux",
+            "isHomeTeam": true,
+            "id": 4698382,
+            "matchDate": {
+                "utcTime": "2025-01-14T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/guingamp-vs-sochaux/36m6tt#4698382",
+            "leagueId": 134,
+            "leagueName": "Coupe de France",
+            "stage": "1/16",
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 71,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9747,
+            "teamName": "Guingamp",
+            "opponentTeamId": 293352,
+            "opponentTeamName": "Annecy FC",
+            "isHomeTeam": false,
+            "id": 4513621,
+            "matchDate": {
+                "utcTime": "2025-01-10T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/guingamp-vs-annecy-fc/l3ob8yl#4513621",
+            "leagueId": 110,
+            "leagueName": "Ligue 2",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 4,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 3,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "9.5",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 1411553,
+                        "teamId": 6001,
+                        "team": "Columbus Crew",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2025-07-24T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "11",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1411553,
+                        "teamId": 9747,
+                        "team": "Guingamp",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2022-10-03T00:00:00",
+                        "endDate": "2025-07-24T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "104",
+                        "goals": "10",
+                        "assists": "14",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1411553,
+                        "teamId": 617481,
+                        "team": "Guingamp B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2021-07-01T00:00:00",
+                        "endDate": "2023-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "15",
+                        "goals": "1",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025",
+                        "appearances": "11",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.9"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 130,
+                                "leagueName": "MLS",
+                                "seasonName": "2025",
+                                "tournamentId": 24524,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "11",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            }
+                        ],
+                        "teamId": 6001,
+                        "team": "Columbus Crew",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "41",
+                        "goals": "5",
+                        "assists": "10",
+                        "rating": {
+                            "rating": "7.4"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 110,
+                                "leagueName": "Ligue 2",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23725,
+                                "goals": "3",
+                                "assists": "8",
+                                "appearances": "35",
+                                "rating": {
+                                    "rating": "7.3"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 134,
+                                "leagueName": "Coupe de France",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 24294,
+                                "goals": "2",
+                                "assists": "2",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": "7.5"
+                                }
+                            }
+                        ],
+                        "teamId": 9747,
+                        "team": "Guingamp",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "39",
+                        "goals": "3",
+                        "assists": "3",
+                        "rating": {
+                            "rating": "6.9"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 110,
+                                "leagueName": "Ligue 2",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 20971,
+                                "goals": "3",
+                                "assists": "3",
+                                "appearances": "36",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 134,
+                                "leagueName": "Coupe de France",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 22192,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "7.1"
+                                }
+                            }
+                        ],
+                        "teamId": 9747,
+                        "team": "Guingamp",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "24",
+                        "goals": "2",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.7"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 110,
+                                "leagueName": "Ligue 2",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 17811,
+                                "goals": "2",
+                                "assists": "1",
+                                "appearances": "22",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 134,
+                                "leagueName": "Coupe de France",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 18310,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9747,
+                        "team": "Guingamp",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "6",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "National 2",
+                                "seasonName": "2022/2023",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "undefined",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 617481,
+                        "team": "Guingamp B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2021/2022",
+                        "appearances": "9",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "National 2",
+                                "seasonName": "2021/2022",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "9",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 617481,
+                        "team": "Guingamp B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_midfielders",
+        "title": "Stats compared to other midfielders",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.97
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.15
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.06
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.56
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.71
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.42
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "hugo-picard",
+        "pageurl": "/players/1411553/hugo-picard",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Hugo Picard?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hugo Picard is 22 years old. Born on Fri May 09 2003."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Hugo Picard?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hugo Picard is 168 cm tall. Or 5 ft 6.1 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Hugo Picard born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hugo Picard was born Fri May 09 2003 and is now 22 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Hugo Picard's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hugo Picard's preferred foot is right."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Hugo Picard's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hugo Picard's transfer value is estimated to be around €3.6M."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Hugo Picard from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hugo Picard is from France."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Hugo Picard scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hugo Picard has scored 0 goals in the Major League Soccer Playoff."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Hugo Picard",
+            "birthDate": "2003-05-09T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/1411553/hugo-picard",
+            "nationality": {
+                "@type": "Country",
+                "name": "France"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Columbus Crew"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "168"
+            },
+            "weight": null
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Major League Soccer 2025",
+                    "item": "https://www.fotmob.com/leagues/130/overview/major-league-soccer-2025"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Columbus Crew",
+                    "item": "https://www.fotmob.com/teams/6001/overview/columbus-crew"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Hugo Picard",
+                    "item": "https://www.fotmob.com/leagues/1411553/overview/hugo-picard"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025",
+            "tournaments": [
+                {
+                    "name": "Major League Soccer",
+                    "tournamentId": 130,
+                    "entryId": "0-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024/2025",
+            "tournaments": [
+                {
+                    "name": "Ligue 2",
+                    "tournamentId": 110,
+                    "entryId": "1-0"
+                },
+                {
+                    "name": "Coupe de France",
+                    "tournamentId": 134,
+                    "entryId": "1-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023/2024",
+            "tournaments": [
+                {
+                    "name": "Ligue 2",
+                    "tournamentId": 110,
+                    "entryId": "2-0"
+                },
+                {
+                    "name": "Coupe de France",
+                    "tournamentId": 134,
+                    "entryId": "2-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022/2023",
+            "tournaments": [
+                {
+                    "name": "Ligue 2",
+                    "tournamentId": 110,
+                    "entryId": "3-0"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2852693663,
+                "playerName": "Hugo Picard",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6001,
+                "playerId": 1411553,
+                "x": 82.03446602,
+                "y": 28.118809523,
+                "min": 66,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 34.305,
+                "goalCrossedZ": 4.2197241432,
+                "expectedGoals": 0.0356376729905605,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.95104873220357,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.606674728755762
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 6397,
+                "awayTeamId": 6001,
+                "homeTeamName": "Chicago Fire FC",
+                "awayTeamName": "Columbus Crew",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4694716,
+                "matchDate": "2025-09-28T00:30:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F8DD52"
+            },
+            {
+                "id": 2852698535,
+                "playerName": "Hugo Picard",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FastBreak",
+                "teamId": 6001,
+                "playerId": 1411553,
+                "x": 95.0614035074,
+                "y": 36.745,
+                "min": 77,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.6724137932,
+                "blockedY": 33.61875,
+                "goalCrossedY": 36.8975,
+                "goalCrossedZ": 0.2439999988,
+                "expectedGoals": 0.196063071489334,
+                "expectedGoalsOnTarget": 0.905556261539459,
+                "onGoalShot": {
+                    "x": 0.233465608465608,
+                    "y": 0.0645502642328042,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6397,
+                "awayTeamId": 6001,
+                "homeTeamName": "Chicago Fire FC",
+                "awayTeamName": "Columbus Crew",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4694716,
+                "matchDate": "2025-09-28T00:30:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F8DD52"
+            },
+            {
+                "id": 2856105401,
+                "playerName": "Hugo Picard",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6001,
+                "playerId": 1411553,
+                "x": 94.9649122793,
+                "y": 46.6631847099,
+                "min": 30,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 96.0263157884,
+                "blockedY": 45.6822929897,
+                "goalCrossedY": 37.43125,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0252853259444237,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.0922619047619033,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 267810,
+                "awayTeamId": 6001,
+                "homeTeamName": "Orlando City",
+                "awayTeamName": "Columbus Crew",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4694730,
+                "matchDate": "2025-10-04T23:30:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F8DD52"
+            },
+            {
+                "id": 2860931937,
+                "playerName": "Hugo Picard",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6001,
+                "playerId": 1411553,
+                "x": 95.7368421041,
+                "y": 31.255,
+                "min": 36,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 33.77125,
+                "goalCrossedZ": 3.255172416,
+                "expectedGoals": 0.125209286808968,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.04759214417005,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.786440677432922
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6001,
+                "awayTeamId": 6514,
+                "homeTeamName": "Columbus Crew",
+                "awayTeamName": "New York Red Bulls",
+                "homeScore": 3,
+                "awayScore": 1,
+                "matchId": 4694743,
+                "matchDate": "2025-10-18T22:00:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F8DD52"
+            },
+            {
+                "id": 2868599101,
+                "playerName": "Hugo Picard",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6001,
+                "playerId": 1411553,
+                "x": 97.6666666661,
+                "y": 33.92375,
+                "min": 89,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 99.0175438595,
+                "blockedY": 33.695,
+                "goalCrossedY": 32.85625,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.332955986261368,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.30257936507937,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6001,
+                "awayTeamId": 722265,
+                "homeTeamName": "Columbus Crew",
+                "awayTeamName": "FC Cincinnati",
+                "homeScore": 4,
+                "awayScore": 0,
+                "matchId": 5020539,
+                "matchDate": "2025-11-02T23:30:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F8DD52"
+            },
+            {
+                "id": 2871173539,
+                "playerName": "Hugo Picard",
+                "eventType": "AttemptSaved",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 6001,
+                "playerId": 1411553,
+                "x": 100.4482758624,
+                "y": 35.75375,
+                "min": 57,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 102.8189655174,
+                "blockedY": 35.525,
+                "goalCrossedY": 34.68625,
+                "goalCrossedZ": 1.059473679,
+                "expectedGoals": 0.296712636947632,
+                "expectedGoalsOnTarget": 0.249542534351349,
+                "onGoalShot": {
+                    "x": 0.818452380952381,
+                    "y": 0.280284042063492,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 722265,
+                "awayTeamId": 6001,
+                "homeTeamName": "FC Cincinnati",
+                "awayTeamName": "Columbus Crew",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 5039015,
+                "matchDate": "2025-11-08T23:00:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F8DD52"
+            },
+            {
+                "id": 2871190873,
+                "playerName": "Hugo Picard",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6001,
+                "playerId": 1411553,
+                "x": 96.605263157,
+                "y": 47.5740127358,
+                "min": 89,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.577586207,
+                "blockedY": 37.78,
+                "goalCrossedY": 32.0175,
+                "goalCrossedZ": 0.2054736832,
+                "expectedGoals": 0.0617088191211224,
+                "expectedGoalsOnTarget": 0.352249503135681,
+                "onGoalShot": {
+                    "x": 1.5244708994709,
+                    "y": 0.0543581172486773,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 722265,
+                "awayTeamId": 6001,
+                "homeTeamName": "FC Cincinnati",
+                "awayTeamName": "Columbus Crew",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 5039015,
+                "matchDate": "2025-11-08T23:00:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F8DD52"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.12026424852677577,
+                            "percentileRank": 20.66115702479339,
+                            "percentileRankPer90": 23.140495867768596,
+                            "statFormat": "fraction",
+                            "statValue": "1.03",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.13259844748312946,
+                            "percentileRank": 28.09917355371901,
+                            "percentileRankPer90": 28.92561983471074,
+                            "statFormat": "fraction",
+                            "statValue": "1.14",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.12026424852677577,
+                            "percentileRank": 21.487603305785125,
+                            "percentileRankPer90": 25.6198347107438,
+                            "statFormat": "fraction",
+                            "statValue": "1.03",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 0.816062176165803,
+                            "percentileRank": 12.396694214876034,
+                            "percentileRankPer90": 4.132231404958678,
+                            "statFormat": "number",
+                            "statValue": "7",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.34974093264248707,
+                            "percentileRank": 14.87603305785124,
+                            "percentileRankPer90": 14.049586776859504,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.18785525557290705,
+                            "percentileRank": 38.84297520661157,
+                            "percentileRankPer90": 61.98347107438017,
+                            "statFormat": "fraction",
+                            "statValue": "1.61",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 30.077720207253886,
+                            "percentileRank": 41.32231404958678,
+                            "percentileRankPer90": 65.28925619834712,
+                            "statFormat": "number",
+                            "statValue": "258",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 86.57718120805369,
+                            "percentileRank": 90.08264462809917,
+                            "percentileRankPer90": 90.08264462809917,
+                            "statFormat": "percent",
+                            "statValue": "86.6",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 1.049222797927461,
+                            "percentileRank": 39.66942148760331,
+                            "percentileRankPer90": 52.892561983471076,
+                            "statFormat": "number",
+                            "statValue": "9",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 69.23076923076923,
+                            "percentileRank": 81.81818181818183,
+                            "percentileRankPer90": 81.81818181818183,
+                            "statFormat": "percent",
+                            "statValue": "69.2",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 1.8652849740932642,
+                            "percentileRank": 45.45454545454545,
+                            "percentileRankPer90": 76.03305785123968,
+                            "statFormat": "number",
+                            "statValue": "16",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 0.11658031088082901,
+                            "percentileRank": 9.090909090909092,
+                            "percentileRankPer90": 10.743801652892563,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 10,
+                            "percentileRank": 11.570247933884298,
+                            "percentileRankPer90": 11.570247933884298,
+                            "statFormat": "percent",
+                            "statValue": "10.0",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 1.3989637305699483,
+                            "percentileRank": 43.80165289256198,
+                            "percentileRankPer90": 61.98347107438017,
+                            "statFormat": "number",
+                            "statValue": "12",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 57.142857142857146,
+                            "percentileRank": 87.60330578512396,
+                            "percentileRankPer90": 87.60330578512396,
+                            "statFormat": "percent",
+                            "statValue": "57.1",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 50.362694300518136,
+                            "percentileRank": 31.40495867768595,
+                            "percentileRankPer90": 42.97520661157025,
+                            "statFormat": "number",
+                            "statValue": "432",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 3.9637305699481864,
+                            "percentileRank": 31.40495867768595,
+                            "percentileRankPer90": 47.107438016528924,
+                            "statFormat": "number",
+                            "statValue": "34",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 1.3989637305699483,
+                            "percentileRank": 64.46280991735537,
+                            "percentileRankPer90": 39.66942148760331,
+                            "statFormat": "number",
+                            "statValue": "12",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 1.049222797927461,
+                            "percentileRank": 16.528925619834713,
+                            "percentileRankPer90": 24.793388429752067,
+                            "statFormat": "number",
+                            "statValue": "9",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 1.8652849740932642,
+                            "percentileRank": 42.14876033057851,
+                            "percentileRankPer90": 78.51239669421489,
+                            "statFormat": "number",
+                            "statValue": "16",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 4.430051813471502,
+                            "percentileRank": 29.75206611570248,
+                            "percentileRankPer90": 42.97520661157025,
+                            "statFormat": "number",
+                            "statValue": "38",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 43.67816091954023,
+                            "percentileRank": 42.14876033057851,
+                            "percentileRankPer90": 42.14876033057851,
+                            "statFormat": "percent",
+                            "statValue": "43.7",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 0.11658031088082901,
+                            "percentileRank": 6.6115702479338845,
+                            "percentileRankPer90": 13.223140495867769,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 7.6923076923076925,
+                            "percentileRank": 6.6115702479338845,
+                            "percentileRankPer90": 6.6115702479338845,
+                            "statFormat": "percent",
+                            "statValue": "7.7",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 0.46632124352331605,
+                            "percentileRank": 28.92561983471074,
+                            "percentileRankPer90": 47.107438016528924,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 1.2823834196891193,
+                            "percentileRank": 34.710743801652896,
+                            "percentileRankPer90": 56.19834710743802,
+                            "statFormat": "number",
+                            "statValue": "11",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 4.196891191709844,
+                            "percentileRank": 31.40495867768595,
+                            "percentileRankPer90": 65.28925619834712,
+                            "statFormat": "number",
+                            "statValue": "36",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 0.816062176165803,
+                            "percentileRank": 34.710743801652896,
+                            "percentileRankPer90": 77.68595041322314,
+                            "statFormat": "number",
+                            "statValue": "7",
+                            "title": "Possession won final 3rd"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 0.582901554404145,
+                            "percentileRank": 71.07438016528926,
+                            "percentileRankPer90": 64.46280991735537,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0.11658031088082901,
+                            "percentileRank": 62.8099173553719,
+                            "percentileRankPer90": 61.15702479338842,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.846,
+                    "percentileRank": 58.67768595041323,
+                    "percentileRankPer90": 58.67768595041323,
+                    "statFormat": "fraction",
+                    "statValue": "6.85",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 11,
+                    "percentileRank": 12.396694214876034,
+                    "percentileRankPer90": 12.396694214876034,
+                    "statFormat": "number",
+                    "statValue": "11",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 8,
+                    "percentileRank": 29.75206611570248,
+                    "percentileRankPer90": 28.09917355371901,
+                    "statFormat": "number",
+                    "statValue": "8",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 32.231404958677686,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "772",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

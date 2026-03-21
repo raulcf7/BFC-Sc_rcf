@@ -1,0 +1,2064 @@
+{
+    "id": 1237656,
+    "name": "Vando Felix",
+    "birthDate": {
+        "utcTime": "2002-09-03T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2029-06-30T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 7844,
+        "teamName": "Vitoria de Guimaraes",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#181818",
+            "colorAlternate": "#ffffff",
+            "colorAway": "#EBC14A",
+            "colorAwayAlternate": "#EBC14A"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Right Midfielder",
+                    "key": "rightmidfielder"
+                },
+                "strPosShort": {
+                    "label": "RM",
+                    "key": "rightmidfielder_short"
+                },
+                "occurences": 3,
+                "position": "72",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.42,
+                    "ratio": 0.4727272727272727
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Central Midfielder",
+                    "key": "centermidfielder"
+                },
+                "strPosShort": {
+                    "label": "CM",
+                    "key": "centermidfielder_short"
+                },
+                "occurences": 1,
+                "position": "75",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Left Winger",
+                    "key": "leftwinger"
+                },
+                "strPosShort": {
+                    "label": "LW",
+                    "key": "leftwinger_short"
+                },
+                "occurences": 5,
+                "position": "87",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.17,
+                    "top": 0.26
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Right Winger",
+                    "key": "rightwinger"
+                },
+                "strPosShort": {
+                    "label": "RW",
+                    "key": "rightwinger_short"
+                },
+                "occurences": 1,
+                "position": "103",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Striker",
+                    "key": "striker"
+                },
+                "strPosShort": {
+                    "label": "ST",
+                    "key": "striker_short"
+                },
+                "occurences": 1,
+                "position": "106",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            }
+        ],
+        "primaryPosition": {
+            "label": "Left Winger",
+            "key": "leftwinger"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Right Midfielder",
+                "key": "rightmidfielder"
+            }
+        ]
+    },
+    "injuryInformation": null,
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 21,
+                "options": {},
+                "key": null,
+                "fallback": 21
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 23,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "23"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "right",
+                "fallback": "Right"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Guinea-Bissau"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "GNB"
+            },
+            "countryCode": "GNB"
+        },
+        {
+            "value": {
+                "numberValue": 1210092,
+                "key": null,
+                "fallback": "€1.2M"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1877472000000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2029-06-30T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 61,
+        "leagueName": "Liga Portugal",
+        "season": "2025/2026",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 0
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 0
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 3
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 8
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 334
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 6.28
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 3
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": null,
+    "recentMatches": [
+        {
+            "teamId": 7844,
+            "teamName": "Vitoria de Guimaraes",
+            "opponentTeamId": 212821,
+            "opponentTeamName": "Casa Pia AC",
+            "isHomeTeam": false,
+            "id": 4844296,
+            "matchDate": {
+                "utcTime": "2025-12-28T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/vitoria-de-guimaraes-vs-casa-pia-ac/b6ncz3t#4844296",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 7844,
+            "teamName": "Vitoria de Guimaraes",
+            "opponentTeamId": 1889,
+            "opponentTeamName": "AVS Futebol SAD",
+            "isHomeTeam": true,
+            "id": 5074281,
+            "matchDate": {
+                "utcTime": "2025-12-17T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/avs-futebol-sad-vs-vitoria-de-guimaraes/s7hdf#5074281",
+            "leagueId": 186,
+            "leagueName": "Taca de Portugal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 7844,
+            "teamName": "Vitoria de Guimaraes",
+            "opponentTeamId": 7841,
+            "opponentTeamName": "Rio Ave",
+            "isHomeTeam": false,
+            "id": 4844286,
+            "matchDate": {
+                "utcTime": "2025-12-13T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/rio-ave-vs-vitoria-de-guimaraes/218uxf#4844286",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 17,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7844,
+            "teamName": "Vitoria de Guimaraes",
+            "opponentTeamId": 9764,
+            "opponentTeamName": "Gil Vicente",
+            "isHomeTeam": true,
+            "id": 4844274,
+            "matchDate": {
+                "utcTime": "2025-12-08T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/vitoria-de-guimaraes-vs-gil-vicente/2kb160#4844274",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 1,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7844,
+            "teamName": "Vitoria de Guimaraes",
+            "opponentTeamId": 9772,
+            "opponentTeamName": "Benfica",
+            "isHomeTeam": true,
+            "id": 4844250,
+            "matchDate": {
+                "utcTime": "2025-11-01T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/vitoria-de-guimaraes-vs-benfica/2ke1w4#4844250",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 28,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7844,
+            "teamName": "Vitoria de Guimaraes",
+            "opponentTeamId": 9780,
+            "opponentTeamName": "Alverca",
+            "isHomeTeam": false,
+            "id": 4844216,
+            "matchDate": {
+                "utcTime": "2025-09-28T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/vitoria-de-guimaraes-vs-alverca/2kh2o0#4844216",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 19,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7844,
+            "teamName": "Vitoria de Guimaraes",
+            "opponentTeamId": 10264,
+            "opponentTeamName": "Braga",
+            "isHomeTeam": true,
+            "id": 4844214,
+            "matchDate": {
+                "utcTime": "2025-09-20T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/vitoria-de-guimaraes-vs-braga/2pmdje#4844214",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 7844,
+            "teamName": "Vitoria de Guimaraes",
+            "opponentTeamId": 158085,
+            "opponentTeamName": "Arouca",
+            "isHomeTeam": true,
+            "id": 4844194,
+            "matchDate": {
+                "utcTime": "2025-08-30T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/vitoria-de-guimaraes-vs-arouca/6bo3qpt#4844194",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 14,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7844,
+            "teamName": "Vitoria de Guimaraes",
+            "opponentTeamId": 8348,
+            "opponentTeamName": "Moreirense",
+            "isHomeTeam": false,
+            "id": 4844187,
+            "matchDate": {
+                "utcTime": "2025-08-23T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/vitoria-de-guimaraes-vs-moreirense/2622po#4844187",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7844,
+            "teamName": "Vitoria de Guimaraes",
+            "opponentTeamId": 7842,
+            "opponentTeamName": "Estoril",
+            "isHomeTeam": true,
+            "id": 4844175,
+            "matchDate": {
+                "utcTime": "2025-08-16T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/estoril-vs-vitoria-de-guimaraes/219715#4844175",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 75,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7844,
+            "teamName": "Vitoria de Guimaraes",
+            "opponentTeamId": 9773,
+            "opponentTeamName": "FC Porto",
+            "isHomeTeam": false,
+            "id": 4844169,
+            "matchDate": {
+                "utcTime": "2025-08-11T21:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/vitoria-de-guimaraes-vs-fc-porto/2kefhi#4844169",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7844,
+            "teamName": "Vitoria de Guimaraes",
+            "opponentTeamId": 9768,
+            "opponentTeamName": "Sporting CP",
+            "isHomeTeam": false,
+            "id": 4539366,
+            "matchDate": {
+                "utcTime": "2025-05-17T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/vitoria-de-guimaraes-vs-sporting-cp/2kcjiu#4539366",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 23,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7844,
+            "teamName": "Vitoria de Guimaraes",
+            "opponentTeamId": 6004,
+            "opponentTeamName": "Farense",
+            "isHomeTeam": true,
+            "id": 4539360,
+            "matchDate": {
+                "utcTime": "2025-05-11T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/farense-vs-vitoria-de-guimaraes/1l3fm8#4539360",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7844,
+            "teamName": "Vitoria de Guimaraes",
+            "opponentTeamId": 10214,
+            "opponentTeamName": "Nacional",
+            "isHomeTeam": false,
+            "id": 4539348,
+            "matchDate": {
+                "utcTime": "2025-05-03T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/vitoria-de-guimaraes-vs-nacional/2p2zvf#4539348",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 33,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7844,
+            "teamName": "Vitoria de Guimaraes",
+            "opponentTeamId": 7841,
+            "opponentTeamName": "Rio Ave",
+            "isHomeTeam": true,
+            "id": 4539341,
+            "matchDate": {
+                "utcTime": "2025-04-27T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/rio-ave-vs-vitoria-de-guimaraes/218uxf#4539341",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 8,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7844,
+            "teamName": "Vitoria de Guimaraes",
+            "opponentTeamId": 9772,
+            "opponentTeamName": "Benfica",
+            "isHomeTeam": true,
+            "id": 4539328,
+            "matchDate": {
+                "utcTime": "2025-04-19T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/vitoria-de-guimaraes-vs-benfica/2ke1w4#4539328",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 9,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7844,
+            "teamName": "Vitoria de Guimaraes",
+            "opponentTeamId": 9764,
+            "opponentTeamName": "Gil Vicente",
+            "isHomeTeam": false,
+            "id": 4539321,
+            "matchDate": {
+                "utcTime": "2025-04-11T21:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/vitoria-de-guimaraes-vs-gil-vicente/2kb160#4539321",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 54,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7844,
+            "teamName": "Vitoria de Guimaraes",
+            "opponentTeamId": 1567,
+            "opponentTeamName": "Santa Clara",
+            "isHomeTeam": true,
+            "id": 4539315,
+            "matchDate": {
+                "utcTime": "2025-04-05T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/santa-clara-vs-vitoria-de-guimaraes/qdf0q#4539315",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 27,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7844,
+            "teamName": "Vitoria de Guimaraes",
+            "opponentTeamId": 8348,
+            "opponentTeamName": "Moreirense",
+            "isHomeTeam": false,
+            "id": 4539267,
+            "matchDate": {
+                "utcTime": "2025-03-30T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/vitoria-de-guimaraes-vs-moreirense/2622po#4539267",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 19,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 230700,
+            "teamName": "Guinea-Bissau",
+            "opponentTeamId": 6323,
+            "opponentTeamName": "Burkina Faso",
+            "isHomeTeam": true,
+            "id": 4341091,
+            "matchDate": {
+                "utcTime": "2025-03-24T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/burkina-faso-vs-guinea-bissau/cwk3tfn#4341091",
+            "leagueId": 10196,
+            "leagueName": "World Cup Qualification CAF Grp. A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 230700,
+            "teamName": "Guinea-Bissau",
+            "opponentTeamId": 5803,
+            "opponentTeamName": "Sierra Leone",
+            "isHomeTeam": false,
+            "id": 4341089,
+            "matchDate": {
+                "utcTime": "2025-03-20T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sierra-leone-vs-guinea-bissau/cuiszbz#4341089",
+            "leagueId": 10196,
+            "leagueName": "World Cup Qualification CAF Grp. A",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 63,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7844,
+            "teamName": "Vitoria de Guimaraes",
+            "opponentTeamId": 1074320,
+            "opponentTeamName": "Estrela da Amadora",
+            "isHomeTeam": true,
+            "id": 4539260,
+            "matchDate": {
+                "utcTime": "2025-03-16T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/vitoria-de-guimaraes-vs-estrela-da-amadora/7gzrejk6#4539260",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 89,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7844,
+            "teamName": "Vitoria de Guimaraes",
+            "opponentTeamId": 8613,
+            "opponentTeamName": "Boavista",
+            "isHomeTeam": false,
+            "id": 4539251,
+            "matchDate": {
+                "utcTime": "2025-03-09T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/vitoria-de-guimaraes-vs-boavista/28msz6#4539251",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7844,
+            "teamName": "Vitoria de Guimaraes",
+            "opponentTeamId": 212821,
+            "opponentTeamName": "Casa Pia AC",
+            "isHomeTeam": true,
+            "id": 4539240,
+            "matchDate": {
+                "utcTime": "2025-03-01T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/vitoria-de-guimaraes-vs-casa-pia-ac/b6ncz3t#4539240",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7844,
+            "teamName": "Vitoria de Guimaraes",
+            "opponentTeamId": 9773,
+            "opponentTeamName": "FC Porto",
+            "isHomeTeam": false,
+            "id": 4539193,
+            "matchDate": {
+                "utcTime": "2025-02-24T21:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/vitoria-de-guimaraes-vs-fc-porto/2kefhi#4539193",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 71,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7844,
+            "teamName": "Vitoria de Guimaraes",
+            "opponentTeamId": 10264,
+            "opponentTeamName": "Braga",
+            "isHomeTeam": true,
+            "id": 4539185,
+            "matchDate": {
+                "utcTime": "2025-02-16T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/vitoria-de-guimaraes-vs-braga/2pmdje#4539185",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 4,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7844,
+            "teamName": "Vitoria de Guimaraes",
+            "opponentTeamId": 1634,
+            "opponentTeamName": "Famalicao",
+            "isHomeTeam": false,
+            "id": 4539182,
+            "matchDate": {
+                "utcTime": "2025-02-08T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/famalicao-vs-vitoria-de-guimaraes/qqzax#4539182",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 4,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7844,
+            "teamName": "Vitoria de Guimaraes",
+            "opponentTeamId": 1889,
+            "opponentTeamName": "AVS Futebol SAD",
+            "isHomeTeam": true,
+            "id": 4539173,
+            "matchDate": {
+                "utcTime": "2025-02-01T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/avs-futebol-sad-vs-vitoria-de-guimaraes/s7hdf#4539173",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 6,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 7844,
+            "teamName": "Vitoria de Guimaraes",
+            "opponentTeamId": 7842,
+            "opponentTeamName": "Estoril",
+            "isHomeTeam": false,
+            "id": 4539163,
+            "matchDate": {
+                "utcTime": "2025-01-26T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/estoril-vs-vitoria-de-guimaraes/219715#4539163",
+            "leagueId": 61,
+            "leagueName": "Liga Portugal",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 13,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 212820,
+            "teamName": "Torreense",
+            "opponentTeamId": 4064,
+            "opponentTeamName": "Feirense",
+            "isHomeTeam": false,
+            "id": 4539618,
+            "matchDate": {
+                "utcTime": "2025-01-18T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/feirense-vs-torreense/asyvdmq#4539618",
+            "leagueId": 185,
+            "leagueName": "Liga Portugal 2",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 83,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 212820,
+            "teamName": "Torreense",
+            "opponentTeamId": 6421,
+            "opponentTeamName": "Leixoes",
+            "isHomeTeam": false,
+            "id": 4539566,
+            "matchDate": {
+                "utcTime": "2025-01-12T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/leixoes-vs-torreense/b1gvope#4539566",
+            "leagueId": 185,
+            "leagueName": "Liga Portugal 2",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 1237656,
+                        "teamId": 7844,
+                        "team": "Vitoria de Guimaraes",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2025-01-23T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "24",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1237656,
+                        "teamId": 212820,
+                        "team": "Torreense",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        },
+                        "startDate": "2024-07-07T00:00:00",
+                        "endDate": "2025-01-23T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "13",
+                        "goals": "4",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1237656,
+                        "teamId": 338301,
+                        "team": "Sporting CP B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2021-07-01T00:00:00",
+                        "endDate": "2024-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "60",
+                        "goals": "7",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1237656,
+                        "teamId": 6421,
+                        "team": "Leixoes",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2021-03-12T00:00:00",
+                        "endDate": "2021-07-19T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "4",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "8",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.3"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 61,
+                                "leagueName": "Liga Portugal",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27181,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "8",
+                                "rating": {
+                                    "rating": "6.3"
+                                }
+                            }
+                        ],
+                        "teamId": 7844,
+                        "team": "Vitoria de Guimaraes",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "16",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 61,
+                                "leagueName": "Liga Portugal",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23826,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "16",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            }
+                        ],
+                        "teamId": 7844,
+                        "team": "Vitoria de Guimaraes",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "13",
+                        "goals": "4",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Taça de Portugal",
+                                "seasonName": "2024/2025",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Segunda Liga",
+                                "seasonName": "2024/2025",
+                                "tournamentId": -1,
+                                "goals": "4",
+                                "assists": "undefined",
+                                "appearances": "12",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 212820,
+                        "team": "Torreense",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "21",
+                        "goals": "2",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Liga 3",
+                                "seasonName": "2023/2024",
+                                "tournamentId": -1,
+                                "goals": "2",
+                                "assists": "undefined",
+                                "appearances": "21",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 338301,
+                        "team": "Sporting CP B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "14",
+                        "goals": "2",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Liga 3",
+                                "seasonName": "2022/2023",
+                                "tournamentId": -1,
+                                "goals": "2",
+                                "assists": "undefined",
+                                "appearances": "14",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 338301,
+                        "team": "Sporting CP B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2021/2022",
+                        "appearances": "25",
+                        "goals": "3",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Liga 3",
+                                "seasonName": "2021/2022",
+                                "tournamentId": -1,
+                                "goals": "3",
+                                "assists": "undefined",
+                                "appearances": "25",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 338301,
+                        "team": "Sporting CP B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2020/2021",
+                        "appearances": "4",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Segunda Liga",
+                                "seasonName": "2020/2021",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 6421,
+                        "team": "Leixoes",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            },
+            "national team": {
+                "teamEntries": [
+                    {
+                        "participantId": 1237656,
+                        "teamId": 230700,
+                        "team": "Guinea-Bissau",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2025-03-13T00:00:00",
+                        "endDate": "2025-08-26T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2026",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10196,
+                                "leagueName": "World Cup Qualification CAF",
+                                "seasonName": "2026",
+                                "tournamentId": 21577,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 230700,
+                        "team": "Guinea-Bissau",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_att_mid_wingers",
+        "title": "Stats compared to other attacking midfielders/wingers",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.03
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.71
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.97
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.04
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.53
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "vando-felix",
+        "pageurl": "/players/1237656/vando-felix",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Vando Felix?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Vando Felix is 23 years old. Born on Tue Sep 03 2002."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Vando Felix born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Vando Felix was born Tue Sep 03 2002 and is now 23 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Vando Felix's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Vando Felix's preferred foot is right."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Vando Felix's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Vando Felix's transfer value is estimated to be around €1.2M."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Vando Felix from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Vando Felix is from Guinea-Bissau."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Vando Felix scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Vando Felix has scored 0 goals in the Liga Portugal."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Vando Felix",
+            "birthDate": "2002-09-03T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/1237656/vando-felix",
+            "nationality": {
+                "@type": "Country",
+                "name": "Guinea-Bissau"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Vitoria de Guimaraes"
+            },
+            "gender": "https://schema.org/Male",
+            "height": null,
+            "weight": null
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Liga Portugal 2025/2026",
+                    "item": "https://www.fotmob.com/leagues/61/overview/liga-portugal-20252026"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Vitoria de Guimaraes",
+                    "item": "https://www.fotmob.com/teams/7844/overview/vitoria-de-guimaraes"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Vando Felix",
+                    "item": "https://www.fotmob.com/leagues/1237656/overview/vando-felix"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025/2026",
+            "tournaments": [
+                {
+                    "name": "Liga Portugal",
+                    "tournamentId": 61,
+                    "entryId": "0-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024/2025",
+            "tournaments": [
+                {
+                    "name": "Liga Portugal",
+                    "tournamentId": 61,
+                    "entryId": "1-0"
+                },
+                {
+                    "name": "Liga Portugal 2",
+                    "tournamentId": 185,
+                    "entryId": "1-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023/2024",
+            "tournaments": [
+                {
+                    "name": "Liga 3 Zona B",
+                    "tournamentId": 9112,
+                    "entryId": "2-0"
+                },
+                {
+                    "name": "World Cup CAF qualification",
+                    "tournamentId": 10196,
+                    "entryId": "2-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022/2023",
+            "tournaments": [
+                {
+                    "name": "Liga 3 Zona B",
+                    "tournamentId": 9112,
+                    "entryId": "3-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2021/2022",
+            "tournaments": [
+                {
+                    "name": "Liga 3 Zona Sul",
+                    "tournamentId": 9112,
+                    "entryId": "4-0"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2835804395,
+                "playerName": "Vando Felix",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 7844,
+                "playerId": 1237656,
+                "x": 80.1199029136,
+                "y": 29.799761903,
+                "min": 72,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 24.955625,
+                "goalCrossedZ": 0.6228421022,
+                "expectedGoals": 0.0459229834377766,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.0688651346499896,
+                    "zoomRatio": 0.417939326929721
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 7844,
+                "awayTeamId": 7842,
+                "homeTeamName": "Vitoria de Guimaraes",
+                "awayTeamName": "Estoril",
+                "homeScore": 3,
+                "awayScore": 2,
+                "matchId": 4844175,
+                "matchDate": "2025-08-16T17:00:00Z",
+                "teamColor": "#181818",
+                "teamColorDark": "#ffffff"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.012368263041009447,
+                            "percentileRank": 16.8141592920354,
+                            "percentileRankPer90": 17.699115044247787,
+                            "statFormat": "fraction",
+                            "statValue": "0.05",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.012368263041009447,
+                            "percentileRank": 16.8141592920354,
+                            "percentileRankPer90": 17.699115044247787,
+                            "statFormat": "fraction",
+                            "statValue": "0.05",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 0.2694610778443114,
+                            "percentileRank": 9.734513274336283,
+                            "percentileRankPer90": 15.04424778761062,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Shots"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.030168366735566877,
+                            "percentileRank": 18.58407079646018,
+                            "percentileRankPer90": 20.353982300884958,
+                            "statFormat": "fraction",
+                            "statValue": "0.11",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 23.982035928143713,
+                            "percentileRank": 22.123893805309734,
+                            "percentileRankPer90": 24.778761061946902,
+                            "statFormat": "number",
+                            "statValue": "89",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 82.4074074074074,
+                            "percentileRank": 45.13274336283185,
+                            "percentileRankPer90": 45.13274336283185,
+                            "statFormat": "percent",
+                            "statValue": "82.4",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 0.2694610778443114,
+                            "percentileRank": 1.7699115044247788,
+                            "percentileRankPer90": 4.424778761061947,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 100,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "percent",
+                            "statValue": "100.0",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 0.2694610778443114,
+                            "percentileRank": 3.5398230088495577,
+                            "percentileRankPer90": 7.964601769911504,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Chances created"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 0.5389221556886228,
+                            "percentileRank": 26.548672566371685,
+                            "percentileRankPer90": 45.13274336283185,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 28.571428571428573,
+                            "percentileRank": 22.123893805309734,
+                            "percentileRankPer90": 22.123893805309734,
+                            "statFormat": "percent",
+                            "statValue": "28.6",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 57.93413173652695,
+                            "percentileRank": 27.43362831858407,
+                            "percentileRankPer90": 56.63716814159292,
+                            "statFormat": "number",
+                            "statValue": "215",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 3.2335329341317363,
+                            "percentileRank": 70.79646017699115,
+                            "percentileRankPer90": 88.49557522123894,
+                            "statFormat": "number",
+                            "statValue": "12",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 1.347305389221557,
+                            "percentileRank": 36.283185840707965,
+                            "percentileRankPer90": 10.619469026548673,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 4.041916167664671,
+                            "percentileRank": 71.68141592920354,
+                            "percentileRankPer90": 98.23008849557522,
+                            "statFormat": "number",
+                            "statValue": "15",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 2.9640718562874255,
+                            "percentileRank": 41.5929203539823,
+                            "percentileRankPer90": 90.2654867256637,
+                            "statFormat": "number",
+                            "statValue": "11",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 8.353293413173652,
+                            "percentileRank": 48.67256637168141,
+                            "percentileRankPer90": 93.80530973451327,
+                            "statFormat": "number",
+                            "statValue": "31",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 49.20634920634921,
+                            "percentileRank": 48.67256637168141,
+                            "percentileRankPer90": 48.67256637168141,
+                            "statFormat": "percent",
+                            "statValue": "49.2",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 0.8083832335329341,
+                            "percentileRank": 23.008849557522122,
+                            "percentileRankPer90": 43.36283185840708,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 33.333333333333336,
+                            "percentileRank": 15.929203539823009,
+                            "percentileRankPer90": 15.929203539823009,
+                            "statFormat": "percent",
+                            "statValue": "33.3",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 0.2694610778443114,
+                            "percentileRank": 7.079646017699115,
+                            "percentileRankPer90": 10.619469026548673,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 2.9640718562874255,
+                            "percentileRank": 47.78761061946903,
+                            "percentileRankPer90": 90.2654867256637,
+                            "statFormat": "number",
+                            "statValue": "11",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 2.9640718562874255,
+                            "percentileRank": 14.15929203539823,
+                            "percentileRankPer90": 14.15929203539823,
+                            "statFormat": "number",
+                            "statValue": "11",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 1.347305389221557,
+                            "percentileRank": 53.09734513274337,
+                            "percentileRankPer90": 15.929203539823009,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0.8083832335329341,
+                            "percentileRank": 22.123893805309734,
+                            "percentileRankPer90": 6.1946902654867255,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.281428571428571,
+                    "percentileRank": 8.849557522123893,
+                    "percentileRankPer90": 8.849557522123893,
+                    "statFormat": "fraction",
+                    "statValue": "6.28",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 8,
+                    "percentileRank": 20.353982300884958,
+                    "percentileRankPer90": 20.353982300884958,
+                    "statFormat": "number",
+                    "statValue": "8",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 3,
+                    "percentileRank": 20.353982300884958,
+                    "percentileRankPer90": 18.58407079646018,
+                    "statFormat": "number",
+                    "statValue": "3",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 25.663716814159294,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "334",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

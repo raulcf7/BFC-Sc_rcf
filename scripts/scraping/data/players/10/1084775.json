@@ -1,0 +1,3792 @@
+{
+    "id": 1084775,
+    "name": "Julius Lindberg",
+    "birthDate": {
+        "utcTime": "1999-01-04T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2027-12-31T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 8428,
+        "teamName": "Häcken",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#000000",
+            "colorAlternate": "#F2D024",
+            "colorAway": "#F2D024",
+            "colorAwayAlternate": "#ffffff"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Right Back",
+                    "key": "rightback"
+                },
+                "strPosShort": {
+                    "label": "RB",
+                    "key": "rightback_short"
+                },
+                "occurences": 19,
+                "position": "32",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.74
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Center Back",
+                    "key": "centerback"
+                },
+                "strPosShort": {
+                    "label": "CB",
+                    "key": "centerback_short"
+                },
+                "occurences": 1,
+                "position": "33",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Left Wing-Back",
+                    "key": "left_wing_back"
+                },
+                "strPosShort": {
+                    "label": "LWB",
+                    "key": "left_wing_back_short"
+                },
+                "occurences": 1,
+                "position": "59",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Right Midfielder",
+                    "key": "rightmidfielder"
+                },
+                "strPosShort": {
+                    "label": "RM",
+                    "key": "rightmidfielder_short"
+                },
+                "occurences": 1,
+                "position": "71",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Central Midfielder",
+                    "key": "centermidfielder"
+                },
+                "strPosShort": {
+                    "label": "CM",
+                    "key": "centermidfielder_short"
+                },
+                "occurences": 1,
+                "position": "73",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Left Midfielder",
+                    "key": "leftmidfielder"
+                },
+                "strPosShort": {
+                    "label": "LM",
+                    "key": "leftmidfielder_short"
+                },
+                "occurences": 1,
+                "position": "78",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Right Winger",
+                    "key": "rightwinger"
+                },
+                "strPosShort": {
+                    "label": "RW",
+                    "key": "rightwinger_short"
+                },
+                "occurences": 2,
+                "position": "83",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.26,
+                    "ratio": 0.26666666666666666
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Left Winger",
+                    "key": "leftwinger"
+                },
+                "strPosShort": {
+                    "label": "LW",
+                    "key": "leftwinger_short"
+                },
+                "occurences": 4,
+                "position": "87",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.17,
+                    "top": 0.26,
+                    "ratio": 0.33333333333333337
+                }
+            }
+        ],
+        "primaryPosition": {
+            "label": "Right Back",
+            "key": "rightback"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Right Winger",
+                "key": "rightwinger"
+            },
+            {
+                "label": "Left Winger",
+                "key": "leftwinger"
+            }
+        ]
+    },
+    "injuryInformation": null,
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 182,
+                "key": null,
+                "fallback": "182 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 11,
+                "options": {},
+                "key": null,
+                "fallback": 11
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 27,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "27"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "right",
+                "fallback": "Right"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Sweden"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "SWE"
+            },
+            "countryCode": "SWE"
+        },
+        {
+            "value": {
+                "numberValue": 988942,
+                "key": null,
+                "fallback": "€988.9K"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1830211200000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2027-12-31T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 67,
+        "leagueName": "Allsvenskan",
+        "season": "2025",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 2
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 1
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 18
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 23
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 1532
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 6.93
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 2
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": null,
+    "recentMatches": [
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 6019,
+            "opponentTeamName": "Slovan Bratislava",
+            "isHomeTeam": false,
+            "id": 4947950,
+            "matchDate": {
+                "utcTime": "2025-12-18T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/slovan-bratislava-vs-hacken/1q535g#4947950",
+            "leagueId": 10216,
+            "leagueName": "Conference League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 7797,
+            "opponentTeamName": "AEK Larnaca",
+            "isHomeTeam": true,
+            "id": 4948056,
+            "matchDate": {
+                "utcTime": "2025-12-11T18:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/aek-larnaca-vs-hacken/26dji5#4948056",
+            "leagueId": 10216,
+            "leagueName": "Conference League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 78,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 10107,
+            "opponentTeamName": "Zrinjski Mostar",
+            "isHomeTeam": false,
+            "id": 4948016,
+            "matchDate": {
+                "utcTime": "2025-11-27T18:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/hacken-vs-zrinjski-mostar/2ua2mw#4948016",
+            "leagueId": 10216,
+            "leagueName": "Conference League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 8127,
+            "opponentTeamName": "Mjällby",
+            "isHomeTeam": false,
+            "id": 4692954,
+            "matchDate": {
+                "utcTime": "2025-11-09T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/mjallby-vs-hacken/29lh0e#4692954",
+            "leagueId": 67,
+            "leagueName": "Allsvenskan",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 14,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 9848,
+            "opponentTeamName": "Strasbourg",
+            "isHomeTeam": true,
+            "id": 4948055,
+            "matchDate": {
+                "utcTime": "2025-11-06T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/hacken-vs-strasbourg/2rfxde#4948055",
+            "leagueId": 10216,
+            "leagueName": "Conference League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 86,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 10237,
+            "opponentTeamName": "Malmö FF",
+            "isHomeTeam": true,
+            "id": 4692929,
+            "matchDate": {
+                "utcTime": "2025-11-01T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/hacken-vs-malmo-ff/2vpwfd#4692929",
+            "leagueId": 67,
+            "leagueName": "Allsvenskan",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 8349,
+            "opponentTeamName": "AIK",
+            "isHomeTeam": false,
+            "id": 4692931,
+            "matchDate": {
+                "utcTime": "2025-10-26T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/aik-vs-hacken/2bsrx5#4692931",
+            "leagueId": 67,
+            "leagueName": "Allsvenskan",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 8370,
+            "opponentTeamName": "Rayo Vallecano",
+            "isHomeTeam": true,
+            "id": 4948054,
+            "matchDate": {
+                "utcTime": "2025-10-23T18:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/rayo-vallecano-vs-hacken/2c0by5#4948054",
+            "leagueId": 10216,
+            "leagueName": "Conference League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 89,
+            "goals": 1,
+            "assists": 1,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.4",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 6694,
+            "opponentTeamName": "Sirius",
+            "isHomeTeam": true,
+            "id": 4692899,
+            "matchDate": {
+                "utcTime": "2025-10-18T17:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/sirius-vs-hacken/1w2zo7#4692899",
+            "leagueId": 67,
+            "leagueName": "Allsvenskan",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 82,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 8501,
+            "opponentTeamName": "Brommapojkarna",
+            "isHomeTeam": false,
+            "id": 4692888,
+            "matchDate": {
+                "utcTime": "2025-10-05T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/hacken-vs-brommapojkarna/2dbome#4692888",
+            "leagueId": 67,
+            "leagueName": "Allsvenskan",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 5751,
+            "opponentTeamName": "Shelbourne",
+            "isHomeTeam": false,
+            "id": 4948071,
+            "matchDate": {
+                "utcTime": "2025-10-02T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/shelbourne-vs-hacken/1nuv9e#4948071",
+            "leagueId": 10216,
+            "leagueName": "Conference League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 8449,
+            "opponentTeamName": "IFK Norrköping",
+            "isHomeTeam": true,
+            "id": 4692919,
+            "matchDate": {
+                "utcTime": "2025-09-27T17:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/hacken-vs-ifk-norrkoping/2csucs#4692919",
+            "leagueId": 67,
+            "leagueName": "Allsvenskan",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 8248,
+            "opponentTeamName": "Hammarby",
+            "isHomeTeam": false,
+            "id": 4692907,
+            "matchDate": {
+                "utcTime": "2025-09-21T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/hammarby-vs-hacken/2askcm#4692907",
+            "leagueId": 67,
+            "leagueName": "Allsvenskan",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 0,
+            "minutesPlayed": 61,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 9893,
+            "opponentTeamName": "IFK Göteborg",
+            "isHomeTeam": true,
+            "id": 4692884,
+            "matchDate": {
+                "utcTime": "2025-09-15T19:10:00.000Z"
+            },
+            "matchPageUrl": "/matches/hacken-vs-ifk-goteborg/2rxkse#4692884",
+            "leagueId": 67,
+            "leagueName": "Allsvenskan",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 8297,
+            "opponentTeamName": "GAIS",
+            "isHomeTeam": false,
+            "id": 4692859,
+            "matchDate": {
+                "utcTime": "2025-08-31T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/gais-vs-hacken/2ba3sj#4692859",
+            "leagueId": 67,
+            "leagueName": "Allsvenskan",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 9731,
+            "opponentTeamName": "CFR Cluj",
+            "isHomeTeam": false,
+            "id": 4912679,
+            "matchDate": {
+                "utcTime": "2025-08-28T19:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/hacken-vs-cfr-cluj/2q68ln#4912679",
+            "leagueId": 10615,
+            "leagueName": "Conference League Qualification",
+            "stage": "final",
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 6181,
+            "opponentTeamName": "IFK Värnamo",
+            "isHomeTeam": false,
+            "id": 4692855,
+            "matchDate": {
+                "utcTime": "2025-08-24T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/ifk-varnamo-vs-hacken/1rjj7p#4692855",
+            "leagueId": 67,
+            "leagueName": "Allsvenskan",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 5,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 9731,
+            "opponentTeamName": "CFR Cluj",
+            "isHomeTeam": true,
+            "id": 4912655,
+            "matchDate": {
+                "utcTime": "2025-08-21T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/hacken-vs-cfr-cluj/2q68ln#4912655",
+            "leagueId": 10615,
+            "leagueName": "Conference League Qualification",
+            "stage": "final",
+            "homeScore": 7,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 8641,
+            "opponentTeamName": "Östers IF",
+            "isHomeTeam": true,
+            "id": 4692877,
+            "matchDate": {
+                "utcTime": "2025-08-17T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/hacken-vs-osters-if/2eqp3g#4692877",
+            "leagueId": 67,
+            "leagueName": "Allsvenskan",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 8468,
+            "opponentTeamName": "Brann",
+            "isHomeTeam": false,
+            "id": 4885182,
+            "matchDate": {
+                "utcTime": "2025-08-14T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/hacken-vs-brann/2czpxw#4885182",
+            "leagueId": 10613,
+            "leagueName": "Europa League Qualification",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 6544,
+            "opponentTeamName": "Degerfors",
+            "isHomeTeam": false,
+            "id": 4692873,
+            "matchDate": {
+                "utcTime": "2025-08-10T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/degerfors-vs-hacken/1uqm2a#4692873",
+            "leagueId": 67,
+            "leagueName": "Allsvenskan",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 23,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 8468,
+            "opponentTeamName": "Brann",
+            "isHomeTeam": true,
+            "id": 4885181,
+            "matchDate": {
+                "utcTime": "2025-08-07T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/hacken-vs-brann/2czpxw#4885181",
+            "leagueId": 10613,
+            "leagueName": "Europa League Qualification",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 8014,
+            "opponentTeamName": "Elfsborg",
+            "isHomeTeam": true,
+            "id": 4692822,
+            "matchDate": {
+                "utcTime": "2025-08-03T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/elfsborg-vs-hacken/28hifv#4692822",
+            "leagueId": 67,
+            "leagueName": "Allsvenskan",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 8635,
+            "opponentTeamName": "Anderlecht",
+            "isHomeTeam": true,
+            "id": 4814317,
+            "matchDate": {
+                "utcTime": "2025-07-31T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/hacken-vs-anderlecht/2eoi2v#4814317",
+            "leagueId": 10613,
+            "leagueName": "Europa League Qualification",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 78,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 9802,
+            "opponentTeamName": "Djurgården",
+            "isHomeTeam": true,
+            "id": 4692830,
+            "matchDate": {
+                "utcTime": "2025-07-27T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/hacken-vs-djurgarden/2qxxg7#4692830",
+            "leagueId": 67,
+            "leagueName": "Allsvenskan",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 6,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 8635,
+            "opponentTeamName": "Anderlecht",
+            "isHomeTeam": false,
+            "id": 4814309,
+            "matchDate": {
+                "utcTime": "2025-07-24T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/hacken-vs-anderlecht/2eoi2v#4814309",
+            "leagueId": 10613,
+            "leagueName": "Europa League Qualification",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 88,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 8310,
+            "opponentTeamName": "Halmstads BK",
+            "isHomeTeam": false,
+            "id": 4692836,
+            "matchDate": {
+                "utcTime": "2025-07-20T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/halmstads-bk-vs-hacken/2bermn#4692836",
+            "leagueId": 67,
+            "leagueName": "Allsvenskan",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 4662,
+            "opponentTeamName": "Spartak Trnava",
+            "isHomeTeam": true,
+            "id": 4812373,
+            "matchDate": {
+                "utcTime": "2025-07-17T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/spartak-trnava-vs-hacken/1f0m2n#4812373",
+            "leagueId": 10613,
+            "leagueName": "Europa League Qualification",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 16,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 8310,
+            "opponentTeamName": "Halmstads BK",
+            "isHomeTeam": true,
+            "id": 4692846,
+            "matchDate": {
+                "utcTime": "2025-07-13T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/halmstads-bk-vs-hacken/2bermn#4692846",
+            "leagueId": 67,
+            "leagueName": "Allsvenskan",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 1,
+            "minutesPlayed": 60,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 4662,
+            "opponentTeamName": "Spartak Trnava",
+            "isHomeTeam": false,
+            "id": 4812365,
+            "matchDate": {
+                "utcTime": "2025-07-10T20:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/spartak-trnava-vs-hacken/1f0m2n#4812365",
+            "leagueId": 10613,
+            "leagueName": "Europa League Qualification",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 8014,
+            "opponentTeamName": "Elfsborg",
+            "isHomeTeam": false,
+            "id": 4692793,
+            "matchDate": {
+                "utcTime": "2025-07-06T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/elfsborg-vs-hacken/28hifv#4692793",
+            "leagueId": 67,
+            "leagueName": "Allsvenskan",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 10,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 8349,
+            "opponentTeamName": "AIK",
+            "isHomeTeam": true,
+            "id": 4692773,
+            "matchDate": {
+                "utcTime": "2025-05-14T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/aik-vs-hacken/2bsrx5#4692773",
+            "leagueId": 67,
+            "leagueName": "Allsvenskan",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 3,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 6694,
+            "opponentTeamName": "Sirius",
+            "isHomeTeam": false,
+            "id": 4692743,
+            "matchDate": {
+                "utcTime": "2025-05-10T17:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/sirius-vs-hacken/1w2zo7#4692743",
+            "leagueId": 67,
+            "leagueName": "Allsvenskan",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 8449,
+            "opponentTeamName": "IFK Norrköping",
+            "isHomeTeam": false,
+            "id": 4692752,
+            "matchDate": {
+                "utcTime": "2025-05-04T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/hacken-vs-ifk-norrkoping/2csucs#4692752",
+            "leagueId": 67,
+            "leagueName": "Allsvenskan",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 8248,
+            "opponentTeamName": "Hammarby",
+            "isHomeTeam": true,
+            "id": 4692762,
+            "matchDate": {
+                "utcTime": "2025-04-27T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/hammarby-vs-hacken/2askcm#4692762",
+            "leagueId": 67,
+            "leagueName": "Allsvenskan",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 63,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 9893,
+            "opponentTeamName": "IFK Göteborg",
+            "isHomeTeam": false,
+            "id": 4692715,
+            "matchDate": {
+                "utcTime": "2025-04-20T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/hacken-vs-ifk-goteborg/2rxkse#4692715",
+            "leagueId": 67,
+            "leagueName": "Allsvenskan",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 3,
+            "minutesPlayed": 66,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8428,
+            "teamName": "Häcken",
+            "opponentTeamId": 8501,
+            "opponentTeamName": "Brommapojkarna",
+            "isHomeTeam": true,
+            "id": 4692740,
+            "matchDate": {
+                "utcTime": "2025-03-29T17:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/hacken-vs-brommapojkarna/2dbome#4692740",
+            "leagueId": 67,
+            "leagueName": "Allsvenskan",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 28,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 1084775,
+                        "teamId": 8428,
+                        "team": "Häcken",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        },
+                        "startDate": "2024-02-01T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "73",
+                        "goals": "9",
+                        "assists": "6",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1084775,
+                        "teamId": 8297,
+                        "team": "GAIS",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2020-01-11T00:00:00",
+                        "endDate": "2023-12-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "123",
+                        "goals": "28",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1084775,
+                        "teamId": 8360,
+                        "team": "Qviding FIF",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2019-08-21T00:00:00",
+                        "endDate": "2019-12-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "1",
+                        "goals": "1",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025",
+                        "appearances": "37",
+                        "goals": "3",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.9"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 67,
+                                "leagueName": "Allsvenskan",
+                                "seasonName": "2025",
+                                "tournamentId": 24511,
+                                "goals": "2",
+                                "assists": "1",
+                                "appearances": "23",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 73,
+                                "leagueName": "Europa League",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 28190,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10216,
+                                "leagueName": "Conference League",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 28191,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "8",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Svenska Cupen",
+                                "seasonName": "2025/2026",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8428,
+                        "team": "Häcken",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2024",
+                        "appearances": "33",
+                        "goals": "5",
+                        "assists": "4",
+                        "rating": {
+                            "rating": "7.1"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 67,
+                                "leagueName": "Allsvenskan",
+                                "seasonName": "2024",
+                                "tournamentId": 22583,
+                                "goals": "5",
+                                "assists": "3",
+                                "appearances": "27",
+                                "rating": {
+                                    "rating": "7.1"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10216,
+                                "leagueName": "Conference League",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 24113,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Svenska Cupen",
+                                "seasonName": "2024/2025",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8428,
+                        "team": "Häcken",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "3",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Svenska Cupen",
+                                "seasonName": "2023/2024",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8428,
+                        "team": "Häcken",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2023",
+                        "appearances": "29",
+                        "goals": "11",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 168,
+                                "leagueName": "Superettan",
+                                "seasonName": "2023",
+                                "tournamentId": 18526,
+                                "goals": "11",
+                                "assists": "undefined",
+                                "appearances": "29",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8297,
+                        "team": "GAIS",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022",
+                        "appearances": "34",
+                        "goals": "8",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 169,
+                                "leagueName": "Ettan",
+                                "seasonName": "2022",
+                                "tournamentId": 17365,
+                                "goals": "6",
+                                "assists": "undefined",
+                                "appearances": "29",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Svenska Cupen",
+                                "seasonName": "2022/2023",
+                                "tournamentId": -1,
+                                "goals": "2",
+                                "assists": "0",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8297,
+                        "team": "GAIS",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2021",
+                        "appearances": "32",
+                        "goals": "3",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 168,
+                                "leagueName": "Superettan",
+                                "seasonName": "2021",
+                                "tournamentId": 16006,
+                                "goals": "3",
+                                "assists": "undefined",
+                                "appearances": "29",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Play-offs 2/3",
+                                "seasonName": "2021",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Svenska Cupen",
+                                "seasonName": "2021/2022",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8297,
+                        "team": "GAIS",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2020",
+                        "appearances": "27",
+                        "goals": "6",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 168,
+                                "leagueName": "Superettan",
+                                "seasonName": "2020",
+                                "tournamentId": 14836,
+                                "goals": "6",
+                                "assists": "undefined",
+                                "appearances": "24",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Svenska Cupen",
+                                "seasonName": "2020/2021",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8297,
+                        "team": "GAIS",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2019/2020",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Svenska Cupen",
+                                "seasonName": "2019/2020",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8297,
+                        "team": "GAIS",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2019/2020",
+                        "appearances": "1",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Svenska Cupen",
+                                "seasonName": "2019/2020",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8360,
+                        "team": "Qviding FIF",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_fullbacks",
+        "title": "Stats compared to other fullbacks",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.85
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.27
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.18
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.82
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.96
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.32
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "julius-lindberg",
+        "pageurl": "/players/1084775/julius-lindberg",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Julius Lindberg?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Julius Lindberg is 27 years old. Born on Mon Jan 04 1999."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Julius Lindberg?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Julius Lindberg is 182 cm tall. Or 5 ft 11.7 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Julius Lindberg born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Julius Lindberg was born Mon Jan 04 1999 and is now 27 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Julius Lindberg's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Julius Lindberg's preferred foot is right."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Julius Lindberg's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Julius Lindberg's transfer value is estimated to be around €988.9K."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Julius Lindberg from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Julius Lindberg is from Sweden."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Julius Lindberg scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Julius Lindberg has scored 2 goals in the Allsvenskan."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Julius Lindberg",
+            "birthDate": "1999-01-04T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/1084775/julius-lindberg",
+            "nationality": {
+                "@type": "Country",
+                "name": "Sweden"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Häcken"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "182"
+            },
+            "weight": null
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Allsvenskan 2025",
+                    "item": "https://www.fotmob.com/leagues/67/overview/allsvenskan-2025"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Häcken",
+                    "item": "https://www.fotmob.com/teams/8428/overview/hacken"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Julius Lindberg",
+                    "item": "https://www.fotmob.com/leagues/1084775/overview/julius-lindberg"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025",
+            "tournaments": [
+                {
+                    "name": "Allsvenskan",
+                    "tournamentId": 67,
+                    "entryId": "0-0"
+                },
+                {
+                    "name": "Conference League",
+                    "tournamentId": 10216,
+                    "entryId": "0-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024",
+            "tournaments": [
+                {
+                    "name": "Allsvenskan",
+                    "tournamentId": 67,
+                    "entryId": "1-0"
+                },
+                {
+                    "name": "Conference League Qualification qualification",
+                    "tournamentId": 10615,
+                    "entryId": "1-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023/2024",
+            "tournaments": [
+                {
+                    "name": "Cup Grp. 3",
+                    "tournamentId": 171,
+                    "entryId": "2-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023",
+            "tournaments": [
+                {
+                    "name": "Superettan",
+                    "tournamentId": 168,
+                    "entryId": "3-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022/2023",
+            "tournaments": [
+                {
+                    "name": "Cup Grp. 7",
+                    "tournamentId": 171,
+                    "entryId": "4-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022",
+            "tournaments": [
+                {
+                    "name": "Ettan Soedra",
+                    "tournamentId": 169,
+                    "entryId": "5-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2021",
+            "tournaments": [
+                {
+                    "name": "Superettan",
+                    "tournamentId": 168,
+                    "entryId": "6-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2020",
+            "tournaments": [
+                {
+                    "name": "Superettan",
+                    "tournamentId": 168,
+                    "entryId": "7-0"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2792977451,
+                "playerName": "Julius Lindberg",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 80.6830097096,
+                "y": 19.7253503212,
+                "min": 87,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 84.5121359224,
+                "blockedY": 21.3368152901,
+                "goalCrossedY": 30.645,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0118164103478193,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.88756613756614,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8428,
+                "awayTeamId": 8501,
+                "homeTeamName": "Häcken",
+                "awayTeamName": "Brommapojkarna",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4692740,
+                "matchDate": "2025-03-29T16:30:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            },
+            {
+                "id": 2810160861,
+                "playerName": "Julius Lindberg",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 81.1334951464,
+                "y": 42.6975,
+                "min": 6,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.4827586208,
+                "blockedY": 34.99125,
+                "goalCrossedY": 33.8475,
+                "goalCrossedZ": 0.2439999988,
+                "expectedGoals": 0.017729165032506,
+                "expectedGoalsOnTarget": 0.0112115014344454,
+                "onGoalShot": {
+                    "x": 1.04034391534392,
+                    "y": 0.0645502642328042,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8449,
+                "awayTeamId": 8428,
+                "homeTeamName": "IFK Norrköping",
+                "awayTeamName": "Häcken",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4692752,
+                "matchDate": "2025-05-04T12:00:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            },
+            {
+                "id": 2810276415,
+                "playerName": "Julius Lindberg",
+                "eventType": "Goal",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 86.4602941172,
+                "y": 37.78,
+                "min": 80,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 35.44875,
+                "goalCrossedZ": 0.8154736802,
+                "expectedGoals": 0.095466710627079,
+                "expectedGoalsOnTarget": 0.222056716680527,
+                "onGoalShot": {
+                    "x": 0.616732804232803,
+                    "y": 0.215733777830688,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8449,
+                "awayTeamId": 8428,
+                "homeTeamName": "IFK Norrköping",
+                "awayTeamName": "Häcken",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4692752,
+                "matchDate": "2025-05-04T12:00:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            },
+            {
+                "id": 2812746327,
+                "playerName": "Julius Lindberg",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 97.2807017537,
+                "y": 28.202857142,
+                "min": 47,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.8620689656,
+                "blockedY": 31.94125,
+                "goalCrossedY": 34.22875,
+                "goalCrossedZ": 0.6934736808,
+                "expectedGoals": 0.0851710215210915,
+                "expectedGoalsOnTarget": 0.346976727247238,
+                "onGoalShot": {
+                    "x": 0.939484126984128,
+                    "y": 0.183458645714286,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6694,
+                "awayTeamId": 8428,
+                "homeTeamName": "Sirius",
+                "awayTeamName": "Häcken",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4692743,
+                "matchDate": "2025-05-10T15:30:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            },
+            {
+                "id": 2812776955,
+                "playerName": "Julius Lindberg",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "FromCorner",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 100.25862069,
+                "y": 39.545000001,
+                "min": 50,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 44.4211464923,
+                "goalCrossedZ": 1.60526315,
+                "expectedGoals": 0.0856508687138558,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.154039015878541,
+                    "zoomRatio": 0.362724005731325
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6694,
+                "awayTeamId": 8428,
+                "homeTeamName": "Sirius",
+                "awayTeamName": "Häcken",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4692743,
+                "matchDate": "2025-05-10T15:30:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            },
+            {
+                "id": 2812763531,
+                "playerName": "Julius Lindberg",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 83.723786408,
+                "y": 34,
+                "min": 60,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 86.0308823524,
+                "blockedY": 33.695,
+                "goalCrossedY": 31.17875,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0334985926747322,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.74636243386244,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 6694,
+                "awayTeamId": 8428,
+                "homeTeamName": "Sirius",
+                "awayTeamName": "Häcken",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4692743,
+                "matchDate": "2025-05-10T15:30:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            },
+            {
+                "id": 2812790711,
+                "playerName": "Julius Lindberg",
+                "eventType": "AttemptSaved",
+                "shotType": "Header",
+                "situation": "FromCorner",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 95.640350876,
+                "y": 27.950714285,
+                "min": 89,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.6724137932,
+                "blockedY": 30.95,
+                "goalCrossedY": 32.475,
+                "goalCrossedZ": 1.9070526222,
+                "expectedGoals": 0.0260639227926731,
+                "expectedGoalsOnTarget": 0.105032257735729,
+                "onGoalShot": {
+                    "x": 1.40343915343915,
+                    "y": 0.504511275714286,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6694,
+                "awayTeamId": 8428,
+                "homeTeamName": "Sirius",
+                "awayTeamName": "Häcken",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4692743,
+                "matchDate": "2025-05-10T15:30:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            },
+            {
+                "id": 2812794921,
+                "playerName": "Julius Lindberg",
+                "eventType": "Miss",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 93.8,
+                "y": 34.22875,
+                "min": 90,
+                "minAdded": 4,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 28.202857142,
+                "goalCrossedZ": 0.4430526294,
+                "expectedGoals": 0.0418362058699131,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.0764260326599666,
+                    "zoomRatio": 0.652045342436859
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6694,
+                "awayTeamId": 8428,
+                "homeTeamName": "Sirius",
+                "awayTeamName": "Häcken",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4692743,
+                "matchDate": "2025-05-10T15:30:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            },
+            {
+                "id": 2814700857,
+                "playerName": "Julius Lindberg",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 96.7017543851,
+                "y": 40.973809524,
+                "min": 19,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 98.9210526314,
+                "blockedY": 39.292857144,
+                "goalCrossedY": 35.3725,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0859276354312897,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.636904761904761,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8428,
+                "awayTeamId": 8349,
+                "homeTeamName": "Häcken",
+                "awayTeamName": "AIK",
+                "homeScore": 3,
+                "awayScore": 3,
+                "matchId": 4692773,
+                "matchDate": "2025-05-14T17:00:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            },
+            {
+                "id": 2825967913,
+                "playerName": "Julius Lindberg",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 80.1199029136,
+                "y": 54.6191469116,
+                "min": 84,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 24.84,
+                "goalCrossedZ": 3.255172416,
+                "expectedGoals": 0.0105833634734154,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.35536816768559,
+                    "zoomRatio": 0.412663755458516
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8014,
+                "awayTeamId": 8428,
+                "homeTeamName": "Elfsborg",
+                "awayTeamName": "Häcken",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4692793,
+                "matchDate": "2025-07-06T14:30:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            },
+            {
+                "id": 2826975063,
+                "playerName": "Julius Lindberg",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 76.40339806,
+                "y": 31.63625,
+                "min": 7,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 42.00375,
+                "goalCrossedZ": 0.6228421022,
+                "expectedGoals": 0.0263844300061464,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.0778187852194284,
+                    "zoomRatio": 0.472278619397158
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8428,
+                "awayTeamId": 8310,
+                "homeTeamName": "Häcken",
+                "awayTeamName": "Halmstads BK",
+                "homeScore": 4,
+                "awayScore": 1,
+                "matchId": 4692846,
+                "matchDate": "2025-07-13T16:30:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            },
+            {
+                "id": 2828330229,
+                "playerName": "Julius Lindberg",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FastBreak",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 87.8558823528,
+                "y": 30.268,
+                "min": 35,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.4827586208,
+                "blockedY": 32.78,
+                "goalCrossedY": 31.02625,
+                "goalCrossedZ": 0.4045263138,
+                "expectedGoals": 0.0904387682676315,
+                "expectedGoalsOnTarget": 0.342996507883072,
+                "onGoalShot": {
+                    "x": 1.78670634920635,
+                    "y": 0.107017543333333,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8310,
+                "awayTeamId": 8428,
+                "homeTeamName": "Halmstads BK",
+                "awayTeamName": "Häcken",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4692836,
+                "matchDate": "2025-07-20T14:30:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            },
+            {
+                "id": 2828331555,
+                "playerName": "Julius Lindberg",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 87.5338235292,
+                "y": 26.1696875,
+                "min": 39,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 88.5,
+                "blockedY": 26.574375,
+                "goalCrossedY": 36.2875,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.040029976516962,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.39484126984127,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8310,
+                "awayTeamId": 8428,
+                "homeTeamName": "Halmstads BK",
+                "awayTeamName": "Häcken",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4692836,
+                "matchDate": "2025-07-20T14:30:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            },
+            {
+                "id": 2828356121,
+                "playerName": "Julius Lindberg",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 94.0964912264,
+                "y": 23.7189808963,
+                "min": 88,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 104.9051724138,
+                "blockedY": 31.63625,
+                "goalCrossedY": 34.7625,
+                "goalCrossedZ": 1.5859999922,
+                "expectedGoals": 0.101445965468884,
+                "expectedGoalsOnTarget": 0.377748996019363,
+                "onGoalShot": {
+                    "x": 0.798280423280423,
+                    "y": 0.419576717513228,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8310,
+                "awayTeamId": 8428,
+                "homeTeamName": "Halmstads BK",
+                "awayTeamName": "Häcken",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4692836,
+                "matchDate": "2025-07-20T14:30:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            },
+            {
+                "id": 2829904529,
+                "playerName": "Julius Lindberg",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 92.3,
+                "y": 22.247643316,
+                "min": 55,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.6724137932,
+                "blockedY": 31.63625,
+                "goalCrossedY": 35.44875,
+                "goalCrossedZ": 0.449473682,
+                "expectedGoals": 0.0388496406376362,
+                "expectedGoalsOnTarget": 0.128629326820374,
+                "onGoalShot": {
+                    "x": 0.616732804232803,
+                    "y": 0.118908381481481,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8428,
+                "awayTeamId": 9802,
+                "homeTeamName": "Häcken",
+                "awayTeamName": "Djurgården",
+                "homeScore": 1,
+                "awayScore": 6,
+                "matchId": 4692830,
+                "matchDate": "2025-07-27T12:00:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            },
+            {
+                "id": 2829907493,
+                "playerName": "Julius Lindberg",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 93.6,
+                "y": 29.295476189,
+                "min": 60,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 95.3508771917,
+                "blockedY": 30.22,
+                "goalCrossedY": 34.305,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0855655670166016,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.919312169312169,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8428,
+                "awayTeamId": 9802,
+                "homeTeamName": "Häcken",
+                "awayTeamName": "Djurgården",
+                "homeScore": 1,
+                "awayScore": 6,
+                "matchId": 4692830,
+                "matchDate": "2025-07-27T12:00:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            },
+            {
+                "id": 2829917545,
+                "playerName": "Julius Lindberg",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "SetPiece",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 83.6111650488,
+                "y": 21.9673885388,
+                "min": 83,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.577586207,
+                "blockedY": 32.09375,
+                "goalCrossedY": 33.61875,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0182936415076256,
+                "expectedGoalsOnTarget": 0.011616162955761,
+                "onGoalShot": {
+                    "x": 1.10085978835979,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8428,
+                "awayTeamId": 9802,
+                "homeTeamName": "Häcken",
+                "awayTeamName": "Djurgården",
+                "homeScore": 1,
+                "awayScore": 6,
+                "matchId": 4692830,
+                "matchDate": "2025-07-27T12:00:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            },
+            {
+                "id": 2831654681,
+                "playerName": "Julius Lindberg",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 79.21893204,
+                "y": 25.2446875,
+                "min": 55,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.8620689656,
+                "blockedY": 32.3225,
+                "goalCrossedY": 32.475,
+                "goalCrossedZ": 0.4045263138,
+                "expectedGoals": 0.0223416984081268,
+                "expectedGoalsOnTarget": 0.0267257429659367,
+                "onGoalShot": {
+                    "x": 1.40343915343915,
+                    "y": 0.107017543333333,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8428,
+                "awayTeamId": 8014,
+                "homeTeamName": "Häcken",
+                "awayTeamName": "Elfsborg",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4692822,
+                "matchDate": "2025-08-03T12:00:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            },
+            {
+                "id": 2831675483,
+                "playerName": "Julius Lindberg",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 83.3859223304,
+                "y": 49.3956687876,
+                "min": 90,
+                "minAdded": 3,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 92.2,
+                "blockedY": 43.650445855,
+                "goalCrossedY": 34.68625,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.012667472474277,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.818452380952381,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8428,
+                "awayTeamId": 8014,
+                "homeTeamName": "Häcken",
+                "awayTeamName": "Elfsborg",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4692822,
+                "matchDate": "2025-08-03T12:00:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            },
+            {
+                "id": 2836351231,
+                "playerName": "Julius Lindberg",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 80.0072815544,
+                "y": 42.8709375,
+                "min": 38,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 23.7890445906,
+                "goalCrossedZ": 2.0483157794,
+                "expectedGoals": 0.0232349429279566,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.200599816302631,
+                    "zoomRatio": 0.370190628442095
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8428,
+                "awayTeamId": 8641,
+                "homeTeamName": "Häcken",
+                "awayTeamName": "Östers IF",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4692877,
+                "matchDate": "2025-08-17T14:30:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            },
+            {
+                "id": 2839123065,
+                "playerName": "Julius Lindberg",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 93.9,
+                "y": 23.8591082849,
+                "min": 22,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 21.1966879015,
+                "goalCrossedZ": 1.5153684136,
+                "expectedGoals": 0.0924292951822281,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.118357531390455,
+                    "zoomRatio": 0.295236105385797
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6181,
+                "awayTeamId": 8428,
+                "homeTeamName": "IFK Värnamo",
+                "awayTeamName": "Häcken",
+                "homeScore": 1,
+                "awayScore": 5,
+                "matchId": 4692855,
+                "matchDate": "2025-08-24T14:30:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            },
+            {
+                "id": 2839169247,
+                "playerName": "Julius Lindberg",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 98.2456140347,
+                "y": 21.2667515958,
+                "min": 65,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.2931034484,
+                "blockedY": 30.41625,
+                "goalCrossedY": 31.33125,
+                "goalCrossedZ": 1.3419999934,
+                "expectedGoals": 0.0878470093011856,
+                "expectedGoalsOnTarget": 0.302278012037277,
+                "onGoalShot": {
+                    "x": 1.70601851851852,
+                    "y": 0.355026453280423,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6181,
+                "awayTeamId": 8428,
+                "homeTeamName": "IFK Värnamo",
+                "awayTeamName": "Häcken",
+                "homeScore": 1,
+                "awayScore": 5,
+                "matchId": 4692855,
+                "matchDate": "2025-08-24T14:30:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            },
+            {
+                "id": 2841964443,
+                "playerName": "Julius Lindberg",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 78.4305825256,
+                "y": 18.2540127409,
+                "min": 37,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 30.22,
+                "goalCrossedZ": 4.341379316,
+                "expectedGoals": 0.0178399886935949,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.58967434394991,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.589674343949908
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8297,
+                "awayTeamId": 8428,
+                "homeTeamName": "GAIS",
+                "awayTeamName": "Häcken",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4692859,
+                "matchDate": "2025-08-31T14:30:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            },
+            {
+                "id": 2842050629,
+                "playerName": "Julius Lindberg",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 89.7,
+                "y": 45.6122292954,
+                "min": 79,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 33.2375,
+                "goalCrossedZ": 0.3274736826,
+                "expectedGoals": 0.0168388895690441,
+                "expectedGoalsOnTarget": 0.20557065308094,
+                "onGoalShot": {
+                    "x": 1.20171957671958,
+                    "y": 0.0866332493650794,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8297,
+                "awayTeamId": 8428,
+                "homeTeamName": "GAIS",
+                "awayTeamName": "Häcken",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4692859,
+                "matchDate": "2025-08-31T14:30:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            },
+            {
+                "id": 2846946029,
+                "playerName": "Julius Lindberg",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 79.3315533992,
+                "y": 29.21142857,
+                "min": 59,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 39.460952382,
+                "goalCrossedZ": 6.7571034616,
+                "expectedGoals": 0.0592579208314419,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.45266151417611,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.378860559786933
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8428,
+                "awayTeamId": 9893,
+                "homeTeamName": "Häcken",
+                "awayTeamName": "IFK Göteborg",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4692884,
+                "matchDate": "2025-09-15T17:10:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            },
+            {
+                "id": 2849357045,
+                "playerName": "Julius Lindberg",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 86.9970588232,
+                "y": 32.0175,
+                "min": 16,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 102.4396551726,
+                "blockedY": 33.46625,
+                "goalCrossedY": 34.1525,
+                "goalCrossedZ": 0.4045263138,
+                "expectedGoals": 0.0820233821868896,
+                "expectedGoalsOnTarget": 0.0305808931589127,
+                "onGoalShot": {
+                    "x": 0.959656084656084,
+                    "y": 0.107017543333333,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8248,
+                "awayTeamId": 8428,
+                "homeTeamName": "Hammarby",
+                "awayTeamName": "Häcken",
+                "homeScore": 4,
+                "awayScore": 0,
+                "matchId": 4692907,
+                "matchDate": "2025-09-21T12:00:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            },
+            {
+                "id": 2852171103,
+                "playerName": "Julius Lindberg",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 90.4,
+                "y": 37.5075,
+                "min": 16,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 94.3859649107,
+                "blockedY": 36.5925,
+                "goalCrossedY": 34.1525,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.113116338849068,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.959656084656084,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8428,
+                "awayTeamId": 8449,
+                "homeTeamName": "Häcken",
+                "awayTeamName": "IFK Norrköping",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4692919,
+                "matchDate": "2025-09-27T15:30:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            },
+            {
+                "id": 2852268519,
+                "playerName": "Julius Lindberg",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 101.0172413796,
+                "y": 21.9673885388,
+                "min": 64,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 102.8189655174,
+                "blockedY": 25.880625,
+                "goalCrossedY": 32.0175,
+                "goalCrossedZ": 1.5025263084,
+                "expectedGoals": 0.0861779302358627,
+                "expectedGoalsOnTarget": 0.36956375837326,
+                "onGoalShot": {
+                    "x": 1.5244708994709,
+                    "y": 0.397493732380952,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8428,
+                "awayTeamId": 8449,
+                "homeTeamName": "Häcken",
+                "awayTeamName": "IFK Norrköping",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4692919,
+                "matchDate": "2025-09-27T15:30:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            },
+            {
+                "id": 2856525673,
+                "playerName": "Julius Lindberg",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 87.1044117644,
+                "y": 19.2349044611,
+                "min": 5,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 39.040714287,
+                "goalCrossedZ": 2.1382105158,
+                "expectedGoals": 0.0359428785741329,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.424188000759028,
+                    "zoomRatio": 0.749893722353719
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8501,
+                "awayTeamId": 8428,
+                "homeTeamName": "Brommapojkarna",
+                "awayTeamName": "Häcken",
+                "homeScore": 1,
+                "awayScore": 3,
+                "matchId": 4692888,
+                "matchDate": "2025-10-05T14:30:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            },
+            {
+                "id": 2856557259,
+                "playerName": "Julius Lindberg",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "IndividualPlay",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 87.6411764704,
+                "y": 17.6935031865,
+                "min": 29,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 89.5,
+                "blockedY": 19.3049681554,
+                "goalCrossedY": 33.77125,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0334886834025383,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.06051587301587,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8501,
+                "awayTeamId": 8428,
+                "homeTeamName": "Brommapojkarna",
+                "awayTeamName": "Häcken",
+                "homeScore": 1,
+                "awayScore": 3,
+                "matchId": 4692888,
+                "matchDate": "2025-10-05T14:30:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            },
+            {
+                "id": 2860558409,
+                "playerName": "Julius Lindberg",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 88.6,
+                "y": 23.2985987305,
+                "min": 13,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 39.460952382,
+                "goalCrossedZ": 0.0898947364,
+                "expectedGoals": 0.0320113860070705,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.0164613660972955,
+                    "zoomRatio": 0.692186954872445
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8428,
+                "awayTeamId": 6694,
+                "homeTeamName": "Häcken",
+                "awayTeamName": "Sirius",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4692899,
+                "matchDate": "2025-10-18T15:30:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            },
+            {
+                "id": 2860651575,
+                "playerName": "Julius Lindberg",
+                "eventType": "AttemptSaved",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 96.7982456132,
+                "y": 32.6275,
+                "min": 68,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 104.051724138,
+                "blockedY": 34,
+                "goalCrossedY": 32.475,
+                "goalCrossedZ": 1.5025263084,
+                "expectedGoals": 0.113939426839352,
+                "expectedGoalsOnTarget": 0.318182289600372,
+                "onGoalShot": {
+                    "x": 1.40343915343915,
+                    "y": 0.397493732380952,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8428,
+                "awayTeamId": 6694,
+                "homeTeamName": "Häcken",
+                "awayTeamName": "Sirius",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4692899,
+                "matchDate": "2025-10-18T15:30:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            },
+            {
+                "id": 2864760969,
+                "playerName": "Julius Lindberg",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 97.0877192975,
+                "y": 24.5597452279,
+                "min": 32,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 98.535087719,
+                "blockedY": 25.7071875,
+                "goalCrossedY": 31.63625,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0687162652611732,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.62533068783069,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8349,
+                "awayTeamId": 8428,
+                "homeTeamName": "AIK",
+                "awayTeamName": "Häcken",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4692931,
+                "matchDate": "2025-10-26T15:30:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            },
+            {
+                "id": 2864830837,
+                "playerName": "Julius Lindberg",
+                "eventType": "Miss",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 8428,
+                "playerId": 1084775,
+                "x": 98.9210526314,
+                "y": 28.623095237,
+                "min": 77,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 26.69,
+                "goalCrossedZ": 6.8787586344,
+                "expectedGoals": 0.0599763169884682,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.71970657698759,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.372160172505209
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8349,
+                "awayTeamId": 8428,
+                "homeTeamName": "AIK",
+                "awayTeamName": "Häcken",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4692931,
+                "matchDate": "2025-10-26T15:30:00Z",
+                "teamColor": "#000000",
+                "teamColorDark": "#F2D024"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0.1174934725848564,
+                            "percentileRank": 82.45614035087719,
+                            "percentileRankPer90": 85.96491228070175,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.10859921846937574,
+                            "percentileRank": 91.22807017543859,
+                            "percentileRankPer90": 85.96491228070175,
+                            "statFormat": "fraction",
+                            "statValue": "1.85",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.16454961530222284,
+                            "percentileRank": 96.49122807017544,
+                            "percentileRankPer90": 91.22807017543859,
+                            "statFormat": "fraction",
+                            "statValue": "2.80",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.10859921846937574,
+                            "percentileRank": 91.22807017543859,
+                            "percentileRankPer90": 85.96491228070175,
+                            "statFormat": "fraction",
+                            "statValue": "1.85",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 1.9973890339425586,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 92.98245614035088,
+                            "statFormat": "number",
+                            "statValue": "34",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.8224543080939948,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 94.73684210526315,
+                            "statFormat": "number",
+                            "statValue": "14",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0.0587467362924282,
+                            "percentileRank": 49.122807017543856,
+                            "percentileRankPer90": 57.89473684210527,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.18565766182643004,
+                            "percentileRank": 77.19298245614034,
+                            "percentileRankPer90": 85.96491228070175,
+                            "statFormat": "fraction",
+                            "statValue": "3.16",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 35.36553524804178,
+                            "percentileRank": 66.66666666666666,
+                            "percentileRankPer90": 56.14035087719298,
+                            "statFormat": "number",
+                            "statValue": "602",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 82.46575342465754,
+                            "percentileRank": 66.66666666666666,
+                            "percentileRankPer90": 66.66666666666666,
+                            "statFormat": "percent",
+                            "statValue": "82.5",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 0.9399477806788512,
+                            "percentileRank": 38.59649122807017,
+                            "percentileRankPer90": 7.017543859649122,
+                            "statFormat": "number",
+                            "statValue": "16",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 41.02564102564103,
+                            "percentileRank": 71.9298245614035,
+                            "percentileRankPer90": 71.9298245614035,
+                            "statFormat": "percent",
+                            "statValue": "41.0",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 1.7036553524804179,
+                            "percentileRank": 84.21052631578947,
+                            "percentileRankPer90": 80.7017543859649,
+                            "statFormat": "number",
+                            "statValue": "29",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 0.4699738903394256,
+                            "percentileRank": 54.385964912280706,
+                            "percentileRankPer90": 47.368421052631575,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 22.22222222222222,
+                            "percentileRank": 40.35087719298245,
+                            "percentileRankPer90": 40.35087719298245,
+                            "statFormat": "percent",
+                            "statValue": "22.2",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 1.0574412532637076,
+                            "percentileRank": 87.71929824561403,
+                            "percentileRankPer90": 87.71929824561403,
+                            "statFormat": "number",
+                            "statValue": "18",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 41.86046511627907,
+                            "percentileRank": 31.57894736842105,
+                            "percentileRankPer90": 31.57894736842105,
+                            "statFormat": "percent",
+                            "statValue": "41.9",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 69.08616187989556,
+                            "percentileRank": 63.1578947368421,
+                            "percentileRankPer90": 38.59649122807017,
+                            "statFormat": "number",
+                            "statValue": "1176",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 3.7010443864229763,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "63",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 1.6449086161879896,
+                            "percentileRank": 3.508771929824561,
+                            "percentileRankPer90": 1.7543859649122806,
+                            "statFormat": "number",
+                            "statValue": "28",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 1.9973890339425586,
+                            "percentileRank": 85.96491228070175,
+                            "percentileRankPer90": 91.22807017543859,
+                            "statFormat": "number",
+                            "statValue": "34",
+                            "title": "Fouls won"
+                        },
+                        {
+                            "localizedTitleId": "penalty_won_title",
+                            "per90": 0.1762402088772846,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Penalties awarded"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 2.1736292428198434,
+                            "percentileRank": 64.91228070175438,
+                            "percentileRankPer90": 45.614035087719294,
+                            "statFormat": "number",
+                            "statValue": "37",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 5.992167101827676,
+                            "percentileRank": 70.17543859649122,
+                            "percentileRankPer90": 73.68421052631578,
+                            "statFormat": "number",
+                            "statValue": "102",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 43.776824034334766,
+                            "percentileRank": 3.508771929824561,
+                            "percentileRankPer90": 3.508771929824561,
+                            "statFormat": "percent",
+                            "statValue": "43.8",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 0.7637075718015667,
+                            "percentileRank": 45.614035087719294,
+                            "percentileRankPer90": 26.31578947368421,
+                            "statFormat": "number",
+                            "statValue": "13",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 38.23529411764706,
+                            "percentileRank": 17.543859649122805,
+                            "percentileRankPer90": 17.543859649122805,
+                            "statFormat": "percent",
+                            "statValue": "38.2",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 1.1749347258485638,
+                            "percentileRank": 68.42105263157895,
+                            "percentileRankPer90": 56.14035087719298,
+                            "statFormat": "number",
+                            "statValue": "20",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "blocked_shots",
+                            "per90": 0.1174934725848564,
+                            "percentileRank": 21.052631578947366,
+                            "percentileRankPer90": 12.280701754385964,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Blocked scoring attempt"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 1.7036553524804179,
+                            "percentileRank": 87.71929824561403,
+                            "percentileRankPer90": 92.98245614035088,
+                            "statFormat": "number",
+                            "statValue": "29",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 4.523498694516971,
+                            "percentileRank": 75.43859649122807,
+                            "percentileRankPer90": 59.64912280701754,
+                            "statFormat": "number",
+                            "statValue": "77",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 0.29373368146214096,
+                            "percentileRank": 64.91228070175438,
+                            "percentileRankPer90": 61.40350877192983,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Possession won final 3rd"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 1.7036553524804179,
+                            "percentileRank": 1.7543859649122806,
+                            "percentileRankPer90": 3.508771929824561,
+                            "statFormat": "number",
+                            "statValue": "29",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0.1174934725848564,
+                            "percentileRank": 43.859649122807014,
+                            "percentileRankPer90": 71.9298245614035,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0.1174934725848564,
+                    "percentileRank": 82.45614035087719,
+                    "percentileRankPer90": 85.96491228070175,
+                    "statFormat": "number",
+                    "statValue": "2",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0.0587467362924282,
+                    "percentileRank": 49.122807017543856,
+                    "percentileRankPer90": 57.89473684210527,
+                    "statFormat": "number",
+                    "statValue": "1",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.931739130434782,
+                    "percentileRank": 47.368421052631575,
+                    "percentileRankPer90": 47.368421052631575,
+                    "statFormat": "fraction",
+                    "statValue": "6.93",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 23,
+                    "percentileRank": 63.1578947368421,
+                    "percentileRankPer90": 63.1578947368421,
+                    "statFormat": "number",
+                    "statValue": "23",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 18,
+                    "percentileRank": 61.40350877192983,
+                    "percentileRankPer90": 68.42105263157895,
+                    "statFormat": "number",
+                    "statValue": "18",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 61.40350877192983,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "1532",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

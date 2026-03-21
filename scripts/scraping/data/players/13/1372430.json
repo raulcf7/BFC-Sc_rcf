@@ -1,0 +1,3141 @@
+{
+    "id": 1372430,
+    "name": "Luca Langoni",
+    "birthDate": {
+        "utcTime": "2002-02-09T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2027-12-31T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 6580,
+        "teamName": "New England Revolution",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#002858",
+            "colorAlternate": "#cd0d2b",
+            "colorAway": "#cd0d2b",
+            "colorAwayAlternate": "#ffffff"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Right Midfielder",
+                    "key": "rightmidfielder"
+                },
+                "strPosShort": {
+                    "label": "RM",
+                    "key": "rightmidfielder_short"
+                },
+                "occurences": 4,
+                "position": "72",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.42,
+                    "ratio": 0.4
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Right Winger",
+                    "key": "rightwinger"
+                },
+                "strPosShort": {
+                    "label": "RW",
+                    "key": "rightwinger_short"
+                },
+                "occurences": 7,
+                "position": "83",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.26
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Attacking Midfielder",
+                    "key": "centerattackingmidfielder"
+                },
+                "strPosShort": {
+                    "label": "AM",
+                    "key": "centerattackingmidfielder_short"
+                },
+                "occurences": 1,
+                "position": "86",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Striker",
+                    "key": "striker"
+                },
+                "strPosShort": {
+                    "label": "ST",
+                    "key": "striker_short"
+                },
+                "occurences": 7,
+                "position": "104",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.1,
+                    "ratio": 0.55
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Left Winger",
+                    "key": "leftwinger"
+                },
+                "strPosShort": {
+                    "label": "LW",
+                    "key": "leftwinger_short"
+                },
+                "occurences": 1,
+                "position": "107",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            }
+        ],
+        "primaryPosition": {
+            "label": "Right Winger",
+            "key": "rightwinger"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Right Midfielder",
+                "key": "rightmidfielder"
+            },
+            {
+                "label": "Striker",
+                "key": "striker"
+            }
+        ]
+    },
+    "injuryInformation": null,
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 172,
+                "key": null,
+                "fallback": "172 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 41,
+                "options": {},
+                "key": null,
+                "fallback": 41
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 23,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "23"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "right",
+                "fallback": "Right"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Argentina"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "ARG"
+            },
+            "countryCode": "ARG"
+        },
+        {
+            "value": {
+                "numberValue": 3955614,
+                "key": null,
+                "fallback": "€4M"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1830211200000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2027-12-31T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 130,
+        "leagueName": "Major League Soccer",
+        "season": "2025",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 2
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 2
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 19
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 27
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 1641
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 6.81
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 4
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": {
+        "playerTrophies": [
+            {
+                "ccode": "ARG",
+                "teamId": 10077,
+                "teamName": "Boca Juniors",
+                "tournaments": [
+                    {
+                        "ccode": "ARG",
+                        "leagueId": 9381,
+                        "leagueName": "Super Copa",
+                        "seasonsWon": [
+                            "2023"
+                        ],
+                        "seasonsRunnerUp": []
+                    },
+                    {
+                        "ccode": "ARG",
+                        "leagueId": 112,
+                        "leagueName": "Liga Profesional Argentina",
+                        "seasonsWon": [
+                            "2022"
+                        ],
+                        "seasonsRunnerUp": []
+                    }
+                ]
+            }
+        ],
+        "coachTrophies": []
+    },
+    "recentMatches": [
+        {
+            "teamId": 6580,
+            "teamName": "New England Revolution",
+            "opponentTeamId": 6397,
+            "opponentTeamName": "Chicago Fire FC",
+            "isHomeTeam": true,
+            "id": 4694745,
+            "matchDate": {
+                "utcTime": "2025-10-19T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/chicago-fire-fc-vs-new-england-revolution/1e5071#4694745",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 4,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6580,
+            "teamName": "New England Revolution",
+            "opponentTeamId": 960720,
+            "opponentTeamName": "Inter Miami CF",
+            "isHomeTeam": false,
+            "id": 4694727,
+            "matchDate": {
+                "utcTime": "2025-10-05T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/new-england-revolution-vs-inter-miami-cf/5yx5j0uy#4694727",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 1,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6580,
+            "teamName": "New England Revolution",
+            "opponentTeamId": 773958,
+            "opponentTeamName": "Atlanta United",
+            "isHomeTeam": true,
+            "id": 4694714,
+            "matchDate": {
+                "utcTime": "2025-09-28T01:40:00.000Z"
+            },
+            "matchPageUrl": "/matches/new-england-revolution-vs-atlanta-united/3vxvg4id#4694714",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 65,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6580,
+            "teamName": "New England Revolution",
+            "opponentTeamId": 191716,
+            "opponentTeamName": "Philadelphia Union",
+            "isHomeTeam": false,
+            "id": 4694695,
+            "matchDate": {
+                "utcTime": "2025-09-20T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/new-england-revolution-vs-philadelphia-union/915i9ls#4694695",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6580,
+            "teamName": "New England Revolution",
+            "opponentTeamId": 56453,
+            "opponentTeamName": "Toronto FC",
+            "isHomeTeam": true,
+            "id": 4694683,
+            "matchDate": {
+                "utcTime": "2025-09-14T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/new-england-revolution-vs-toronto-fc/wus3zd#4694683",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6580,
+            "teamName": "New England Revolution",
+            "opponentTeamId": 6397,
+            "opponentTeamName": "Chicago Fire FC",
+            "isHomeTeam": false,
+            "id": 4694675,
+            "matchDate": {
+                "utcTime": "2025-09-07T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/chicago-fire-fc-vs-new-england-revolution/1e5071#4694675",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 79,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6580,
+            "teamName": "New England Revolution",
+            "opponentTeamId": 1323940,
+            "opponentTeamName": "Charlotte FC",
+            "isHomeTeam": true,
+            "id": 4694662,
+            "matchDate": {
+                "utcTime": "2025-08-31T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/new-england-revolution-vs-charlotte-fc/bammxocg#4694662",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 84,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6580,
+            "teamName": "New England Revolution",
+            "opponentTeamId": 6001,
+            "opponentTeamName": "Columbus Crew",
+            "isHomeTeam": false,
+            "id": 4694646,
+            "matchDate": {
+                "utcTime": "2025-08-24T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/columbus-crew-vs-new-england-revolution/1b4jcj#4694646",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 74,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6580,
+            "teamName": "New England Revolution",
+            "opponentTeamId": 867280,
+            "opponentTeamName": "Los Angeles FC",
+            "isHomeTeam": true,
+            "id": 4694633,
+            "matchDate": {
+                "utcTime": "2025-08-17T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/new-england-revolution-vs-los-angeles-fc/4vejyf8a#4694633",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 86,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6580,
+            "teamName": "New England Revolution",
+            "opponentTeamId": 6602,
+            "opponentTeamName": "DC United",
+            "isHomeTeam": true,
+            "id": 4694616,
+            "matchDate": {
+                "utcTime": "2025-08-10T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/new-england-revolution-vs-dc-united/1fqh6z#4694616",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 63,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6580,
+            "teamName": "New England Revolution",
+            "opponentTeamId": 161195,
+            "opponentTeamName": "CF Montreal",
+            "isHomeTeam": true,
+            "id": 4694601,
+            "matchDate": {
+                "utcTime": "2025-07-26T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/new-england-revolution-vs-cf-montreal/6grhfk4#4694601",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6580,
+            "teamName": "New England Revolution",
+            "opponentTeamId": 267810,
+            "opponentTeamName": "Orlando City",
+            "isHomeTeam": true,
+            "id": 4694589,
+            "matchDate": {
+                "utcTime": "2025-07-20T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/new-england-revolution-vs-orlando-city/hakwpht#4694589",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 73,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6580,
+            "teamName": "New England Revolution",
+            "opponentTeamId": 6514,
+            "opponentTeamName": "New York Red Bulls",
+            "isHomeTeam": false,
+            "id": 4694575,
+            "matchDate": {
+                "utcTime": "2025-07-17T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/new-york-red-bulls-vs-new-england-revolution/1f1p21#4694575",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 5,
+            "awayScore": 3,
+            "minutesPlayed": 73,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6580,
+            "teamName": "New England Revolution",
+            "opponentTeamId": 1218886,
+            "opponentTeamName": "Austin FC",
+            "isHomeTeam": false,
+            "id": 4694563,
+            "matchDate": {
+                "utcTime": "2025-07-13T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/new-england-revolution-vs-austin-fc/9ky8zqkj#4694563",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 84,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6580,
+            "teamName": "New England Revolution",
+            "opponentTeamId": 960720,
+            "opponentTeamName": "Inter Miami CF",
+            "isHomeTeam": true,
+            "id": 4694556,
+            "matchDate": {
+                "utcTime": "2025-07-10T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/new-england-revolution-vs-inter-miami-cf/5yx5j0uy#4694556",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 70,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6580,
+            "teamName": "New England Revolution",
+            "opponentTeamId": 307690,
+            "opponentTeamName": "Portland Timbers",
+            "isHomeTeam": false,
+            "id": 4694552,
+            "matchDate": {
+                "utcTime": "2025-07-06T04:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/new-england-revolution-vs-portland-timbers/mopcnd1#4694552",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 73,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6580,
+            "teamName": "New England Revolution",
+            "opponentTeamId": 8314,
+            "opponentTeamName": "Colorado Rapids",
+            "isHomeTeam": true,
+            "id": 4694529,
+            "matchDate": {
+                "utcTime": "2025-06-29T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/new-england-revolution-vs-colorado-rapids/1u1n77#4694529",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 3,
+            "minutesPlayed": 51,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6580,
+            "teamName": "New England Revolution",
+            "opponentTeamId": 915807,
+            "opponentTeamName": "Nashville SC",
+            "isHomeTeam": true,
+            "id": 4694516,
+            "matchDate": {
+                "utcTime": "2025-06-26T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/new-england-revolution-vs-nashville-sc/5ffcc1wd#4694516",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 3,
+            "minutesPlayed": 18,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6580,
+            "teamName": "New England Revolution",
+            "opponentTeamId": 1597140,
+            "opponentTeamName": "Rhode Island FC",
+            "isHomeTeam": false,
+            "id": 4775859,
+            "matchDate": {
+                "utcTime": "2025-05-08T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/new-england-revolution-vs-rhode-island-fc/gerf7w9k#4775859",
+            "leagueId": 9441,
+            "leagueName": "US Open Cup",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6580,
+            "teamName": "New England Revolution",
+            "opponentTeamId": 56453,
+            "opponentTeamName": "Toronto FC",
+            "isHomeTeam": false,
+            "id": 4694395,
+            "matchDate": {
+                "utcTime": "2025-05-03T22:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/new-england-revolution-vs-toronto-fc/wus3zd#4694395",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 9,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6580,
+            "teamName": "New England Revolution",
+            "opponentTeamId": 1323940,
+            "opponentTeamName": "Charlotte FC",
+            "isHomeTeam": false,
+            "id": 4694384,
+            "matchDate": {
+                "utcTime": "2025-04-27T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/new-england-revolution-vs-charlotte-fc/bammxocg#4694384",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 22,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6580,
+            "teamName": "New England Revolution",
+            "opponentTeamId": 546238,
+            "opponentTeamName": "New York City FC",
+            "isHomeTeam": true,
+            "id": 4694368,
+            "matchDate": {
+                "utcTime": "2025-04-20T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/new-england-revolution-vs-new-york-city-fc/1y73nbgv#4694368",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 7,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6580,
+            "teamName": "New England Revolution",
+            "opponentTeamId": 773958,
+            "opponentTeamName": "Atlanta United",
+            "isHomeTeam": false,
+            "id": 4694349,
+            "matchDate": {
+                "utcTime": "2025-04-12T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/new-england-revolution-vs-atlanta-united/3vxvg4id#4694349",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 6580,
+            "teamName": "New England Revolution",
+            "opponentTeamId": 722265,
+            "opponentTeamName": "FC Cincinnati",
+            "isHomeTeam": false,
+            "id": 4694338,
+            "matchDate": {
+                "utcTime": "2025-04-06T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/new-england-revolution-vs-fc-cincinnati/3e0oi69g#4694338",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 73,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6580,
+            "teamName": "New England Revolution",
+            "opponentTeamId": 6514,
+            "opponentTeamName": "New York Red Bulls",
+            "isHomeTeam": true,
+            "id": 4694319,
+            "matchDate": {
+                "utcTime": "2025-03-29T19:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/new-york-red-bulls-vs-new-england-revolution/1f1p21#4694319",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 89,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6580,
+            "teamName": "New England Revolution",
+            "opponentTeamId": 546238,
+            "opponentTeamName": "New York City FC",
+            "isHomeTeam": false,
+            "id": 4694295,
+            "matchDate": {
+                "utcTime": "2025-03-16T00:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/new-england-revolution-vs-new-york-city-fc/1y73nbgv#4694295",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 19,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6580,
+            "teamName": "New England Revolution",
+            "opponentTeamId": 191716,
+            "opponentTeamName": "Philadelphia Union",
+            "isHomeTeam": true,
+            "id": 4694280,
+            "matchDate": {
+                "utcTime": "2025-03-09T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/new-england-revolution-vs-philadelphia-union/915i9ls#4694280",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 68,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6580,
+            "teamName": "New England Revolution",
+            "opponentTeamId": 6001,
+            "opponentTeamName": "Columbus Crew",
+            "isHomeTeam": true,
+            "id": 4694262,
+            "matchDate": {
+                "utcTime": "2025-03-02T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/columbus-crew-vs-new-england-revolution/1b4jcj#4694262",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 65,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6580,
+            "teamName": "New England Revolution",
+            "opponentTeamId": 915807,
+            "opponentTeamName": "Nashville SC",
+            "isHomeTeam": false,
+            "id": 4694254,
+            "matchDate": {
+                "utcTime": "2025-02-23T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/new-england-revolution-vs-nashville-sc/5ffcc1wd#4694254",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 77,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 1372430,
+                        "teamId": 6580,
+                        "team": "New England Revolution",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2024-08-02T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "39",
+                        "goals": "5",
+                        "assists": "4",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1372430,
+                        "teamId": 10077,
+                        "team": "Boca Juniors",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2022-04-01T00:00:00",
+                        "endDate": "2024-08-02T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "70",
+                        "goals": "11",
+                        "assists": "3",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025",
+                        "appearances": "28",
+                        "goals": "2",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 130,
+                                "leagueName": "MLS",
+                                "seasonName": "2025",
+                                "tournamentId": 24524,
+                                "goals": "2",
+                                "assists": "2",
+                                "appearances": "27",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9441,
+                                "leagueName": "Open Cup",
+                                "seasonName": "2025",
+                                "tournamentId": 25053,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            }
+                        ],
+                        "teamId": 6580,
+                        "team": "New England Revolution",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024",
+                        "appearances": "11",
+                        "goals": "3",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 130,
+                                "leagueName": "MLS",
+                                "seasonName": "2024",
+                                "tournamentId": 22602,
+                                "goals": "3",
+                                "assists": "2",
+                                "appearances": "11",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            }
+                        ],
+                        "teamId": 6580,
+                        "team": "New England Revolution",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024",
+                        "appearances": "25",
+                        "goals": "1",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.5"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 112,
+                                "leagueName": "Liga Profesional",
+                                "seasonName": "2024",
+                                "tournamentId": 22635,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "18",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9305,
+                                "leagueName": "Copa Argentina",
+                                "seasonName": "2024",
+                                "tournamentId": 22625,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 299,
+                                "leagueName": "Copa Sudamericana",
+                                "seasonName": "2024",
+                                "tournamentId": 22598,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": "6.1"
+                                }
+                            }
+                        ],
+                        "teamId": 10077,
+                        "team": "Boca Juniors",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023",
+                        "appearances": "24",
+                        "goals": "3",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.6"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 112,
+                                "leagueName": "Liga Profesional",
+                                "seasonName": "2023",
+                                "tournamentId": 18412,
+                                "goals": "3",
+                                "assists": "1",
+                                "appearances": "17",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10832,
+                                "leagueName": "Supercopa Internacional",
+                                "seasonName": "2023",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9305,
+                                "leagueName": "Copa Argentina",
+                                "seasonName": "2023",
+                                "tournamentId": 18524,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "6.1"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9381,
+                                "leagueName": "Super Cup",
+                                "seasonName": "2023",
+                                "tournamentId": 22874,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 45,
+                                "leagueName": "Copa Libertadores",
+                                "seasonName": "2023",
+                                "tournamentId": 18580,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "6.0"
+                                }
+                            }
+                        ],
+                        "teamId": 10077,
+                        "team": "Boca Juniors",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022",
+                        "appearances": "21",
+                        "goals": "7",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 112,
+                                "leagueName": "Liga Profesional",
+                                "seasonName": "2022",
+                                "tournamentId": 17683,
+                                "goals": "6",
+                                "assists": "1",
+                                "appearances": "18",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9305,
+                                "leagueName": "Copa Argentina",
+                                "seasonName": "2022",
+                                "tournamentId": 17396,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "7.1"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10053,
+                                "leagueName": "Trofeo de Campeones",
+                                "seasonName": "2022",
+                                "tournamentId": 18352,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 10077,
+                        "team": "Boca Juniors",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_att_mid_wingers",
+        "title": "Stats compared to other attacking midfielders/wingers",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.55
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.06
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.55
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.18
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.22
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.24
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "luca-langoni",
+        "pageurl": "/players/1372430/luca-langoni",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Luca Langoni?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Luca Langoni is 23 years old. Born on Sat Feb 09 2002."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Luca Langoni?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Luca Langoni is 172 cm tall. Or 5 ft 7.7 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Luca Langoni born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Luca Langoni was born Sat Feb 09 2002 and is now 23 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Luca Langoni's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Luca Langoni's preferred foot is right."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Luca Langoni's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Luca Langoni's transfer value is estimated to be around €4M."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Luca Langoni from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Luca Langoni is from Argentina."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Luca Langoni scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Luca Langoni has scored 2 goals in the Major League Soccer."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Luca Langoni",
+            "birthDate": "2002-02-09T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/1372430/luca-langoni",
+            "nationality": {
+                "@type": "Country",
+                "name": "Argentina"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "New England Revolution"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "172"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "66"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Major League Soccer 2025",
+                    "item": "https://www.fotmob.com/leagues/130/overview/major-league-soccer-2025"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "New England Revolution",
+                    "item": "https://www.fotmob.com/teams/6580/overview/new-england-revolution"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Luca Langoni",
+                    "item": "https://www.fotmob.com/leagues/1372430/overview/luca-langoni"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025",
+            "tournaments": [
+                {
+                    "name": "Major League Soccer",
+                    "tournamentId": 130,
+                    "entryId": "0-0"
+                },
+                {
+                    "name": "US Open Cup",
+                    "tournamentId": 9441,
+                    "entryId": "0-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024",
+            "tournaments": [
+                {
+                    "name": "Major League Soccer",
+                    "tournamentId": 130,
+                    "entryId": "1-0"
+                },
+                {
+                    "name": "Liga Profesional",
+                    "tournamentId": 112,
+                    "entryId": "1-1"
+                },
+                {
+                    "name": "Copa de la Liga Profesional",
+                    "tournamentId": 10007,
+                    "entryId": "1-2"
+                },
+                {
+                    "name": "Cup",
+                    "tournamentId": 9305,
+                    "entryId": "1-3"
+                },
+                {
+                    "name": "Copa Sudamericana",
+                    "tournamentId": 299,
+                    "entryId": "1-4"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023",
+            "tournaments": [
+                {
+                    "name": "Liga Profesional",
+                    "tournamentId": 112,
+                    "entryId": "2-0"
+                },
+                {
+                    "name": "Copa de la Liga Profesional",
+                    "tournamentId": 10007,
+                    "entryId": "2-1"
+                },
+                {
+                    "name": "Cup",
+                    "tournamentId": 9305,
+                    "entryId": "2-2"
+                },
+                {
+                    "name": "Copa Libertadores",
+                    "tournamentId": 45,
+                    "entryId": "2-3"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022",
+            "tournaments": [
+                {
+                    "name": "Liga Profesional",
+                    "tournamentId": 112,
+                    "entryId": "3-0"
+                },
+                {
+                    "name": "Cup",
+                    "tournamentId": 9305,
+                    "entryId": "3-1"
+                },
+                {
+                    "name": "Super Cup",
+                    "tournamentId": 9381,
+                    "entryId": "3-2"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2785822213,
+                "playerName": "Luca Langoni",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "FromCorner",
+                "teamId": 6580,
+                "playerId": 1372430,
+                "x": 85.81617647,
+                "y": 30.22,
+                "min": 40,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 95.7368421041,
+                "blockedY": 30.7975,
+                "goalCrossedY": 32.55125,
+                "goalCrossedZ": 0.7127368386,
+                "expectedGoals": 0.0319295413792133,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.3832671957672,
+                    "y": 0.188554719206349,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 6580,
+                "awayTeamId": 191716,
+                "homeTeamName": "New England Revolution",
+                "awayTeamName": "Philadelphia Union",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4694280,
+                "matchDate": "2025-03-09T00:30:00Z",
+                "teamColor": "#002858",
+                "teamColorDark": "#cd0d2b"
+            },
+            {
+                "id": 2785846659,
+                "playerName": "Luca Langoni",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 6580,
+                "playerId": 1372430,
+                "x": 85.6014705876,
+                "y": 33.46625,
+                "min": 58,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 35.60125,
+                "goalCrossedZ": 7.1133793248,
+                "expectedGoals": 0.0190427340567112,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.847548627040927,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.359885208296828
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 6580,
+                "awayTeamId": 191716,
+                "homeTeamName": "New England Revolution",
+                "awayTeamName": "Philadelphia Union",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4694280,
+                "matchDate": "2025-03-09T00:30:00Z",
+                "teamColor": "#002858",
+                "teamColorDark": "#cd0d2b"
+            },
+            {
+                "id": 2796814513,
+                "playerName": "Luca Langoni",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6580,
+                "playerId": 1372430,
+                "x": 87.963235294,
+                "y": 16.4323566891,
+                "min": 38,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 42.00375,
+                "goalCrossedZ": 0.0898947364,
+                "expectedGoals": 0.0298116523772478,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.0112315772481649,
+                    "zoomRatio": 0.472278619397158
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 722265,
+                "awayTeamId": 6580,
+                "homeTeamName": "FC Cincinnati",
+                "awayTeamName": "New England Revolution",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4694338,
+                "matchDate": "2025-04-05T23:30:00Z",
+                "teamColor": "#002858",
+                "teamColorDark": "#cd0d2b"
+            },
+            {
+                "id": 2824350223,
+                "playerName": "Luca Langoni",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6580,
+                "playerId": 1372430,
+                "x": 93.9,
+                "y": 27.782619047,
+                "min": 90,
+                "minAdded": 9,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 28.37095238,
+                "goalCrossedZ": 0.4430526294,
+                "expectedGoals": 0.069397583603859,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.0787082752375082,
+                    "zoomRatio": 0.671516792035951
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6580,
+                "awayTeamId": 915807,
+                "homeTeamName": "New England Revolution",
+                "awayTeamName": "Nashville SC",
+                "homeScore": 2,
+                "awayScore": 3,
+                "matchId": 4694516,
+                "matchDate": "2025-06-25T23:30:00Z",
+                "teamColor": "#002858",
+                "teamColorDark": "#cd0d2b"
+            },
+            {
+                "id": 2824789827,
+                "playerName": "Luca Langoni",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 6580,
+                "playerId": 1372430,
+                "x": 102.3448275864,
+                "y": 19.8654777098,
+                "min": 45,
+                "minAdded": 7,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 104.4310344828,
+                "blockedY": 30.05190476,
+                "goalCrossedY": 31.7125,
+                "goalCrossedZ": 0.2439999988,
+                "expectedGoals": 0.0144129544496536,
+                "expectedGoalsOnTarget": 0.058841485530138,
+                "onGoalShot": {
+                    "x": 1.60515873015873,
+                    "y": 0.0645502642328042,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6580,
+                "awayTeamId": 8314,
+                "homeTeamName": "New England Revolution",
+                "awayTeamName": "Colorado Rapids",
+                "homeScore": 3,
+                "awayScore": 3,
+                "matchId": 4694529,
+                "matchDate": "2025-06-28T23:30:00Z",
+                "teamColor": "#002858",
+                "teamColorDark": "#cd0d2b"
+            },
+            {
+                "id": 2825840685,
+                "playerName": "Luca Langoni",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 6580,
+                "playerId": 1372430,
+                "x": 97.3771929818,
+                "y": 49.3256050933,
+                "min": 26,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 41.4834375,
+                "goalCrossedZ": 4.5846896616,
+                "expectedGoals": 0.0295793935656548,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.612644878987765,
+                    "zoomRatio": 0.505115463314821
+                },
+                "box": "InsideBox",
+                "homeTeamId": 307690,
+                "awayTeamId": 6580,
+                "homeTeamName": "Portland Timbers",
+                "awayTeamName": "New England Revolution",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4694552,
+                "matchDate": "2025-07-06T02:30:00Z",
+                "teamColor": "#002858",
+                "teamColorDark": "#cd0d2b"
+            },
+            {
+                "id": 2825842621,
+                "playerName": "Luca Langoni",
+                "eventType": "Goal",
+                "shotType": "LeftFoot",
+                "situation": "FastBreak",
+                "teamId": 6580,
+                "playerId": 1372430,
+                "x": 95.640350876,
+                "y": 27.110238095,
+                "min": 35,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 36.44,
+                "goalCrossedZ": 0.0385263156,
+                "expectedGoals": 0.445338279008865,
+                "expectedGoalsOnTarget": 0.857940256595612,
+                "onGoalShot": {
+                    "x": 0.354497354497353,
+                    "y": 0.010192146984127,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 307690,
+                "awayTeamId": 6580,
+                "homeTeamName": "Portland Timbers",
+                "awayTeamName": "New England Revolution",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4694552,
+                "matchDate": "2025-07-06T02:30:00Z",
+                "teamColor": "#002858",
+                "teamColorDark": "#cd0d2b"
+            },
+            {
+                "id": 2825849039,
+                "playerName": "Luca Langoni",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6580,
+                "playerId": 1372430,
+                "x": 78.2053398072,
+                "y": 44.4211464923,
+                "min": 60,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 104.3362068966,
+                "blockedY": 34.38125,
+                "goalCrossedY": 34.7625,
+                "goalCrossedZ": 0.8154736802,
+                "expectedGoals": 0.017922630533576,
+                "expectedGoalsOnTarget": 0.0387498624622822,
+                "onGoalShot": {
+                    "x": 0.798280423280423,
+                    "y": 0.215733777830688,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 307690,
+                "awayTeamId": 6580,
+                "homeTeamName": "Portland Timbers",
+                "awayTeamName": "New England Revolution",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4694552,
+                "matchDate": "2025-07-06T02:30:00Z",
+                "teamColor": "#002858",
+                "teamColorDark": "#cd0d2b"
+            },
+            {
+                "id": 2826314585,
+                "playerName": "Luca Langoni",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 6580,
+                "playerId": 1372430,
+                "x": 95.2543859636,
+                "y": 47.7141401244,
+                "min": 26,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 24.955625,
+                "goalCrossedZ": 0.1797894728,
+                "expectedGoals": 0.0566134341061115,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.0198785955690692,
+                    "zoomRatio": 0.417939326929721
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6580,
+                "awayTeamId": 960720,
+                "homeTeamName": "New England Revolution",
+                "awayTeamName": "Inter Miami CF",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4694556,
+                "matchDate": "2025-07-09T23:30:00Z",
+                "teamColor": "#002858",
+                "teamColorDark": "#cd0d2b"
+            },
+            {
+                "id": 2826751369,
+                "playerName": "Luca Langoni",
+                "eventType": "Post",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6580,
+                "playerId": 1372430,
+                "x": 92.3,
+                "y": 25.4759375,
+                "min": 30,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 37.72,
+                "goalCrossedZ": 0.160526315,
+                "expectedGoals": 0.217998936772346,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.0158730158730163,
+                    "y": 0.0424672791005291,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 1218886,
+                "awayTeamId": 6580,
+                "homeTeamName": "Austin FC",
+                "awayTeamName": "New England Revolution",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4694563,
+                "matchDate": "2025-07-13T00:30:00Z",
+                "teamColor": "#002858",
+                "teamColorDark": "#cd0d2b"
+            },
+            {
+                "id": 2826765029,
+                "playerName": "Luca Langoni",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6580,
+                "playerId": 1372430,
+                "x": 96.5087719289,
+                "y": 25.7071875,
+                "min": 45,
+                "minAdded": 3,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 101.9655172416,
+                "blockedY": 29.967857141,
+                "goalCrossedY": 32.55125,
+                "goalCrossedZ": 0.2054736832,
+                "expectedGoals": 0.38899901509285,
+                "expectedGoalsOnTarget": 0.330289870500565,
+                "onGoalShot": {
+                    "x": 1.3832671957672,
+                    "y": 0.0543581172486773,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 1218886,
+                "awayTeamId": 6580,
+                "homeTeamName": "Austin FC",
+                "awayTeamName": "New England Revolution",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4694563,
+                "matchDate": "2025-07-13T00:30:00Z",
+                "teamColor": "#002858",
+                "teamColorDark": "#cd0d2b"
+            },
+            {
+                "id": 2827446207,
+                "playerName": "Luca Langoni",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6580,
+                "playerId": 1372430,
+                "x": 77.0791262152,
+                "y": 37.732,
+                "min": 20,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 101.206896552,
+                "blockedY": 34.99125,
+                "goalCrossedY": 31.56,
+                "goalCrossedZ": 0.2054736832,
+                "expectedGoals": 0.0293491445481777,
+                "expectedGoalsOnTarget": 0.10618545114994,
+                "onGoalShot": {
+                    "x": 1.64550264550265,
+                    "y": 0.0543581172486773,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 6514,
+                "awayTeamId": 6580,
+                "homeTeamName": "New York Red Bulls",
+                "awayTeamName": "New England Revolution",
+                "homeScore": 5,
+                "awayScore": 3,
+                "matchId": 4694575,
+                "matchDate": "2025-07-16T23:30:00Z",
+                "teamColor": "#002858",
+                "teamColorDark": "#cd0d2b"
+            },
+            {
+                "id": 2827450421,
+                "playerName": "Luca Langoni",
+                "eventType": "Post",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 6580,
+                "playerId": 1372430,
+                "x": 97.0877192975,
+                "y": 35.75375,
+                "min": 30,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 37.72,
+                "goalCrossedZ": 1.2585263096,
+                "expectedGoals": 0.522791564464569,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.0158730158730163,
+                    "y": 0.332943468148148,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6514,
+                "awayTeamId": 6580,
+                "homeTeamName": "New York Red Bulls",
+                "awayTeamName": "New England Revolution",
+                "homeScore": 5,
+                "awayScore": 3,
+                "matchId": 4694575,
+                "matchDate": "2025-07-16T23:30:00Z",
+                "teamColor": "#002858",
+                "teamColorDark": "#cd0d2b"
+            },
+            {
+                "id": 2829260529,
+                "playerName": "Luca Langoni",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 6580,
+                "playerId": 1372430,
+                "x": 80.6830097096,
+                "y": 27.446428571,
+                "min": 47,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.2931034484,
+                "blockedY": 33.16125,
+                "goalCrossedY": 35.22,
+                "goalCrossedZ": 0.2439999988,
+                "expectedGoals": 0.0414123758673668,
+                "expectedGoalsOnTarget": 0.048578005284071,
+                "onGoalShot": {
+                    "x": 0.677248677248676,
+                    "y": 0.0645502642328042,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 6580,
+                "awayTeamId": 161195,
+                "homeTeamName": "New England Revolution",
+                "awayTeamName": "CF Montreal",
+                "homeScore": 1,
+                "awayScore": 3,
+                "matchId": 4694601,
+                "matchDate": "2025-07-25T23:30:00Z",
+                "teamColor": "#002858",
+                "teamColorDark": "#cd0d2b"
+            },
+            {
+                "id": 2829265037,
+                "playerName": "Luca Langoni",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6580,
+                "playerId": 1372430,
+                "x": 90.1,
+                "y": 21.1966879015,
+                "min": 59,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 91.5,
+                "blockedY": 22.5979617875,
+                "goalCrossedY": 36.135,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.036817517131567,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.435185185185184,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6580,
+                "awayTeamId": 161195,
+                "homeTeamName": "New England Revolution",
+                "awayTeamName": "CF Montreal",
+                "homeScore": 1,
+                "awayScore": 3,
+                "matchId": 4694601,
+                "matchDate": "2025-07-25T23:30:00Z",
+                "teamColor": "#002858",
+                "teamColorDark": "#cd0d2b"
+            },
+            {
+                "id": 2829269993,
+                "playerName": "Luca Langoni",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6580,
+                "playerId": 1372430,
+                "x": 90.4,
+                "y": 21.6170700673,
+                "min": 73,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 97.7631578942,
+                "blockedY": 27.362380952,
+                "goalCrossedY": 35.83,
+                "goalCrossedZ": 0.6228421022,
+                "expectedGoals": 0.0250992029905319,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.515873015873016,
+                    "y": 0.164773042910053,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6580,
+                "awayTeamId": 161195,
+                "homeTeamName": "New England Revolution",
+                "awayTeamName": "CF Montreal",
+                "homeScore": 1,
+                "awayScore": 3,
+                "matchId": 4694601,
+                "matchDate": "2025-07-25T23:30:00Z",
+                "teamColor": "#002858",
+                "teamColorDark": "#cd0d2b"
+            },
+            {
+                "id": 2829274771,
+                "playerName": "Luca Langoni",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 6580,
+                "playerId": 1372430,
+                "x": 95.3508771917,
+                "y": 19.0947770725,
+                "min": 85,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": true,
+                "isFromInsideBox": true,
+                "blockedX": 104.051724138,
+                "blockedY": 34.1525,
+                "goalCrossedY": 35.90625,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0327700562775135,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.495701058201058,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6580,
+                "awayTeamId": 161195,
+                "homeTeamName": "New England Revolution",
+                "awayTeamName": "CF Montreal",
+                "homeScore": 1,
+                "awayScore": 3,
+                "matchId": 4694601,
+                "matchDate": "2025-07-25T23:30:00Z",
+                "teamColor": "#002858",
+                "teamColorDark": "#cd0d2b"
+            },
+            {
+                "id": 2836005649,
+                "playerName": "Luca Langoni",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6580,
+                "playerId": 1372430,
+                "x": 73.1373786432,
+                "y": 27.866666666,
+                "min": 17,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 80.0072815544,
+                "blockedY": 29.21142857,
+                "goalCrossedY": 33.46625,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0112346783280373,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.1412037037037,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 6580,
+                "awayTeamId": 867280,
+                "homeTeamName": "New England Revolution",
+                "awayTeamName": "Los Angeles FC",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4694633,
+                "matchDate": "2025-08-16T23:30:00Z",
+                "teamColor": "#002858",
+                "teamColorDark": "#cd0d2b"
+            },
+            {
+                "id": 2836052879,
+                "playerName": "Luca Langoni",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 6580,
+                "playerId": 1372430,
+                "x": 89.8,
+                "y": 21.8973248445,
+                "min": 71,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 93.1,
+                "blockedY": 24.6998726165,
+                "goalCrossedY": 35.44875,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0225612130016088,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.616732804232803,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6580,
+                "awayTeamId": 867280,
+                "homeTeamName": "New England Revolution",
+                "awayTeamName": "Los Angeles FC",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4694633,
+                "matchDate": "2025-08-16T23:30:00Z",
+                "teamColor": "#002858",
+                "teamColorDark": "#cd0d2b"
+            },
+            {
+                "id": 2838785093,
+                "playerName": "Luca Langoni",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FastBreak",
+                "teamId": 6580,
+                "playerId": 1372430,
+                "x": 91.6,
+                "y": 30.56875,
+                "min": 43,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 95.5438596479,
+                "blockedY": 31.1025,
+                "goalCrossedY": 36.21125,
+                "goalCrossedZ": 0.5714736814,
+                "expectedGoals": 0.631167590618134,
+                "expectedGoalsOnTarget": 0.83902895450592,
+                "onGoalShot": {
+                    "x": 0.415013227513228,
+                    "y": 0.151183513597884,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6001,
+                "awayTeamId": 6580,
+                "homeTeamName": "Columbus Crew",
+                "awayTeamName": "New England Revolution",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4694646,
+                "matchDate": "2025-08-23T23:30:00Z",
+                "teamColor": "#002858",
+                "teamColorDark": "#cd0d2b"
+            },
+            {
+                "id": 2841564049,
+                "playerName": "Luca Langoni",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6580,
+                "playerId": 1372430,
+                "x": 78.655825244,
+                "y": 32.24625,
+                "min": 12,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 101.681034483,
+                "blockedY": 33.8475,
+                "goalCrossedY": 33.695,
+                "goalCrossedZ": 0.6485263126,
+                "expectedGoals": 0.0403561964631081,
+                "expectedGoalsOnTarget": 0.0122027229517698,
+                "onGoalShot": {
+                    "x": 1.08068783068783,
+                    "y": 0.171567807566138,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 6580,
+                "awayTeamId": 1323940,
+                "homeTeamName": "New England Revolution",
+                "awayTeamName": "Charlotte FC",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4694662,
+                "matchDate": "2025-08-30T23:30:00Z",
+                "teamColor": "#002858",
+                "teamColorDark": "#cd0d2b"
+            },
+            {
+                "id": 2841624481,
+                "playerName": "Luca Langoni",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6580,
+                "playerId": 1372430,
+                "x": 94.9649122793,
+                "y": 24.5597452279,
+                "min": 66,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 99.1140350876,
+                "blockedY": 27.698571428,
+                "goalCrossedY": 32.39875,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.10895574092865,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.42361111111111,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6580,
+                "awayTeamId": 1323940,
+                "homeTeamName": "New England Revolution",
+                "awayTeamName": "Charlotte FC",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4694662,
+                "matchDate": "2025-08-30T23:30:00Z",
+                "teamColor": "#002858",
+                "teamColorDark": "#cd0d2b"
+            },
+            {
+                "id": 2841632941,
+                "playerName": "Luca Langoni",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6580,
+                "playerId": 1372430,
+                "x": 85.9235294112,
+                "y": 24.2794904507,
+                "min": 75,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 89.8,
+                "blockedY": 25.7071875,
+                "goalCrossedY": 36.135,
+                "goalCrossedZ": 0.8925263114,
+                "expectedGoals": 0.0448850728571415,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.435185185185184,
+                    "y": 0.236118071798942,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 6580,
+                "awayTeamId": 1323940,
+                "homeTeamName": "New England Revolution",
+                "awayTeamName": "Charlotte FC",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4694662,
+                "matchDate": "2025-08-30T23:30:00Z",
+                "teamColor": "#002858",
+                "teamColorDark": "#cd0d2b"
+            },
+            {
+                "id": 2845988165,
+                "playerName": "Luca Langoni",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "SetPiece",
+                "teamId": 6580,
+                "playerId": 1372430,
+                "x": 87.1044117644,
+                "y": 33.92375,
+                "min": 90,
+                "minAdded": 0,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 35.60125,
+                "goalCrossedZ": 1.2585263096,
+                "expectedGoals": 0.0394861623644829,
+                "expectedGoalsOnTarget": 0.235166415572166,
+                "onGoalShot": {
+                    "x": 0.576388888888889,
+                    "y": 0.332943468148148,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 6580,
+                "awayTeamId": 56453,
+                "homeTeamName": "New England Revolution",
+                "awayTeamName": "Toronto FC",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4694683,
+                "matchDate": "2025-09-13T23:30:00Z",
+                "teamColor": "#002858",
+                "teamColorDark": "#cd0d2b"
+            },
+            {
+                "id": 2848937259,
+                "playerName": "Luca Langoni",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "ThrowInSetPiece",
+                "teamId": 6580,
+                "playerId": 1372430,
+                "x": 92.3,
+                "y": 38.704523811,
+                "min": 35,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 22.948280259,
+                "goalCrossedZ": 7.1133793248,
+                "expectedGoals": 0.0680657178163528,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.643644563154327,
+                    "zoomRatio": 0.342028217199251
+                },
+                "box": "InsideBox",
+                "homeTeamId": 191716,
+                "awayTeamId": 6580,
+                "homeTeamName": "Philadelphia Union",
+                "awayTeamName": "New England Revolution",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4694695,
+                "matchDate": "2025-09-20T18:30:00Z",
+                "teamColor": "#002858",
+                "teamColorDark": "#cd0d2b"
+            },
+            {
+                "id": 2852646765,
+                "playerName": "Luca Langoni",
+                "eventType": "Post",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6580,
+                "playerId": 1372430,
+                "x": 81.471359224,
+                "y": 34.07625,
+                "min": 50,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 30.256,
+                "goalCrossedZ": 2.476,
+                "expectedGoals": 0.0656384900212288,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.99047619047619,
+                    "y": 0.655026455026455,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 6580,
+                "awayTeamId": 773958,
+                "homeTeamName": "New England Revolution",
+                "awayTeamName": "Atlanta United",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4694714,
+                "matchDate": "2025-09-27T23:40:00Z",
+                "teamColor": "#002858",
+                "teamColorDark": "#cd0d2b"
+            },
+            {
+                "id": 2856161977,
+                "playerName": "Luca Langoni",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "FromCorner",
+                "teamId": 6580,
+                "playerId": 1372430,
+                "x": 84.9573529404,
+                "y": 27.278333333,
+                "min": 87,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 94,
+                "blockedY": 30.05190476,
+                "goalCrossedY": 35.14375,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.035714827477932,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.697420634920634,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 960720,
+                "awayTeamId": 6580,
+                "homeTeamName": "Inter Miami CF",
+                "awayTeamName": "New England Revolution",
+                "homeScore": 4,
+                "awayScore": 1,
+                "matchId": 4694727,
+                "matchDate": "2025-10-04T23:30:00Z",
+                "teamColor": "#002858",
+                "teamColorDark": "#cd0d2b"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0.1096892138939671,
+                            "percentileRank": 38.01652892561984,
+                            "percentileRankPer90": 31.40495867768595,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.16427056227131343,
+                            "percentileRank": 53.71900826446281,
+                            "percentileRankPer90": 33.88429752066116,
+                            "statFormat": "fraction",
+                            "statValue": "3.00",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.13859231903522498,
+                            "percentileRank": 49.586776859504134,
+                            "percentileRankPer90": 30.57851239669421,
+                            "statFormat": "fraction",
+                            "statValue": "2.53",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.16427056227131343,
+                            "percentileRank": 55.371900826446286,
+                            "percentileRankPer90": 34.710743801652896,
+                            "statFormat": "fraction",
+                            "statValue": "3.00",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 1.4808043875685557,
+                            "percentileRank": 48.760330578512395,
+                            "percentileRankPer90": 21.487603305785125,
+                            "statFormat": "number",
+                            "statValue": "27",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.5484460694698354,
+                            "percentileRank": 53.71900826446281,
+                            "percentileRankPer90": 30.57851239669421,
+                            "statFormat": "number",
+                            "statValue": "10",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0.1096892138939671,
+                            "percentileRank": 39.66942148760331,
+                            "percentileRankPer90": 32.231404958677686,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.15061157059190042,
+                            "percentileRank": 61.15702479338842,
+                            "percentileRankPer90": 42.97520661157025,
+                            "statFormat": "fraction",
+                            "statValue": "2.75",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 20.731261425959783,
+                            "percentileRank": 55.371900826446286,
+                            "percentileRankPer90": 28.09917355371901,
+                            "statFormat": "number",
+                            "statValue": "378",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 82.89473684210526,
+                            "percentileRank": 64.46280991735537,
+                            "percentileRankPer90": 64.46280991735537,
+                            "statFormat": "percent",
+                            "statValue": "82.9",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 0.7678244972577697,
+                            "percentileRank": 57.02479338842975,
+                            "percentileRankPer90": 38.01652892561984,
+                            "statFormat": "number",
+                            "statValue": "14",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 58.333333333333336,
+                            "percentileRank": 52.066115702479344,
+                            "percentileRankPer90": 52.066115702479344,
+                            "statFormat": "percent",
+                            "statValue": "58.3",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 1.5356489945155394,
+                            "percentileRank": 67.76859504132231,
+                            "percentileRankPer90": 58.67768595041323,
+                            "statFormat": "number",
+                            "statValue": "28",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 0.4936014625228519,
+                            "percentileRank": 59.50413223140496,
+                            "percentileRankPer90": 48.760330578512395,
+                            "statFormat": "number",
+                            "statValue": "9",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 13.432835820895523,
+                            "percentileRank": 20.66115702479339,
+                            "percentileRankPer90": 20.66115702479339,
+                            "statFormat": "percent",
+                            "statValue": "13.4",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 1.3162705667276051,
+                            "percentileRank": 67.76859504132231,
+                            "percentileRankPer90": 57.02479338842975,
+                            "statFormat": "number",
+                            "statValue": "24",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 46.15384615384615,
+                            "percentileRank": 53.71900826446281,
+                            "percentileRankPer90": 53.71900826446281,
+                            "statFormat": "percent",
+                            "statValue": "46.2",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 43.54661791590494,
+                            "percentileRank": 56.19834710743802,
+                            "percentileRankPer90": 19.834710743801654,
+                            "statFormat": "number",
+                            "statValue": "794",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 3.235831809872029,
+                            "percentileRank": 52.066115702479344,
+                            "percentileRankPer90": 27.27272727272727,
+                            "statFormat": "number",
+                            "statValue": "59",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 1.0420475319926874,
+                            "percentileRank": 44.62809917355372,
+                            "percentileRankPer90": 69.42148760330579,
+                            "statFormat": "number",
+                            "statValue": "19",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 1.3162705667276051,
+                            "percentileRank": 58.67768595041323,
+                            "percentileRankPer90": 38.01652892561984,
+                            "statFormat": "number",
+                            "statValue": "24",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 0.9872029250457038,
+                            "percentileRank": 52.066115702479344,
+                            "percentileRankPer90": 29.75206611570248,
+                            "statFormat": "number",
+                            "statValue": "18",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 3.729433272394881,
+                            "percentileRank": 54.54545454545454,
+                            "percentileRankPer90": 26.446280991735538,
+                            "statFormat": "number",
+                            "statValue": "68",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 44.15584415584416,
+                            "percentileRank": 47.107438016528924,
+                            "percentileRankPer90": 47.107438016528924,
+                            "statFormat": "percent",
+                            "statValue": "44.2",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 0.1096892138939671,
+                            "percentileRank": 14.87603305785124,
+                            "percentileRankPer90": 10.743801652892563,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 20,
+                            "percentileRank": 21.487603305785125,
+                            "percentileRankPer90": 21.487603305785125,
+                            "statFormat": "percent",
+                            "statValue": "20.0",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 0.603290676416819,
+                            "percentileRank": 74.3801652892562,
+                            "percentileRankPer90": 64.46280991735537,
+                            "statFormat": "number",
+                            "statValue": "11",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "blocked_shots",
+                            "per90": 0.1096892138939671,
+                            "percentileRank": 71.900826446281,
+                            "percentileRankPer90": 69.42148760330579,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Blocked scoring attempt"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 1.0968921389396709,
+                            "percentileRank": 61.15702479338842,
+                            "percentileRankPer90": 44.62809917355372,
+                            "statFormat": "number",
+                            "statValue": "20",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 3.729433272394881,
+                            "percentileRank": 60.33057851239669,
+                            "percentileRankPer90": 45.45454545454545,
+                            "statFormat": "number",
+                            "statValue": "68",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 0.4936014625228519,
+                            "percentileRank": 45.45454545454545,
+                            "percentileRankPer90": 21.487603305785125,
+                            "statFormat": "number",
+                            "statValue": "9",
+                            "title": "Possession won final 3rd"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 0.6581352833638026,
+                            "percentileRank": 40.49586776859504,
+                            "percentileRankPer90": 52.066115702479344,
+                            "statFormat": "number",
+                            "statValue": "12",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0.2193784277879342,
+                            "percentileRank": 14.87603305785124,
+                            "percentileRankPer90": 31.40495867768595,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0.1096892138939671,
+                    "percentileRank": 38.01652892561984,
+                    "percentileRankPer90": 31.40495867768595,
+                    "statFormat": "number",
+                    "statValue": "2",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0.1096892138939671,
+                    "percentileRank": 39.66942148760331,
+                    "percentileRankPer90": 32.231404958677686,
+                    "statFormat": "number",
+                    "statValue": "2",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.809166666666667,
+                    "percentileRank": 51.2396694214876,
+                    "percentileRankPer90": 51.2396694214876,
+                    "statFormat": "fraction",
+                    "statValue": "6.81",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 27,
+                    "percentileRank": 54.54545454545454,
+                    "percentileRankPer90": 54.54545454545454,
+                    "statFormat": "number",
+                    "statValue": "27",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 19,
+                    "percentileRank": 61.15702479338842,
+                    "percentileRankPer90": 65.28925619834712,
+                    "statFormat": "number",
+                    "statValue": "19",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 60.33057851239669,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "1641",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

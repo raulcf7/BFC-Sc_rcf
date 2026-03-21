@@ -202,3 +202,55 @@ export async function getLeagueStats(leagueId: string) {
         return null;
     }
 }
+
+// League ID to EventingData folder name mapping
+const LEAGUE_EVENTING_MAP: Record<string, string> = {
+    'eng-1': 'Premier_League',
+    'eng-2': 'EFL_Championship',
+    'esp-1': 'LaLiga_EA_Sports',
+    'ger-1': 'Bundesliga',
+    'ger-2': '2__Bundesliga',
+    'ita-1': 'Serie_A',
+    'fra-1': 'Ligue_1',
+    'fra-2': 'Ligue_2_BKT',
+    'ned-1': 'Eredivisie',
+    'por-1': 'Primeira_Liga',
+    'sco-1': 'Scottish_Premiership',
+    'tur-1': 'Süper_Lig',
+    'bel-1': 'Jupiler_Pro_League',
+    'rus-1': 'Russian_Premier_Liga',
+    'den-1': '3F_Superliga',
+    'sui-1': 'Suisse_Super_League',
+    'gre-1': 'Super_League',
+    'swe-1': 'Allsvenskan',
+    'nor-1': 'Eliteserien',
+    'bra-1': 'Brasileirão_Série_A',
+    'arg-1': 'Liga_Profesional',
+    'usa-1': 'MLS',
+    'kor-1': 'K_League_1',
+    'jpn-1': 'J1_League',
+};
+
+export async function getTeamStyleKpis(leagueId: string) {
+    try {
+        const leagueFolder = LEAGUE_EVENTING_MAP[leagueId];
+        if (!leagueFolder) return null;
+
+        const kpiDir = path.join(DATA_ROOT, 'team_style_kpis');
+        if (!fs.existsSync(kpiDir)) return null;
+
+        // Try current season first (2025-2026), then fallback
+        const seasons = ['2025-2026', '2024-2025'];
+        for (const season of seasons) {
+            const filePath = path.join(kpiDir, `${leagueFolder}_${season}.json`);
+            if (fs.existsSync(filePath)) {
+                const data = fs.readFileSync(filePath, 'utf-8');
+                return JSON.parse(data);
+            }
+        }
+        return null;
+    } catch (error) {
+        console.error(`Error loading team style KPIs for ${leagueId}:`, error);
+        return null;
+    }
+}

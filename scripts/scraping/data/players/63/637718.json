@@ -1,0 +1,4576 @@
+{
+    "id": 637718,
+    "name": "Tche Tche",
+    "birthDate": {
+        "utcTime": "1992-08-30T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 10276,
+        "teamName": "Vasco da Gama",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#1a1a1a",
+            "colorAlternate": "#ffffff",
+            "colorAway": "#D40D19",
+            "colorAwayAlternate": "#D40D19"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Right Back",
+                    "key": "rightback"
+                },
+                "strPosShort": {
+                    "label": "RB",
+                    "key": "rightback_short"
+                },
+                "occurences": 1,
+                "position": "32",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Defensive Midfielder",
+                    "key": "centerdefensivemidfielder"
+                },
+                "strPosShort": {
+                    "label": "DM",
+                    "key": "centerdefensivemidfielder_short"
+                },
+                "occurences": 28,
+                "position": "63",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.58
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Right Midfielder",
+                    "key": "rightmidfielder"
+                },
+                "strPosShort": {
+                    "label": "RM",
+                    "key": "rightmidfielder_short"
+                },
+                "occurences": 3,
+                "position": "72",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.42,
+                    "ratio": 0.2731707317073171
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Central Midfielder",
+                    "key": "centermidfielder"
+                },
+                "strPosShort": {
+                    "label": "CM",
+                    "key": "centermidfielder_short"
+                },
+                "occurences": 6,
+                "position": "73",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.42,
+                    "ratio": 0.3463414634146341
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Right Winger",
+                    "key": "rightwinger"
+                },
+                "strPosShort": {
+                    "label": "RW",
+                    "key": "rightwinger_short"
+                },
+                "occurences": 1,
+                "position": "83",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Attacking Midfielder",
+                    "key": "centerattackingmidfielder"
+                },
+                "strPosShort": {
+                    "label": "AM",
+                    "key": "centerattackingmidfielder_short"
+                },
+                "occurences": 2,
+                "position": "85",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.26,
+                    "ratio": 0.24878048780487805
+                }
+            }
+        ],
+        "primaryPosition": {
+            "label": "Defensive Midfielder",
+            "key": "centerdefensivemidfielder"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Right Midfielder",
+                "key": "rightmidfielder"
+            },
+            {
+                "label": "Central Midfielder",
+                "key": "centermidfielder"
+            },
+            {
+                "label": "Attacking Midfielder",
+                "key": "centerattackingmidfielder"
+            }
+        ]
+    },
+    "injuryInformation": null,
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 175,
+                "key": null,
+                "fallback": "175 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 3,
+                "options": {},
+                "key": null,
+                "fallback": 3
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 33,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "33"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "both",
+                "fallback": "Both"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Brazil"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "BRA"
+            },
+            "countryCode": "BRA"
+        },
+        {
+            "value": {
+                "numberValue": 1700000,
+                "key": null,
+                "fallback": "€1.7M"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 10272,
+        "leagueName": "Carioca Taca Guanabara",
+        "season": "2025",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 0
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 2
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 7
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 8
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 598
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 1
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": {
+        "playerTrophies": [
+            {
+                "ccode": "BRA",
+                "teamId": 8517,
+                "teamName": "Botafogo RJ",
+                "tournaments": [
+                    {
+                        "ccode": "INT",
+                        "leagueId": 45,
+                        "leagueName": "Copa Libertadores",
+                        "seasonsWon": [
+                            "2024"
+                        ],
+                        "seasonsRunnerUp": []
+                    },
+                    {
+                        "ccode": "BRA",
+                        "leagueId": 268,
+                        "leagueName": "Serie A",
+                        "seasonsWon": [
+                            "2024"
+                        ],
+                        "seasonsRunnerUp": []
+                    }
+                ]
+            },
+            {
+                "ccode": "BRA",
+                "teamId": 10272,
+                "teamName": "Atletico MG",
+                "tournaments": [
+                    {
+                        "ccode": "BRA",
+                        "leagueId": -1,
+                        "leagueName": "Supercopa do Brasil",
+                        "seasonsWon": [
+                            "2022"
+                        ],
+                        "seasonsRunnerUp": []
+                    },
+                    {
+                        "ccode": "BRA",
+                        "leagueId": 10273,
+                        "leagueName": "Mineiro",
+                        "seasonsWon": [
+                            "2022",
+                            "2021"
+                        ],
+                        "seasonsRunnerUp": []
+                    },
+                    {
+                        "ccode": "BRA",
+                        "leagueId": 9067,
+                        "leagueName": "Cup",
+                        "seasonsWon": [
+                            "2021"
+                        ],
+                        "seasonsRunnerUp": []
+                    },
+                    {
+                        "ccode": "BRA",
+                        "leagueId": 268,
+                        "leagueName": "Serie A",
+                        "seasonsWon": [
+                            "2021"
+                        ],
+                        "seasonsRunnerUp": []
+                    }
+                ]
+            },
+            {
+                "ccode": "BRA",
+                "teamId": 10283,
+                "teamName": "Palmeiras",
+                "tournaments": [
+                    {
+                        "ccode": "BRA",
+                        "leagueId": 268,
+                        "leagueName": "Serie A",
+                        "seasonsWon": [
+                            "2016"
+                        ],
+                        "seasonsRunnerUp": [
+                            "2017"
+                        ]
+                    }
+                ]
+            },
+            {
+                "ccode": "UKR",
+                "teamId": 8688,
+                "teamName": "Dynamo Kyiv",
+                "tournaments": [
+                    {
+                        "ccode": "UKR",
+                        "leagueId": -1,
+                        "leagueName": "Super Cup",
+                        "seasonsWon": [
+                            "2018/2019"
+                        ],
+                        "seasonsRunnerUp": []
+                    }
+                ]
+            }
+        ],
+        "coachTrophies": []
+    },
+    "recentMatches": [
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 9808,
+            "opponentTeamName": "Corinthians",
+            "isHomeTeam": true,
+            "id": 5045747,
+            "matchDate": {
+                "utcTime": "2025-12-21T22:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/corinthians-vs-vasco-da-gama/3c37bm#5045747",
+            "leagueId": 9067,
+            "leagueName": "Cup",
+            "stage": "final",
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 11,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 9808,
+            "opponentTeamName": "Corinthians",
+            "isHomeTeam": false,
+            "id": 5045746,
+            "matchDate": {
+                "utcTime": "2025-12-18T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/corinthians-vs-vasco-da-gama/3c37bm#5045746",
+            "leagueId": 9067,
+            "leagueName": "Cup",
+            "stage": "final",
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 9863,
+            "opponentTeamName": "Fluminense",
+            "isHomeTeam": false,
+            "id": 4965943,
+            "matchDate": {
+                "utcTime": "2025-12-15T00:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-vasco-da-gama/3cqwvt#4965943",
+            "leagueId": 9067,
+            "leagueName": "Cup",
+            "stage": "1/2",
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 9863,
+            "opponentTeamName": "Fluminense",
+            "isHomeTeam": true,
+            "id": 4965941,
+            "matchDate": {
+                "utcTime": "2025-12-12T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-vasco-da-gama/3cqwvt#4965941",
+            "leagueId": 9067,
+            "leagueName": "Cup",
+            "stage": "1/2",
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 10272,
+            "opponentTeamName": "Atletico MG",
+            "isHomeTeam": false,
+            "id": 4732830,
+            "matchDate": {
+                "utcTime": "2025-12-07T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/atletico-mg-vs-vasco-da-gama/3hp9hq#4732830",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 5,
+            "awayScore": 0,
+            "minutesPlayed": 72,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 163782,
+            "opponentTeamName": "Mirassol",
+            "isHomeTeam": true,
+            "id": 4732816,
+            "matchDate": {
+                "utcTime": "2025-12-02T23:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/vasco-da-gama-vs-mirassol/6yixlf1#4732816",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 15,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 7877,
+            "opponentTeamName": "Bahia",
+            "isHomeTeam": false,
+            "id": 4732802,
+            "matchDate": {
+                "utcTime": "2025-11-23T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/bahia-vs-vasco-da-gama/2q3v42#4732802",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 3,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 9769,
+            "opponentTeamName": "Gremio",
+            "isHomeTeam": false,
+            "id": 4732791,
+            "matchDate": {
+                "utcTime": "2025-11-20T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/gremio-vs-vasco-da-gama/3bmfhg#4732791",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 10274,
+            "opponentTeamName": "Juventude",
+            "isHomeTeam": true,
+            "id": 4732776,
+            "matchDate": {
+                "utcTime": "2025-11-08T22:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/juventude-vs-vasco-da-gama/3hq57d#4732776",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 8517,
+            "opponentTeamName": "Botafogo RJ",
+            "isHomeTeam": false,
+            "id": 4732766,
+            "matchDate": {
+                "utcTime": "2025-11-05T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/botafogo-rj-vs-vasco-da-gama/2x5abm#4732766",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 10277,
+            "opponentTeamName": "Sao Paulo",
+            "isHomeTeam": true,
+            "id": 4732756,
+            "matchDate": {
+                "utcTime": "2025-11-03T00:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/vasco-da-gama-vs-sao-paulo/3hrgs2#4732756",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 76,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 109705,
+            "opponentTeamName": "Red Bull Bragantino",
+            "isHomeTeam": false,
+            "id": 4732749,
+            "matchDate": {
+                "utcTime": "2025-10-26T22:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/vasco-da-gama-vs-red-bull-bragantino/3b1frdg#4732749",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 62,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 9863,
+            "opponentTeamName": "Fluminense",
+            "isHomeTeam": true,
+            "id": 4732855,
+            "matchDate": {
+                "utcTime": "2025-10-21T00:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-vasco-da-gama/3cqwvt#4732855",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 70,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 8287,
+            "opponentTeamName": "Fortaleza",
+            "isHomeTeam": false,
+            "id": 4732743,
+            "matchDate": {
+                "utcTime": "2025-10-16T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fortaleza-vs-vasco-da-gama/2ul7ad#4732743",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 88,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 7733,
+            "opponentTeamName": "Vitoria",
+            "isHomeTeam": true,
+            "id": 4732726,
+            "matchDate": {
+                "utcTime": "2025-10-05T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/vitoria-vs-vasco-da-gama/2ok1y2#4732726",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 3,
+            "minutesPlayed": 88,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 10283,
+            "opponentTeamName": "Palmeiras",
+            "isHomeTeam": false,
+            "id": 4732838,
+            "matchDate": {
+                "utcTime": "2025-10-02T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/vasco-da-gama-vs-palmeiras/3hu3yb#4732838",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 8517,
+            "opponentTeamName": "Botafogo RJ",
+            "isHomeTeam": false,
+            "id": 4926089,
+            "matchDate": {
+                "utcTime": "2025-09-12T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/botafogo-rj-vs-vasco-da-gama/2x5abm#4926089",
+            "leagueId": 9067,
+            "leagueName": "Cup",
+            "stage": "1/4",
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 13,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 9808,
+            "opponentTeamName": "Corinthians",
+            "isHomeTeam": true,
+            "id": 4732676,
+            "matchDate": {
+                "utcTime": "2025-08-24T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/corinthians-vs-vasco-da-gama/3c37bm#4732676",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 3,
+            "minutesPlayed": 44,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 10274,
+            "opponentTeamName": "Juventude",
+            "isHomeTeam": false,
+            "id": 4732614,
+            "matchDate": {
+                "utcTime": "2025-08-21T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/juventude-vs-vasco-da-gama/3hq57d#4732614",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 8514,
+            "opponentTeamName": "Santos FC",
+            "isHomeTeam": false,
+            "id": 4732668,
+            "matchDate": {
+                "utcTime": "2025-08-17T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/santos-fc-vs-vasco-da-gama/2x42tj#4732668",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 6,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 10272,
+            "opponentTeamName": "Atletico MG",
+            "isHomeTeam": true,
+            "id": 4732656,
+            "matchDate": {
+                "utcTime": "2025-08-10T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/atletico-mg-vs-vasco-da-gama/3hp9hq#4732656",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 239132,
+            "opponentTeamName": "CS Alagoano",
+            "isHomeTeam": true,
+            "id": 4799849,
+            "matchDate": {
+                "utcTime": "2025-08-08T01:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/vasco-da-gama-vs-cs-alagoano/eadncqk#4799849",
+            "leagueId": 9067,
+            "leagueName": "Cup",
+            "stage": "1/8",
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 83,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.5",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 163782,
+            "opponentTeamName": "Mirassol",
+            "isHomeTeam": false,
+            "id": 4732649,
+            "matchDate": {
+                "utcTime": "2025-08-02T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/vasco-da-gama-vs-mirassol/6yixlf1#4732649",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 239132,
+            "opponentTeamName": "CS Alagoano",
+            "isHomeTeam": false,
+            "id": 4799848,
+            "matchDate": {
+                "utcTime": "2025-07-31T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/vasco-da-gama-vs-cs-alagoano/eadncqk#4799848",
+            "leagueId": 9067,
+            "leagueName": "Cup",
+            "stage": "1/8",
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 8702,
+            "opponentTeamName": "Internacional",
+            "isHomeTeam": false,
+            "id": 4732641,
+            "matchDate": {
+                "utcTime": "2025-07-27T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/internacional-vs-vasco-da-gama/2z86dt#4732641",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 89,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 192875,
+            "opponentTeamName": "Independiente del Valle",
+            "isHomeTeam": true,
+            "id": 4798249,
+            "matchDate": {
+                "utcTime": "2025-07-23T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/vasco-da-gama-vs-independiente-del-valle/9h9thyb#4798249",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana Final Stage",
+            "stage": "1/16",
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 87,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.3",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 9769,
+            "opponentTeamName": "Gremio",
+            "isHomeTeam": true,
+            "id": 4732616,
+            "matchDate": {
+                "utcTime": "2025-07-19T22:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/gremio-vs-vasco-da-gama/3bmfhg#4732616",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 192875,
+            "opponentTeamName": "Independiente del Valle",
+            "isHomeTeam": false,
+            "id": 4798241,
+            "matchDate": {
+                "utcTime": "2025-07-16T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/vasco-da-gama-vs-independiente-del-valle/9h9thyb#4798241",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana Final Stage",
+            "stage": "1/16",
+            "homeScore": 4,
+            "awayScore": 0,
+            "minutesPlayed": 87,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 8517,
+            "opponentTeamName": "Botafogo RJ",
+            "isHomeTeam": true,
+            "id": 4732596,
+            "matchDate": {
+                "utcTime": "2025-07-12T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/botafogo-rj-vs-vasco-da-gama/2x5abm#4732596",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 10277,
+            "opponentTeamName": "Sao Paulo",
+            "isHomeTeam": false,
+            "id": 4732588,
+            "matchDate": {
+                "utcTime": "2025-06-13T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/vasco-da-gama-vs-sao-paulo/3hrgs2#4732588",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 89,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 109705,
+            "opponentTeamName": "Red Bull Bragantino",
+            "isHomeTeam": true,
+            "id": 4732576,
+            "matchDate": {
+                "utcTime": "2025-06-01T02:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/vasco-da-gama-vs-red-bull-bragantino/3b1frdg#4732576",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 4417,
+            "opponentTeamName": "FBC Melgar",
+            "isHomeTeam": true,
+            "id": 4757372,
+            "matchDate": {
+                "utcTime": "2025-05-28T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fbc-melgar-vs-vasco-da-gama/1s9tr4#4757372",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana Grp. G",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 74,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 9863,
+            "opponentTeamName": "Fluminense",
+            "isHomeTeam": false,
+            "id": 4732565,
+            "matchDate": {
+                "utcTime": "2025-05-24T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-vasco-da-gama/3cqwvt#4732565",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 86,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 197429,
+            "opponentTeamName": "Operario Ferroviario",
+            "isHomeTeam": true,
+            "id": 4770994,
+            "matchDate": {
+                "utcTime": "2025-05-21T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/vasco-da-gama-vs-operario-ferroviario/9wqt2e2#4770994",
+            "leagueId": 9067,
+            "leagueName": "Cup",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 8287,
+            "opponentTeamName": "Fortaleza",
+            "isHomeTeam": true,
+            "id": 4732556,
+            "matchDate": {
+                "utcTime": "2025-05-17T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fortaleza-vs-vasco-da-gama/2ul7ad#4732556",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 89,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 10082,
+            "opponentTeamName": "Lanus",
+            "isHomeTeam": false,
+            "id": 4757369,
+            "matchDate": {
+                "utcTime": "2025-05-14T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/lanus-vs-vasco-da-gama/3fdywp#4757369",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana Grp. G",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 82,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 7733,
+            "opponentTeamName": "Vitoria",
+            "isHomeTeam": false,
+            "id": 4732552,
+            "matchDate": {
+                "utcTime": "2025-05-10T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/vitoria-vs-vasco-da-gama/2ok1y2#4732552",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 23,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 657277,
+            "opponentTeamName": "Academia Puerto Cabello",
+            "isHomeTeam": false,
+            "id": 4757368,
+            "matchDate": {
+                "utcTime": "2025-05-08T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/vasco-da-gama-vs-academia-puerto-cabello/2ucxzwmm#4757368",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana Grp. G",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 1,
+            "minutesPlayed": 55,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 10283,
+            "opponentTeamName": "Palmeiras",
+            "isHomeTeam": true,
+            "id": 4732536,
+            "matchDate": {
+                "utcTime": "2025-05-04T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/vasco-da-gama-vs-palmeiras/3hu3yb#4732536",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 67,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 197429,
+            "opponentTeamName": "Operario Ferroviario",
+            "isHomeTeam": false,
+            "id": 4770978,
+            "matchDate": {
+                "utcTime": "2025-05-01T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/vasco-da-gama-vs-operario-ferroviario/9wqt2e2#4770978",
+            "leagueId": 9067,
+            "leagueName": "Cup",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 6305,
+            "opponentTeamName": "Sport Recife",
+            "isHomeTeam": true,
+            "id": 4732496,
+            "matchDate": {
+                "utcTime": "2025-04-13T02:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sport-recife-vs-vasco-da-gama/29unrk#4732496",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 62,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 657277,
+            "opponentTeamName": "Academia Puerto Cabello",
+            "isHomeTeam": true,
+            "id": 4757364,
+            "matchDate": {
+                "utcTime": "2025-04-09T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/vasco-da-gama-vs-academia-puerto-cabello/2ucxzwmm#4757364",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana Grp. G",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 81,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 9808,
+            "opponentTeamName": "Corinthians",
+            "isHomeTeam": false,
+            "id": 4732487,
+            "matchDate": {
+                "utcTime": "2025-04-05T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/corinthians-vs-vasco-da-gama/3c37bm#4732487",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 62,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 4417,
+            "opponentTeamName": "FBC Melgar",
+            "isHomeTeam": false,
+            "id": 4757361,
+            "matchDate": {
+                "utcTime": "2025-04-03T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fbc-melgar-vs-vasco-da-gama/1s9tr4#4757361",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana Grp. G",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 3,
+            "minutesPlayed": 21,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 8514,
+            "opponentTeamName": "Santos FC",
+            "isHomeTeam": true,
+            "id": 4732476,
+            "matchDate": {
+                "utcTime": "2025-03-30T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/santos-fc-vs-vasco-da-gama/2x42tj#4732476",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 22,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 8517,
+            "opponentTeamName": "Botafogo RJ",
+            "isHomeTeam": true,
+            "id": 4682260,
+            "matchDate": {
+                "utcTime": "2025-02-23T22:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/botafogo-rj-vs-vasco-da-gama/2x5abm#4682260",
+            "leagueId": 10272,
+            "leagueName": "Carioca Taca Guanabara",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 89,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 197821,
+            "opponentTeamName": "Uniao Rondonopolis",
+            "isHomeTeam": false,
+            "id": 4729305,
+            "matchDate": {
+                "utcTime": "2025-02-19T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/vasco-da-gama-vs-uniao-rondonopolis/9y3buha#4729305",
+            "leagueId": 9067,
+            "leagueName": "Cup",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 9770,
+            "opponentTeamName": "Flamengo",
+            "isHomeTeam": false,
+            "id": 4682266,
+            "matchDate": {
+                "utcTime": "2025-02-16T01:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/flamengo-vs-vasco-da-gama/3bmuyb#4682266",
+            "leagueId": 10272,
+            "leagueName": "Carioca Taca Guanabara",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 77,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 581903,
+            "opponentTeamName": "Sampaio Correa RJ",
+            "isHomeTeam": false,
+            "id": 4682271,
+            "matchDate": {
+                "utcTime": "2025-02-11T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/vasco-da-gama-vs-sampaio-correa-rj/28js8bst#4682271",
+            "leagueId": 10272,
+            "leagueName": "Carioca Taca Guanabara",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 62,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 9863,
+            "opponentTeamName": "Fluminense",
+            "isHomeTeam": true,
+            "id": 4682278,
+            "matchDate": {
+                "utcTime": "2025-02-06T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-vasco-da-gama/3cqwvt#4682278",
+            "leagueId": 10272,
+            "leagueName": "Carioca Taca Guanabara",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 198135,
+            "opponentTeamName": "Volta Redonda",
+            "isHomeTeam": true,
+            "id": 4682282,
+            "matchDate": {
+                "utcTime": "2025-02-01T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/vasco-da-gama-vs-volta-redonda/9z69fg1#4682282",
+            "leagueId": 10272,
+            "leagueName": "Carioca Taca Guanabara",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 88,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 1328537,
+            "opponentTeamName": "Marica FC",
+            "isHomeTeam": false,
+            "id": 4682239,
+            "matchDate": {
+                "utcTime": "2025-01-29T23:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/vasco-da-gama-vs-marica-fc/bfppk3ek#4682239",
+            "leagueId": 10272,
+            "leagueName": "Carioca Taca Guanabara",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 26,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 581912,
+            "opponentTeamName": "Portuguesa RJ",
+            "isHomeTeam": true,
+            "id": 4682246,
+            "matchDate": {
+                "utcTime": "2025-01-27T01:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/vasco-da-gama-vs-portuguesa-rj/28jvek72#4682246",
+            "leagueId": 10272,
+            "leagueName": "Carioca Taca Guanabara",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 1,
+            "minutesPlayed": 79,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10276,
+            "teamName": "Vasco da Gama",
+            "opponentTeamId": 111117,
+            "opponentTeamName": "Madureira RJ",
+            "isHomeTeam": true,
+            "id": 4682251,
+            "matchDate": {
+                "utcTime": "2025-01-24T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/vasco-da-gama-vs-madureira-rj/3duwa8m#4682251",
+            "leagueId": 10272,
+            "leagueName": "Carioca Taca Guanabara",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 87,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 637718,
+                        "teamId": 10276,
+                        "team": "Vasco da Gama",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        },
+                        "startDate": "2025-01-07T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "50",
+                        "goals": "2",
+                        "assists": "3",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 637718,
+                        "teamId": 8517,
+                        "team": "Botafogo RJ",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2022-04-12T00:00:00",
+                        "endDate": "2024-12-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "150",
+                        "goals": "5",
+                        "assists": "6",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 637718,
+                        "teamId": 10272,
+                        "team": "Atletico MG",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2021-04-05T00:00:00",
+                        "endDate": "2022-04-12T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "65",
+                        "goals": "2",
+                        "assists": "2",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 637718,
+                        "teamId": 10277,
+                        "team": "Sao Paulo",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2019-04-01T00:00:00",
+                        "endDate": "2021-04-01T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "98",
+                        "goals": "6",
+                        "assists": "2",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 637718,
+                        "teamId": 8688,
+                        "team": "Dynamo Kyiv",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2018-07-02T00:00:00",
+                        "endDate": "2019-03-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "16",
+                        "goals": "0",
+                        "assists": "1",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 637718,
+                        "teamId": 10283,
+                        "team": "Palmeiras",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        },
+                        "startDate": "2016-05-11T00:00:00",
+                        "endDate": "2018-07-02T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "110",
+                        "goals": "5",
+                        "assists": "6",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 637718,
+                        "teamId": 508353,
+                        "team": "Audax Sao Paulo",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        },
+                        "startDate": "2016-01-01T00:00:00",
+                        "endDate": "2016-05-11T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "19",
+                        "goals": "1",
+                        "assists": "1",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 637718,
+                        "teamId": 162170,
+                        "team": "Boa Esporte Clube",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2015-05-01T00:00:00",
+                        "endDate": "2015-12-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 637718,
+                        "teamId": 8630,
+                        "team": "Ponte Preta",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2014-12-10T00:00:00",
+                        "endDate": "2015-05-01T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 637718,
+                        "teamId": 162168,
+                        "team": "Guaratingueta",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2014-05-09T00:00:00",
+                        "endDate": "2014-12-10T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "15",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 637718,
+                        "teamId": 508353,
+                        "team": "Audax Sao Paulo",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2011-03-15T00:00:00",
+                        "endDate": "2014-05-09T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "77",
+                        "goals": "8",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025",
+                        "appearances": "50",
+                        "goals": "2",
+                        "assists": "3",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2025",
+                                "tournamentId": 25077,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "29",
+                                "rating": {
+                                    "rating": "6.6"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10272,
+                                "leagueName": "Carioca",
+                                "seasonName": "2025",
+                                "tournamentId": 24436,
+                                "goals": "0",
+                                "assists": "2",
+                                "appearances": "8",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9067,
+                                "leagueName": "Cup",
+                                "seasonName": "2025",
+                                "tournamentId": 25050,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": "7.2"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 299,
+                                "leagueName": "Copa Sudamericana",
+                                "seasonName": "2025",
+                                "tournamentId": 25492,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "7",
+                                "rating": {
+                                    "rating": "7.2"
+                                }
+                            }
+                        ],
+                        "teamId": 10276,
+                        "team": "Vasco da Gama",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2024",
+                        "appearances": "55",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.7"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2024",
+                                "tournamentId": 22978,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "28",
+                                "rating": {
+                                    "rating": "6.6"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10272,
+                                "leagueName": "Carioca",
+                                "seasonName": "2024",
+                                "tournamentId": 22403,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "9",
+                                "rating": {
+                                    "rating": "7.5"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9067,
+                                "leagueName": "Cup",
+                                "seasonName": "2024",
+                                "tournamentId": 22863,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 45,
+                                "leagueName": "Copa Libertadores",
+                                "seasonName": "2024",
+                                "tournamentId": 22597,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "15",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            }
+                        ],
+                        "teamId": 8517,
+                        "team": "Botafogo RJ",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023",
+                        "appearances": "64",
+                        "goals": "3",
+                        "assists": "6",
+                        "rating": {
+                            "rating": "7.0"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2023",
+                                "tournamentId": 18982,
+                                "goals": "2",
+                                "assists": "5",
+                                "appearances": "36",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10272,
+                                "leagueName": "Carioca",
+                                "seasonName": "2023",
+                                "tournamentId": 18677,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "11",
+                                "rating": {
+                                    "rating": "7.1"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9067,
+                                "leagueName": "Cup",
+                                "seasonName": "2023",
+                                "tournamentId": 18819,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 299,
+                                "leagueName": "Copa Sudamericana",
+                                "seasonName": "2023",
+                                "tournamentId": 18581,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "11",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            }
+                        ],
+                        "teamId": 8517,
+                        "team": "Botafogo RJ",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022",
+                        "appearances": "31",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2022",
+                                "tournamentId": 17409,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "29",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9067,
+                                "leagueName": "Cup",
+                                "seasonName": "2022",
+                                "tournamentId": 17319,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            }
+                        ],
+                        "teamId": 8517,
+                        "team": "Botafogo RJ",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022",
+                        "appearances": "8",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "8.2"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10273,
+                                "leagueName": "Mineiro",
+                                "seasonName": "2022",
+                                "tournamentId": 17379,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "7",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 45,
+                                "leagueName": "Copa Libertadores",
+                                "seasonName": "2022",
+                                "tournamentId": 17180,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "8.2"
+                                }
+                            }
+                        ],
+                        "teamId": 10272,
+                        "team": "Atletico MG",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2021",
+                        "appearances": "57",
+                        "goals": "1",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2021",
+                                "tournamentId": 16201,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "33",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10273,
+                                "leagueName": "Mineiro",
+                                "seasonName": "2021",
+                                "tournamentId": 17380,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9067,
+                                "leagueName": "Cup",
+                                "seasonName": "2021",
+                                "tournamentId": 16155,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "9",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 45,
+                                "leagueName": "Copa Libertadores",
+                                "seasonName": "2021",
+                                "tournamentId": 16073,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "10",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            }
+                        ],
+                        "teamId": 10272,
+                        "team": "Atletico MG",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2021",
+                        "appearances": "3",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.3"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10244,
+                                "leagueName": "Paulista A1",
+                                "seasonName": "2021",
+                                "tournamentId": 17045,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "6.3"
+                                }
+                            }
+                        ],
+                        "teamId": 10277,
+                        "team": "Sao Paulo",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2020",
+                        "appearances": "58",
+                        "goals": "4",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.7"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2020",
+                                "tournamentId": 15027,
+                                "goals": "4",
+                                "assists": "2",
+                                "appearances": "34",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10244,
+                                "leagueName": "Paulista A1",
+                                "seasonName": "2020",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "11",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9067,
+                                "leagueName": "Cup",
+                                "seasonName": "2020",
+                                "tournamentId": 14827,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": "6.3"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 299,
+                                "leagueName": "Copa Sudamericana",
+                                "seasonName": "2020",
+                                "tournamentId": 14834,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 45,
+                                "leagueName": "Copa Libertadores",
+                                "seasonName": "2020",
+                                "tournamentId": 14833,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            }
+                        ],
+                        "teamId": 10277,
+                        "team": "Sao Paulo",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2019",
+                        "appearances": "37",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "7.0"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2019",
+                                "tournamentId": 13680,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "35",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9067,
+                                "leagueName": "Cup",
+                                "seasonName": "2019",
+                                "tournamentId": 13450,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 10277,
+                        "team": "Sao Paulo",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2018/2019",
+                        "appearances": "16",
+                        "goals": "0",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.7"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 441,
+                                "leagueName": "Premier League",
+                                "seasonName": "2018/2019",
+                                "tournamentId": 12746,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "9",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 442,
+                                "leagueName": "Cup",
+                                "seasonName": "2018/2019",
+                                "tournamentId": 13254,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 42,
+                                "leagueName": "Champions League",
+                                "seasonName": "2018/2019",
+                                "tournamentId": 12764,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 73,
+                                "leagueName": "Europa League",
+                                "seasonName": "2018/2019",
+                                "tournamentId": 12765,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Super Cup",
+                                "seasonName": "2018/2019",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8688,
+                        "team": "Dynamo Kyiv",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2018",
+                        "appearances": "18",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "5.7"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2018",
+                                "tournamentId": 12515,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "5.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10244,
+                                "leagueName": "Paulista A1",
+                                "seasonName": "2018",
+                                "tournamentId": 17385,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "14",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 45,
+                                "leagueName": "Copa Libertadores",
+                                "seasonName": "2018",
+                                "tournamentId": 12373,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 10283,
+                        "team": "Palmeiras",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2017",
+                        "appearances": "53",
+                        "goals": "2",
+                        "assists": "4",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2017",
+                                "tournamentId": 11289,
+                                "goals": "0",
+                                "assists": "2",
+                                "appearances": "34",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10244,
+                                "leagueName": "Paulista A1",
+                                "seasonName": "2017",
+                                "tournamentId": -1,
+                                "goals": "2",
+                                "assists": "1",
+                                "appearances": "8",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9067,
+                                "leagueName": "Cup",
+                                "seasonName": "2017",
+                                "tournamentId": 11104,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 45,
+                                "leagueName": "Copa Libertadores",
+                                "seasonName": "2017",
+                                "tournamentId": 11119,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "7",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 10283,
+                        "team": "Palmeiras",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2016",
+                        "appearances": "39",
+                        "goals": "3",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "5.6"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2016",
+                                "tournamentId": 10271,
+                                "goals": "2",
+                                "assists": "2",
+                                "appearances": "37",
+                                "rating": {
+                                    "rating": "5.6"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9067,
+                                "leagueName": "Cup",
+                                "seasonName": "2016",
+                                "tournamentId": 10136,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 10283,
+                        "team": "Palmeiras",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2016",
+                        "appearances": "19",
+                        "goals": "1",
+                        "assists": "1",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10244,
+                                "leagueName": "Paulista A1",
+                                "seasonName": "2016",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "19",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 508353,
+                        "team": "Audax Sao Paulo",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2015",
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 8814,
+                                "leagueName": "Serie B",
+                                "seasonName": "2015",
+                                "tournamentId": 9342,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 162170,
+                        "team": "Boa Esporte Clube",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2015",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9067,
+                                "leagueName": "Cup",
+                                "seasonName": "2015",
+                                "tournamentId": 9291,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8630,
+                        "team": "Ponte Preta",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2014",
+                        "appearances": "15",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 8971,
+                                "leagueName": "Serie C",
+                                "seasonName": "2014",
+                                "tournamentId": 8405,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "15",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 162168,
+                        "team": "Guaratingueta",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2014",
+                        "appearances": "10",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10244,
+                                "leagueName": "Paulista A1",
+                                "seasonName": "2014",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "10",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 508353,
+                        "team": "Audax Sao Paulo",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2013",
+                        "appearances": "42",
+                        "goals": "6",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9483,
+                                "leagueName": "Paulista A2",
+                                "seasonName": "2013",
+                                "tournamentId": -1,
+                                "goals": "4",
+                                "assists": "undefined",
+                                "appearances": "23",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Copa Paulista",
+                                "seasonName": "2013",
+                                "tournamentId": -1,
+                                "goals": "2",
+                                "assists": "undefined",
+                                "appearances": "19",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 508353,
+                        "team": "Audax Sao Paulo",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2012",
+                        "appearances": "24",
+                        "goals": "2",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9483,
+                                "leagueName": "Paulista A2",
+                                "seasonName": "2012",
+                                "tournamentId": -1,
+                                "goals": "2",
+                                "assists": "undefined",
+                                "appearances": "24",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 508353,
+                        "team": "Audax Sao Paulo",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2011",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9483,
+                                "leagueName": "Paulista A2",
+                                "seasonName": "2011",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 508353,
+                        "team": "Audax Sao Paulo",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_midfielders",
+        "title": "Stats compared to other midfielders",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.6
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.06
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.05
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.47
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.38
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.4
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "tche-tche",
+        "pageurl": "/players/637718/tche-tche",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Tche Tche?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tche Tche is 33 years old. Born on Sun Aug 30 1992."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Tche Tche?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tche Tche is 175 cm tall. Or 5 ft 8.9 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Tche Tche born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tche Tche was born Sun Aug 30 1992 and is now 33 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Tche Tche's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tche Tche's preferred foot is both."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Tche Tche's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tche Tche's transfer value is estimated to be around €1.7M."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Tche Tche from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tche Tche is from Brazil."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Tche Tche scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tche Tche has scored 0 goals in the Carioca Taca Guanabara."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Tche Tche",
+            "birthDate": "1992-08-30T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/637718/tche-tche",
+            "nationality": {
+                "@type": "Country",
+                "name": "Brazil"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Vasco da Gama"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "175"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "64"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Carioca Taca Guanabara 2025",
+                    "item": "https://www.fotmob.com/leagues/10272/overview/carioca-taca-guanabara-2025"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Vasco da Gama",
+                    "item": "https://www.fotmob.com/teams/10276/overview/vasco-da-gama"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Tche Tche",
+                    "item": "https://www.fotmob.com/leagues/637718/overview/tche-tche"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025",
+            "tournaments": [
+                {
+                    "name": "Serie A",
+                    "tournamentId": 268,
+                    "entryId": "0-0"
+                },
+                {
+                    "name": "Carioca Taca Guanabara",
+                    "tournamentId": 10272,
+                    "entryId": "0-1"
+                },
+                {
+                    "name": "Copa Sudamericana",
+                    "tournamentId": 299,
+                    "entryId": "0-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024",
+            "tournaments": [
+                {
+                    "name": "Serie A",
+                    "tournamentId": 268,
+                    "entryId": "1-0"
+                },
+                {
+                    "name": "Carioca Taca Guanabara",
+                    "tournamentId": 10272,
+                    "entryId": "1-1"
+                },
+                {
+                    "name": "Cup",
+                    "tournamentId": 9067,
+                    "entryId": "1-2"
+                },
+                {
+                    "name": "Copa Libertadores Qualification qualification",
+                    "tournamentId": 10618,
+                    "entryId": "1-3"
+                },
+                {
+                    "name": "Copa Libertadores",
+                    "tournamentId": 45,
+                    "entryId": "1-4"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023",
+            "tournaments": [
+                {
+                    "name": "Serie A",
+                    "tournamentId": 268,
+                    "entryId": "2-0"
+                },
+                {
+                    "name": "Carioca Taca Guanabara",
+                    "tournamentId": 10272,
+                    "entryId": "2-1"
+                },
+                {
+                    "name": "Cup",
+                    "tournamentId": 9067,
+                    "entryId": "2-2"
+                },
+                {
+                    "name": "Copa Sudamericana",
+                    "tournamentId": 299,
+                    "entryId": "2-3"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022",
+            "tournaments": [
+                {
+                    "name": "Serie A",
+                    "tournamentId": 268,
+                    "entryId": "3-0"
+                },
+                {
+                    "name": "Mineiro",
+                    "tournamentId": 10273,
+                    "entryId": "3-1"
+                },
+                {
+                    "name": "Cup",
+                    "tournamentId": 9067,
+                    "entryId": "3-2"
+                },
+                {
+                    "name": "Copa Libertadores",
+                    "tournamentId": 45,
+                    "entryId": "3-3"
+                }
+            ]
+        },
+        {
+            "seasonName": "2021",
+            "tournaments": [
+                {
+                    "name": "Serie A",
+                    "tournamentId": 268,
+                    "entryId": "4-0"
+                },
+                {
+                    "name": "Paulista A1",
+                    "tournamentId": 10244,
+                    "entryId": "4-1"
+                },
+                {
+                    "name": "Mineiro Playoff",
+                    "tournamentId": 10273,
+                    "entryId": "4-2"
+                },
+                {
+                    "name": "Cup",
+                    "tournamentId": 9067,
+                    "entryId": "4-3"
+                },
+                {
+                    "name": "Copa Libertadores",
+                    "tournamentId": 45,
+                    "entryId": "4-4"
+                }
+            ]
+        },
+        {
+            "seasonName": "2020",
+            "tournaments": [
+                {
+                    "name": "Serie A",
+                    "tournamentId": 268,
+                    "entryId": "5-0"
+                },
+                {
+                    "name": "Cup",
+                    "tournamentId": 9067,
+                    "entryId": "5-1"
+                },
+                {
+                    "name": "Copa Sudamericana",
+                    "tournamentId": 299,
+                    "entryId": "5-2"
+                },
+                {
+                    "name": "Copa Libertadores",
+                    "tournamentId": 45,
+                    "entryId": "5-3"
+                }
+            ]
+        },
+        {
+            "seasonName": "2019",
+            "tournaments": [
+                {
+                    "name": "Serie A",
+                    "tournamentId": 268,
+                    "entryId": "6-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2018/2019",
+            "tournaments": [
+                {
+                    "name": "Premier League",
+                    "tournamentId": 441,
+                    "entryId": "7-0"
+                }
+            ]
+        },
+        {
+            "seasonName": "2018",
+            "tournaments": [
+                {
+                    "name": "Serie A",
+                    "tournamentId": 268,
+                    "entryId": "8-0"
+                },
+                {
+                    "name": "Europa League",
+                    "tournamentId": 73,
+                    "entryId": "8-1"
+                },
+                {
+                    "name": "Champions League Qualification qualification",
+                    "tournamentId": 10611,
+                    "entryId": "8-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2017",
+            "tournaments": [
+                {
+                    "name": "Serie A",
+                    "tournamentId": 268,
+                    "entryId": "9-0"
+                },
+                {
+                    "name": "Copa Libertadores",
+                    "tournamentId": 45,
+                    "entryId": "9-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2016",
+            "tournaments": [
+                {
+                    "name": "Serie A",
+                    "tournamentId": 268,
+                    "entryId": "10-0"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2796715983,
+                "playerName": "Tche Tche",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 10276,
+                "playerId": 637718,
+                "x": 78.5432038848,
+                "y": 28.118809523,
+                "min": 7,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 87.5338235292,
+                "blockedY": 29.967857141,
+                "goalCrossedY": 34.22875,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.021272961050272,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.939484126984128,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9808,
+                "awayTeamId": 10276,
+                "homeTeamName": "Corinthians",
+                "awayTeamName": "Vasco da Gama",
+                "homeScore": 3,
+                "awayScore": 0,
+                "matchId": 4732487,
+                "matchDate": "2025-04-05T21:30:00Z",
+                "teamColor": "#1a1a1a",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2818538197,
+                "playerName": "Tche Tche",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 10276,
+                "playerId": 637718,
+                "x": 78.2053398072,
+                "y": 25.07125,
+                "min": 20,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 104.1465517242,
+                "blockedY": 25.880625,
+                "goalCrossedY": 26.2853125,
+                "goalCrossedZ": 0.6228421022,
+                "expectedGoals": 0.0181650556623936,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.0807345860995666,
+                    "zoomRatio": 0.489974480495808
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9863,
+                "awayTeamId": 10276,
+                "homeTeamName": "Fluminense",
+                "awayTeamName": "Vasco da Gama",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4732565,
+                "matchDate": "2025-05-24T21:30:00Z",
+                "teamColor": "#1a1a1a",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2820560329,
+                "playerName": "Tche Tche",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10276,
+                "playerId": 637718,
+                "x": 91,
+                "y": 20.4259872642,
+                "min": 88,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 92.3,
+                "blockedY": 21.6871337616,
+                "goalCrossedY": 34.305,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0344932340085506,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.919312169312169,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10276,
+                "awayTeamId": 109705,
+                "homeTeamName": "Vasco da Gama",
+                "awayTeamName": "Red Bull Bragantino",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4732576,
+                "matchDate": "2025-06-01T00:00:00Z",
+                "teamColor": "#1a1a1a",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2820560419,
+                "playerName": "Tche Tche",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "FromCorner",
+                "teamId": 10276,
+                "playerId": 637718,
+                "x": 94.7719298231,
+                "y": 24.5597452279,
+                "min": 88,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 104.3362068966,
+                "blockedY": 33.16125,
+                "goalCrossedY": 35.14375,
+                "goalCrossedZ": 1.4254736772,
+                "expectedGoals": 0.0438739843666554,
+                "expectedGoalsOnTarget": 0.131453067064285,
+                "onGoalShot": {
+                    "x": 0.697420634920634,
+                    "y": 0.377109438412698,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10276,
+                "awayTeamId": 109705,
+                "homeTeamName": "Vasco da Gama",
+                "awayTeamName": "Red Bull Bragantino",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4732576,
+                "matchDate": "2025-06-01T00:00:00Z",
+                "teamColor": "#1a1a1a",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2826683963,
+                "playerName": "Tche Tche",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10276,
+                "playerId": 637718,
+                "x": 80.7956310688,
+                "y": 44.5612738809,
+                "min": 45,
+                "minAdded": 5,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 30.34,
+                "goalCrossedZ": 5.427586216,
+                "expectedGoals": 0.0208076722919941,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.45669107041047,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.471664548128847
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10276,
+                "awayTeamId": 8517,
+                "homeTeamName": "Vasco da Gama",
+                "awayTeamName": "Botafogo RJ",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4732596,
+                "matchDate": "2025-07-12T21:30:00Z",
+                "teamColor": "#1a1a1a",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2826692291,
+                "playerName": "Tche Tche",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 10276,
+                "playerId": 637718,
+                "x": 82.1470873792,
+                "y": 43.4402547721,
+                "min": 56,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 85.6014705876,
+                "blockedY": 42.5240625,
+                "goalCrossedY": 35.9825,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0240100976079702,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.4755291005291,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10276,
+                "awayTeamId": 8517,
+                "homeTeamName": "Vasco da Gama",
+                "awayTeamName": "Botafogo RJ",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4732596,
+                "matchDate": "2025-07-12T21:30:00Z",
+                "teamColor": "#1a1a1a",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2828056521,
+                "playerName": "Tche Tche",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 10276,
+                "playerId": 637718,
+                "x": 94.0964912264,
+                "y": 22.1075159274,
+                "min": 65,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 98.2456140347,
+                "blockedY": 26.2275,
+                "goalCrossedY": 33.61875,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.028972802683711,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.10085978835979,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10276,
+                "awayTeamId": 9769,
+                "homeTeamName": "Vasco da Gama",
+                "awayTeamName": "Gremio",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4732616,
+                "matchDate": "2025-07-19T20:30:00Z",
+                "teamColor": "#1a1a1a",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2834003063,
+                "playerName": "Tche Tche",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 10276,
+                "playerId": 637718,
+                "x": 79.8946601952,
+                "y": 22.247643316,
+                "min": 73,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 97.8596491223,
+                "blockedY": 31.78875,
+                "goalCrossedY": 36.44,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.011164978146553,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.354497354497353,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10276,
+                "awayTeamId": 10272,
+                "homeTeamName": "Vasco da Gama",
+                "awayTeamName": "Atletico MG",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4732656,
+                "matchDate": "2025-08-10T19:00:00Z",
+                "teamColor": "#1a1a1a",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2834003423,
+                "playerName": "Tche Tche",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 10276,
+                "playerId": 637718,
+                "x": 81.8092233016,
+                "y": 37.78,
+                "min": 74,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 28.959285713,
+                "goalCrossedZ": 0.7127368386,
+                "expectedGoals": 0.0351129323244095,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.141396000253009,
+                    "zoomRatio": 0.749893722353719
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10276,
+                "awayTeamId": 10272,
+                "homeTeamName": "Vasco da Gama",
+                "awayTeamName": "Atletico MG",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4732656,
+                "matchDate": "2025-08-10T19:00:00Z",
+                "teamColor": "#1a1a1a",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2836633683,
+                "playerName": "Tche Tche",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10276,
+                "playerId": 637718,
+                "x": 86.1382352936,
+                "y": 29.547619046,
+                "min": 49,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 88.1779411764,
+                "blockedY": 30.05190476,
+                "goalCrossedY": 36.5925,
+                "goalCrossedZ": 1.4254736772,
+                "expectedGoals": 0.0282476432621479,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.314153439153439,
+                    "y": 0.377109438412698,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8514,
+                "awayTeamId": 10276,
+                "homeTeamName": "Santos FC",
+                "awayTeamName": "Vasco da Gama",
+                "homeScore": 0,
+                "awayScore": 6,
+                "matchId": 4732668,
+                "matchDate": "2025-08-17T19:00:00Z",
+                "teamColor": "#1a1a1a",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2836647329,
+                "playerName": "Tche Tche",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10276,
+                "playerId": 637718,
+                "x": 96.8947368413,
+                "y": 40.553571429,
+                "min": 68,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 31.865,
+                "goalCrossedZ": 0.609999997,
+                "expectedGoals": 0.096562996506691,
+                "expectedGoalsOnTarget": 0.665554761886597,
+                "onGoalShot": {
+                    "x": 1.56481481481482,
+                    "y": 0.161375660582011,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8514,
+                "awayTeamId": 10276,
+                "homeTeamName": "Santos FC",
+                "awayTeamName": "Vasco da Gama",
+                "homeScore": 0,
+                "awayScore": 6,
+                "matchId": 4732668,
+                "matchDate": "2025-08-17T19:00:00Z",
+                "teamColor": "#1a1a1a",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2837455689,
+                "playerName": "Tche Tche",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "FromCorner",
+                "teamId": 10276,
+                "playerId": 637718,
+                "x": 79.4441747584,
+                "y": 34.07625,
+                "min": 30,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 40.217380953,
+                "goalCrossedZ": 3.1335172432,
+                "expectedGoals": 0.0209791287779808,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.110223024625e-16,
+                    "y": 0.503993122970536,
+                    "zoomRatio": 0.607973040187618
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10274,
+                "awayTeamId": 10276,
+                "homeTeamName": "Juventude",
+                "awayTeamName": "Vasco da Gama",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4732614,
+                "matchDate": "2025-08-20T22:00:00Z",
+                "teamColor": "#1a1a1a",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2868560415,
+                "playerName": "Tche Tche",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10276,
+                "playerId": 637718,
+                "x": 78.8810679624,
+                "y": 38.536428573,
+                "min": 9,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.9568965518,
+                "blockedY": 35.22,
+                "goalCrossedY": 36.5925,
+                "goalCrossedZ": 0.160526315,
+                "expectedGoals": 0.0264775604009628,
+                "expectedGoalsOnTarget": 0.111113205552101,
+                "onGoalShot": {
+                    "x": 0.314153439153439,
+                    "y": 0.0424672791005291,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10276,
+                "awayTeamId": 10277,
+                "homeTeamName": "Vasco da Gama",
+                "awayTeamName": "Sao Paulo",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4732756,
+                "matchDate": "2025-11-02T23:30:00Z",
+                "teamColor": "#1a1a1a",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2868573141,
+                "playerName": "Tche Tche",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 10276,
+                "playerId": 637718,
+                "x": 80.4577669912,
+                "y": 38.78857143,
+                "min": 33,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.577586207,
+                "blockedY": 34.38125,
+                "goalCrossedY": 34.1525,
+                "goalCrossedZ": 0.160526315,
+                "expectedGoals": 0.0194574221968651,
+                "expectedGoalsOnTarget": 0.0116187576204538,
+                "onGoalShot": {
+                    "x": 0.959656084656084,
+                    "y": 0.0424672791005291,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10276,
+                "awayTeamId": 10277,
+                "homeTeamName": "Vasco da Gama",
+                "awayTeamName": "Sao Paulo",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4732756,
+                "matchDate": "2025-11-02T23:30:00Z",
+                "teamColor": "#1a1a1a",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2868578673,
+                "playerName": "Tche Tche",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10276,
+                "playerId": 637718,
+                "x": 81.0208737872,
+                "y": 37.94809524,
+                "min": 43,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 86.7823529408,
+                "blockedY": 37.43125,
+                "goalCrossedY": 33.31375,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0357959643006325,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.18154761904762,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10276,
+                "awayTeamId": 10277,
+                "homeTeamName": "Vasco da Gama",
+                "awayTeamName": "Sao Paulo",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4732756,
+                "matchDate": "2025-11-02T23:30:00Z",
+                "teamColor": "#1a1a1a",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2869639379,
+                "playerName": "Tche Tche",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "FromCorner",
+                "teamId": 10276,
+                "playerId": 637718,
+                "x": 82.597572816,
+                "y": 38.536428573,
+                "min": 33,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 26.574375,
+                "goalCrossedZ": 6.8787586344,
+                "expectedGoals": 0.018497483804822,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.73109044469815,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.372160172505209
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8517,
+                "awayTeamId": 10276,
+                "homeTeamName": "Botafogo RJ",
+                "awayTeamName": "Vasco da Gama",
+                "homeScore": 3,
+                "awayScore": 0,
+                "matchId": 4732766,
+                "matchDate": "2025-11-05T22:30:00Z",
+                "teamColor": "#1a1a1a",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2879438367,
+                "playerName": "Tche Tche",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10276,
+                "playerId": 637718,
+                "x": 85.279411764,
+                "y": 47.6440764301,
+                "min": 90,
+                "minAdded": 6,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 34.61,
+                "goalCrossedZ": 3.6201379344,
+                "expectedGoals": 0.0244929455220699,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.885882333599489,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.707155375399886
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10276,
+                "awayTeamId": 163782,
+                "homeTeamName": "Vasco da Gama",
+                "awayTeamName": "Mirassol",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4732816,
+                "matchDate": "2025-12-02T22:00:00Z",
+                "teamColor": "#1a1a1a",
+                "teamColorDark": "#ffffff"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0.04484304932735426,
+                            "percentileRank": 53.47222222222222,
+                            "percentileRankPer90": 59.02777777777778,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.022802689684880688,
+                            "percentileRank": 45.13888888888889,
+                            "percentileRankPer90": 25,
+                            "statFormat": "fraction",
+                            "statValue": "0.51",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.04124663603145445,
+                            "percentileRank": 62.5,
+                            "percentileRankPer90": 47.22222222222222,
+                            "statFormat": "fraction",
+                            "statValue": "0.92",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.022802689684880688,
+                            "percentileRank": 45.83333333333333,
+                            "percentileRankPer90": 25,
+                            "statFormat": "fraction",
+                            "statValue": "0.51",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 0.7623318385650224,
+                            "percentileRank": 69.44444444444444,
+                            "percentileRankPer90": 36.11111111111111,
+                            "statFormat": "number",
+                            "statValue": "17",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.17937219730941703,
+                            "percentileRank": 56.94444444444444,
+                            "percentileRankPer90": 40.27777777777778,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.058700183047307446,
+                            "percentileRank": 75,
+                            "percentileRankPer90": 58.333333333333336,
+                            "statFormat": "fraction",
+                            "statValue": "1.31",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 51.47982062780269,
+                            "percentileRank": 91.66666666666666,
+                            "percentileRankPer90": 82.63888888888889,
+                            "statFormat": "number",
+                            "statValue": "1148",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 93.03079416531604,
+                            "percentileRank": 94.44444444444444,
+                            "percentileRankPer90": 94.44444444444444,
+                            "statFormat": "percent",
+                            "statValue": "93.0",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 1.6591928251121077,
+                            "percentileRank": 65.97222222222221,
+                            "percentileRankPer90": 36.11111111111111,
+                            "statFormat": "number",
+                            "statValue": "37",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 61.666666666666664,
+                            "percentileRank": 52.083333333333336,
+                            "percentileRankPer90": 52.083333333333336,
+                            "statFormat": "percent",
+                            "statValue": "61.7",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 0.852017937219731,
+                            "percentileRank": 82.63888888888889,
+                            "percentileRankPer90": 55.55555555555556,
+                            "statFormat": "number",
+                            "statValue": "19",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 0.08968609865470852,
+                            "percentileRank": 51.388888888888886,
+                            "percentileRankPer90": 45.13888888888889,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 18.181818181818183,
+                            "percentileRank": 49.30555555555556,
+                            "percentileRankPer90": 49.30555555555556,
+                            "statFormat": "percent",
+                            "statValue": "18.2",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 0.852017937219731,
+                            "percentileRank": 90.97222222222221,
+                            "percentileRankPer90": 75,
+                            "statFormat": "number",
+                            "statValue": "19",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 67.85714285714286,
+                            "percentileRank": 86.80555555555556,
+                            "percentileRankPer90": 86.80555555555556,
+                            "statFormat": "percent",
+                            "statValue": "67.9",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 67.57847533632287,
+                            "percentileRank": 85.41666666666666,
+                            "percentileRankPer90": 71.52777777777779,
+                            "statFormat": "number",
+                            "statValue": "1507",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 0.5381165919282511,
+                            "percentileRank": 59.02777777777778,
+                            "percentileRankPer90": 34.02777777777778,
+                            "statFormat": "number",
+                            "statValue": "12",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 1.2107623318385652,
+                            "percentileRank": 4.861111111111112,
+                            "percentileRankPer90": 20.13888888888889,
+                            "statFormat": "number",
+                            "statValue": "27",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 1.8385650224215244,
+                            "percentileRank": 92.36111111111111,
+                            "percentileRankPer90": 79.86111111111111,
+                            "statFormat": "number",
+                            "statValue": "41",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 0.852017937219731,
+                            "percentileRank": 42.36111111111111,
+                            "percentileRankPer90": 6.25,
+                            "statFormat": "number",
+                            "statValue": "19",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 3.7219730941704037,
+                            "percentileRank": 74.30555555555556,
+                            "percentileRankPer90": 22.916666666666664,
+                            "statFormat": "number",
+                            "statValue": "83",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 50,
+                            "percentileRank": 58.333333333333336,
+                            "percentileRankPer90": 58.333333333333336,
+                            "statFormat": "percent",
+                            "statValue": "50.0",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 0.17937219730941703,
+                            "percentileRank": 20.833333333333336,
+                            "percentileRankPer90": 11.11111111111111,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 23.529411764705884,
+                            "percentileRank": 13.194444444444445,
+                            "percentileRankPer90": 13.194444444444445,
+                            "statFormat": "percent",
+                            "statValue": "23.5",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 0.5829596412556054,
+                            "percentileRank": 61.111111111111114,
+                            "percentileRankPer90": 20.833333333333336,
+                            "statFormat": "number",
+                            "statValue": "13",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "blocked_shots",
+                            "per90": 0.08968609865470852,
+                            "percentileRank": 27.083333333333332,
+                            "percentileRankPer90": 18.055555555555554,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Blocked scoring attempt"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 1.1659192825112108,
+                            "percentileRank": 68.05555555555556,
+                            "percentileRankPer90": 20.833333333333336,
+                            "statFormat": "number",
+                            "statValue": "26",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 3.2735426008968607,
+                            "percentileRank": 68.75,
+                            "percentileRankPer90": 11.11111111111111,
+                            "statFormat": "number",
+                            "statValue": "73",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 0.17937219730941703,
+                            "percentileRank": 45.13888888888889,
+                            "percentileRankPer90": 22.916666666666664,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Possession won final 3rd"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 0.40358744394618834,
+                            "percentileRank": 54.166666666666664,
+                            "percentileRankPer90": 90.27777777777779,
+                            "statFormat": "number",
+                            "statValue": "9",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0.13452914798206278,
+                            "percentileRank": 40.27777777777778,
+                            "percentileRankPer90": 77.77777777777779,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0.04484304932735426,
+                    "percentileRank": 53.47222222222222,
+                    "percentileRankPer90": 59.02777777777778,
+                    "statFormat": "number",
+                    "statValue": "1",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.635,
+                    "percentileRank": 41.66666666666667,
+                    "percentileRankPer90": 41.66666666666667,
+                    "statFormat": "fraction",
+                    "statValue": "6.64",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 29,
+                    "percentileRank": 76.38888888888889,
+                    "percentileRankPer90": 76.38888888888889,
+                    "statFormat": "number",
+                    "statValue": "29",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 24,
+                    "percentileRank": 81.25,
+                    "percentileRankPer90": 69.44444444444444,
+                    "statFormat": "number",
+                    "statValue": "24",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 82.63888888888889,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "2007",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

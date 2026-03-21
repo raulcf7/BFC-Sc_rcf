@@ -1,0 +1,3943 @@
+{
+    "id": 1400227,
+    "name": "Yankuba Minteh",
+    "birthDate": {
+        "utcTime": "2004-07-22T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2029-06-30T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 10204,
+        "teamName": "Brighton & Hove Albion",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#0850A0",
+            "colorAlternate": "#095bb6",
+            "colorAway": "#FAB500",
+            "colorAwayAlternate": "#ffffff"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Right Wing-Back",
+                    "key": "right_wing_back"
+                },
+                "strPosShort": {
+                    "label": "RWB",
+                    "key": "right_wing_back_short"
+                },
+                "occurences": 1,
+                "position": "51",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Right Midfielder",
+                    "key": "rightmidfielder"
+                },
+                "strPosShort": {
+                    "label": "RM",
+                    "key": "rightmidfielder_short"
+                },
+                "occurences": 2,
+                "position": "72",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.42,
+                    "ratio": 0.24761904761904763
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Left Midfielder",
+                    "key": "leftmidfielder"
+                },
+                "strPosShort": {
+                    "label": "LM",
+                    "key": "leftmidfielder_short"
+                },
+                "occurences": 2,
+                "position": "78",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.17,
+                    "top": 0.42,
+                    "ratio": 0.24761904761904763
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Right Winger",
+                    "key": "rightwinger"
+                },
+                "strPosShort": {
+                    "label": "RW",
+                    "key": "rightwinger_short"
+                },
+                "occurences": 31,
+                "position": "82",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.26
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Attacking Midfielder",
+                    "key": "centerattackingmidfielder"
+                },
+                "strPosShort": {
+                    "label": "AM",
+                    "key": "centerattackingmidfielder_short"
+                },
+                "occurences": 1,
+                "position": "84",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Left Winger",
+                    "key": "leftwinger"
+                },
+                "strPosShort": {
+                    "label": "LW",
+                    "key": "leftwinger_short"
+                },
+                "occurences": 3,
+                "position": "87",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.17,
+                    "top": 0.26,
+                    "ratio": 0.27142857142857146
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Striker",
+                    "key": "striker"
+                },
+                "strPosShort": {
+                    "label": "ST",
+                    "key": "striker_short"
+                },
+                "occurences": 2,
+                "position": "104",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.1,
+                    "ratio": 0.24761904761904763
+                }
+            }
+        ],
+        "primaryPosition": {
+            "label": "Right Winger",
+            "key": "rightwinger"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Right Midfielder",
+                "key": "rightmidfielder"
+            },
+            {
+                "label": "Left Midfielder",
+                "key": "leftmidfielder"
+            },
+            {
+                "label": "Left Winger",
+                "key": "leftwinger"
+            },
+            {
+                "label": "Striker",
+                "key": "striker"
+            }
+        ]
+    },
+    "injuryInformation": {
+        "name": "Thigh injury",
+        "key": "injury_69",
+        "expectedReturn": {
+            "expectedReturnKey": "expected_return_date_doubtful",
+            "expectedReturnDateParam": null,
+            "expectedReturnFallback": "Doubtful"
+        },
+        "lastUpdated": {
+            "utcTime": "2025-12-30T00:00:00.000Z",
+            "timezone": null
+        }
+    },
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 180,
+                "key": null,
+                "fallback": "180 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 11,
+                "options": {},
+                "key": null,
+                "fallback": 11
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 21,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "21"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "left",
+                "fallback": "Left"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Gambia"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "GAM"
+            },
+            "countryCode": "GAM"
+        },
+        {
+            "value": {
+                "numberValue": 59046873,
+                "key": null,
+                "fallback": "€59M"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1877472000000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2029-06-30T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 47,
+        "leagueName": "Premier League",
+        "season": "2025/2026",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 1
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 4
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 18
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 19
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 1549
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 7.17
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 0
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": {
+        "playerTrophies": [],
+        "coachTrophies": []
+    },
+    "recentMatches": [
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 8654,
+            "opponentTeamName": "West Ham United",
+            "isHomeTeam": false,
+            "id": 4813564,
+            "matchDate": {
+                "utcTime": "2025-12-30T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/west-ham-united-vs-brighton-hove-albion/2xvimt#4813564",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 58,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 9825,
+            "opponentTeamName": "Arsenal",
+            "isHomeTeam": false,
+            "id": 4813545,
+            "matchDate": {
+                "utcTime": "2025-12-27T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/arsenal-vs-brighton-hove-albion/3bfk5g#4813545",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 8472,
+            "opponentTeamName": "Sunderland",
+            "isHomeTeam": true,
+            "id": 4813537,
+            "matchDate": {
+                "utcTime": "2025-12-20T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sunderland-vs-brighton-hove-albion/2vuaxm#4813537",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 71,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 8650,
+            "opponentTeamName": "Liverpool",
+            "isHomeTeam": false,
+            "id": 4813530,
+            "matchDate": {
+                "utcTime": "2025-12-13T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/liverpool-vs-brighton-hove-albion/2xtwfj#4813530",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 8654,
+            "opponentTeamName": "West Ham United",
+            "isHomeTeam": true,
+            "id": 4813517,
+            "matchDate": {
+                "utcTime": "2025-12-07T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/west-ham-united-vs-brighton-hove-albion/2xvimt#4813517",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 72,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 10252,
+            "opponentTeamName": "Aston Villa",
+            "isHomeTeam": true,
+            "id": 4813507,
+            "matchDate": {
+                "utcTime": "2025-12-03T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/brighton-hove-albion-vs-aston-villa/3gku1s#4813507",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 4,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 10203,
+            "opponentTeamName": "Nottingham Forest",
+            "isHomeTeam": false,
+            "id": 4813501,
+            "matchDate": {
+                "utcTime": "2025-11-30T15:05:00.000Z"
+            },
+            "matchPageUrl": "/matches/nottingham-forest-vs-brighton-hove-albion/3fzdi8#4813501",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 84,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 9937,
+            "opponentTeamName": "Brentford",
+            "isHomeTeam": true,
+            "id": 4813487,
+            "matchDate": {
+                "utcTime": "2025-11-22T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/brentford-vs-brighton-hove-albion/3crs0s#4813487",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 89,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.3",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 9826,
+            "opponentTeamName": "Crystal Palace",
+            "isHomeTeam": false,
+            "id": 4813478,
+            "matchDate": {
+                "utcTime": "2025-11-09T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/crystal-palace-vs-brighton-hove-albion/3bfzlv#4813478",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 8463,
+            "opponentTeamName": "Leeds United",
+            "isHomeTeam": true,
+            "id": 4813465,
+            "matchDate": {
+                "utcTime": "2025-11-01T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/leeds-united-vs-brighton-hove-albion/2vqp9d#4813465",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 88,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 9825,
+            "opponentTeamName": "Arsenal",
+            "isHomeTeam": false,
+            "id": 4978144,
+            "matchDate": {
+                "utcTime": "2025-10-29T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/arsenal-vs-brighton-hove-albion/3bfk5g#4978144",
+            "leagueId": 133,
+            "leagueName": "EFL Cup",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 23,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 10260,
+            "opponentTeamName": "Manchester United",
+            "isHomeTeam": false,
+            "id": 4813462,
+            "matchDate": {
+                "utcTime": "2025-10-25T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/brighton-hove-albion-vs-manchester-united/3goccs#4813462",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 10261,
+            "opponentTeamName": "Newcastle United",
+            "isHomeTeam": true,
+            "id": 4813445,
+            "matchDate": {
+                "utcTime": "2025-10-18T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/brighton-hove-albion-vs-newcastle-united/3gos5a#4813445",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 89,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5979,
+            "teamName": "Gambia",
+            "opponentTeamId": 121274,
+            "opponentTeamName": "Seychelles",
+            "isHomeTeam": false,
+            "id": 4341290,
+            "matchDate": {
+                "utcTime": "2025-10-14T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/gambia-vs-seychelles/3pwl2v6#4341290",
+            "leagueId": 10196,
+            "leagueName": "World Cup Qualification CAF Grp. F",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 7,
+            "minutesPlayed": 13,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5979,
+            "teamName": "Gambia",
+            "opponentTeamId": 5889,
+            "opponentTeamName": "Gabon",
+            "isHomeTeam": true,
+            "id": 4341293,
+            "matchDate": {
+                "utcTime": "2025-10-10T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/gabon-vs-gambia/15xp8x#4341293",
+            "leagueId": 10196,
+            "leagueName": "World Cup Qualification CAF Grp. F",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 4,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 8602,
+            "opponentTeamName": "Wolverhampton Wanderers",
+            "isHomeTeam": false,
+            "id": 4813444,
+            "matchDate": {
+                "utcTime": "2025-10-05T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/wolverhampton-wanderers-vs-brighton-hove-albion/2xaiyv#4813444",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 8455,
+            "opponentTeamName": "Chelsea",
+            "isHomeTeam": false,
+            "id": 4813427,
+            "matchDate": {
+                "utcTime": "2025-09-27T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/chelsea-vs-brighton-hove-albion/2vni1p#4813427",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 8586,
+            "opponentTeamName": "Tottenham Hotspur",
+            "isHomeTeam": true,
+            "id": 4813417,
+            "matchDate": {
+                "utcTime": "2025-09-20T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/tottenham-hotspur-vs-brighton-hove-albion/2x42vj#4813417",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 75,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 8678,
+            "opponentTeamName": "AFC Bournemouth",
+            "isHomeTeam": false,
+            "id": 4813405,
+            "matchDate": {
+                "utcTime": "2025-09-13T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/afc-bournemouth-vs-brighton-hove-albion/2y583t#4813405",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5979,
+            "teamName": "Gambia",
+            "opponentTeamId": 121284,
+            "opponentTeamName": "Burundi",
+            "isHomeTeam": true,
+            "id": 4341286,
+            "matchDate": {
+                "utcTime": "2025-09-09T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/gambia-vs-burundi/3pxccsr#4341286",
+            "leagueId": 10196,
+            "leagueName": "World Cup Qualification CAF Grp. F",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 30,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5979,
+            "teamName": "Gambia",
+            "opponentTeamId": 5884,
+            "opponentTeamName": "Kenya",
+            "isHomeTeam": false,
+            "id": 4341280,
+            "matchDate": {
+                "utcTime": "2025-09-05T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/kenya-vs-gambia/15wfgv#4341280",
+            "leagueId": 10196,
+            "leagueName": "World Cup Qualification CAF Grp. F",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 84,
+            "goals": 1,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 8456,
+            "opponentTeamName": "Manchester City",
+            "isHomeTeam": true,
+            "id": 4813396,
+            "matchDate": {
+                "utcTime": "2025-08-31T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/manchester-city-vs-brighton-hove-albion/2vnwg2#4813396",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 89,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 8668,
+            "opponentTeamName": "Everton",
+            "isHomeTeam": false,
+            "id": 4813390,
+            "matchDate": {
+                "utcTime": "2025-08-24T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/everton-vs-brighton-hove-albion/2y16fs#4813390",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 9879,
+            "opponentTeamName": "Fulham",
+            "isHomeTeam": true,
+            "id": 4813376,
+            "matchDate": {
+                "utcTime": "2025-08-16T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fulham-vs-brighton-hove-albion/3c2rvp#4813376",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 69,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 8721,
+            "opponentTeamName": "Wolfsburg",
+            "isHomeTeam": true,
+            "id": 4798820,
+            "matchDate": {
+                "utcTime": "2025-08-09T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/wolfsburg-vs-brighton-hove-albion/2ymncs#4798820",
+            "leagueId": 489,
+            "leagueName": "Club Friendlies",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 75,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 8466,
+            "opponentTeamName": "Southampton",
+            "isHomeTeam": false,
+            "id": 4799941,
+            "matchDate": {
+                "utcTime": "2025-08-02T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/southampton-vs-brighton-hove-albion/2vrwh7#4799941",
+            "leagueId": 489,
+            "leagueName": "Club Friendlies",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 2,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 8586,
+            "opponentTeamName": "Tottenham Hotspur",
+            "isHomeTeam": false,
+            "id": 4506601,
+            "matchDate": {
+                "utcTime": "2025-05-25T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/tottenham-hotspur-vs-brighton-hove-albion/2x42vj#4506601",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 4,
+            "minutesPlayed": 89,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 8650,
+            "opponentTeamName": "Liverpool",
+            "isHomeTeam": true,
+            "id": 4506586,
+            "matchDate": {
+                "utcTime": "2025-05-19T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/liverpool-vs-brighton-hove-albion/2xtwfj#4506586",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 84,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 8602,
+            "opponentTeamName": "Wolverhampton Wanderers",
+            "isHomeTeam": false,
+            "id": 4506582,
+            "matchDate": {
+                "utcTime": "2025-05-10T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/wolverhampton-wanderers-vs-brighton-hove-albion/2xaiyv#4506582",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 80,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 10261,
+            "opponentTeamName": "Newcastle United",
+            "isHomeTeam": true,
+            "id": 4506572,
+            "matchDate": {
+                "utcTime": "2025-05-04T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/brighton-hove-albion-vs-newcastle-united/3gos5a#4506572",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 89,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 8654,
+            "opponentTeamName": "West Ham United",
+            "isHomeTeam": true,
+            "id": 4506555,
+            "matchDate": {
+                "utcTime": "2025-04-26T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/west-ham-united-vs-brighton-hove-albion/2xvimt#4506555",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 28,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 9937,
+            "opponentTeamName": "Brentford",
+            "isHomeTeam": false,
+            "id": 4506544,
+            "matchDate": {
+                "utcTime": "2025-04-19T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/brentford-vs-brighton-hove-albion/3crs0s#4506544",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 2,
+            "minutesPlayed": 65,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 8197,
+            "opponentTeamName": "Leicester City",
+            "isHomeTeam": true,
+            "id": 4506385,
+            "matchDate": {
+                "utcTime": "2025-04-12T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/leicester-city-vs-brighton-hove-albion/2st0wm#4506385",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 70,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 9826,
+            "opponentTeamName": "Crystal Palace",
+            "isHomeTeam": false,
+            "id": 4506375,
+            "matchDate": {
+                "utcTime": "2025-04-05T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/crystal-palace-vs-brighton-hove-albion/3bfzlv#4506375",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 72,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 10252,
+            "opponentTeamName": "Aston Villa",
+            "isHomeTeam": true,
+            "id": 4506365,
+            "matchDate": {
+                "utcTime": "2025-04-02T20:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/brighton-hove-albion-vs-aston-villa/3gku1s#4506365",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 10203,
+            "opponentTeamName": "Nottingham Forest",
+            "isHomeTeam": true,
+            "id": 4744329,
+            "matchDate": {
+                "utcTime": "2025-03-29T18:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/nottingham-forest-vs-brighton-hove-albion/3fzdi8#4744329",
+            "leagueId": 132,
+            "leagueName": "FA Cup",
+            "stage": "1/4",
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 120,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5979,
+            "teamName": "Gambia",
+            "opponentTeamId": 6709,
+            "opponentTeamName": "Ivory Coast",
+            "isHomeTeam": false,
+            "id": 4341282,
+            "matchDate": {
+                "utcTime": "2025-03-24T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/gambia-vs-ivory-coast/1bxim5#4341282",
+            "leagueId": 10196,
+            "leagueName": "World Cup Qualification CAF Grp. F",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5979,
+            "teamName": "Gambia",
+            "opponentTeamId": 5884,
+            "opponentTeamName": "Kenya",
+            "isHomeTeam": true,
+            "id": 4341295,
+            "matchDate": {
+                "utcTime": "2025-03-20T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/kenya-vs-gambia/15wfgv#4341295",
+            "leagueId": 10196,
+            "leagueName": "World Cup Qualification CAF Grp. F",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 8456,
+            "opponentTeamName": "Manchester City",
+            "isHomeTeam": false,
+            "id": 4506360,
+            "matchDate": {
+                "utcTime": "2025-03-15T16:00:01.000Z"
+            },
+            "matchPageUrl": "/matches/manchester-city-vs-brighton-hove-albion/2vnwg2#4506360",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 83,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 9879,
+            "opponentTeamName": "Fulham",
+            "isHomeTeam": true,
+            "id": 4506344,
+            "matchDate": {
+                "utcTime": "2025-03-08T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fulham-vs-brighton-hove-albion/3c2rvp#4506344",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 77,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 10261,
+            "opponentTeamName": "Newcastle United",
+            "isHomeTeam": false,
+            "id": 4730566,
+            "matchDate": {
+                "utcTime": "2025-03-02T14:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/brighton-hove-albion-vs-newcastle-united/3gos5a#4730566",
+            "leagueId": 132,
+            "leagueName": "FA Cup",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 69,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 8678,
+            "opponentTeamName": "AFC Bournemouth",
+            "isHomeTeam": true,
+            "id": 4506334,
+            "matchDate": {
+                "utcTime": "2025-02-25T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/afc-bournemouth-vs-brighton-hove-albion/2y583t#4506334",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 8466,
+            "opponentTeamName": "Southampton",
+            "isHomeTeam": false,
+            "id": 4506642,
+            "matchDate": {
+                "utcTime": "2025-02-22T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/southampton-vs-brighton-hove-albion/2vrwh7#4506642",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 4,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 8455,
+            "opponentTeamName": "Chelsea",
+            "isHomeTeam": true,
+            "id": 4506624,
+            "matchDate": {
+                "utcTime": "2025-02-14T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/chelsea-vs-brighton-hove-albion/2vni1p#4506624",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 89,
+            "goals": 2,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "9.3",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 8455,
+            "opponentTeamName": "Chelsea",
+            "isHomeTeam": true,
+            "id": 4710568,
+            "matchDate": {
+                "utcTime": "2025-02-08T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/chelsea-vs-brighton-hove-albion/2vni1p#4710568",
+            "leagueId": 132,
+            "leagueName": "FA Cup",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 10203,
+            "opponentTeamName": "Nottingham Forest",
+            "isHomeTeam": false,
+            "id": 4506621,
+            "matchDate": {
+                "utcTime": "2025-02-01T13:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/nottingham-forest-vs-brighton-hove-albion/3fzdi8#4506621",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 7,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 8668,
+            "opponentTeamName": "Everton",
+            "isHomeTeam": true,
+            "id": 4506605,
+            "matchDate": {
+                "utcTime": "2025-01-25T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/everton-vs-brighton-hove-albion/2y16fs#4506605",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 16,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 10260,
+            "opponentTeamName": "Manchester United",
+            "isHomeTeam": false,
+            "id": 4506529,
+            "matchDate": {
+                "utcTime": "2025-01-19T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/brighton-hove-albion-vs-manchester-united/3goccs#4506529",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 69,
+            "goals": 1,
+            "assists": 1,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.6",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 9902,
+            "opponentTeamName": "Ipswich Town",
+            "isHomeTeam": false,
+            "id": 4506516,
+            "matchDate": {
+                "utcTime": "2025-01-16T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/ipswich-town-vs-brighton-hove-albion/3ccoit#4506516",
+            "leagueId": 47,
+            "leagueName": "Premier League",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 27,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10204,
+            "teamName": "Brighton & Hove Albion",
+            "opponentTeamId": 9850,
+            "opponentTeamName": "Norwich City",
+            "isHomeTeam": false,
+            "id": 4684076,
+            "matchDate": {
+                "utcTime": "2025-01-11T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/norwich-city-vs-brighton-hove-albion/3bqas7#4684076",
+            "leagueId": 132,
+            "leagueName": "FA Cup",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 4,
+            "minutesPlayed": 71,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 1400227,
+                        "teamId": 10204,
+                        "team": "Brighton & Hove Albion",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2024-07-01T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "57",
+                        "goals": "8",
+                        "assists": "9",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1400227,
+                        "teamId": 10235,
+                        "team": "Feyenoord",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2023-07-02T00:00:00",
+                        "endDate": "2024-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "37",
+                        "goals": "11",
+                        "assists": "5",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1400227,
+                        "teamId": 10261,
+                        "team": "Newcastle United",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2023-07-01T00:00:00",
+                        "endDate": "2023-07-02T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1400227,
+                        "teamId": 8414,
+                        "team": "OB",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2022-08-27T00:00:00",
+                        "endDate": "2023-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "17",
+                        "goals": "4",
+                        "assists": "4",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "20",
+                        "goals": "1",
+                        "assists": "4",
+                        "rating": {
+                            "rating": "7.1"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 47,
+                                "leagueName": "Premier League",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27110,
+                                "goals": "1",
+                                "assists": "4",
+                                "appearances": "19",
+                                "rating": {
+                                    "rating": "7.2"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 133,
+                                "leagueName": "EFL Cup",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27199,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.4"
+                                }
+                            }
+                        ],
+                        "teamId": 10204,
+                        "team": "Brighton & Hove Albion",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "37",
+                        "goals": "7",
+                        "assists": "5",
+                        "rating": {
+                            "rating": "7.1"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 47,
+                                "leagueName": "Premier League",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23685,
+                                "goals": "6",
+                                "assists": "4",
+                                "appearances": "32",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 132,
+                                "leagueName": "FA Cup",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 24289,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": "7.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 133,
+                                "leagueName": "EFL Cup",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23747,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            }
+                        ],
+                        "teamId": 10204,
+                        "team": "Brighton & Hove Albion",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "37",
+                        "goals": "11",
+                        "assists": "5",
+                        "rating": {
+                            "rating": "7.3"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 57,
+                                "leagueName": "Eredivisie",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 21111,
+                                "goals": "10",
+                                "assists": "5",
+                                "appearances": "27",
+                                "rating": {
+                                    "rating": "7.5"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 237,
+                                "leagueName": "Super Cup",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 23522,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 235,
+                                "leagueName": "KNVB Cup",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 22047,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 42,
+                                "leagueName": "Champions League",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 20961,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": "7.1"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 73,
+                                "leagueName": "Europa League",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 21513,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            }
+                        ],
+                        "teamId": 10235,
+                        "team": "Feyenoord",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "17",
+                        "goals": "4",
+                        "assists": "4",
+                        "rating": {
+                            "rating": "7.4"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 46,
+                                "leagueName": "Superligaen",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 17703,
+                                "goals": "4",
+                                "assists": "4",
+                                "appearances": "17",
+                                "rating": {
+                                    "rating": "7.4"
+                                }
+                            }
+                        ],
+                        "teamId": 8414,
+                        "team": "OB",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            },
+            "national team": {
+                "teamEntries": [
+                    {
+                        "participantId": 1400227,
+                        "teamId": 5979,
+                        "team": "Gambia",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2023-06-05T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "18",
+                        "goals": "7",
+                        "assists": "4",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2026",
+                        "appearances": "8",
+                        "goals": "5",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "7.2"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10196,
+                                "leagueName": "World Cup Qualification CAF",
+                                "seasonName": "2026",
+                                "tournamentId": 21577,
+                                "goals": "5",
+                                "assists": "2",
+                                "appearances": "8",
+                                "rating": {
+                                    "rating": "7.2"
+                                }
+                            }
+                        ],
+                        "teamId": 5979,
+                        "team": "Gambia",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2025",
+                        "appearances": "6",
+                        "goals": "1",
+                        "assists": "2",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Africa Cup of Nations Qualificat",
+                                "seasonName": "2025",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "2",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5979,
+                        "team": "Gambia",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023",
+                        "appearances": "4",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.6"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 289,
+                                "leagueName": "Africa Cup of Nations",
+                                "seasonName": "2023",
+                                "tournamentId": 22109,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "6.6"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Africa Cup of Nations Qualificat",
+                                "seasonName": "2023",
+                                "tournamentId": -1,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5979,
+                        "team": "Gambia",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_att_mid_wingers",
+        "title": "Stats compared to other attacking midfielders/wingers",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.4
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.63
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.77
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.46
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.19
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.1
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "yankuba-minteh",
+        "pageurl": "/players/1400227/yankuba-minteh",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Yankuba Minteh?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yankuba Minteh is 21 years old. Born on Thu Jul 22 2004."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Yankuba Minteh?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yankuba Minteh is 180 cm tall. Or 5 ft 10.9 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Yankuba Minteh born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yankuba Minteh was born Thu Jul 22 2004 and is now 21 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Yankuba Minteh's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yankuba Minteh's preferred foot is left."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Yankuba Minteh's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yankuba Minteh's transfer value is estimated to be around €59M."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Yankuba Minteh from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yankuba Minteh is from Gambia."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Yankuba Minteh scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Yankuba Minteh has scored 1 goals in the Premier League."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Yankuba Minteh",
+            "birthDate": "2004-07-22T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/1400227/yankuba-minteh",
+            "nationality": {
+                "@type": "Country",
+                "name": "Gambia"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Brighton & Hove Albion"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "180"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "73"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Premier League 2025/2026",
+                    "item": "https://www.fotmob.com/leagues/47/overview/premier-league-20252026"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Brighton & Hove Albion",
+                    "item": "https://www.fotmob.com/teams/10204/overview/brighton-hove-albion"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Yankuba Minteh",
+                    "item": "https://www.fotmob.com/leagues/1400227/overview/yankuba-minteh"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025/2026",
+            "tournaments": [
+                {
+                    "name": "Premier League",
+                    "tournamentId": 47,
+                    "entryId": "0-0"
+                },
+                {
+                    "name": "EFL Cup",
+                    "tournamentId": 133,
+                    "entryId": "0-1"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024/2025",
+            "tournaments": [
+                {
+                    "name": "Premier League",
+                    "tournamentId": 47,
+                    "entryId": "1-0"
+                },
+                {
+                    "name": "FA Cup",
+                    "tournamentId": 132,
+                    "entryId": "1-1"
+                },
+                {
+                    "name": "EFL Cup",
+                    "tournamentId": 133,
+                    "entryId": "1-2"
+                },
+                {
+                    "name": "Africa Cup of Nations Qualification qualification",
+                    "tournamentId": 10608,
+                    "entryId": "1-3"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023/2024",
+            "tournaments": [
+                {
+                    "name": "Eredivisie",
+                    "tournamentId": 57,
+                    "entryId": "2-0"
+                },
+                {
+                    "name": "KNVB Cup",
+                    "tournamentId": 235,
+                    "entryId": "2-1"
+                },
+                {
+                    "name": "Champions League",
+                    "tournamentId": 42,
+                    "entryId": "2-2"
+                },
+                {
+                    "name": "Europa League",
+                    "tournamentId": 73,
+                    "entryId": "2-3"
+                },
+                {
+                    "name": "World Cup CAF qualification",
+                    "tournamentId": 10196,
+                    "entryId": "2-4"
+                },
+                {
+                    "name": "Africa Cup of Nations",
+                    "tournamentId": 289,
+                    "entryId": "2-5"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022/2023",
+            "tournaments": [
+                {
+                    "name": "Superligaen",
+                    "tournamentId": 46,
+                    "entryId": "3-0"
+                },
+                {
+                    "name": "Super Cup",
+                    "tournamentId": 237,
+                    "entryId": "3-1"
+                },
+                {
+                    "name": "Africa Cup of Nations Qualification qualification",
+                    "tournamentId": 10608,
+                    "entryId": "3-2"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2835602689,
+                "playerName": "Yankuba Minteh",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "FastBreak",
+                "teamId": 10204,
+                "playerId": 1400227,
+                "x": 95.1578947355,
+                "y": 26.858095238,
+                "min": 65,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 30.4925,
+                "goalCrossedZ": 5.6708965616,
+                "expectedGoals": 0.0849896818399429,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.4188843350688,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.451427736724176
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10204,
+                "awayTeamId": 9879,
+                "homeTeamName": "Brighton & Hove Albion",
+                "awayTeamName": "Fulham",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4813376,
+                "matchDate": "2025-08-16T14:00:00Z",
+                "teamColor": "#0850A0",
+                "teamColorDark": "#095bb6"
+            },
+            {
+                "id": 2839111423,
+                "playerName": "Yankuba Minteh",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 10204,
+                "playerId": 1400227,
+                "x": 97.7631578942,
+                "y": 23.0183439533,
+                "min": 75,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 99.8793103452,
+                "blockedY": 25.2446875,
+                "goalCrossedY": 30.72125,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0828411355614662,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.86739417989418,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8668,
+                "awayTeamId": 10204,
+                "homeTeamName": "Everton",
+                "awayTeamName": "Brighton & Hove Albion",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4813390,
+                "matchDate": "2025-08-24T13:00:00Z",
+                "teamColor": "#0850A0",
+                "teamColorDark": "#095bb6"
+            },
+            {
+                "id": 2841923365,
+                "playerName": "Yankuba Minteh",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "FastBreak",
+                "teamId": 10204,
+                "playerId": 1400227,
+                "x": 89.7,
+                "y": 42.2928125,
+                "min": 62,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 98.9210526314,
+                "blockedY": 37.05,
+                "goalCrossedY": 34.305,
+                "goalCrossedZ": 1.6630526234,
+                "expectedGoals": 0.074237085878849,
+                "expectedGoalsOnTarget": 0.178649291396141,
+                "onGoalShot": {
+                    "x": 0.919312169312169,
+                    "y": 0.439961011481482,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10204,
+                "awayTeamId": 8456,
+                "homeTeamName": "Brighton & Hove Albion",
+                "awayTeamName": "Manchester City",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4813396,
+                "matchDate": "2025-08-31T13:00:00Z",
+                "teamColor": "#0850A0",
+                "teamColorDark": "#095bb6"
+            },
+            {
+                "id": 2841931975,
+                "playerName": "Yankuba Minteh",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 10204,
+                "playerId": 1400227,
+                "x": 92.4,
+                "y": 24.955625,
+                "min": 71,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 45.1918471296,
+                "goalCrossedZ": 2.8902068976,
+                "expectedGoals": 0.125494450330734,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.258242170763397,
+                    "zoomRatio": 0.337745856982153
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10204,
+                "awayTeamId": 8456,
+                "homeTeamName": "Brighton & Hove Albion",
+                "awayTeamName": "Manchester City",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4813396,
+                "matchDate": "2025-08-31T13:00:00Z",
+                "teamColor": "#0850A0",
+                "teamColorDark": "#095bb6"
+            },
+            {
+                "id": 2845367021,
+                "playerName": "Yankuba Minteh",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 10204,
+                "playerId": 1400227,
+                "x": 98.8245614033,
+                "y": 21.3368152901,
+                "min": 40,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.9568965518,
+                "blockedY": 31.1025,
+                "goalCrossedY": 30.7975,
+                "goalCrossedZ": 0.6934736808,
+                "expectedGoals": 0.0507320649921894,
+                "expectedGoalsOnTarget": 0.300042122602463,
+                "onGoalShot": {
+                    "x": 1.84722222222222,
+                    "y": 0.183458645714286,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8678,
+                "awayTeamId": 10204,
+                "homeTeamName": "AFC Bournemouth",
+                "awayTeamName": "Brighton & Hove Albion",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4813405,
+                "matchDate": "2025-09-13T14:00:00Z",
+                "teamColor": "#0850A0",
+                "teamColorDark": "#095bb6"
+            },
+            {
+                "id": 2845424917,
+                "playerName": "Yankuba Minteh",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 10204,
+                "playerId": 1400227,
+                "x": 99.5948275866,
+                "y": 20.0056050984,
+                "min": 54,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 101.5862068968,
+                "blockedY": 24.349554145,
+                "goalCrossedY": 31.4075,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0411637388169766,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.68584656084656,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8678,
+                "awayTeamId": 10204,
+                "homeTeamName": "AFC Bournemouth",
+                "awayTeamName": "Brighton & Hove Albion",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4813405,
+                "matchDate": "2025-09-13T14:00:00Z",
+                "teamColor": "#0850A0",
+                "teamColorDark": "#095bb6"
+            },
+            {
+                "id": 2845483613,
+                "playerName": "Yankuba Minteh",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "SetPiece",
+                "teamId": 10204,
+                "playerId": 1400227,
+                "x": 91.6,
+                "y": 18.043821658,
+                "min": 80,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 100.5431034486,
+                "blockedY": 30.304,
+                "goalCrossedY": 37.2025,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0313771963119507,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.152777777777778,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8678,
+                "awayTeamId": 10204,
+                "homeTeamName": "AFC Bournemouth",
+                "awayTeamName": "Brighton & Hove Albion",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4813405,
+                "matchDate": "2025-09-13T14:00:00Z",
+                "teamColor": "#0850A0",
+                "teamColorDark": "#095bb6"
+            },
+            {
+                "id": 2848524293,
+                "playerName": "Yankuba Minteh",
+                "eventType": "Goal",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 10204,
+                "playerId": 1400227,
+                "x": 102.2500000002,
+                "y": 27.278333333,
+                "min": 8,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 34.305,
+                "goalCrossedZ": 0.1219999994,
+                "expectedGoals": 0.744420349597931,
+                "expectedGoalsOnTarget": 0.994600415229797,
+                "onGoalShot": {
+                    "x": 0.919312169312169,
+                    "y": 0.0322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10204,
+                "awayTeamId": 8586,
+                "homeTeamName": "Brighton & Hove Albion",
+                "awayTeamName": "Tottenham Hotspur",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4813417,
+                "matchDate": "2025-09-20T14:00:00Z",
+                "teamColor": "#0850A0",
+                "teamColorDark": "#095bb6"
+            },
+            {
+                "id": 2852123739,
+                "playerName": "Yankuba Minteh",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 10204,
+                "playerId": 1400227,
+                "x": 91.9,
+                "y": 35.29625,
+                "min": 69,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 40.049285715,
+                "goalCrossedZ": 0.4430526294,
+                "expectedGoals": 0.327458083629608,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.073240486608426,
+                    "zoomRatio": 0.624867162519204
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8455,
+                "awayTeamId": 10204,
+                "homeTeamName": "Chelsea",
+                "awayTeamName": "Brighton & Hove Albion",
+                "homeScore": 1,
+                "awayScore": 3,
+                "matchId": 4813427,
+                "matchDate": "2025-09-27T14:00:00Z",
+                "teamColor": "#0850A0",
+                "teamColorDark": "#095bb6"
+            },
+            {
+                "id": 2852166653,
+                "playerName": "Yankuba Minteh",
+                "eventType": "Miss",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 10204,
+                "playerId": 1400227,
+                "x": 98.0526315785,
+                "y": 42.2928125,
+                "min": 87,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 104.1465517242,
+                "blockedY": 10.7571564044,
+                "goalCrossedY": 0.5247393368,
+                "goalCrossedZ": 0.3595789456,
+                "expectedGoals": 0.0306740012019873,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.0107416324317167,
+                    "zoomRatio": 0.112919210339576
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8455,
+                "awayTeamId": 10204,
+                "homeTeamName": "Chelsea",
+                "awayTeamName": "Brighton & Hove Albion",
+                "homeScore": 1,
+                "awayScore": 3,
+                "matchId": 4813427,
+                "matchDate": "2025-09-27T14:00:00Z",
+                "teamColor": "#0850A0",
+                "teamColorDark": "#095bb6"
+            },
+            {
+                "id": 2856533567,
+                "playerName": "Yankuba Minteh",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "SetPiece",
+                "teamId": 10204,
+                "playerId": 1400227,
+                "x": 91.7,
+                "y": 55.1438862484,
+                "min": 83,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 28.539047618,
+                "goalCrossedZ": 5.3059310432,
+                "expectedGoals": 0.00541707454249263,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.69703559038283,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.48247894274481
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8602,
+                "awayTeamId": 10204,
+                "homeTeamName": "Wolverhampton Wanderers",
+                "awayTeamName": "Brighton & Hove Albion",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4813444,
+                "matchDate": "2025-10-05T13:00:00Z",
+                "teamColor": "#0850A0",
+                "teamColorDark": "#095bb6"
+            },
+            {
+                "id": 2860342065,
+                "playerName": "Yankuba Minteh",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "FastBreak",
+                "teamId": 10204,
+                "playerId": 1400227,
+                "x": 95.7368421041,
+                "y": 21.4068789844,
+                "min": 9,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 96.7982456132,
+                "blockedY": 22.8081528704,
+                "goalCrossedY": 34.4575,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0475429706275463,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.878968253968253,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10204,
+                "awayTeamId": 10261,
+                "homeTeamName": "Brighton & Hove Albion",
+                "awayTeamName": "Newcastle United",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4813445,
+                "matchDate": "2025-10-18T14:00:00Z",
+                "teamColor": "#0850A0",
+                "teamColorDark": "#095bb6"
+            },
+            {
+                "id": 2860367801,
+                "playerName": "Yankuba Minteh",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 10204,
+                "playerId": 1400227,
+                "x": 90.2,
+                "y": 30.22,
+                "min": 18,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 91.9,
+                "blockedY": 30.268,
+                "goalCrossedY": 32.17,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0584758259356022,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.48412698412698,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10204,
+                "awayTeamId": 10261,
+                "homeTeamName": "Brighton & Hove Albion",
+                "awayTeamName": "Newcastle United",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4813445,
+                "matchDate": "2025-10-18T14:00:00Z",
+                "teamColor": "#0850A0",
+                "teamColorDark": "#095bb6"
+            },
+            {
+                "id": 2864093303,
+                "playerName": "Yankuba Minteh",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 10204,
+                "playerId": 1400227,
+                "x": 89.7,
+                "y": 20.3559235699,
+                "min": 78,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 45.6122292954,
+                "goalCrossedZ": 3.4984827616,
+                "expectedGoals": 0.034219179302454,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.301275721707103,
+                    "zoomRatio": 0.325518890803972
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10260,
+                "awayTeamId": 10204,
+                "homeTeamName": "Manchester United",
+                "awayTeamName": "Brighton & Hove Albion",
+                "homeScore": 4,
+                "awayScore": 2,
+                "matchId": 4813462,
+                "matchDate": "2025-10-25T16:30:00Z",
+                "teamColor": "#0850A0",
+                "teamColorDark": "#095bb6"
+            },
+            {
+                "id": 2867281909,
+                "playerName": "Yankuba Minteh",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "FastBreak",
+                "teamId": 10204,
+                "playerId": 1400227,
+                "x": 92.5,
+                "y": 36.97375,
+                "min": 41,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 28.959285713,
+                "goalCrossedZ": 0.0898947364,
+                "expectedGoals": 0.250711023807526,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.0178337297616408,
+                    "zoomRatio": 0.749893722353719
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10204,
+                "awayTeamId": 8463,
+                "homeTeamName": "Brighton & Hove Albion",
+                "awayTeamName": "Leeds United",
+                "homeScore": 3,
+                "awayScore": 0,
+                "matchId": 4813465,
+                "matchDate": "2025-11-01T15:00:00Z",
+                "teamColor": "#0850A0",
+                "teamColorDark": "#095bb6"
+            },
+            {
+                "id": 2871551043,
+                "playerName": "Yankuba Minteh",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 10204,
+                "playerId": 1400227,
+                "x": 90.1,
+                "y": 20.5661146528,
+                "min": 35,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 95.3508771917,
+                "blockedY": 24.84,
+                "goalCrossedY": 32.78,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0374074541032314,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.32275132275132,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9826,
+                "awayTeamId": 10204,
+                "homeTeamName": "Crystal Palace",
+                "awayTeamName": "Brighton & Hove Albion",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4813478,
+                "matchDate": "2025-11-09T14:00:00Z",
+                "teamColor": "#0850A0",
+                "teamColorDark": "#095bb6"
+            },
+            {
+                "id": 2871569123,
+                "playerName": "Yankuba Minteh",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "FastBreak",
+                "teamId": 10204,
+                "playerId": 1400227,
+                "x": 93.1,
+                "y": 21.547006373,
+                "min": 45,
+                "minAdded": 1,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 28.539047618,
+                "goalCrossedZ": 0.1797894728,
+                "expectedGoals": 0.0612973645329475,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.0329227321945911,
+                    "zoomRatio": 0.692186954872445
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9826,
+                "awayTeamId": 10204,
+                "homeTeamName": "Crystal Palace",
+                "awayTeamName": "Brighton & Hove Albion",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4813478,
+                "matchDate": "2025-11-09T14:00:00Z",
+                "teamColor": "#0850A0",
+                "teamColorDark": "#095bb6"
+            },
+            {
+                "id": 2875043431,
+                "playerName": "Yankuba Minteh",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 10204,
+                "playerId": 1400227,
+                "x": 89.5,
+                "y": 21.8272611502,
+                "min": 31,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 42.0615625,
+                "goalCrossedZ": 0.6228421022,
+                "expectedGoals": 0.0357963666319847,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.0772607174105517,
+                    "zoomRatio": 0.468891731596698
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10204,
+                "awayTeamId": 9937,
+                "homeTeamName": "Brighton & Hove Albion",
+                "awayTeamName": "Brentford",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4813487,
+                "matchDate": "2025-11-22T15:00:00Z",
+                "teamColor": "#0850A0",
+                "teamColorDark": "#095bb6"
+            },
+            {
+                "id": 2875157349,
+                "playerName": "Yankuba Minteh",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 10204,
+                "playerId": 1400227,
+                "x": 102.4396551726,
+                "y": 45.1217834353,
+                "min": 68,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 104.4310344828,
+                "blockedY": 37.43125,
+                "goalCrossedY": 32.85625,
+                "goalCrossedZ": 2.1125263054,
+                "expectedGoals": 0.0333767682313919,
+                "expectedGoalsOnTarget": 0.289329320192337,
+                "onGoalShot": {
+                    "x": 1.30257936507937,
+                    "y": 0.558869392962963,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10204,
+                "awayTeamId": 9937,
+                "homeTeamName": "Brighton & Hove Albion",
+                "awayTeamName": "Brentford",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4813487,
+                "matchDate": "2025-11-22T15:00:00Z",
+                "teamColor": "#0850A0",
+                "teamColorDark": "#095bb6"
+            },
+            {
+                "id": 2875190435,
+                "playerName": "Yankuba Minteh",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 10204,
+                "playerId": 1400227,
+                "x": 93,
+                "y": 26.1696875,
+                "min": 84,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 96.2192982446,
+                "blockedY": 28.875238094,
+                "goalCrossedY": 35.6775,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.108677707612514,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.556216931216931,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10204,
+                "awayTeamId": 9937,
+                "homeTeamName": "Brighton & Hove Albion",
+                "awayTeamName": "Brentford",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4813487,
+                "matchDate": "2025-11-22T15:00:00Z",
+                "teamColor": "#0850A0",
+                "teamColorDark": "#095bb6"
+            },
+            {
+                "id": 2878475643,
+                "playerName": "Yankuba Minteh",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 10204,
+                "playerId": 1400227,
+                "x": 78.2053398072,
+                "y": 24.4196178393,
+                "min": 30,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 101.9655172416,
+                "blockedY": 31.94125,
+                "goalCrossedY": 32.3225,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0215265583246946,
+                "expectedGoalsOnTarget": 0.0380100198090076,
+                "onGoalShot": {
+                    "x": 1.44378306878307,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10203,
+                "awayTeamId": 10204,
+                "homeTeamName": "Nottingham Forest",
+                "awayTeamName": "Brighton & Hove Albion",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4813501,
+                "matchDate": "2025-11-30T14:05:00Z",
+                "teamColor": "#0850A0",
+                "teamColorDark": "#095bb6"
+            },
+            {
+                "id": 2879632897,
+                "playerName": "Yankuba Minteh",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "FromCorner",
+                "teamId": 10204,
+                "playerId": 1400227,
+                "x": 89.8,
+                "y": 28.623095237,
+                "min": 45,
+                "minAdded": 1,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 95.640350876,
+                "blockedY": 30.56875,
+                "goalCrossedY": 34.61,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0593980699777603,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.838624338624339,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10204,
+                "awayTeamId": 10252,
+                "homeTeamName": "Brighton & Hove Albion",
+                "awayTeamName": "Aston Villa",
+                "homeScore": 3,
+                "awayScore": 4,
+                "matchId": 4813507,
+                "matchDate": "2025-12-03T19:30:00Z",
+                "teamColor": "#0850A0",
+                "teamColorDark": "#095bb6"
+            },
+            {
+                "id": 2879661113,
+                "playerName": "Yankuba Minteh",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 10204,
+                "playerId": 1400227,
+                "x": 91,
+                "y": 26.2853125,
+                "min": 62,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 43.3701910778,
+                "goalCrossedZ": 1.1622105206,
+                "expectedGoals": 0.0662103295326233,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.124032745004905,
+                    "zoomRatio": 0.403406928270186
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10204,
+                "awayTeamId": 10252,
+                "homeTeamName": "Brighton & Hove Albion",
+                "awayTeamName": "Aston Villa",
+                "homeScore": 3,
+                "awayScore": 4,
+                "matchId": 4813507,
+                "matchDate": "2025-12-03T19:30:00Z",
+                "teamColor": "#0850A0",
+                "teamColorDark": "#095bb6"
+            },
+            {
+                "id": 2881020405,
+                "playerName": "Yankuba Minteh",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 10204,
+                "playerId": 1400227,
+                "x": 92,
+                "y": 21.9673885388,
+                "min": 71,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 39.62904762,
+                "goalCrossedZ": 2.8902068976,
+                "expectedGoals": 0.0277900509536266,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.513445096348288,
+                    "zoomRatio": 0.671516792035951
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10204,
+                "awayTeamId": 8654,
+                "homeTeamName": "Brighton & Hove Albion",
+                "awayTeamName": "West Ham United",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4813517,
+                "matchDate": "2025-12-07T14:00:00Z",
+                "teamColor": "#0850A0",
+                "teamColorDark": "#095bb6"
+            },
+            {
+                "id": 2882700285,
+                "playerName": "Yankuba Minteh",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 10204,
+                "playerId": 1400227,
+                "x": 88.2852941176,
+                "y": 15.6616560518,
+                "min": 6,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 91.1,
+                "blockedY": 18.5342675181,
+                "goalCrossedY": 32.78,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0188764203339815,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.32275132275132,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8650,
+                "awayTeamId": 10204,
+                "homeTeamName": "Liverpool",
+                "awayTeamName": "Brighton & Hove Albion",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4813530,
+                "matchDate": "2025-12-13T15:00:00Z",
+                "teamColor": "#0850A0",
+                "teamColorDark": "#095bb6"
+            },
+            {
+                "id": 2882713303,
+                "playerName": "Yankuba Minteh",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 10204,
+                "playerId": 1400227,
+                "x": 92.9,
+                "y": 19.7253503212,
+                "min": 12,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 39.208809525,
+                "goalCrossedZ": 0.1797894728,
+                "expectedGoals": 0.0204080920666456,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.0345164229824664,
+                    "zoomRatio": 0.725693650700349
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8650,
+                "awayTeamId": 10204,
+                "homeTeamName": "Liverpool",
+                "awayTeamName": "Brighton & Hove Albion",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4813530,
+                "matchDate": "2025-12-13T15:00:00Z",
+                "teamColor": "#0850A0",
+                "teamColorDark": "#095bb6"
+            },
+            {
+                "id": 2882771927,
+                "playerName": "Yankuba Minteh",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "FastBreak",
+                "teamId": 10204,
+                "playerId": 1400227,
+                "x": 87.2117647056,
+                "y": 34.68625,
+                "min": 41,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 91,
+                "blockedY": 34.53375,
+                "goalCrossedY": 34,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.137917771935463,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8650,
+                "awayTeamId": 10204,
+                "homeTeamName": "Liverpool",
+                "awayTeamName": "Brighton & Hove Albion",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4813530,
+                "matchDate": "2025-12-13T15:00:00Z",
+                "teamColor": "#0850A0",
+                "teamColorDark": "#095bb6"
+            },
+            {
+                "id": 2886431807,
+                "playerName": "Yankuba Minteh",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 10204,
+                "playerId": 1400227,
+                "x": 91.3,
+                "y": 25.2446875,
+                "min": 76,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 102.8189655174,
+                "blockedY": 33.00875,
+                "goalCrossedY": 36.21125,
+                "goalCrossedZ": 1.5474736766,
+                "expectedGoals": 0.0836539342999458,
+                "expectedGoalsOnTarget": 0.309339702129364,
+                "onGoalShot": {
+                    "x": 0.415013227513228,
+                    "y": 0.409384570529101,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9825,
+                "awayTeamId": 10204,
+                "homeTeamName": "Arsenal",
+                "awayTeamName": "Brighton & Hove Albion",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4813545,
+                "matchDate": "2025-12-27T15:00:00Z",
+                "teamColor": "#0850A0",
+                "teamColorDark": "#095bb6"
+            },
+            {
+                "id": 2886933003,
+                "playerName": "Yankuba Minteh",
+                "eventType": "AttemptSaved",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 10204,
+                "playerId": 1400227,
+                "x": 93.3,
+                "y": 31.7125,
+                "min": 6,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.103448276,
+                "blockedY": 33.46625,
+                "goalCrossedY": 35.0675,
+                "goalCrossedZ": 0.449473682,
+                "expectedGoals": 0.0472047850489616,
+                "expectedGoalsOnTarget": 0.0515281297266483,
+                "onGoalShot": {
+                    "x": 0.717592592592592,
+                    "y": 0.118908381481481,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8654,
+                "awayTeamId": 10204,
+                "homeTeamName": "West Ham United",
+                "awayTeamName": "Brighton & Hove Albion",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4813564,
+                "matchDate": "2025-12-30T19:30:00Z",
+                "teamColor": "#0850A0",
+                "teamColorDark": "#095bb6"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0.05810200129115558,
+                            "percentileRank": 30.555555555555557,
+                            "percentileRankPer90": 30.555555555555557,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.16202323893872747,
+                            "percentileRank": 71.29629629629629,
+                            "percentileRankPer90": 44.44444444444444,
+                            "statFormat": "fraction",
+                            "statValue": "2.79",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.14260555560393362,
+                            "percentileRank": 66.66666666666666,
+                            "percentileRankPer90": 45.370370370370374,
+                            "statFormat": "fraction",
+                            "statValue": "2.45",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.16202323893872747,
+                            "percentileRank": 74.07407407407408,
+                            "percentileRankPer90": 46.2962962962963,
+                            "statFormat": "fraction",
+                            "statValue": "2.79",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 1.684958037443512,
+                            "percentileRank": 80.55555555555556,
+                            "percentileRankPer90": 37.96296296296296,
+                            "statFormat": "number",
+                            "statValue": "29",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.40671400903808913,
+                            "percentileRank": 63.888888888888886,
+                            "percentileRankPer90": 25.925925925925924,
+                            "statFormat": "number",
+                            "statValue": "7",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0.23240800516462232,
+                            "percentileRank": 90.74074074074075,
+                            "percentileRankPer90": 80.55555555555556,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.16176346119486032,
+                            "percentileRank": 87.96296296296296,
+                            "percentileRankPer90": 64.81481481481481,
+                            "statFormat": "fraction",
+                            "statValue": "2.78",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 14.583602324080053,
+                            "percentileRank": 62.03703703703704,
+                            "percentileRankPer90": 9.25925925925926,
+                            "statFormat": "number",
+                            "statValue": "251",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 66.2269129287599,
+                            "percentileRank": 3.7037037037037033,
+                            "percentileRankPer90": 3.7037037037037033,
+                            "statFormat": "percent",
+                            "statValue": "66.2",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 0.46481601032924463,
+                            "percentileRank": 53.70370370370371,
+                            "percentileRankPer90": 32.407407407407405,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 38.095238095238095,
+                            "percentileRank": 22.22222222222222,
+                            "percentileRankPer90": 22.22222222222222,
+                            "statFormat": "percent",
+                            "statValue": "38.1",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 1.6268560361523565,
+                            "percentileRank": 90.74074074074075,
+                            "percentileRankPer90": 67.5925925925926,
+                            "statFormat": "number",
+                            "statValue": "28",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 1.103938024531956,
+                            "percentileRank": 91.66666666666666,
+                            "percentileRankPer90": 87.03703703703704,
+                            "statFormat": "number",
+                            "statValue": "19",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 23.170731707317074,
+                            "percentileRank": 62.96296296296296,
+                            "percentileRankPer90": 62.96296296296296,
+                            "statFormat": "percent",
+                            "statValue": "23.2",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 2.5564880568108457,
+                            "percentileRank": 97.22222222222221,
+                            "percentileRankPer90": 91.66666666666666,
+                            "statFormat": "number",
+                            "statValue": "44",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 53.65853658536585,
+                            "percentileRank": 78.70370370370371,
+                            "percentileRankPer90": 78.70370370370371,
+                            "statFormat": "percent",
+                            "statValue": "53.7",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 46.77211103938025,
+                            "percentileRank": 80.55555555555556,
+                            "percentileRankPer90": 31.48148148148148,
+                            "statFormat": "number",
+                            "statValue": "805",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 7.204648160103292,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 89.81481481481481,
+                            "statFormat": "number",
+                            "statValue": "124",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 1.3363460296965786,
+                            "percentileRank": 13.88888888888889,
+                            "percentileRankPer90": 53.70370370370371,
+                            "statFormat": "number",
+                            "statValue": "23",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 0.9296320206584893,
+                            "percentileRank": 65.74074074074075,
+                            "percentileRankPer90": 33.33333333333333,
+                            "statFormat": "number",
+                            "statValue": "16",
+                            "title": "Fouls won"
+                        },
+                        {
+                            "localizedTitleId": "penalty_won_title",
+                            "per90": 0.05810200129115558,
+                            "percentileRank": 87.96296296296296,
+                            "percentileRankPer90": 88.88888888888889,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Penalties awarded"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 1.8592640413169785,
+                            "percentileRank": 93.51851851851852,
+                            "percentileRankPer90": 70.37037037037037,
+                            "statFormat": "number",
+                            "statValue": "32",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 6.100710135571336,
+                            "percentileRank": 94.44444444444444,
+                            "percentileRankPer90": 75,
+                            "statFormat": "number",
+                            "statValue": "105",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 49.29577464788732,
+                            "percentileRank": 77.77777777777779,
+                            "percentileRankPer90": 77.77777777777779,
+                            "statFormat": "percent",
+                            "statValue": "49.3",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 0.7553260167850226,
+                            "percentileRank": 84.25925925925925,
+                            "percentileRankPer90": 66.66666666666666,
+                            "statFormat": "number",
+                            "statValue": "13",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 44.827586206896555,
+                            "percentileRank": 75.92592592592592,
+                            "percentileRankPer90": 75.92592592592592,
+                            "statFormat": "percent",
+                            "statValue": "44.8",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 0.5810200129115558,
+                            "percentileRank": 86.11111111111111,
+                            "percentileRankPer90": 70.37037037037037,
+                            "statFormat": "number",
+                            "statValue": "10",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 0.9877340219496449,
+                            "percentileRank": 77.77777777777779,
+                            "percentileRankPer90": 43.51851851851852,
+                            "statFormat": "number",
+                            "statValue": "17",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 3.6604260813428016,
+                            "percentileRank": 81.48148148148148,
+                            "percentileRankPer90": 37.96296296296296,
+                            "statFormat": "number",
+                            "statValue": "63",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 0.7553260167850226,
+                            "percentileRank": 90.74074074074075,
+                            "percentileRankPer90": 76.85185185185185,
+                            "statFormat": "number",
+                            "statValue": "13",
+                            "title": "Possession won final 3rd"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 0.8134280180761783,
+                            "percentileRank": 9.25925925925926,
+                            "percentileRankPer90": 39.81481481481482,
+                            "statFormat": "number",
+                            "statValue": "14",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0.05810200129115558,
+                    "percentileRank": 30.555555555555557,
+                    "percentileRankPer90": 30.555555555555557,
+                    "statFormat": "number",
+                    "statValue": "1",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0.23240800516462232,
+                    "percentileRank": 90.74074074074075,
+                    "percentileRankPer90": 80.55555555555556,
+                    "statFormat": "number",
+                    "statValue": "4",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 7.166315789473685,
+                    "percentileRank": 85.18518518518519,
+                    "percentileRankPer90": 85.18518518518519,
+                    "statFormat": "fraction",
+                    "statValue": "7.17",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 19,
+                    "percentileRank": 80.55555555555556,
+                    "percentileRankPer90": 80.55555555555556,
+                    "statFormat": "number",
+                    "statValue": "19",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 18,
+                    "percentileRank": 89.81481481481481,
+                    "percentileRankPer90": 60.18518518518518,
+                    "statFormat": "number",
+                    "statValue": "18",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 91.66666666666666,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "1549",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}

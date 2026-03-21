@@ -1,0 +1,4538 @@
+{
+    "id": 1354485,
+    "name": "Hercules",
+    "birthDate": {
+        "utcTime": "2000-10-20T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2029-12-31T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 9863,
+        "teamName": "Fluminense",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#900020",
+            "colorAlternate": "#9c0022",
+            "colorAway": "#01633D",
+            "colorAwayAlternate": "#01633D"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Defensive Midfielder",
+                    "key": "centerdefensivemidfielder"
+                },
+                "strPosShort": {
+                    "label": "DM",
+                    "key": "centerdefensivemidfielder_short"
+                },
+                "occurences": 39,
+                "position": "64",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.58
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Central Midfielder",
+                    "key": "centermidfielder"
+                },
+                "strPosShort": {
+                    "label": "CM",
+                    "key": "centermidfielder_short"
+                },
+                "occurences": 10,
+                "position": "73",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.42,
+                    "ratio": 0.4
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Attacking Midfielder",
+                    "key": "centerattackingmidfielder"
+                },
+                "strPosShort": {
+                    "label": "AM",
+                    "key": "centerattackingmidfielder_short"
+                },
+                "occurences": 1,
+                "position": "85",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            }
+        ],
+        "primaryPosition": {
+            "label": "Defensive Midfielder",
+            "key": "centerdefensivemidfielder"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Central Midfielder",
+                "key": "centermidfielder"
+            }
+        ]
+    },
+    "injuryInformation": null,
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 178,
+                "key": null,
+                "fallback": "178 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 35,
+                "options": {},
+                "key": null,
+                "fallback": 35
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 25,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "25"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Brazil"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "BRA"
+            },
+            "countryCode": "BRA"
+        },
+        {
+            "value": {
+                "numberValue": 11244461,
+                "key": null,
+                "fallback": "€11.2M"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "/Date(1893369600000+0000)/",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2029-12-31T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 10272,
+        "leagueName": "Carioca Taca Guanabara Playoff",
+        "season": "2025",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 0
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 0
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 1
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 4
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 190
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 6.74
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 0
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": {
+        "playerTrophies": [
+            {
+                "ccode": "BRA",
+                "teamId": 8287,
+                "teamName": "Fortaleza",
+                "tournaments": [
+                    {
+                        "ccode": "BRA",
+                        "leagueId": 9429,
+                        "leagueName": "Copa do Nordeste",
+                        "seasonsWon": [
+                            "2024",
+                            "2021/2022"
+                        ],
+                        "seasonsRunnerUp": []
+                    },
+                    {
+                        "ccode": "BRA",
+                        "leagueId": 8980,
+                        "leagueName": "Cearense 1",
+                        "seasonsWon": [
+                            "2023",
+                            "2022"
+                        ],
+                        "seasonsRunnerUp": [
+                            "2024"
+                        ]
+                    }
+                ]
+            }
+        ],
+        "coachTrophies": []
+    },
+    "recentMatches": [
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 10276,
+            "opponentTeamName": "Vasco da Gama",
+            "isHomeTeam": false,
+            "id": 4965941,
+            "matchDate": {
+                "utcTime": "2025-12-12T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-vasco-da-gama/3cqwvt#4965941",
+            "leagueId": 9067,
+            "leagueName": "Cup",
+            "stage": "1/2",
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 18,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 7877,
+            "opponentTeamName": "Bahia",
+            "isHomeTeam": true,
+            "id": 4732825,
+            "matchDate": {
+                "utcTime": "2025-12-07T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/bahia-vs-fluminense/2lp1f9#4732825",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 30,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 9769,
+            "opponentTeamName": "Gremio",
+            "isHomeTeam": false,
+            "id": 4732821,
+            "matchDate": {
+                "utcTime": "2025-12-03T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/gremio-vs-fluminense/36qten#4732821",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 14,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 10277,
+            "opponentTeamName": "Sao Paulo",
+            "isHomeTeam": true,
+            "id": 4732805,
+            "matchDate": {
+                "utcTime": "2025-11-28T00:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-sao-paulo/3crcf9#4732805",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 6,
+            "awayScore": 0,
+            "minutesPlayed": 23,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 10283,
+            "opponentTeamName": "Palmeiras",
+            "isHomeTeam": false,
+            "id": 4732797,
+            "matchDate": {
+                "utcTime": "2025-11-23T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-palmeiras/3ctxoi#4732797",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 18,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 9770,
+            "opponentTeamName": "Flamengo",
+            "isHomeTeam": true,
+            "id": 4732785,
+            "matchDate": {
+                "utcTime": "2025-11-20T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/flamengo-vs-fluminense/36r8k0#4732785",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 89,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 9781,
+            "opponentTeamName": "Cruzeiro",
+            "isHomeTeam": false,
+            "id": 4732780,
+            "matchDate": {
+                "utcTime": "2025-11-09T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/cruzeiro-vs-fluminense/36vv8t#4732780",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 85,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 163782,
+            "opponentTeamName": "Mirassol",
+            "isHomeTeam": true,
+            "id": 4732765,
+            "matchDate": {
+                "utcTime": "2025-11-06T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-mirassol/6xc3cqq#4732765",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 172341,
+            "opponentTeamName": "Ceara",
+            "isHomeTeam": false,
+            "id": 4732763,
+            "matchDate": {
+                "utcTime": "2025-11-02T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-ceara/7mirj3h#4732763",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 172341,
+            "opponentTeamName": "Ceara",
+            "isHomeTeam": true,
+            "id": 4732585,
+            "matchDate": {
+                "utcTime": "2025-10-29T23:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-ceara/7mirj3h#4732585",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 8702,
+            "opponentTeamName": "Internacional",
+            "isHomeTeam": true,
+            "id": 4732745,
+            "matchDate": {
+                "utcTime": "2025-10-25T22:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/internacional-vs-fluminense/2um15i#4732745",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 10276,
+            "opponentTeamName": "Vasco da Gama",
+            "isHomeTeam": false,
+            "id": 4732855,
+            "matchDate": {
+                "utcTime": "2025-10-21T00:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-vasco-da-gama/3cqwvt#4732855",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 10274,
+            "opponentTeamName": "Juventude",
+            "isHomeTeam": true,
+            "id": 4732735,
+            "matchDate": {
+                "utcTime": "2025-10-17T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-juventude/3cq1t0#4732735",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 163782,
+            "opponentTeamName": "Mirassol",
+            "isHomeTeam": false,
+            "id": 4732599,
+            "matchDate": {
+                "utcTime": "2025-10-09T02:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-mirassol/6xc3cqq#4732599",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 84,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 10272,
+            "opponentTeamName": "Atletico MG",
+            "isHomeTeam": true,
+            "id": 4732725,
+            "matchDate": {
+                "utcTime": "2025-10-04T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-atletico-mg/3cp6qb#4732725",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 89,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 6305,
+            "opponentTeamName": "Sport Recife",
+            "isHomeTeam": false,
+            "id": 4732845,
+            "matchDate": {
+                "utcTime": "2025-10-02T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sport-recife-vs-fluminense/25ts8r#4732845",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 88,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 8517,
+            "opponentTeamName": "Botafogo RJ",
+            "isHomeTeam": true,
+            "id": 4732715,
+            "matchDate": {
+                "utcTime": "2025-09-28T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/botafogo-rj-vs-fluminense/2sks6t#4732715",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 10082,
+            "opponentTeamName": "Lanus",
+            "isHomeTeam": true,
+            "id": 4892777,
+            "matchDate": {
+                "utcTime": "2025-09-24T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-lanus/3afkp0#4892777",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana Final Stage",
+            "stage": "1/4",
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 7733,
+            "opponentTeamName": "Vitoria",
+            "isHomeTeam": false,
+            "id": 4732712,
+            "matchDate": {
+                "utcTime": "2025-09-20T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/vitoria-vs-fluminense/2k6i99#4732712",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 71,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 10082,
+            "opponentTeamName": "Lanus",
+            "isHomeTeam": false,
+            "id": 4892776,
+            "matchDate": {
+                "utcTime": "2025-09-17T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-lanus/3afkp0#4892776",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana Final Stage",
+            "stage": "1/4",
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 7877,
+            "opponentTeamName": "Bahia",
+            "isHomeTeam": true,
+            "id": 4926090,
+            "matchDate": {
+                "utcTime": "2025-09-11T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/bahia-vs-fluminense/2lp1f9#4926090",
+            "leagueId": 9067,
+            "leagueName": "Cup",
+            "stage": "1/4",
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 8514,
+            "opponentTeamName": "Santos FC",
+            "isHomeTeam": false,
+            "id": 4732688,
+            "matchDate": {
+                "utcTime": "2025-08-31T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/santos-fc-vs-fluminense/2sjln8#4732688",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 74,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 7877,
+            "opponentTeamName": "Bahia",
+            "isHomeTeam": false,
+            "id": 4926086,
+            "matchDate": {
+                "utcTime": "2025-08-29T00:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/bahia-vs-fluminense/2lp1f9#4926086",
+            "leagueId": 9067,
+            "leagueName": "Cup",
+            "stage": "1/4",
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 109705,
+            "opponentTeamName": "Red Bull Bragantino",
+            "isHomeTeam": false,
+            "id": 4732679,
+            "matchDate": {
+                "utcTime": "2025-08-23T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-red-bull-bragantino/3a7xdan#4732679",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 10280,
+            "opponentTeamName": "America de Cali",
+            "isHomeTeam": true,
+            "id": 4892671,
+            "matchDate": {
+                "utcTime": "2025-08-20T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-america-de-cali/3csn1r#4892671",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana Final Stage",
+            "stage": "1/8",
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 78,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 8287,
+            "opponentTeamName": "Fortaleza",
+            "isHomeTeam": true,
+            "id": 4732665,
+            "matchDate": {
+                "utcTime": "2025-08-16T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fortaleza-vs-fluminense/2q2qmk#4732665",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 24,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 10280,
+            "opponentTeamName": "America de Cali",
+            "isHomeTeam": false,
+            "id": 4892670,
+            "matchDate": {
+                "utcTime": "2025-08-13T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-america-de-cali/3csn1r#4892670",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana Final Stage",
+            "stage": "1/8",
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 79,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 7877,
+            "opponentTeamName": "Bahia",
+            "isHomeTeam": false,
+            "id": 4732662,
+            "matchDate": {
+                "utcTime": "2025-08-10T02:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/bahia-vs-fluminense/2lp1f9#4732662",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 3,
+            "minutesPlayed": 30,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 8702,
+            "opponentTeamName": "Internacional",
+            "isHomeTeam": true,
+            "id": 4799845,
+            "matchDate": {
+                "utcTime": "2025-08-07T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/internacional-vs-fluminense/2um15i#4799845",
+            "leagueId": 9067,
+            "leagueName": "Cup",
+            "stage": "1/8",
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 81,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 9769,
+            "opponentTeamName": "Gremio",
+            "isHomeTeam": true,
+            "id": 4732645,
+            "matchDate": {
+                "utcTime": "2025-08-03T02:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/gremio-vs-fluminense/36qten#4732645",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 8702,
+            "opponentTeamName": "Internacional",
+            "isHomeTeam": false,
+            "id": 4799844,
+            "matchDate": {
+                "utcTime": "2025-07-31T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/internacional-vs-fluminense/2um15i#4799844",
+            "leagueId": 9067,
+            "leagueName": "Cup",
+            "stage": "1/8",
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 10277,
+            "opponentTeamName": "Sao Paulo",
+            "isHomeTeam": false,
+            "id": 4732638,
+            "matchDate": {
+                "utcTime": "2025-07-27T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-sao-paulo/3crcf9#4732638",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 10283,
+            "opponentTeamName": "Palmeiras",
+            "isHomeTeam": true,
+            "id": 4732625,
+            "matchDate": {
+                "utcTime": "2025-07-24T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-palmeiras/3ctxoi#4732625",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 9770,
+            "opponentTeamName": "Flamengo",
+            "isHomeTeam": false,
+            "id": 4732615,
+            "matchDate": {
+                "utcTime": "2025-07-21T00:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/flamengo-vs-fluminense/36r8k0#4732615",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 27,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 9781,
+            "opponentTeamName": "Cruzeiro",
+            "isHomeTeam": true,
+            "id": 4732605,
+            "matchDate": {
+                "utcTime": "2025-07-18T00:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/cruzeiro-vs-fluminense/36vv8t#4732605",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 8455,
+            "opponentTeamName": "Chelsea",
+            "isHomeTeam": true,
+            "id": 4685781,
+            "matchDate": {
+                "utcTime": "2025-07-08T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/chelsea-vs-fluminense/2rwecw#4685781",
+            "leagueId": 78,
+            "leagueName": "FIFA Club World Cup Final Stage",
+            "stage": "1/2",
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 70,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 2529,
+            "opponentTeamName": "Al Hilal",
+            "isHomeTeam": true,
+            "id": 4685778,
+            "matchDate": {
+                "utcTime": "2025-07-04T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/al-hilal-vs-fluminense/19q0uz#4685778",
+            "leagueId": 78,
+            "leagueName": "FIFA Club World Cup Final Stage",
+            "stage": "1/4",
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 45,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 8636,
+            "opponentTeamName": "Inter",
+            "isHomeTeam": false,
+            "id": 4685771,
+            "matchDate": {
+                "utcTime": "2025-06-30T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/inter-vs-fluminense/2tvtd9#4685771",
+            "leagueId": 78,
+            "leagueName": "FIFA Club World Cup Final Stage",
+            "stage": "1/8",
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 30,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 4530,
+            "opponentTeamName": "Mamelodi Sundowns FC",
+            "isHomeTeam": false,
+            "id": 4685742,
+            "matchDate": {
+                "utcTime": "2025-06-25T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/mamelodi-sundowns-fc-vs-fluminense/1pofek#4685742",
+            "leagueId": 78,
+            "leagueName": "FIFA Club World Cup Grp. F",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 68,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 133896,
+            "opponentTeamName": "Ulsan HD FC",
+            "isHomeTeam": true,
+            "id": 4685740,
+            "matchDate": {
+                "utcTime": "2025-06-22T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-ulsan-hd-fc/4qw8rpb#4685740",
+            "leagueId": 78,
+            "leagueName": "FIFA Club World Cup Grp. F",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 9789,
+            "opponentTeamName": "Borussia Dortmund",
+            "isHomeTeam": true,
+            "id": 4685738,
+            "matchDate": {
+                "utcTime": "2025-06-17T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/borussia-dortmund-vs-fluminense/36z8j5#4685738",
+            "leagueId": 78,
+            "leagueName": "FIFA Club World Cup Grp. F",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 6024,
+            "opponentTeamName": "Once Caldas",
+            "isHomeTeam": true,
+            "id": 4757359,
+            "matchDate": {
+                "utcTime": "2025-05-30T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/once-caldas-vs-fluminense/23591b#4757359",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana Grp. F",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 10276,
+            "opponentTeamName": "Vasco da Gama",
+            "isHomeTeam": true,
+            "id": 4732565,
+            "matchDate": {
+                "utcTime": "2025-05-24T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-vasco-da-gama/3cqwvt#4732565",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 78,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 239122,
+            "opponentTeamName": "Aparecidense",
+            "isHomeTeam": false,
+            "id": 4770995,
+            "matchDate": {
+                "utcTime": "2025-05-22T00:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-aparecidense/e8mr4p8#4770995",
+            "leagueId": 9067,
+            "leagueName": "Cup",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 4,
+            "minutesPlayed": 76,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 10274,
+            "opponentTeamName": "Juventude",
+            "isHomeTeam": false,
+            "id": 4732564,
+            "matchDate": {
+                "utcTime": "2025-05-18T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-juventude/3cq1t0#4732564",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.2",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 7843,
+            "opponentTeamName": "Union Espanola",
+            "isHomeTeam": true,
+            "id": 4757357,
+            "matchDate": {
+                "utcTime": "2025-05-15T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/union-espanola-vs-fluminense/2lc4ge#4757357",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana Grp. F",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 6,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 10272,
+            "opponentTeamName": "Atletico MG",
+            "isHomeTeam": false,
+            "id": 4732550,
+            "matchDate": {
+                "utcTime": "2025-05-11T22:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-atletico-mg/3cp6qb#4732550",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 18,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 1504770,
+            "opponentTeamName": "GV San Jose",
+            "isHomeTeam": false,
+            "id": 4757356,
+            "matchDate": {
+                "utcTime": "2025-05-09T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-gv-san-jose/emy8bfxw#4757356",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana Grp. F",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 79,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 6305,
+            "opponentTeamName": "Sport Recife",
+            "isHomeTeam": true,
+            "id": 4732535,
+            "matchDate": {
+                "utcTime": "2025-05-03T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/sport-recife-vs-fluminense/25ts8r#4732535",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 55,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 7733,
+            "opponentTeamName": "Vitoria",
+            "isHomeTeam": true,
+            "id": 4732515,
+            "matchDate": {
+                "utcTime": "2025-04-20T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/vitoria-vs-fluminense/2k6i99#4732515",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 78,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 8514,
+            "opponentTeamName": "Santos FC",
+            "isHomeTeam": true,
+            "id": 4732495,
+            "matchDate": {
+                "utcTime": "2025-04-14T00:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/santos-fc-vs-fluminense/2sjln8#4732495",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 1504770,
+            "opponentTeamName": "GV San Jose",
+            "isHomeTeam": true,
+            "id": 4757351,
+            "matchDate": {
+                "utcTime": "2025-04-11T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-gv-san-jose/emy8bfxw#4757351",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana Grp. F",
+            "stage": null,
+            "homeScore": 5,
+            "awayScore": 0,
+            "minutesPlayed": 26,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 109705,
+            "opponentTeamName": "Red Bull Bragantino",
+            "isHomeTeam": true,
+            "id": 4732485,
+            "matchDate": {
+                "utcTime": "2025-04-06T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-red-bull-bragantino/3a7xdan#4732485",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 88,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 6024,
+            "opponentTeamName": "Once Caldas",
+            "isHomeTeam": false,
+            "id": 4757350,
+            "matchDate": {
+                "utcTime": "2025-04-02T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/once-caldas-vs-fluminense/23591b#4757350",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana Grp. F",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 70,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 8287,
+            "opponentTeamName": "Fortaleza",
+            "isHomeTeam": false,
+            "id": 4732483,
+            "matchDate": {
+                "utcTime": "2025-03-29T22:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fortaleza-vs-fluminense/2q2qmk#4732483",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 70,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 9770,
+            "opponentTeamName": "Flamengo",
+            "isHomeTeam": false,
+            "id": 4748155,
+            "matchDate": {
+                "utcTime": "2025-03-16T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/flamengo-vs-fluminense/36r8k0#4748155",
+            "leagueId": 10272,
+            "leagueName": "Carioca Taca Guanabara Playoff",
+            "stage": "final",
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 9770,
+            "opponentTeamName": "Flamengo",
+            "isHomeTeam": true,
+            "id": 4748154,
+            "matchDate": {
+                "utcTime": "2025-03-13T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/flamengo-vs-fluminense/36r8k0#4748154",
+            "leagueId": 10272,
+            "leagueName": "Carioca Taca Guanabara Playoff",
+            "stage": "final",
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 27,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 198135,
+            "opponentTeamName": "Volta Redonda",
+            "isHomeTeam": false,
+            "id": 4739376,
+            "matchDate": {
+                "utcTime": "2025-03-09T22:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-volta-redonda/9xqycw8#4739376",
+            "leagueId": 10272,
+            "leagueName": "Carioca Taca Guanabara Playoff",
+            "stage": "1/2",
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 172206,
+            "opponentTeamName": "Caxias",
+            "isHomeTeam": false,
+            "id": 4742746,
+            "matchDate": {
+                "utcTime": "2025-03-05T23:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-caxias/7m44ihq#4742746",
+            "leagueId": 9067,
+            "leagueName": "Cup",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 19,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 198135,
+            "opponentTeamName": "Volta Redonda",
+            "isHomeTeam": true,
+            "id": 4739374,
+            "matchDate": {
+                "utcTime": "2025-03-02T22:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-volta-redonda/9xqycw8#4739374",
+            "leagueId": 10272,
+            "leagueName": "Carioca Taca Guanabara Playoff",
+            "stage": "1/2",
+            "homeScore": 4,
+            "awayScore": 0,
+            "minutesPlayed": 28,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 162177,
+            "opponentTeamName": "Aguia de Maraba",
+            "isHomeTeam": false,
+            "id": 4729337,
+            "matchDate": {
+                "utcTime": "2025-02-26T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-aguia-de-maraba/6sqxfhn#4729337",
+            "leagueId": 9067,
+            "leagueName": "Cup",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 8,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 198133,
+            "opponentTeamName": "Bangu",
+            "isHomeTeam": true,
+            "id": 4682259,
+            "matchDate": {
+                "utcTime": "2025-02-23T22:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-bangu/9xqpfwt#4682259",
+            "leagueId": 10272,
+            "leagueName": "Carioca Taca Guanabara",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 238505,
+            "opponentTeamName": "Nova Iguacu",
+            "isHomeTeam": true,
+            "id": 4682264,
+            "matchDate": {
+                "utcTime": "2025-02-16T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-nova-iguacu/e63eihr#4682264",
+            "leagueId": 10272,
+            "leagueName": "Carioca Taca Guanabara",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 54,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 9770,
+            "opponentTeamName": "Flamengo",
+            "isHomeTeam": true,
+            "id": 4682272,
+            "matchDate": {
+                "utcTime": "2025-02-08T20:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/flamengo-vs-fluminense/36r8k0#4682272",
+            "leagueId": 10272,
+            "leagueName": "Carioca Taca Guanabara",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 10276,
+            "opponentTeamName": "Vasco da Gama",
+            "isHomeTeam": false,
+            "id": 4682278,
+            "matchDate": {
+                "utcTime": "2025-02-06T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-vasco-da-gama/3cqwvt#4682278",
+            "leagueId": 10272,
+            "leagueName": "Carioca Taca Guanabara",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 198132,
+            "opponentTeamName": "Boavista",
+            "isHomeTeam": true,
+            "id": 4682283,
+            "matchDate": {
+                "utcTime": "2025-02-03T01:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-boavista/9xqkzf5#4682283",
+            "leagueId": 10272,
+            "leagueName": "Carioca Taca Guanabara",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 8517,
+            "opponentTeamName": "Botafogo RJ",
+            "isHomeTeam": false,
+            "id": 4682241,
+            "matchDate": {
+                "utcTime": "2025-01-30T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/botafogo-rj-vs-fluminense/2sks6t#4682241",
+            "leagueId": 10272,
+            "leagueName": "Carioca Taca Guanabara",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 111117,
+            "opponentTeamName": "Madureira RJ",
+            "isHomeTeam": false,
+            "id": 4682254,
+            "matchDate": {
+                "utcTime": "2025-01-26T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-madureira-rj/3d11d3t#4682254",
+            "leagueId": 10272,
+            "leagueName": "Carioca Taca Guanabara",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 17,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9863,
+            "teamName": "Fluminense",
+            "opponentTeamId": 581912,
+            "opponentTeamName": "Portuguesa RJ",
+            "isHomeTeam": false,
+            "id": 4682252,
+            "matchDate": {
+                "utcTime": "2025-01-24T01:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-portuguesa-rj/28fti27r#4682252",
+            "leagueId": 10272,
+            "leagueName": "Carioca Taca Guanabara",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 1354485,
+                        "teamId": 9863,
+                        "team": "Fluminense",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2025-01-03T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "68",
+                        "goals": "5",
+                        "assists": "2",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1354485,
+                        "teamId": 8287,
+                        "team": "Fortaleza",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2022-01-01T00:00:00",
+                        "endDate": "2024-12-20T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "136",
+                        "goals": "19",
+                        "assists": "4",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1354485,
+                        "teamId": -1,
+                        "team": "FC Atlético Cearense",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2020-07-01T00:00:00",
+                        "endDate": "2021-12-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "17",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2025",
+                        "appearances": "68",
+                        "goals": "5",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2025",
+                                "tournamentId": 25077,
+                                "goals": "3",
+                                "assists": "1",
+                                "appearances": "34",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10272,
+                                "leagueName": "Carioca",
+                                "seasonName": "2025",
+                                "tournamentId": 24436,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "12",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9067,
+                                "leagueName": "Cup",
+                                "seasonName": "2025",
+                                "tournamentId": 25050,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "7",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 299,
+                                "leagueName": "Copa Sudamericana",
+                                "seasonName": "2025",
+                                "tournamentId": 25492,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "9",
+                                "rating": {
+                                    "rating": "6.8"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 78,
+                                "leagueName": "FIFA Club World Cup",
+                                "seasonName": "2025",
+                                "tournamentId": 24449,
+                                "goals": "2",
+                                "assists": "0",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": "7.0"
+                                }
+                            }
+                        ],
+                        "teamId": 9863,
+                        "team": "Fluminense",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024",
+                        "appearances": "47",
+                        "goals": "7",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.9"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2024",
+                                "tournamentId": 22978,
+                                "goals": "4",
+                                "assists": "1",
+                                "appearances": "32",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 8980,
+                                "leagueName": "Cearense 1",
+                                "seasonName": "2024",
+                                "tournamentId": 22359,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9429,
+                                "leagueName": "Copa do Nordeste",
+                                "seasonName": "2024",
+                                "tournamentId": 22319,
+                                "goals": "1",
+                                "assists": "undefined",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9067,
+                                "leagueName": "Cup",
+                                "seasonName": "2024",
+                                "tournamentId": 22863,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "7.4"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 299,
+                                "leagueName": "Copa Sudamericana",
+                                "seasonName": "2024",
+                                "tournamentId": 22598,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "7",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            }
+                        ],
+                        "teamId": 8287,
+                        "team": "Fortaleza",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023",
+                        "appearances": "33",
+                        "goals": "2",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2023",
+                                "tournamentId": 18982,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "13",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 8980,
+                                "leagueName": "Cearense 1",
+                                "seasonName": "2023",
+                                "tournamentId": 18394,
+                                "goals": "1",
+                                "assists": "undefined",
+                                "appearances": "8",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9067,
+                                "leagueName": "Cup",
+                                "seasonName": "2023",
+                                "tournamentId": 18819,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 299,
+                                "leagueName": "Copa Sudamericana",
+                                "seasonName": "2023",
+                                "tournamentId": 18581,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": "6.6"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 45,
+                                "leagueName": "Copa Libertadores",
+                                "seasonName": "2023",
+                                "tournamentId": 18580,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8287,
+                        "team": "Fortaleza",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022",
+                        "appearances": "53",
+                        "goals": "9",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.8"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2022",
+                                "tournamentId": 17409,
+                                "goals": "4",
+                                "assists": "1",
+                                "appearances": "28",
+                                "rating": {
+                                    "rating": "6.9"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 8980,
+                                "leagueName": "Cearense 1",
+                                "seasonName": "2022",
+                                "tournamentId": 17132,
+                                "goals": "1",
+                                "assists": "undefined",
+                                "appearances": "6",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9067,
+                                "leagueName": "Cup",
+                                "seasonName": "2022",
+                                "tournamentId": 17319,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": "6.5"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 45,
+                                "leagueName": "Copa Libertadores",
+                                "seasonName": "2022",
+                                "tournamentId": 17180,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "7",
+                                "rating": {
+                                    "rating": "6.7"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9429,
+                                "leagueName": "Copa do Nordeste",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 18495,
+                                "goals": "3",
+                                "assists": "undefined",
+                                "appearances": "8",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8287,
+                        "team": "Fortaleza",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2021/2022",
+                        "appearances": "3",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9429,
+                                "leagueName": "Copa do Nordeste",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16865,
+                                "goals": "1",
+                                "assists": "undefined",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8287,
+                        "team": "Fortaleza",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2021",
+                        "appearances": "15",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 8980,
+                                "leagueName": "Cearense 1",
+                                "seasonName": "2021",
+                                "tournamentId": 15891,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "15",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": -1,
+                        "team": "FC Atlético Cearense",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2020",
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 8980,
+                                "leagueName": "Cearense 1",
+                                "seasonName": "2020",
+                                "tournamentId": 14787,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": -1,
+                        "team": "FC Atlético Cearense",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_midfielders",
+        "title": "Stats compared to other midfielders",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.07
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.44
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.35
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.67
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.58
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.15
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "hercules",
+        "pageurl": "/players/1354485/hercules",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Hercules?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hercules is 25 years old. Born on Fri Oct 20 2000."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Hercules?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hercules is 178 cm tall. Or 5 ft 10.1 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Hercules born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hercules was born Fri Oct 20 2000 and is now 25 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Hercules's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hercules's transfer value is estimated to be around €11.2M."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Hercules from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hercules is from Brazil."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Hercules scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Hercules has scored 0 goals in the Carioca Taca Guanabara Playoff."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Hercules",
+            "birthDate": "2000-10-20T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/1354485/hercules",
+            "nationality": {
+                "@type": "Country",
+                "name": "Brazil"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Fluminense"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "178"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "69"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Carioca Taca Guanabara Playoff 2025",
+                    "item": "https://www.fotmob.com/leagues/10272/overview/carioca-taca-guanabara-playoff-2025"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Fluminense",
+                    "item": "https://www.fotmob.com/teams/9863/overview/fluminense"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Hercules",
+                    "item": "https://www.fotmob.com/leagues/1354485/overview/hercules"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2025",
+            "tournaments": [
+                {
+                    "name": "Serie A",
+                    "tournamentId": 268,
+                    "entryId": "0-0"
+                },
+                {
+                    "name": "Carioca Taca Guanabara",
+                    "tournamentId": 10272,
+                    "entryId": "0-1"
+                },
+                {
+                    "name": "Copa Sudamericana",
+                    "tournamentId": 299,
+                    "entryId": "0-2"
+                },
+                {
+                    "name": "FIFA Club World Cup",
+                    "tournamentId": 78,
+                    "entryId": "0-3"
+                }
+            ]
+        },
+        {
+            "seasonName": "2024",
+            "tournaments": [
+                {
+                    "name": "Serie A",
+                    "tournamentId": 268,
+                    "entryId": "1-0"
+                },
+                {
+                    "name": "Cup",
+                    "tournamentId": 9067,
+                    "entryId": "1-1"
+                },
+                {
+                    "name": "Copa Sudamericana",
+                    "tournamentId": 299,
+                    "entryId": "1-2"
+                }
+            ]
+        },
+        {
+            "seasonName": "2023",
+            "tournaments": [
+                {
+                    "name": "Serie A",
+                    "tournamentId": 268,
+                    "entryId": "2-0"
+                },
+                {
+                    "name": "Copa do Nordeste Group Stage",
+                    "tournamentId": 9429,
+                    "entryId": "2-1"
+                },
+                {
+                    "name": "Cup",
+                    "tournamentId": 9067,
+                    "entryId": "2-2"
+                },
+                {
+                    "name": "Copa Libertadores Qualification qualification",
+                    "tournamentId": 10618,
+                    "entryId": "2-3"
+                },
+                {
+                    "name": "Copa Sudamericana",
+                    "tournamentId": 299,
+                    "entryId": "2-4"
+                }
+            ]
+        },
+        {
+            "seasonName": "2022",
+            "tournaments": [
+                {
+                    "name": "Serie A",
+                    "tournamentId": 268,
+                    "entryId": "3-0"
+                },
+                {
+                    "name": "Cup",
+                    "tournamentId": 9067,
+                    "entryId": "3-1"
+                },
+                {
+                    "name": "Copa Libertadores",
+                    "tournamentId": 45,
+                    "entryId": "3-2"
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2793205073,
+                "playerName": "Hercules",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9863,
+                "playerId": 1354485,
+                "x": 75.0519417496,
+                "y": 29.547619046,
+                "min": 50,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 79.782038836,
+                "blockedY": 30.22,
+                "goalCrossedY": 33.31375,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0155912786722183,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.18154761904762,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8287,
+                "awayTeamId": 9863,
+                "homeTeamName": "Fortaleza",
+                "awayTeamName": "Fluminense",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4732483,
+                "matchDate": "2025-03-29T21:30:00Z",
+                "teamColor": "#900020",
+                "teamColorDark": "#9c0022"
+            },
+            {
+                "id": 2793209237,
+                "playerName": "Hercules",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "SetPiece",
+                "teamId": 9863,
+                "playerId": 1354485,
+                "x": 84.9573529404,
+                "y": 23.9992356735,
+                "min": 57,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 89.2,
+                "blockedY": 25.765,
+                "goalCrossedY": 34,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0270806327462196,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8287,
+                "awayTeamId": 9863,
+                "homeTeamName": "Fortaleza",
+                "awayTeamName": "Fluminense",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4732483,
+                "matchDate": "2025-03-29T21:30:00Z",
+                "teamColor": "#900020",
+                "teamColorDark": "#9c0022"
+            },
+            {
+                "id": 2797505365,
+                "playerName": "Hercules",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 9863,
+                "playerId": 1354485,
+                "x": 93.9,
+                "y": 29.547619046,
+                "min": 6,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.4827586208,
+                "blockedY": 32.3225,
+                "goalCrossedY": 35.83,
+                "goalCrossedZ": 1.4254736772,
+                "expectedGoals": 0.179265752434731,
+                "expectedGoalsOnTarget": 0.694006681442261,
+                "onGoalShot": {
+                    "x": 0.515873015873016,
+                    "y": 0.377109438412698,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9863,
+                "awayTeamId": 109705,
+                "homeTeamName": "Fluminense",
+                "awayTeamName": "Red Bull Bragantino",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4732485,
+                "matchDate": "2025-04-06T19:00:00Z",
+                "teamColor": "#900020",
+                "teamColorDark": "#9c0022"
+            },
+            {
+                "id": 2801124523,
+                "playerName": "Hercules",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9863,
+                "playerId": 1354485,
+                "x": 77.8674757296,
+                "y": 33.085,
+                "min": 7,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 30.87375,
+                "goalCrossedZ": 5.6708965616,
+                "expectedGoals": 0.0326929874718189,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.37335342908306,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.451427736724176
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9863,
+                "awayTeamId": 8514,
+                "homeTeamName": "Fluminense",
+                "awayTeamName": "Santos FC",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4732495,
+                "matchDate": "2025-04-13T22:30:00Z",
+                "teamColor": "#900020",
+                "teamColorDark": "#9c0022"
+            },
+            {
+                "id": 2801126471,
+                "playerName": "Hercules",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9863,
+                "playerId": 1354485,
+                "x": 92.1,
+                "y": 23.3686624248,
+                "min": 10,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 93,
+                "blockedY": 23.9992356735,
+                "goalCrossedY": 32.475,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0256850700825453,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.40343915343915,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9863,
+                "awayTeamId": 8514,
+                "homeTeamName": "Fluminense",
+                "awayTeamName": "Santos FC",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4732495,
+                "matchDate": "2025-04-13T22:30:00Z",
+                "teamColor": "#900020",
+                "teamColorDark": "#9c0022"
+            },
+            {
+                "id": 2816803963,
+                "playerName": "Hercules",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9863,
+                "playerId": 1354485,
+                "x": 78.2053398072,
+                "y": 50.3064968135,
+                "min": 40,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 29.967857141,
+                "goalCrossedZ": 5.3059310432,
+                "expectedGoals": 0.0165429878979921,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.5146624401075,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.48247894274481
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10274,
+                "awayTeamId": 9863,
+                "homeTeamName": "Juventude",
+                "awayTeamName": "Fluminense",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4732564,
+                "matchDate": "2025-05-18T19:00:00Z",
+                "teamColor": "#900020",
+                "teamColorDark": "#9c0022"
+            },
+            {
+                "id": 2816834869,
+                "playerName": "Hercules",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9863,
+                "playerId": 1354485,
+                "x": 93,
+                "y": 38.620476192,
+                "min": 58,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 101.4913793106,
+                "blockedY": 35.525,
+                "goalCrossedY": 35.29625,
+                "goalCrossedZ": 0.8154736802,
+                "expectedGoals": 0.323569536209106,
+                "expectedGoalsOnTarget": 0.294083058834076,
+                "onGoalShot": {
+                    "x": 0.657076719576718,
+                    "y": 0.215733777830688,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10274,
+                "awayTeamId": 9863,
+                "homeTeamName": "Juventude",
+                "awayTeamName": "Fluminense",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4732564,
+                "matchDate": "2025-05-18T19:00:00Z",
+                "teamColor": "#900020",
+                "teamColorDark": "#9c0022"
+            },
+            {
+                "id": 2816834899,
+                "playerName": "Hercules",
+                "eventType": "Goal",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 9863,
+                "playerId": 1354485,
+                "x": 99.0175438595,
+                "y": 38.284285716,
+                "min": 58,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 36.8975,
+                "goalCrossedZ": 0.2439999988,
+                "expectedGoals": 0.125385671854019,
+                "expectedGoalsOnTarget": 0.687918722629547,
+                "onGoalShot": {
+                    "x": 0.233465608465608,
+                    "y": 0.0645502642328042,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10274,
+                "awayTeamId": 9863,
+                "homeTeamName": "Juventude",
+                "awayTeamName": "Fluminense",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4732564,
+                "matchDate": "2025-05-18T19:00:00Z",
+                "teamColor": "#900020",
+                "teamColorDark": "#9c0022"
+            },
+            {
+                "id": 2816836867,
+                "playerName": "Hercules",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9863,
+                "playerId": 1354485,
+                "x": 74.4888349536,
+                "y": 37.78,
+                "min": 60,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 29.547619046,
+                "goalCrossedZ": 0.4430526294,
+                "expectedGoals": 0.0193334743380547,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.0995091466739753,
+                    "zoomRatio": 0.84898395691053
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10274,
+                "awayTeamId": 9863,
+                "homeTeamName": "Juventude",
+                "awayTeamName": "Fluminense",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 4732564,
+                "matchDate": "2025-05-18T19:00:00Z",
+                "teamColor": "#900020",
+                "teamColorDark": "#9c0022"
+            },
+            {
+                "id": 2818535369,
+                "playerName": "Hercules",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9863,
+                "playerId": 1354485,
+                "x": 91.1,
+                "y": 33.16125,
+                "min": 15,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 38.872619049,
+                "goalCrossedZ": 0.4430526294,
+                "expectedGoals": 0.0705525949597359,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.090926999411318,
+                    "zoomRatio": 0.775763498436383
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9863,
+                "awayTeamId": 10276,
+                "homeTeamName": "Fluminense",
+                "awayTeamName": "Vasco da Gama",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4732565,
+                "matchDate": "2025-05-24T21:30:00Z",
+                "teamColor": "#900020",
+                "teamColorDark": "#9c0022"
+            },
+            {
+                "id": 2818556143,
+                "playerName": "Hercules",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9863,
+                "playerId": 1354485,
+                "x": 91.8,
+                "y": 34.22875,
+                "min": 45,
+                "minAdded": 2,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 96.7982456132,
+                "blockedY": 3.6731753576,
+                "goalCrossedY": 8.9205687256,
+                "goalCrossedZ": 1.0723157842,
+                "expectedGoals": 0.171540066599846,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.0427567823395809,
+                    "zoomRatio": 0.150721121170657
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9863,
+                "awayTeamId": 10276,
+                "homeTeamName": "Fluminense",
+                "awayTeamName": "Vasco da Gama",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 4732565,
+                "matchDate": "2025-05-24T21:30:00Z",
+                "teamColor": "#900020",
+                "teamColorDark": "#9c0022"
+            },
+            {
+                "id": 2827580137,
+                "playerName": "Hercules",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "ThrowInSetPiece",
+                "teamId": 9863,
+                "playerId": 1354485,
+                "x": 89.8,
+                "y": 18.5342675181,
+                "min": 66,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 30.72125,
+                "goalCrossedZ": 6.0271724248,
+                "expectedGoals": 0.0275451727211475,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.36841970728966,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.424743116600808
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9863,
+                "awayTeamId": 9781,
+                "homeTeamName": "Fluminense",
+                "awayTeamName": "Cruzeiro",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4732605,
+                "matchDate": "2025-07-17T22:30:00Z",
+                "teamColor": "#900020",
+                "teamColorDark": "#9c0022"
+            },
+            {
+                "id": 2827580873,
+                "playerName": "Hercules",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 9863,
+                "playerId": 1354485,
+                "x": 72.9121359248,
+                "y": 30.34,
+                "min": 76,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.577586207,
+                "blockedY": 34.68625,
+                "goalCrossedY": 34.1525,
+                "goalCrossedZ": 1.3419999934,
+                "expectedGoals": 0.0131648490205407,
+                "expectedGoalsOnTarget": 0.0103379730135202,
+                "onGoalShot": {
+                    "x": 0.959656084656084,
+                    "y": 0.355026453280423,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9863,
+                "awayTeamId": 9781,
+                "homeTeamName": "Fluminense",
+                "awayTeamName": "Cruzeiro",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 4732605,
+                "matchDate": "2025-07-17T22:30:00Z",
+                "teamColor": "#900020",
+                "teamColorDark": "#9c0022"
+            },
+            {
+                "id": 2828914307,
+                "playerName": "Hercules",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9863,
+                "playerId": 1354485,
+                "x": 86.4602941172,
+                "y": 32.39875,
+                "min": 81,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 94.3859649107,
+                "blockedY": 32.9325,
+                "goalCrossedY": 33.61875,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0558458641171455,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.10085978835979,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9863,
+                "awayTeamId": 10283,
+                "homeTeamName": "Fluminense",
+                "awayTeamName": "Palmeiras",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4732625,
+                "matchDate": "2025-07-23T22:00:00Z",
+                "teamColor": "#900020",
+                "teamColorDark": "#9c0022"
+            },
+            {
+                "id": 2828915721,
+                "playerName": "Hercules",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 9863,
+                "playerId": 1354485,
+                "x": 77.1917475744,
+                "y": 32.24625,
+                "min": 86,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 84.0616504856,
+                "blockedY": 32.9325,
+                "goalCrossedY": 35.14375,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.00906519219279289,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.697420634920634,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9863,
+                "awayTeamId": 10283,
+                "homeTeamName": "Fluminense",
+                "awayTeamName": "Palmeiras",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4732625,
+                "matchDate": "2025-07-23T22:00:00Z",
+                "teamColor": "#900020",
+                "teamColorDark": "#9c0022"
+            },
+            {
+                "id": 2828917745,
+                "playerName": "Hercules",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9863,
+                "playerId": 1354485,
+                "x": 92.9,
+                "y": 22.1075159274,
+                "min": 90,
+                "minAdded": 2,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 29.21142857,
+                "goalCrossedZ": 1.9648420956,
+                "expectedGoals": 0.0431653410196304,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.410319053254678,
+                    "zoomRatio": 0.78937947470484
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9863,
+                "awayTeamId": 10283,
+                "homeTeamName": "Fluminense",
+                "awayTeamName": "Palmeiras",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 4732625,
+                "matchDate": "2025-07-23T22:00:00Z",
+                "teamColor": "#900020",
+                "teamColorDark": "#9c0022"
+            },
+            {
+                "id": 2838621663,
+                "playerName": "Hercules",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 9863,
+                "playerId": 1354485,
+                "x": 93.2,
+                "y": 41.9459375,
+                "min": 41,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 96.8947368413,
+                "blockedY": 37.672,
+                "goalCrossedY": 25.99625,
+                "goalCrossedZ": 0.4430526294,
+                "expectedGoals": 0.0887139588594437,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.0553556307230986,
+                    "zoomRatio": 0.472278619397158
+                },
+                "box": "InsideBox",
+                "homeTeamId": 109705,
+                "awayTeamId": 9863,
+                "homeTeamName": "Red Bull Bragantino",
+                "awayTeamName": "Fluminense",
+                "homeScore": 4,
+                "awayScore": 2,
+                "matchId": 4732679,
+                "matchDate": "2025-08-23T19:00:00Z",
+                "teamColor": "#900020",
+                "teamColorDark": "#9c0022"
+            },
+            {
+                "id": 2838630363,
+                "playerName": "Hercules",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9863,
+                "playerId": 1354485,
+                "x": 95.2543859636,
+                "y": 27.278333333,
+                "min": 45,
+                "minAdded": 2,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 34.4575,
+                "goalCrossedZ": 0.2054736832,
+                "expectedGoals": 0.0875246599316597,
+                "expectedGoalsOnTarget": 0.259960860013962,
+                "onGoalShot": {
+                    "x": 0.878968253968253,
+                    "y": 0.0543581172486773,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 109705,
+                "awayTeamId": 9863,
+                "homeTeamName": "Red Bull Bragantino",
+                "awayTeamName": "Fluminense",
+                "homeScore": 4,
+                "awayScore": 2,
+                "matchId": 4732679,
+                "matchDate": "2025-08-23T19:00:00Z",
+                "teamColor": "#900020",
+                "teamColorDark": "#9c0022"
+            },
+            {
+                "id": 2848957783,
+                "playerName": "Hercules",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9863,
+                "playerId": 1354485,
+                "x": 93.5,
+                "y": 20.9864968186,
+                "min": 36,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 104.051724138,
+                "blockedY": 30.95,
+                "goalCrossedY": 33.46625,
+                "goalCrossedZ": 0.160526315,
+                "expectedGoals": 0.0289295483380556,
+                "expectedGoalsOnTarget": 0.19526132941246,
+                "onGoalShot": {
+                    "x": 1.1412037037037,
+                    "y": 0.0424672791005291,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 7733,
+                "awayTeamId": 9863,
+                "homeTeamName": "Vitoria",
+                "awayTeamName": "Fluminense",
+                "homeScore": 0,
+                "awayScore": 1,
+                "matchId": 4732712,
+                "matchDate": "2025-09-20T19:00:00Z",
+                "teamColor": "#900020",
+                "teamColorDark": "#9c0022"
+            },
+            {
+                "id": 2848959881,
+                "playerName": "Hercules",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9863,
+                "playerId": 1354485,
+                "x": 90.4,
+                "y": 48.1345222902,
+                "min": 37,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 30.95,
+                "goalCrossedZ": 0.7319999964,
+                "expectedGoals": 0.0351619906723499,
+                "expectedGoalsOnTarget": 0.435836493968964,
+                "onGoalShot": {
+                    "x": 1.80687830687831,
+                    "y": 0.193650792698413,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 7733,
+                "awayTeamId": 9863,
+                "homeTeamName": "Vitoria",
+                "awayTeamName": "Fluminense",
+                "homeScore": 0,
+                "awayScore": 1,
+                "matchId": 4732712,
+                "matchDate": "2025-09-20T19:00:00Z",
+                "teamColor": "#900020",
+                "teamColorDark": "#9c0022"
+            },
+            {
+                "id": 2854480345,
+                "playerName": "Hercules",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 9863,
+                "playerId": 1354485,
+                "x": 97.1842105256,
+                "y": 49.6058598705,
+                "min": 75,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 38.200238097,
+                "goalCrossedZ": 1.5153684136,
+                "expectedGoals": 0.0171252265572548,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.360781550617891,
+                    "zoomRatio": 0.899948982106479
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6305,
+                "awayTeamId": 9863,
+                "homeTeamName": "Sport Recife",
+                "awayTeamName": "Fluminense",
+                "homeScore": 2,
+                "awayScore": 2,
+                "matchId": 4732845,
+                "matchDate": "2025-10-01T22:00:00Z",
+                "teamColor": "#900020",
+                "teamColorDark": "#9c0022"
+            },
+            {
+                "id": 2856033925,
+                "playerName": "Hercules",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FastBreak",
+                "teamId": 9863,
+                "playerId": 1354485,
+                "x": 77.8674757296,
+                "y": 18.3240764352,
+                "min": 28,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 86.5676470584,
+                "blockedY": 23.3686624248,
+                "goalCrossedY": 35.3725,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0243295840919018,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.636904761904761,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9863,
+                "awayTeamId": 10272,
+                "homeTeamName": "Fluminense",
+                "awayTeamName": "Atletico MG",
+                "homeScore": 3,
+                "awayScore": 0,
+                "matchId": 4732725,
+                "matchDate": "2025-10-04T21:30:00Z",
+                "teamColor": "#900020",
+                "teamColorDark": "#9c0022"
+            },
+            {
+                "id": 2856051351,
+                "playerName": "Hercules",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9863,
+                "playerId": 1354485,
+                "x": 85.4941176464,
+                "y": 16.0119745233,
+                "min": 46,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 102.629310345,
+                "blockedY": 31.1025,
+                "goalCrossedY": 36.82125,
+                "goalCrossedZ": 1.6630526234,
+                "expectedGoals": 0.02145029976964,
+                "expectedGoalsOnTarget": 0.258162260055542,
+                "onGoalShot": {
+                    "x": 0.253637566137564,
+                    "y": 0.439961011481482,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9863,
+                "awayTeamId": 10272,
+                "homeTeamName": "Fluminense",
+                "awayTeamName": "Atletico MG",
+                "homeScore": 3,
+                "awayScore": 0,
+                "matchId": 4732725,
+                "matchDate": "2025-10-04T21:30:00Z",
+                "teamColor": "#900020",
+                "teamColorDark": "#9c0022"
+            },
+            {
+                "id": 2859701777,
+                "playerName": "Hercules",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9863,
+                "playerId": 1354485,
+                "x": 86.4602941172,
+                "y": 35.14375,
+                "min": 78,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 97.2807017537,
+                "blockedY": 34.305,
+                "goalCrossedY": 32.17,
+                "goalCrossedZ": 0.9824210478,
+                "expectedGoals": 0.0774464756250381,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.48412698412698,
+                    "y": 0.259899748095238,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9863,
+                "awayTeamId": 10274,
+                "homeTeamName": "Fluminense",
+                "awayTeamName": "Juventude",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4732735,
+                "matchDate": "2025-10-17T00:30:00Z",
+                "teamColor": "#900020",
+                "teamColorDark": "#9c0022"
+            },
+            {
+                "id": 2859701939,
+                "playerName": "Hercules",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9863,
+                "playerId": 1354485,
+                "x": 78.5432038848,
+                "y": 40.889761905,
+                "min": 79,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 27.53047619,
+                "goalCrossedZ": 1.0723157842,
+                "expectedGoals": 0.0199587289243937,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.165748796309013,
+                    "zoomRatio": 0.584277933123489
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9863,
+                "awayTeamId": 10274,
+                "homeTeamName": "Fluminense",
+                "awayTeamName": "Juventude",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4732735,
+                "matchDate": "2025-10-17T00:30:00Z",
+                "teamColor": "#900020",
+                "teamColorDark": "#9c0022"
+            },
+            {
+                "id": 2862110661,
+                "playerName": "Hercules",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9863,
+                "playerId": 1354485,
+                "x": 99.2105263157,
+                "y": 23.7189808963,
+                "min": 10,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 100.5431034486,
+                "blockedY": 25.7071875,
+                "goalCrossedY": 33.2375,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.103857062757015,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.20171957671958,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10276,
+                "awayTeamId": 9863,
+                "homeTeamName": "Vasco da Gama",
+                "awayTeamName": "Fluminense",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 4732855,
+                "matchDate": "2025-10-20T22:30:00Z",
+                "teamColor": "#900020",
+                "teamColorDark": "#9c0022"
+            },
+            {
+                "id": 2864254963,
+                "playerName": "Hercules",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9863,
+                "playerId": 1354485,
+                "x": 86.4602941172,
+                "y": 23.1584713419,
+                "min": 52,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 38.78857143,
+                "goalCrossedZ": 0.4430526294,
+                "expectedGoals": 0.0226966682821512,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.0925229237731138,
+                    "zoomRatio": 0.78937947470484
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9863,
+                "awayTeamId": 8702,
+                "homeTeamName": "Fluminense",
+                "awayTeamName": "Internacional",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4732745,
+                "matchDate": "2025-10-25T20:30:00Z",
+                "teamColor": "#900020",
+                "teamColorDark": "#9c0022"
+            },
+            {
+                "id": 2869943993,
+                "playerName": "Hercules",
+                "eventType": "AttemptSaved",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 9863,
+                "playerId": 1354485,
+                "x": 98.1491228066,
+                "y": 33.39,
+                "min": 62,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 98.9210526314,
+                "blockedY": 33.61875,
+                "goalCrossedY": 32.78,
+                "goalCrossedZ": 1.3355789408,
+                "expectedGoals": 0.120605476200581,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.32275132275132,
+                    "y": 0.353327762116402,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9863,
+                "awayTeamId": 163782,
+                "homeTeamName": "Fluminense",
+                "awayTeamName": "Mirassol",
+                "homeScore": 1,
+                "awayScore": 0,
+                "matchId": 4732765,
+                "matchDate": "2025-11-06T22:30:00Z",
+                "teamColor": "#900020",
+                "teamColorDark": "#9c0022"
+            },
+            {
+                "id": 2871919453,
+                "playerName": "Hercules",
+                "eventType": "Post",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9863,
+                "playerId": 1354485,
+                "x": 76.7412621376,
+                "y": 46.2428025441,
+                "min": 45,
+                "minAdded": 0,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 31.56,
+                "goalCrossedZ": 2.515,
+                "expectedGoals": 0.0181603617966175,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.64550264550265,
+                    "y": 0.665343915343915,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9781,
+                "awayTeamId": 9863,
+                "homeTeamName": "Cruzeiro",
+                "awayTeamName": "Fluminense",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4732780,
+                "matchDate": "2025-11-09T19:00:00Z",
+                "teamColor": "#900020",
+                "teamColorDark": "#9c0022"
+            },
+            {
+                "id": 2871919893,
+                "playerName": "Hercules",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 9863,
+                "playerId": 1354485,
+                "x": 93.8,
+                "y": 46.3128662384,
+                "min": 45,
+                "minAdded": 1,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": true,
+                "isFromInsideBox": true,
+                "blockedX": 101.1120689658,
+                "blockedY": 37.94809524,
+                "goalCrossedY": 33.695,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0965035632252693,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.08068783068783,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9781,
+                "awayTeamId": 9863,
+                "homeTeamName": "Cruzeiro",
+                "awayTeamName": "Fluminense",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4732780,
+                "matchDate": "2025-11-09T19:00:00Z",
+                "teamColor": "#900020",
+                "teamColorDark": "#9c0022"
+            },
+            {
+                "id": 2871961057,
+                "playerName": "Hercules",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 9863,
+                "playerId": 1354485,
+                "x": 81.1334951464,
+                "y": 28.286904761,
+                "min": 81,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 40.637619048,
+                "goalCrossedZ": 0.7127368386,
+                "expectedGoals": 0.0276721492409706,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": -2.22044604925e-16,
+                    "y": 0.107378388763476,
+                    "zoomRatio": 0.569481311395682
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9781,
+                "awayTeamId": 9863,
+                "homeTeamName": "Cruzeiro",
+                "awayTeamName": "Fluminense",
+                "homeScore": 0,
+                "awayScore": 0,
+                "matchId": 4732780,
+                "matchDate": "2025-11-09T19:00:00Z",
+                "teamColor": "#900020",
+                "teamColorDark": "#9c0022"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0.12453874538745387,
+                            "percentileRank": 90.27777777777779,
+                            "percentileRankPer90": 81.94444444444444,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.07985008983594465,
+                            "percentileRank": 86.80555555555556,
+                            "percentileRankPer90": 62.5,
+                            "statFormat": "fraction",
+                            "statValue": "1.92",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.11771401795953841,
+                            "percentileRank": 94.44444444444444,
+                            "percentileRankPer90": 79.16666666666666,
+                            "statFormat": "fraction",
+                            "statValue": "2.84",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.07985008983594465,
+                            "percentileRank": 88.19444444444444,
+                            "percentileRankPer90": 65.27777777777779,
+                            "statFormat": "fraction",
+                            "statValue": "1.92",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 1.28690036900369,
+                            "percentileRank": 94.44444444444444,
+                            "percentileRankPer90": 69.44444444444444,
+                            "statFormat": "number",
+                            "statValue": "31",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.3736162361623616,
+                            "percentileRank": 90.27777777777779,
+                            "percentileRankPer90": 68.75,
+                            "statFormat": "number",
+                            "statValue": "9",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0.04151291512915129,
+                            "percentileRank": 63.19444444444444,
+                            "percentileRankPer90": 67.36111111111111,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.02894131487366018,
+                            "percentileRank": 50,
+                            "percentileRankPer90": 22.22222222222222,
+                            "statFormat": "fraction",
+                            "statValue": "0.70",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 38.025830258302584,
+                            "percentileRank": 82.63888888888889,
+                            "percentileRankPer90": 46.52777777777778,
+                            "statFormat": "number",
+                            "statValue": "916",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 88.41698841698842,
+                            "percentileRank": 68.05555555555556,
+                            "percentileRankPer90": 68.05555555555556,
+                            "statFormat": "percent",
+                            "statValue": "88.4",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 2.200184501845018,
+                            "percentileRank": 80.55555555555556,
+                            "percentileRankPer90": 54.861111111111114,
+                            "statFormat": "number",
+                            "statValue": "53",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 55.78947368421053,
+                            "percentileRank": 35.41666666666667,
+                            "percentileRankPer90": 35.41666666666667,
+                            "statFormat": "percent",
+                            "statValue": "55.8",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 0.20756457564575645,
+                            "percentileRank": 31.25,
+                            "percentileRankPer90": 11.805555555555555,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 0.12453874538745387,
+                            "percentileRank": 65.27777777777779,
+                            "percentileRankPer90": 52.77777777777778,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 21.428571428571427,
+                            "percentileRank": 56.25,
+                            "percentileRankPer90": 56.25,
+                            "statFormat": "percent",
+                            "statValue": "21.4",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 0.6642066420664207,
+                            "percentileRank": 87.5,
+                            "percentileRankPer90": 62.5,
+                            "statFormat": "number",
+                            "statValue": "16",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 59.25925925925926,
+                            "percentileRank": 70.83333333333334,
+                            "percentileRankPer90": 70.83333333333334,
+                            "statFormat": "percent",
+                            "statValue": "59.3",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 54.83856088560886,
+                            "percentileRank": 81.94444444444444,
+                            "percentileRankPer90": 27.77777777777778,
+                            "statFormat": "number",
+                            "statValue": "1321",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 1.0793357933579337,
+                            "percentileRank": 85.41666666666666,
+                            "percentileRankPer90": 59.02777777777778,
+                            "statFormat": "number",
+                            "statValue": "26",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 0.7887453874538745,
+                            "percentileRank": 15.277777777777779,
+                            "percentileRankPer90": 47.91666666666667,
+                            "statFormat": "number",
+                            "statValue": "19",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 0.7472324723247232,
+                            "percentileRank": 68.75,
+                            "percentileRankPer90": 28.47222222222222,
+                            "statFormat": "number",
+                            "statValue": "18",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 2.117158671586716,
+                            "percentileRank": 88.19444444444444,
+                            "percentileRankPer90": 56.25,
+                            "statFormat": "number",
+                            "statValue": "51",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 4.400369003690036,
+                            "percentileRank": 84.02777777777779,
+                            "percentileRankPer90": 38.19444444444444,
+                            "statFormat": "number",
+                            "statValue": "106",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 51.707317073170735,
+                            "percentileRank": 67.36111111111111,
+                            "percentileRankPer90": 67.36111111111111,
+                            "statFormat": "percent",
+                            "statValue": "51.7",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 0.8717712177121771,
+                            "percentileRank": 86.11111111111111,
+                            "percentileRankPer90": 52.083333333333336,
+                            "statFormat": "number",
+                            "statValue": "21",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 67.74193548387096,
+                            "percentileRank": 87.5,
+                            "percentileRankPer90": 87.5,
+                            "statFormat": "percent",
+                            "statValue": "67.7",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 0.4566420664206642,
+                            "percentileRank": 54.861111111111114,
+                            "percentileRankPer90": 12.5,
+                            "statFormat": "number",
+                            "statValue": "11",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "blocked_shots",
+                            "per90": 0.20756457564575645,
+                            "percentileRank": 63.19444444444444,
+                            "percentileRankPer90": 38.19444444444444,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Blocked scoring attempt"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 1.5359778597785978,
+                            "percentileRank": 81.25,
+                            "percentileRankPer90": 43.05555555555556,
+                            "statFormat": "number",
+                            "statValue": "37",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 3.321033210332103,
+                            "percentileRank": 73.61111111111111,
+                            "percentileRankPer90": 11.805555555555555,
+                            "statFormat": "number",
+                            "statValue": "80",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 0.33210332103321033,
+                            "percentileRank": 78.47222222222221,
+                            "percentileRankPer90": 58.333333333333336,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Possession won final 3rd"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 0.9132841328413284,
+                            "percentileRank": 14.583333333333334,
+                            "percentileRankPer90": 53.47222222222222,
+                            "statFormat": "number",
+                            "statValue": "22",
+                            "title": "Dribbled past"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0.04151291512915129,
+                            "percentileRank": 76.38888888888889,
+                            "percentileRankPer90": 86.11111111111111,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0.12453874538745387,
+                    "percentileRank": 90.27777777777779,
+                    "percentileRankPer90": 81.94444444444444,
+                    "statFormat": "number",
+                    "statValue": "3",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0.04151291512915129,
+                    "percentileRank": 63.19444444444444,
+                    "percentileRankPer90": 67.36111111111111,
+                    "statFormat": "number",
+                    "statValue": "1",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.709411764705882,
+                    "percentileRank": 50,
+                    "percentileRankPer90": 50,
+                    "statFormat": "fraction",
+                    "statValue": "6.71",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 34,
+                    "percentileRank": 93.75,
+                    "percentileRankPer90": 93.75,
+                    "statFormat": "number",
+                    "statValue": "34",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 26,
+                    "percentileRank": 86.11111111111111,
+                    "percentileRankPer90": 70.13888888888889,
+                    "statFormat": "number",
+                    "statValue": "26",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 86.11111111111111,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "2168",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null
+}
