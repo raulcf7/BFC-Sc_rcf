@@ -63,6 +63,13 @@ export async function getAllTeams() {
     return JSON.parse(data);
 }
 
+export async function getGlobalTeamColors() {
+    const colorsPath = path.join(DATA_ROOT, 'team_colors.json');
+    if (!fs.existsSync(colorsPath)) return {};
+    const data = fs.readFileSync(colorsPath, 'utf8');
+    return JSON.parse(data);
+}
+
 export async function getLeaguePlayers(leagueId: string) {
     const playersPath = path.join(process.cwd(), 'scripts/scraping/all_players.json');
     if (!fs.existsSync(playersPath)) return [];

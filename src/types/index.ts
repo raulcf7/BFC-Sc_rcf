@@ -46,6 +46,7 @@ export interface Team {
 export interface League {
     id: string;
     name: string;
+    fotmobId?: number;
     country: string;
     flag: string;
     flagUrl?: string;
