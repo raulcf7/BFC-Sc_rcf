@@ -18,9 +18,10 @@ interface TeamContentProps {
     leagueId: string;
     teamColorMapping?: Record<number, any>;
     styleKpis?: any;
+    allStyleKpis?: any;
 }
 
-export function TeamContent({ teamData, leagueId, teamColorMapping = {}, styleKpis }: TeamContentProps) {
+export function TeamContent({ teamData, leagueId, teamColorMapping = {}, styleKpis, allStyleKpis }: TeamContentProps) {
     const searchParams = useSearchParams();
     const router = useRouter();
     const pathname = usePathname();
@@ -50,7 +51,7 @@ export function TeamContent({ teamData, leagueId, teamColorMapping = {}, styleKp
             case 'history':
                 return <TeamHistory team={teamData} teamColor={teamColor} />;
             case 'style':
-                return <TeamPlayingStyle team={teamData} teamColor={teamColor} leagueId={leagueId} styleKpis={styleKpis} />;
+                return <TeamPlayingStyle team={teamData} teamColor={teamColor} leagueId={leagueId} styleKpis={styleKpis} allStyleKpis={allStyleKpis} />;
             default:
                 return <TeamOverview team={teamData} leagueId={leagueId} teamColor={teamColor} />;
         }

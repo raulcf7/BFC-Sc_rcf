@@ -1,4 +1,4 @@
-import { getTeamDetails, getAllTeams, getLeagueStats, getTeamStyleKpis } from "@/lib/data";
+import { getTeamDetails, getAllTeams, getLeagueStats, getTeamStyleKpis, getAllTeamStyleKpis } from "@/lib/data";
 import { TeamContent } from "@/components/team/TeamContent";
 import Link from "next/link";
 
@@ -39,9 +39,10 @@ export default async function TeamDetailPage({ params, searchParams }: PageProps
     // Default fallback for safety (though likely won't work if search failed)
     leagueId = leagueId || "eng-1";
 
-    const [leagueStats, styleKpis] = await Promise.all([
+    const [leagueStats, styleKpis, allStyleKpis] = await Promise.all([
         getLeagueStats(leagueId),
         getTeamStyleKpis(leagueId),
+        getAllTeamStyleKpis(),
     ]);
     const teamColorMapping = leagueStats?.teamColorMapping || {};
 
@@ -57,7 +58,7 @@ export default async function TeamDetailPage({ params, searchParams }: PageProps
 
     return (
         <div className="animate-in fade-in duration-700">
-            <TeamContent teamData={teamData} leagueId={leagueId} teamColorMapping={teamColorMapping} styleKpis={styleKpis} />
+            <TeamContent teamData={teamData} leagueId={leagueId} teamColorMapping={teamColorMapping} styleKpis={styleKpis} allStyleKpis={allStyleKpis} />
         </div>
     );
 }

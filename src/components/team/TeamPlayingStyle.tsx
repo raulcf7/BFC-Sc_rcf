@@ -1,8 +1,9 @@
 'use client';
 
-import { useState, useMemo } from "react";
+import { useState, useMemo, useRef, useEffect } from "react";
 import { motion } from "framer-motion";
-import Link from "next/link";
+import { normalizeTeamName } from '@/lib/utils';
+import { LEAGUES } from '@/constants/leagues';
 
 // ─── Types ───────────────────────────────────────────────────────────
 interface TeamKpis {
@@ -31,11 +32,16 @@ interface StyleKpisData {
     teams: Record<string, TeamKpis>;
 }
 
+interface AllStyleKpisData {
+    teams: Record<string, TeamKpis & { _league: string }>;
+}
+
 interface TeamPlayingStyleProps {
     team: any;
     teamColor: string;
     leagueId: string;
     styleKpis: StyleKpisData | null;
+    allStyleKpis?: AllStyleKpisData | null;
 }
 
 // ─── Radar Chart Config ──────────────────────────────────────────────
@@ -52,33 +58,42 @@ const RADAR_AXES = [
 
 // ─── Helpers ─────────────────────────────────────────────────────────
 
-function normalizeTeamName(name: string): string {
-    return name
-        .toLowerCase()
-        .normalize("NFD").replace(/[\u0300-\u036f]/g, "") // remove accents
-        .replace(/\b(fc|cf|ud|cd|rc|afc|deportivo|club|united|city|real|sporting)\b/g, '') // remove common words
-        .replace(/[^a-z0-9]/g, '');
-}
+// normalizeTeamName moved to utils
 
 function findMatchingTeamKey(targetName: string, availableKeys: string[]): string | null {
+    if (!targetName) return null;
+
+    // 1. Exact case-sensitive match
     if (availableKeys.includes(targetName)) return targetName;
     
+    // 2. Exact case-insensitive match
     const targetLower = targetName.toLowerCase();
     const exactCaseInsensitive = availableKeys.find(k => k.toLowerCase() === targetLower);
     if (exactCaseInsensitive) return exactCaseInsensitive;
 
     const targetNorm = normalizeTeamName(targetName);
+    const normalizedKeys = availableKeys.map(k => ({ key: k, norm: normalizeTeamName(k) }));
+
+    // 3. Exact normalized match (e.g. "Atletico Madrid" === "Atlético de Madrid")
+    const exactNorm = normalizedKeys.find(k => k.norm === targetNorm);
+    if (exactNorm) return exactNorm.key;
     
-    for (const key of availableKeys) {
-        if (targetNorm === normalizeTeamName(key)) return key;
+    // 4. Starts With match (e.g. "PAOK Thessaloniki" starts with "PAOK", "PSV Eindhoven" starts with "PSV")
+    const startsWithKey = normalizedKeys.find(k => 
+        (k.norm.length >= 2 && targetNorm.startsWith(k.norm)) || 
+        (targetNorm.length >= 2 && k.norm.startsWith(targetNorm))
+    );
+    if (startsWithKey) return startsWithKey.key;
+
+    // 5. Contained match (Fallback) - Only use if it yields a unique match to avoid "Madrid" matching both Real and Atletico
+    const containedKeys = normalizedKeys.filter(k => 
+        (k.norm.length > 3 && targetNorm.includes(k.norm)) || 
+        (targetNorm.length > 3 && k.norm.includes(targetNorm))
+    );
+    if (containedKeys.length === 1) {
+        return containedKeys[0].key;
     }
-    
-    // Partial Match
-    for (const key of availableKeys) {
-        const keyNorm = normalizeTeamName(key);
-        if (keyNorm.length > 4 && targetNorm.includes(keyNorm)) return key;
-        if (targetNorm.length > 4 && keyNorm.includes(targetNorm)) return key;
-    }
+
     return null;
 }
 
@@ -99,6 +114,68 @@ function getPercentile(value: number, allValues: number[], inverse: boolean): nu
 
 function euclideanDistance(a: number[], b: number[]): number {
     return Math.sqrt(a.reduce((sum, v, i) => sum + (v - b[i]) ** 2, 0));
+}
+
+// All 20 KPI dimensions for similarity (excl. matches_analyzed)
+const ALL_KPI_KEYS = [
+    'direct_speed', 'passes_per_sequence', 'long_ball_pct', 'progressive_pass_pct',
+    'lateral_back_pct', 'ppda', 'defensive_height', 'high_recoveries',
+    'high_recoveries_to_shot', 'field_tilt', 'xg_per_shot', 'xt_total',
+    'deep_completions_cross_pct', 'deep_completions_open_play_pct', 'deep_completions_set_piece_pct',
+] as const;
+
+const LANE_KEYS = ['far_left', 'left', 'center', 'right', 'far_right'] as const;
+
+const INVERSE_KPIS = new Set(['ppda', 'long_ball_pct']);
+
+function getSimilarityColor(similarity: number): string {
+    if (similarity >= 80) return '#3b82f6';
+    if (similarity >= 70) return '#22c55e';
+    if (similarity >= 60) return '#f97316';
+    return '#ef4444';
+}
+
+const leagueLogoMap = new Map(LEAGUES.map(l => [l.name.replace(/\s+/g, ' ').trim(), l.fotmobId]));
+
+function getLocalRemoteLeagueLogo(name: string) {
+    const cleanName = name.replace(/\s+/g, ' ').trim();
+    const fotmobId = leagueLogoMap.get(cleanName);
+    return fotmobId ? `https://images.fotmob.com/image_resources/logo/leaguelogo/${fotmobId}.png` : null;
+}
+
+function teamToVector(kpis: any): number[] {
+    const scalars = ALL_KPI_KEYS.map(k => (kpis as any)[k] || 0);
+    const lanes = LANE_KEYS.map(k => kpis?.attack_lanes?.[k] || 0);
+    return [...scalars, ...lanes];
+}
+
+function normalizeVectors(vectors: Map<string, number[]>): Map<string, number[]> {
+    const dim = ALL_KPI_KEYS.length + LANE_KEYS.length;
+    const mins = new Array(dim).fill(Infinity);
+    const maxs = new Array(dim).fill(-Infinity);
+
+    for (const vec of vectors.values()) {
+        for (let i = 0; i < dim; i++) {
+            if (vec[i] < mins[i]) mins[i] = vec[i];
+            if (vec[i] > maxs[i]) maxs[i] = vec[i];
+        }
+    }
+
+    const result = new Map<string, number[]>();
+    for (const [key, vec] of vectors.entries()) {
+        const normalized = vec.map((v, i) => {
+            const range = maxs[i] - mins[i];
+            if (range === 0) return 50;
+            let norm = ((v - mins[i]) / range) * 100;
+            // Determine if this dimension should be inverted
+            if (i < ALL_KPI_KEYS.length && INVERSE_KPIS.has(ALL_KPI_KEYS[i])) {
+                norm = 100 - norm;
+            }
+            return Math.max(5, Math.min(95, norm));
+        });
+        result.set(key, normalized);
+    }
+    return result;
 }
 
 // ─── SVG Radar Chart ─────────────────────────────────────────────────
@@ -222,33 +299,39 @@ function RadarChart({
 
 // ─── Attack Lanes Visualization ──────────────────────────────────────
 
-function AttackLanes({ lanes, teamColor }: { lanes: TeamKpis['attack_lanes']; teamColor: string }) {
+function AttackLanes({ lanes, teamColor, compareLanes, compareColor }: { lanes: TeamKpis['attack_lanes']; teamColor: string; compareLanes?: TeamKpis['attack_lanes']; compareColor?: string }) {
     const laneData = [
-        { key: 'far_left', label: 'FL', pct: lanes.far_left },
-        { key: 'left', label: 'L', pct: lanes.left },
-        { key: 'center', label: 'C', pct: lanes.center },
-        { key: 'right', label: 'R', pct: lanes.right },
-        { key: 'far_right', label: 'FR', pct: lanes.far_right },
+        { key: 'far_left', label: 'FL', pct: lanes.far_left, cPct: compareLanes?.far_left },
+        { key: 'left', label: 'L', pct: lanes.left, cPct: compareLanes?.left },
+        { key: 'center', label: 'C', pct: lanes.center, cPct: compareLanes?.center },
+        { key: 'right', label: 'R', pct: lanes.right, cPct: compareLanes?.right },
+        { key: 'far_right', label: 'FR', pct: lanes.far_right, cPct: compareLanes?.far_right },
     ];
-    const maxPct = Math.max(...laneData.map(l => l.pct), 1);
+    // Dynamic scaling basis
+    const maxPct = Math.max(...laneData.flatMap(l => [l.pct, l.cPct || 0]), 1);
 
     return (
-        <div className="flex items-end justify-between gap-2 h-24 px-4">
+        <div className="flex items-end justify-between gap-1 h-32 px-2 mt-4">
             {laneData.map(lane => {
-                const height = Math.max((lane.pct / maxPct) * 100, 8);
-                const opacity = 0.3 + (lane.pct / maxPct) * 0.7;
+                const height = Math.max((lane.pct / maxPct) * 100, 4);
+                const cHeight = lane.cPct !== undefined ? Math.max((lane.cPct / maxPct) * 100, 4) : 0;
                 return (
-                    <div key={lane.key} className="flex-1 flex flex-col items-center gap-1.5">
-                        <span className="text-[10px] font-black text-gray-900">{lane.pct.toFixed(0)}%</span>
-                        <div
-                            className="w-full rounded-t-lg transition-all duration-500"
-                            style={{
-                                height: `${height}%`,
-                                backgroundColor: teamColor,
-                                opacity,
-                            }}
-                        />
-                        <span className="text-[9px] font-bold text-gray-400">{lane.label}</span>
+                    <div key={lane.key} className="flex-1 flex flex-col items-center gap-1.5 h-full justify-end">
+                        <div className="flex items-end justify-center w-full gap-[2px] h-full">
+                            {/* Root Team Column */}
+                            <div className="w-[45%] flex flex-col items-center justify-end h-full group">
+                                <span className="text-[10px] font-black text-gray-900 mb-1">{lane.pct.toFixed(0)}%</span>
+                                <div className="w-full rounded-t-sm transition-all duration-500" style={{ height: `${height}%`, backgroundColor: teamColor, opacity: 0.9 }} />
+                            </div>
+                            {/* Opponent Compare Column */}
+                            {lane.cPct !== undefined && (
+                                <div className="w-[45%] flex flex-col items-center justify-end h-full group">
+                                    <span className="text-[10px] font-bold mb-1" style={{ color: compareColor || '#6366f1' }}>{lane.cPct.toFixed(0)}%</span>
+                                    <div className="w-full rounded-t-sm transition-all duration-500" style={{ height: `${cHeight}%`, backgroundColor: compareColor || '#6366f1', opacity: 0.8 }} />
+                                </div>
+                            )}
+                        </div>
+                        <span className="text-[10px] font-bold text-gray-400 mt-1">{lane.label}</span>
                     </div>
                 );
             })}
@@ -258,16 +341,29 @@ function AttackLanes({ lanes, teamColor }: { lanes: TeamKpis['attack_lanes']; te
 
 // ─── KPI Card ────────────────────────────────────────────────────────
 
-function KpiCard({ label, value, unit, percentile, teamColor, description }: {
+function KpiCard({ label, value, unit, percentile, teamColor, description, compareValue, compareColor, compareLogoId, inverse }: {
     label: string;
-    value: string;
+    value: string | number;
     unit?: string;
     percentile: number;
     teamColor: string;
     description: string;
+    compareValue?: string | number;
+    compareColor?: string;
+    compareLogoId?: string;
+    inverse?: boolean;
 }) {
+    // Delta computation
+    const cValF = parseFloat(String(compareValue));
+    const valF = parseFloat(String(value));
+    const diff = !isNaN(cValF) && !isNaN(valF) ? valF - cValF : 0;
+    const deltaStr = diff > 0 ? `+${diff.toFixed(1)}` : diff.toFixed(1);
+    
+    // Aesthetic badging color: Green for better, Red for worse, Grey for tiny gaps
+    const deltaColor = Math.abs(diff) < 0.1 ? '#9ca3af' : (diff > 0 ? (inverse ? '#ef4444' : '#22c55e') : (inverse ? '#22c55e' : '#ef4444'));
+
     return (
-        <div className="bg-white rounded-2xl p-4 shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+        <div className="bg-white rounded-2xl p-4 shadow-sm border border-gray-100 hover:shadow-md transition-shadow relative">
             <div className="flex justify-between items-start mb-2">
                 <span className="text-[11px] font-bold text-gray-500 uppercase tracking-wide">{label}</span>
                 <span
@@ -277,9 +373,21 @@ function KpiCard({ label, value, unit, percentile, teamColor, description }: {
                     P{percentile}
                 </span>
             </div>
-            <div className="flex items-baseline gap-1 mb-2">
-                <span className="text-2xl font-black text-gray-900">{value}</span>
-                {unit && <span className="text-xs font-bold text-gray-400">{unit}</span>}
+            <div className="flex flex-wrap items-center justify-between gap-1 mb-2">
+                <div className="flex items-baseline gap-1">
+                    <span className="text-2xl font-black text-gray-900">{value}</span>
+                    {unit && <span className="text-xs font-bold text-gray-400">{unit}</span>}
+                </div>
+                {compareValue !== undefined && (
+                    <div className="flex items-center gap-1 bg-gray-50 border border-gray-100 rounded-lg px-1.5 py-1">
+                        {compareLogoId && (
+                            <img src={`https://images.fotmob.com/image_resources/logo/teamlogo/${compareLogoId}.png`} className="w-3.5 h-3.5 object-contain shrink-0" alt="" />
+                        )}
+                        <span className="text-[11px] font-black shrink-0" style={{ color: compareColor || '#6366f1' }}>{compareValue}</span>
+                        {unit && <span className="text-[9px] font-bold text-gray-400 shrink-0">{unit}</span>}
+                        <span className="text-[8px] font-black ml-1 shrink-0" style={{ color: deltaColor }}>{deltaStr}</span>
+                    </div>
+                )}
             </div>
             <div className="h-1.5 w-full bg-gray-100 rounded-full overflow-hidden mb-2">
                 <div
@@ -294,84 +402,220 @@ function KpiCard({ label, value, unit, percentile, teamColor, description }: {
 
 // ─── Main Component ──────────────────────────────────────────────────
 
-export function TeamPlayingStyle({ team, teamColor, leagueId, styleKpis }: TeamPlayingStyleProps) {
+export function TeamPlayingStyle({ team, teamColor, leagueId, styleKpis, allStyleKpis }: TeamPlayingStyleProps) {
     const [compareTeam, setCompareTeam] = useState<string>('');
+    const [isLeagueDropdownOpen, setIsLeagueDropdownOpen] = useState(false);
+    const dropdownRef = useRef<HTMLDivElement>(null);
+    const [contextMode, setContextMode] = useState<'global' | 'league'>('global');
+
+    const [compareLeagueFilter, setCompareLeagueFilter] = useState<string>('');
+    const [isCompareLeagueOpen, setIsCompareLeagueOpen] = useState(false);
+    const [isCompareTeamOpen, setIsCompareTeamOpen] = useState(false);
+    const compareDropdownRef = useRef<HTMLDivElement>(null);
+
+    const availableLeagues = useMemo(() => {
+        if (!allStyleKpis?.teams) return [];
+        const leagues = new Set<string>();
+        Object.values(allStyleKpis.teams).forEach((t: any) => {
+            if (t._league) leagues.add(t._league);
+        });
+        return Array.from(leagues).sort();
+    }, [allStyleKpis]);
+
+    const [selectedLeagues, setSelectedLeagues] = useState<Set<string>>(() => {
+        if (!allStyleKpis?.teams) return new Set();
+        const leagues = new Set<string>();
+        Object.values(allStyleKpis.teams).forEach((t: any) => {
+            if (t._league) leagues.add(t._league);
+        });
+        return leagues;
+    });
+
+    // Close dropdowns when clicking outside
+    useEffect(() => {
+        function handleClickOutside(event: MouseEvent) {
+            if (dropdownRef.current && !dropdownRef.current.contains(event.target as Node)) {
+                setIsLeagueDropdownOpen(false);
+            }
+            if (compareDropdownRef.current && !compareDropdownRef.current.contains(event.target as Node)) {
+                setIsCompareLeagueOpen(false);
+                setIsCompareTeamOpen(false);
+            }
+        }
+        document.addEventListener("mousedown", handleClickOutside);
+        return () => document.removeEventListener("mousedown", handleClickOutside);
+    }, []);
+
+    // Keep a ref to always have the latest compareTeam without stale closure
+    const compareTeamRef = useRef(compareTeam);
+    useEffect(() => { compareTeamRef.current = compareTeam; });
+
+    // Auto-lock compare to own league when switching to league mode
+    useEffect(() => {
+        if (contextMode === 'league' && styleKpis?.league) {
+            const normalize = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+            const targetNorm = normalize(styleKpis.league);
+            const match = availableLeagues.find(l => normalize(l) === targetNorm);
+            setCompareLeagueFilter(match || styleKpis.league);
+            // Only clear compare team if it belongs to a different league
+            const current = compareTeamRef.current;
+            if (current) {
+                const teamLeague = current.split('|||')[1] || '';
+                if (normalize(teamLeague) !== targetNorm) {
+                    setCompareTeam('');
+                }
+            }
+        }
+    }, [contextMode, styleKpis?.league, availableLeagues]);
+
+    const isAllSelected = availableLeagues.length > 0 && selectedLeagues.size === availableLeagues.length;
+
+    const toggleAllLeagues = () => {
+        if (isAllSelected) {
+            setSelectedLeagues(new Set());
+        } else {
+            setSelectedLeagues(new Set(availableLeagues));
+        }
+    };
+
+    const toggleLeague = (league: string) => {
+        const next = new Set(selectedLeagues);
+        if (next.has(league)) {
+            next.delete(league);
+        } else {
+            next.add(league);
+        }
+        setSelectedLeagues(next);
+    };
+
     const teamName = team.details.name;
 
-    // Compute all derived data
-    const { teamData, leagueAvg, allTeams, normalizedTeam, normalizedAvg, normalizedCompare, similarTeams, percentiles, activeTeamKey } = useMemo(() => {
-        if (!styleKpis?.teams) return { teamData: null, leagueAvg: null, allTeams: [], normalizedTeam: [], normalizedAvg: [], normalizedCompare: undefined, similarTeams: [], percentiles: {} as any, activeTeamKey: null };
+    // Compute all derived data — population scoped by contextMode
+    const { teamData, leagueAvg, allTeams, normalizedTeam, normalizedAvg, normalizedCompare, similarTeams, compareSimilarity, percentiles, activeTeamKey } = useMemo(() => {
+        // We need the current league data for the team's own stats
+        if (!styleKpis?.teams) return { teamData: null, leagueAvg: null, allTeams: [], normalizedTeam: [], normalizedAvg: [], normalizedCompare: undefined, similarTeams: [], compareSimilarity: undefined, percentiles: {} as any, activeTeamKey: null };
 
-        const teams = styleKpis.teams;
-        const teamNames = Object.keys(teams);
-        const matchKey = findMatchingTeamKey(teamName, teamNames);
-        if (!matchKey) return { teamData: null, leagueAvg: null, allTeams: teamNames, normalizedTeam: [], normalizedAvg: [], normalizedCompare: undefined, similarTeams: [], percentiles: {} as any, activeTeamKey: null };
+        const leagueTeams = styleKpis.teams;
+        const leagueTeamNames = Object.keys(leagueTeams);
+        const matchKey = findMatchingTeamKey(teamName, leagueTeamNames);
+        if (!matchKey) return { teamData: null, leagueAvg: null, allTeams: [], normalizedTeam: [], normalizedAvg: [], normalizedCompare: undefined, similarTeams: [], compareSimilarity: undefined, percentiles: {} as any, activeTeamKey: null };
 
-        const td = teams[matchKey];
+        const td = leagueTeams[matchKey];
 
-        // League average
+        // Build global pool: use allStyleKpis if available, otherwise fallback to league-only
+        const globalTeams = allStyleKpis?.teams || {};
+        const globalKeys = Object.keys(globalTeams);
+
+        // ── Context-aware population: scope by contextMode ──
+        const allTeamEntries = contextMode === 'league'
+            ? leagueTeams
+            : (globalKeys.length > 0 ? globalTeams : leagueTeams);
+        const allTeamKeys = Object.keys(allTeamEntries);
+
+        // Collect all values for each KPI across scoped population
+        const getGlobalValues = (key: string): number[] => allTeamKeys.map(t => (allTeamEntries[t] as any)[key] || 0);
+
+        // Global average (across all leagues)
         const avg: any = {};
-        const kpiKeys = ['direct_speed', 'passes_per_sequence', 'long_ball_pct', 'progressive_pass_pct', 'ppda', 'defensive_height', 'high_recoveries', 'field_tilt', 'xg_per_shot', 'xt_total'];
+        const kpiKeys = ['direct_speed', 'passes_per_sequence', 'long_ball_pct', 'progressive_pass_pct', 'ppda', 'defensive_height', 'high_recoveries', 'high_recoveries_to_shot', 'field_tilt', 'xg_per_shot', 'xt_total'];
         for (const key of kpiKeys) {
-            const vals = teamNames.map(t => (teams[t] as any)[key] || 0);
+            const vals = getGlobalValues(key);
             avg[key] = vals.reduce((a: number, b: number) => a + b, 0) / vals.length;
         }
 
-        // Normalize for radar
+        // Normalize for radar using global values
         const normalized = RADAR_AXES.map(axis => {
-            const allVals = teamNames.map(t => (teams[t] as any)[axis.key] || 0);
+            const allVals = getGlobalValues(axis.key);
             return normalizeValue((td as any)[axis.key] || 0, allVals, axis.inverse);
         });
 
         const normalizedA = RADAR_AXES.map(axis => {
-            const allVals = teamNames.map(t => (teams[t] as any)[axis.key] || 0);
+            const allVals = getGlobalValues(axis.key);
             return normalizeValue(avg[axis.key] || 0, allVals, axis.inverse);
         });
 
-        // Compare team
+        // Compare team (resolve from scoped pool, fallback to name-only key)
         let normC: number[] | undefined;
-        if (compareTeam && teams[compareTeam]) {
+        const compareData = compareTeam
+            ? ((allTeamEntries[compareTeam] as any) || (allTeamEntries[compareTeam.split('|||')[0]] as any))
+            : null;
+        if (compareTeam && compareData) {
             normC = RADAR_AXES.map(axis => {
-                const allVals = teamNames.map(t => (teams[t] as any)[axis.key] || 0);
-                return normalizeValue((teams[compareTeam] as any)[axis.key] || 0, allVals, axis.inverse);
+                const allVals = getGlobalValues(axis.key);
+                return normalizeValue(compareData[axis.key] || 0, allVals, axis.inverse);
             });
         }
 
-        // Percentiles
+        // Percentiles using global population
         const pcts: any = {};
         for (const key of kpiKeys) {
-            const allVals = teamNames.map(t => (teams[t] as any)[key] || 0);
+            const allVals = getGlobalValues(key);
             const inverse = key === 'ppda' || key === 'long_ball_pct';
             pcts[key] = getPercentile((td as any)[key] || 0, allVals, inverse);
         }
 
-        // Similar teams (euclidean distance on normalized radar values)
-        const similar = teamNames
-            .filter(t => t !== matchKey)
-            .map(t => {
-                const tNorm = RADAR_AXES.map(axis => {
-                    const allVals = teamNames.map(tn => (teams[tn] as any)[axis.key] || 0);
-                    return normalizeValue((teams[t] as any)[axis.key] || 0, allVals, axis.inverse);
-                });
-                const dist = euclideanDistance(normalized, tNorm);
-                const similarity = Math.max(0, Math.round(100 - dist * 0.7));
-                return { name: t, distance: dist, similarity, kpis: teams[t] };
+        // ── Similarity: 20-dimensional euclidean distance across ALL teams ──
+        // Build vectors for all global teams
+        const vectors = new Map<string, number[]>();
+        // Find current team's key in the global pool
+        let currentGlobalKey: string | null = null;
+        for (const gk of globalKeys) {
+            const gName = gk.split('|||')[0];
+            if (gName === matchKey || normalizeTeamName(gName) === normalizeTeamName(matchKey)) {
+                currentGlobalKey = gk;
+            }
+            vectors.set(gk, teamToVector(globalTeams[gk]));
+        }
+        // Fallback: if we didn't find the current team in global, insert it
+        if (!currentGlobalKey) {
+            currentGlobalKey = `${matchKey}|||current`;
+            vectors.set(currentGlobalKey, teamToVector(td));
+        }
+
+        const normVectors = normalizeVectors(vectors);
+        const myVec = normVectors.get(currentGlobalKey) || [];
+
+        const similar = [...normVectors.entries()]
+            .filter(([k]) => k !== currentGlobalKey)
+            .map(([k, vec]) => {
+                const dist = euclideanDistance(myVec, vec);
+                // Scale factor: changed perfectly to 0.55 to make percentages stricter and more varied
+                const similarity = Math.max(0, Math.round(100 - dist * 0.55));
+                const [name, league] = k.split('|||');
+                const teamId = (globalTeams[k] as any)?._id || null;
+                return { name, league: league || '', distance: dist, similarity, globalKey: k, id: teamId, color: getSimilarityColor(similarity) };
             })
-            .sort((a, b) => a.distance - b.distance)
-            .slice(0, 3);
+            .sort((a, b) => a.distance - b.distance);
+
+        // Build allTeams list for the compare dropdown (all global teams)
+        const compareList = globalKeys
+            .filter(k => k !== currentGlobalKey)
+            .sort((a, b) => {
+                const [, la] = a.split('|||');
+                const [, lb] = b.split('|||');
+                if (la !== lb) return la.localeCompare(lb);
+                return a.localeCompare(b);
+            });
 
         return {
             teamData: td,
             leagueAvg: avg,
-            allTeams: teamNames,
+            allTeams: compareList,
             normalizedTeam: normalized,
             normalizedAvg: normalizedA,
             normalizedCompare: normC,
             similarTeams: similar,
+            compareSimilarity: compareTeam ? similar.find(s => s.globalKey === compareTeam) : undefined,
             percentiles: pcts,
             activeTeamKey: matchKey,
         };
-    }, [styleKpis, teamName, compareTeam]);
+    }, [styleKpis, allStyleKpis, teamName, compareTeam, contextMode]);
+
+    const displayedSimilarTeams = useMemo(() => {
+        return similarTeams
+            .filter(sim => selectedLeagues.has(sim.league))
+            .slice(0, 3);
+    }, [similarTeams, selectedLeagues]);
 
     if (!styleKpis || !teamData) {
         return (
@@ -386,6 +630,8 @@ export function TeamPlayingStyle({ team, teamColor, leagueId, styleKpis }: TeamP
     }
 
     const compareTeamColor = '#6366f1';
+    const compareSourceId = compareTeam ? ((allStyleKpis?.teams?.[compareTeam] as any)?._id || (styleKpis?.teams as any)?.[compareTeam]?._id) : null;
+    const compareSource = compareTeam ? (allStyleKpis?.teams?.[compareTeam] || (styleKpis?.teams as any)?.[compareTeam]) : null;
 
     return (
         <div className="space-y-6">
@@ -397,9 +643,33 @@ export function TeamPlayingStyle({ team, teamColor, leagueId, styleKpis }: TeamP
                     <div className="bg-white rounded-3xl p-6 shadow-sm border border-gray-100">
                         <div className="flex justify-between items-center mb-4">
                             <div>
-                                <h3 className="text-sm font-bold text-gray-900">Playing Style Profile</h3>
+                                <div className="flex items-center gap-3">
+                                    <h3 className="text-sm font-bold text-gray-900">Playing Style Profile</h3>
+                                    <div className="flex items-center bg-gray-100 rounded-full p-0.5">
+                                        <button
+                                            onClick={() => setContextMode('global')}
+                                            className={`px-3 py-1 rounded-full text-[10px] font-bold transition-all duration-200 ${
+                                                contextMode === 'global'
+                                                    ? 'bg-white text-gray-900 shadow-sm'
+                                                    : 'text-gray-400 hover:text-gray-600'
+                                            }`}
+                                        >
+                                            🌍 Global
+                                        </button>
+                                        <button
+                                            onClick={() => setContextMode('league')}
+                                            className={`px-3 py-1 rounded-full text-[10px] font-bold transition-all duration-200 ${
+                                                contextMode === 'league'
+                                                    ? 'bg-white text-gray-900 shadow-sm'
+                                                    : 'text-gray-400 hover:text-gray-600'
+                                            }`}
+                                        >
+                                            🏆 League
+                                        </button>
+                                    </div>
+                                </div>
                                 <p className="text-[10px] font-bold text-gray-400 mt-0.5">
-                                    Based on {teamData.matches_analyzed} matches · {styleKpis.season}
+                                    Based on {teamData.matches_analyzed} matches · {styleKpis.season} · {contextMode === 'global' ? 'vs All Leagues' : `vs ${styleKpis.league}`}
                                 </p>
                             </div>
                             <div className="flex items-center gap-4 text-[10px] font-bold">
@@ -409,12 +679,12 @@ export function TeamPlayingStyle({ team, teamColor, leagueId, styleKpis }: TeamP
                                 </div>
                                 <div className="flex items-center gap-1.5">
                                     <span className="w-3 h-0.5 rounded-full bg-gray-400" style={{ borderTop: '1px dashed #9ca3af' }} />
-                                    <span className="text-gray-400">League Avg</span>
+                                    <span className="text-gray-400">{contextMode === 'global' ? 'Global Avg' : 'League Avg'}</span>
                                 </div>
                                 {compareTeam && (
                                     <div className="flex items-center gap-1.5">
                                         <span className="w-3 h-0.5 rounded-full" style={{ backgroundColor: compareTeamColor }} />
-                                        <span className="text-gray-500">{compareTeam}</span>
+                                        <span className="text-gray-500">{compareTeam.split('|||')[0]}</span>
                                     </div>
                                 )}
                             </div>
@@ -431,17 +701,17 @@ export function TeamPlayingStyle({ team, teamColor, leagueId, styleKpis }: TeamP
 
                     {/* KPI Detail Cards */}
                     <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-                        <KpiCard label="PPDA" value={teamData.ppda.toFixed(1)} percentile={percentiles.ppda} teamColor={teamColor} description="Presión alta: valor bajo = más presión" />
-                        <KpiCard label="Field Tilt" value={teamData.field_tilt.toFixed(1)} unit="%" percentile={percentiles.field_tilt} teamColor={teamColor} description="Dominio territorial en último tercio" />
-                        <KpiCard label="xG/Shot" value={teamData.xg_per_shot.toFixed(3)} percentile={percentiles.xg_per_shot} teamColor={teamColor} description="Calidad media de las ocasiones" />
-                        <KpiCard label="xT Total" value={teamData.xt_total.toFixed(1)} percentile={percentiles.xt_total} teamColor={teamColor} description="Amenaza creativa por partido" />
+                        <KpiCard label="PPDA" value={teamData.ppda.toFixed(1)} compareValue={compareSource?.ppda?.toFixed(1)} compareColor={compareTeamColor} compareLogoId={compareSourceId} percentile={percentiles.ppda} teamColor={teamColor} description="Presión alta: valor bajo = más presión" inverse={true} />
+                        <KpiCard label="Field Tilt" value={teamData.field_tilt.toFixed(1)} compareValue={compareSource?.field_tilt?.toFixed(1)} compareColor={compareTeamColor} compareLogoId={compareSourceId} unit="%" percentile={percentiles.field_tilt} teamColor={teamColor} description="Dominio territorial en último tercio" />
+                        <KpiCard label="xG/Shot" value={teamData.xg_per_shot.toFixed(3)} compareValue={compareSource?.xg_per_shot?.toFixed(3)} compareColor={compareTeamColor} compareLogoId={compareSourceId} percentile={percentiles.xg_per_shot} teamColor={teamColor} description="Calidad media de las ocasiones" />
+                        <KpiCard label="xT Total" value={teamData.xt_total.toFixed(1)} compareValue={compareSource?.xt_total?.toFixed(1)} compareColor={compareTeamColor} compareLogoId={compareSourceId} percentile={percentiles.xt_total} teamColor={teamColor} description="Amenaza creativa por partido" />
                     </div>
 
                     <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-                        <KpiCard label="Direct Speed" value={teamData.direct_speed.toFixed(2)} unit="m/s" percentile={percentiles.direct_speed} teamColor={teamColor} description="Velocidad de progresión por secuencia" />
-                        <KpiCard label="Pases/Seq" value={teamData.passes_per_sequence.toFixed(1)} percentile={percentiles.passes_per_sequence} teamColor={teamColor} description="Media de pases antes de perder/rematar" />
-                        <KpiCard label="Prog. Pass" value={teamData.progressive_pass_pct.toFixed(1)} unit="%" percentile={percentiles.progressive_pass_pct} teamColor={teamColor} description="Pases que avanzan ≥25m hacia portería" />
-                        <KpiCard label="Def. Height" value={teamData.defensive_height.toFixed(1)} percentile={percentiles.defensive_height} teamColor={teamColor} description="Altura media de acciones defensivas" />
+                        <KpiCard label="Direct Speed" value={teamData.direct_speed.toFixed(2)} compareValue={compareSource?.direct_speed?.toFixed(2)} compareColor={compareTeamColor} compareLogoId={compareSourceId} unit="m/s" percentile={percentiles.direct_speed} teamColor={teamColor} description="Velocidad de progresión por secuencia" />
+                        <KpiCard label="Pases/Seq" value={teamData.passes_per_sequence.toFixed(1)} compareValue={compareSource?.passes_per_sequence?.toFixed(1)} compareColor={compareTeamColor} compareLogoId={compareSourceId} percentile={percentiles.passes_per_sequence} teamColor={teamColor} description="Media de pases antes de perder/rematar" />
+                        <KpiCard label="Prog. Pass" value={teamData.progressive_pass_pct.toFixed(1)} compareValue={compareSource?.progressive_pass_pct?.toFixed(1)} compareColor={compareTeamColor} compareLogoId={compareSourceId} unit="%" percentile={percentiles.progressive_pass_pct} teamColor={teamColor} description="Pases que avanzan ≥25m hacia portería" />
+                        <KpiCard label="Def. Height" value={teamData.defensive_height.toFixed(1)} compareValue={compareSource?.defensive_height?.toFixed(1)} compareColor={compareTeamColor} compareLogoId={compareSourceId} percentile={percentiles.defensive_height} teamColor={teamColor} description="Altura media de acciones defensivas" />
                     </div>
 
                     {/* Attack Lanes + Deep Completions */}
@@ -449,26 +719,39 @@ export function TeamPlayingStyle({ team, teamColor, leagueId, styleKpis }: TeamP
                         <div className="bg-white rounded-3xl p-6 shadow-sm border border-gray-100">
                             <h3 className="text-sm font-bold text-gray-900 mb-1">Attack Lanes</h3>
                             <p className="text-[10px] font-bold text-gray-400 mb-4">Pases que entran al último tercio por carril</p>
-                            <AttackLanes lanes={teamData.attack_lanes} teamColor={teamColor} />
+                            <AttackLanes lanes={teamData.attack_lanes} teamColor={teamColor} compareLanes={compareSource?.attack_lanes} compareColor={compareTeamColor} />
                         </div>
 
                         <div className="bg-white rounded-3xl p-6 shadow-sm border border-gray-100">
                             <h3 className="text-sm font-bold text-gray-900 mb-1">Deep Completions</h3>
                             <p className="text-[10px] font-bold text-gray-400 mb-4">Vías de entrada al área rival</p>
-                            <div className="space-y-3 mt-4">
+                            <div className="space-y-4 mt-4">
                                 {[
-                                    { label: 'Open Play', value: teamData.deep_completions_open_play_pct, color: teamColor },
-                                    { label: 'Crosses', value: teamData.deep_completions_cross_pct, color: '#f59e0b' },
-                                    { label: 'Set Pieces', value: teamData.deep_completions_set_piece_pct, color: '#8b5cf6' },
+                                    { label: 'Open Play', value: teamData.deep_completions_open_play_pct, color: teamColor, cValue: compareSource?.deep_completions_open_play_pct },
+                                    { label: 'Crosses', value: teamData.deep_completions_cross_pct, color: '#f59e0b', cValue: compareSource?.deep_completions_cross_pct },
+                                    { label: 'Set Pieces', value: teamData.deep_completions_set_piece_pct, color: '#8b5cf6', cValue: compareSource?.deep_completions_set_piece_pct },
                                 ].map(item => (
-                                    <div key={item.label}>
-                                        <div className="flex justify-between mb-1">
-                                            <span className="text-xs font-bold text-gray-700">{item.label}</span>
-                                            <span className="text-xs font-black text-gray-900">{item.value.toFixed(1)}%</span>
+                                    <div key={item.label} className="flex flex-col gap-1.5">
+                                        {/* Main Team */}
+                                        <div className="flex items-center gap-2">
+                                            <span className="text-xs font-bold text-gray-700 w-20 truncate shrink-0">{item.label}</span>
+                                            <div className="h-1.5 flex-1 bg-gray-100 rounded-full overflow-hidden flex items-center">
+                                                <div className="h-full rounded-full transition-all duration-700" style={{ width: `${item.value}%`, backgroundColor: item.color }} />
+                                            </div>
+                                            <span className="text-[10px] font-black text-gray-900 w-8 text-right shrink-0">{item.value.toFixed(1)}%</span>
                                         </div>
-                                        <div className="h-2 w-full bg-gray-100 rounded-full overflow-hidden">
-                                            <div className="h-full rounded-full transition-all duration-700" style={{ width: `${item.value}%`, backgroundColor: item.color }} />
-                                        </div>
+                                        {/* Compare Team */}
+                                        {item.cValue !== undefined && (
+                                            <div className="flex items-center gap-2">
+                                                <div className="w-20 flex items-center gap-1.5 shrink-0 pl-1">
+                                                    {compareSourceId && <img src={`https://images.fotmob.com/image_resources/logo/teamlogo/${compareSourceId}.png`} className="w-3.5 h-3.5 object-contain opacity-60 grayscale hover:grayscale-0 transition-all" alt="" />}
+                                                </div>
+                                                <div className="h-1 flex-1 bg-transparent rounded-full overflow-hidden flex items-center border border-gray-100">
+                                                    <div className="h-full rounded-full transition-all duration-700" style={{ width: `${item.cValue}%`, backgroundColor: compareTeamColor, opacity: 0.8 }} />
+                                                </div>
+                                                <span className="text-[9px] font-bold w-8 text-right shrink-0" style={{ color: compareTeamColor }}>{item.cValue.toFixed(1)}%</span>
+                                            </div>
+                                        )}
                                     </div>
                                 ))}
                             </div>
@@ -480,99 +763,266 @@ export function TeamPlayingStyle({ team, teamColor, leagueId, styleKpis }: TeamP
                 <div className="lg:col-span-4 space-y-6">
 
                     {/* Quick Compare */}
-                    <div className="bg-white rounded-3xl p-6 shadow-sm border border-gray-100">
-                        <h3 className="text-sm font-bold text-gray-900 mb-4">Compare With</h3>
-                        <select
-                            value={compareTeam}
-                            onChange={(e) => setCompareTeam(e.target.value)}
-                            className="w-full px-3 py-2.5 bg-gray-50 border border-gray-200 rounded-xl text-sm font-medium text-gray-700 focus:outline-none focus:ring-2 focus:ring-offset-1 transition-all"
-                            style={{ focusRingColor: teamColor } as any}
-                        >
-                            <option value="">Select a team...</option>
-                            {allTeams.filter(t => t !== activeTeamKey).sort().map(t => (
-                                <option key={t} value={t}>{t}</option>
-                            ))}
-                        </select>
+                    <div className="bg-white rounded-3xl p-6 shadow-sm border border-gray-100" ref={compareDropdownRef}>
+                        <div className="flex justify-between items-center mb-4">
+                            <h3 className="text-sm font-bold text-gray-900">Compare With</h3>
+                            {(compareTeam || compareLeagueFilter) && (
+                                <button 
+                                    onClick={() => { setCompareTeam(''); setCompareLeagueFilter(''); }} 
+                                    className="text-[10px] text-gray-400 hover:text-red-500 font-bold transition-colors"
+                                >
+                                    Clear
+                                </button>
+                            )}
+                        </div>
 
-                        {compareTeam && styleKpis.teams[compareTeam] && (
-                            <motion.div
-                                initial={{ opacity: 0, y: 10 }}
-                                animate={{ opacity: 1, y: 0 }}
-                                className="mt-4 space-y-3"
-                            >
-                                <div className="grid grid-cols-2 gap-3">
-                                    {[
-                                        { label: 'PPDA', key: 'ppda', fmt: (v: number) => v.toFixed(1) },
-                                        { label: 'Field Tilt', key: 'field_tilt', fmt: (v: number) => v.toFixed(1) + '%' },
-                                        { label: 'xG/Shot', key: 'xg_per_shot', fmt: (v: number) => v.toFixed(3) },
-                                        { label: 'xT', key: 'xt_total', fmt: (v: number) => v.toFixed(1) },
-                                    ].map(stat => {
-                                        const myVal = (teamData as any)[stat.key];
-                                        const theirVal = (styleKpis.teams[compareTeam] as any)[stat.key];
-                                        return (
-                                            <div key={stat.key} className="bg-gray-50 rounded-xl p-3">
-                                                <span className="text-[9px] font-bold text-gray-400 uppercase">{stat.label}</span>
-                                                <div className="flex justify-between items-baseline mt-1">
-                                                    <span className="text-sm font-black" style={{ color: teamColor }}>{stat.fmt(myVal)}</span>
-                                                    <span className="text-[10px] font-bold text-gray-400">vs</span>
-                                                    <span className="text-sm font-black" style={{ color: compareTeamColor }}>{stat.fmt(theirVal)}</span>
-                                                </div>
-                                            </div>
-                                        );
-                                    })}
+                        <div className="space-y-3">
+                            {/* League Selection — hidden in league mode (auto-locked) */}
+                            {contextMode !== 'league' && (
+                            <div className="relative">
+                                <button
+                                    onClick={() => { setIsCompareLeagueOpen(!isCompareLeagueOpen); setIsCompareTeamOpen(false); }}
+                                    className="w-full px-3 py-2.5 bg-gray-50 border border-gray-200 rounded-xl text-xs font-semibold text-gray-700 hover:border-gray-300 transition-colors flex items-center justify-between shadow-sm"
+                                >
+                                    <div className="flex items-center gap-2">
+                                        {compareLeagueFilter && getLocalRemoteLeagueLogo(compareLeagueFilter) && (
+                                            <img src={getLocalRemoteLeagueLogo(compareLeagueFilter)!} className="w-4 h-4 object-contain" alt="" />
+                                        )}
+                                        <span className={compareLeagueFilter ? 'text-gray-900' : 'text-gray-400'}>
+                                            {compareLeagueFilter || 'Select League'}
+                                        </span>
+                                    </div>
+                                    <svg className={`w-4 h-4 text-gray-400 transition-transform ${isCompareLeagueOpen ? 'rotate-180' : ''}`} fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+                                    </svg>
+                                </button>
+                                
+                                {isCompareLeagueOpen && (
+                                    <div className="absolute left-0 mt-1 w-full bg-white border border-gray-100 rounded-xl shadow-xl z-50 py-1 max-h-48 overflow-y-auto custom-scrollbar">
+                                        {availableLeagues.map(l => (
+                                            <button 
+                                                key={l}
+                                                onClick={() => { setCompareLeagueFilter(l); setCompareTeam(''); setIsCompareLeagueOpen(false); }}
+                                                className="w-full text-left flex items-center gap-2 px-3 py-2 hover:bg-gray-50 transition-colors"
+                                            >
+                                                {getLocalRemoteLeagueLogo(l) && <img src={getLocalRemoteLeagueLogo(l)!} className="w-4 h-4 object-contain" alt="" />}
+                                                <span className="text-xs font-medium text-gray-700 truncate">{l}</span>
+                                            </button>
+                                        ))}
+                                    </div>
+                                )}
+                            </div>
+                            )}
+
+                            {/* League mode indicator */}
+                            {contextMode === 'league' && (
+                                <div className="flex items-center gap-2 px-3 py-2 bg-indigo-50 border border-indigo-100 rounded-xl">
+                                    {getLocalRemoteLeagueLogo(compareLeagueFilter) && (
+                                        <img src={getLocalRemoteLeagueLogo(compareLeagueFilter)!} className="w-4 h-4 object-contain" alt="" />
+                                    )}
+                                    <span className="text-[10px] font-bold text-indigo-600">
+                                        🔒 Locked to {compareLeagueFilter}
+                                    </span>
                                 </div>
-                            </motion.div>
-                        )}
+                            )}
+
+                            {/* Team Selection */}
+                            <div className="relative">
+                                <button
+                                    onClick={() => { if (compareLeagueFilter) setIsCompareTeamOpen(!isCompareTeamOpen); setIsCompareLeagueOpen(false); }}
+                                    disabled={!compareLeagueFilter}
+                                    className={`w-full px-3 py-2.5 bg-gray-50 border border-gray-200 rounded-xl text-xs font-semibold flex items-center justify-between shadow-sm transition-colors ${!compareLeagueFilter ? 'opacity-50 cursor-not-allowed' : 'hover:border-gray-300 text-gray-700'}`}
+                                >
+                                    <div className="flex items-center gap-2 truncate pr-2">
+                                        {compareTeam && (() => {
+                                            const tId = (allStyleKpis?.teams?.[compareTeam] as any)?._id || (styleKpis?.teams as any)?.[compareTeam]?._id;
+                                            return tId ? <img src={`https://images.fotmob.com/image_resources/logo/teamlogo/${tId}.png`} className="w-4 h-4 object-contain" alt="" /> : null;
+                                        })()}
+                                        <span className={compareTeam ? 'text-gray-900 truncate' : 'text-gray-400 truncate'}>
+                                            {compareTeam ? compareTeam.split('|||')[0] : 'Select Team'}
+                                        </span>
+                                    </div>
+                                    <svg className={`w-4 h-4 text-gray-400 transition-transform ${isCompareTeamOpen ? 'rotate-180' : ''} shrink-0`} fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+                                    </svg>
+                                </button>
+
+                                {isCompareTeamOpen && (
+                                    <div className="absolute left-0 mt-1 w-full bg-white border border-gray-100 rounded-xl shadow-xl z-50 py-1 max-h-48 overflow-y-auto custom-scrollbar">
+                                        {allTeams.filter(t => t.includes(`|||${compareLeagueFilter}`)).map(t => {
+                                            const tName = t.split('|||')[0];
+                                            const tId = (allStyleKpis?.teams?.[t] as any)?._id || (styleKpis?.teams as any)?.[t]?._id || '';
+                                            return (
+                                                <button 
+                                                    key={t}
+                                                    onClick={() => { setCompareTeam(t); setIsCompareTeamOpen(false); }}
+                                                    className="w-full text-left flex items-center gap-2 px-3 py-2 hover:bg-gray-50 transition-colors"
+                                                >
+                                                    {tId && <img src={`https://images.fotmob.com/image_resources/logo/teamlogo/${tId}.png`} className="w-4 h-4 object-contain" alt="" />}
+                                                    <span className="text-xs font-medium text-gray-700 truncate">{tName}</span>
+                                                </button>
+                                            );
+                                        })}
+                                        {allTeams.filter(t => t.includes(`|||${compareLeagueFilter}`)).length === 0 && (
+                                            <div className="px-3 py-2 text-xs text-gray-400">No teams found</div>
+                                        )}
+                                    </div>
+                                )}
+                            </div>
+
+                            {compareSimilarity && (
+                                <div className="mt-3 pt-3 border-t border-gray-50 flex items-center justify-between">
+                                    <span className="text-[10px] font-bold text-gray-400 italic">Similarity Score</span>
+                                    <div 
+                                        className="px-2 py-0.5 rounded-full text-[10px] font-black shadow-sm"
+                                        style={{ backgroundColor: `${compareSimilarity.color}15`, color: compareSimilarity.color, border: `1px solid ${compareSimilarity.color}30` }}
+                                    >
+                                        {compareSimilarity.similarity}% Similar
+                                    </div>
+                                </div>
+                            )}
+                        </div>
                     </div>
 
                     {/* Similar Teams */}
-                    <div className="bg-white rounded-3xl p-6 shadow-sm border border-gray-100">
-                        <h3 className="text-sm font-bold text-gray-900 mb-1">Similar Playing Style</h3>
-                        <p className="text-[10px] font-bold text-gray-400 mb-4">Top 3 teams with closest KPI profile</p>
-
-                        <div className="space-y-4">
-                            {similarTeams.map((sim, idx) => (
-                                <Link href={`/team/${sim.name}?league=${leagueId}&tab=style`} key={sim.name}>
-                                    <div className="flex items-center gap-3 p-3 rounded-xl hover:bg-gray-50 transition-colors cursor-pointer group">
-                                        <div className="flex items-center justify-center w-7 h-7 rounded-full bg-gray-100 text-xs font-black text-gray-500">
-                                            {idx + 1}
-                                        </div>
-                                        <div className="flex-1 min-w-0">
-                                            <span className="text-sm font-bold text-gray-900 group-hover:text-gray-600 transition-colors truncate block">
-                                                {sim.name}
-                                            </span>
-                                        </div>
-                                        <div className="flex items-center gap-2">
-                                            <div className="h-1.5 w-16 bg-gray-100 rounded-full overflow-hidden">
-                                                <div
-                                                    className="h-full rounded-full transition-all duration-700"
-                                                    style={{ width: `${sim.similarity}%`, backgroundColor: teamColor }}
-                                                />
-                                            </div>
-                                            <span className="text-xs font-black text-gray-500">{sim.similarity}%</span>
+                    <div className="bg-white rounded-3xl p-6 shadow-sm border border-gray-100 flex flex-col">
+                        <div className="flex justify-between items-start mb-4">
+                            <div>
+                                <h3 className="text-sm font-bold text-gray-900 mb-1">Similar Playing Style</h3>
+                                <p className="text-[10px] font-bold text-gray-400">Top 3 teams with closest KPI profile</p>
+                            </div>
+                            <div className="relative" ref={dropdownRef}>
+                                <button
+                                    onClick={() => setIsLeagueDropdownOpen(!isLeagueDropdownOpen)}
+                                    className="px-3 py-1 bg-gray-50 border border-gray-200 rounded-lg text-[10px] font-bold text-gray-700 hover:border-gray-300 transition-colors flex items-center gap-1.5 shadow-sm min-w-[120px] justify-between"
+                                >
+                                    <span className="truncate max-w-[90px]">
+                                        {isAllSelected ? "All Leagues" : `${selectedLeagues.size} Leagues`}
+                                    </span>
+                                    <svg className={`w-3 h-3 text-gray-400 transition-transform ${isLeagueDropdownOpen ? 'rotate-180' : ''}`} fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+                                    </svg>
+                                </button>
+                                
+                                {isLeagueDropdownOpen && (
+                                    <div className="absolute right-0 mt-1 w-48 bg-white border border-gray-100 rounded-xl shadow-xl z-50 py-1">
+                                        <label className="flex items-center gap-2 px-3 py-2 hover:bg-gray-50 cursor-pointer">
+                                            <input 
+                                                type="checkbox" 
+                                                checked={isAllSelected}
+                                                onChange={toggleAllLeagues}
+                                                className="w-3 h-3 text-blue-500 rounded border-gray-300 focus:ring-blue-500"
+                                            />
+                                            <span className="text-[10px] font-bold text-gray-900">All Leagues</span>
+                                        </label>
+                                        <div className="h-px bg-gray-100 my-0.5 mx-2"></div>
+                                        <div className="max-h-40 overflow-y-auto custom-scrollbar">
+                                            {availableLeagues.map(l => {
+                                                const lgLogo = getLocalRemoteLeagueLogo(l);
+                                                return (
+                                                    <label key={l} className="flex items-center gap-2 px-3 py-1.5 hover:bg-gray-50 cursor-pointer transition-colors">
+                                                        <input 
+                                                            type="checkbox" 
+                                                            checked={selectedLeagues.has(l)}
+                                                            onChange={() => toggleLeague(l)}
+                                                            className="w-3 h-3 text-blue-500 rounded border-gray-300 focus:ring-blue-500"
+                                                        />
+                                                        {lgLogo && <img src={lgLogo} alt="" className="w-3.5 h-3.5 object-contain" />}
+                                                        <span className="text-[10px] font-medium text-gray-600 truncate">{l}</span>
+                                                    </label>
+                                                );
+                                            })}
                                         </div>
                                     </div>
-                                </Link>
+                                )}
+                            </div>
+                        </div>
+
+                        <div className="space-y-4 max-h-[220px] overflow-y-auto pr-2 custom-scrollbar">
+                            {displayedSimilarTeams.map((sim, idx) => (
+                                <div key={sim.globalKey || sim.name} className="flex items-center gap-3 p-3 rounded-xl hover:bg-gray-50 transition-colors cursor-pointer group">
+                                    <div className="flex items-center justify-center w-7 h-7 rounded-full bg-gray-100 text-xs font-black text-gray-500 shrink-0">
+                                        {idx + 1}
+                                    </div>
+                                    {sim.id && (
+                                        <div className="w-8 h-8 relative shrink-0 flex items-center justify-center bg-white rounded-full shadow-sm border border-gray-100 p-1">
+                                            {/* eslint-disable-next-line @next/next/no-img-element */}
+                                            <img src={`https://images.fotmob.com/image_resources/logo/teamlogo/${sim.id}.png`} alt={sim.name} className="max-w-full max-h-full object-contain" />
+                                        </div>
+                                    )}
+                                    <div className="flex-1 min-w-0">
+                                        <span className="text-sm font-bold text-gray-900 group-hover:text-gray-600 transition-colors truncate block">
+                                            {sim.name}
+                                        </span>
+                                        {sim.league && (
+                                            <span className="text-[10px] font-bold text-gray-400 truncate block">
+                                                {sim.league}
+                                            </span>
+                                        )}
+                                    </div>
+                                    <div className="flex items-center gap-2">
+                                        <div className="h-1.5 w-16 bg-gray-100 rounded-full overflow-hidden">
+                                            <div
+                                                className="h-full rounded-full transition-all duration-700"
+                                                style={{ width: `${sim.similarity}%`, backgroundColor: sim.color }}
+                                            />
+                                        </div>
+                                        <span className="text-xs font-black" style={{ color: sim.color }}>{sim.similarity}%</span>
+                                    </div>
+                                </div>
                             ))}
                         </div>
                     </div>
 
-                    {/* Gegenpressing Box */}
                     <div className="bg-white rounded-3xl p-6 shadow-sm border border-gray-100">
                         <h3 className="text-sm font-bold text-gray-900 mb-1">Gegenpressing</h3>
                         <p className="text-[10px] font-bold text-gray-400 mb-4">Recuperaciones altas y transiciones</p>
                         <div className="flex items-center justify-between">
-                            <div className="text-center">
-                                <div className="text-3xl font-black text-gray-900">{teamData.high_recoveries.toFixed(1)}</div>
-                                <div className="text-[10px] font-bold text-gray-400 mt-1">High Rec./match</div>
+                            <div className="text-center w-full">
+                                <div className="text-3xl font-black text-gray-900 leading-none">
+                                    {teamData.high_recoveries.toFixed(1)}
+                                    <span
+                                        className="text-[10px] font-black px-2 py-0.5 rounded-full text-white ml-2 inline-block align-middle"
+                                        style={{ backgroundColor: percentiles.high_recoveries >= 75 ? '#22c55e' : percentiles.high_recoveries >= 50 ? '#f59e0b' : percentiles.high_recoveries >= 25 ? '#f97316' : '#ef4444' }}
+                                    >
+                                        P{percentiles.high_recoveries}
+                                    </span>
+                                </div>
+                                <div className="text-[10px] font-bold text-gray-400 mt-2 mb-2">High Rec./match</div>
+                                {compareSource && (
+                                    <div className="inline-flex items-center justify-center gap-1.5 bg-gray-50 border border-gray-100 rounded-full px-2.5 py-1">
+                                        {compareSourceId && <img src={`https://images.fotmob.com/image_resources/logo/teamlogo/${compareSourceId}.png`} className="w-3.5 h-3.5 object-contain shrink-0" alt="" />}
+                                        <span className="text-[10px] font-bold" style={{ color: compareTeamColor }}>{compareSource.high_recoveries.toFixed(1)}</span>
+                                        <span className="text-[9px] font-medium" style={{ color: (teamData.high_recoveries - compareSource.high_recoveries) > 0 ? '#22c55e' : '#ef4444' }}>
+                                            {((teamData.high_recoveries - compareSource.high_recoveries) > 0 ? '+' : '')}{(teamData.high_recoveries - compareSource.high_recoveries).toFixed(1)}
+                                        </span>
+                                    </div>
+                                )}
                             </div>
-                            <div className="w-px h-12 bg-gray-100" />
-                            <div className="text-center">
-                                <div className="text-3xl font-black" style={{ color: teamColor }}>{teamData.high_recoveries_to_shot.toFixed(1)}</div>
-                                <div className="text-[10px] font-bold text-gray-400 mt-1">→ Shots within 15s</div>
+                            <div className="w-px h-12 bg-gray-100 shrink-0 mx-2" />
+                            <div className="text-center w-full">
+                                <div className="text-3xl font-black leading-none" style={{ color: teamColor }}>
+                                    {teamData.high_recoveries_to_shot.toFixed(1)}
+                                    <span
+                                        className="text-[10px] font-black px-2 py-0.5 rounded-full text-white ml-2 inline-block align-middle"
+                                        style={{ backgroundColor: percentiles.high_recoveries_to_shot >= 75 ? '#22c55e' : percentiles.high_recoveries_to_shot >= 50 ? '#f59e0b' : percentiles.high_recoveries_to_shot >= 25 ? '#f97316' : '#ef4444' }}
+                                    >
+                                        P{percentiles.high_recoveries_to_shot}
+                                    </span>
+                                </div>
+                                <div className="text-[10px] font-bold text-gray-400 mt-2 mb-2">→ Shots within 15s</div>
+                                {compareSource && (
+                                    <div className="inline-flex items-center justify-center gap-1.5 bg-gray-50 border border-gray-100 rounded-full px-2.5 py-1">
+                                        {compareSourceId && <img src={`https://images.fotmob.com/image_resources/logo/teamlogo/${compareSourceId}.png`} className="w-3.5 h-3.5 object-contain shrink-0" alt="" />}
+                                        <span className="text-[10px] font-bold" style={{ color: compareTeamColor }}>{compareSource.high_recoveries_to_shot.toFixed(1)}</span>
+                                        <span className="text-[9px] font-medium" style={{ color: (teamData.high_recoveries_to_shot - compareSource.high_recoveries_to_shot) > 0 ? '#22c55e' : '#ef4444' }}>
+                                            {((teamData.high_recoveries_to_shot - compareSource.high_recoveries_to_shot) > 0 ? '+' : '')}{(teamData.high_recoveries_to_shot - compareSource.high_recoveries_to_shot).toFixed(1)}
+                                        </span>
+                                    </div>
+                                )}
                             </div>
                         </div>
-                        <div className="mt-3 text-[10px] text-gray-400 leading-relaxed">
+                        <div className="mt-3 text-[10px] text-gray-400 leading-relaxed text-center">
                             {teamData.high_recoveries_to_shot > 2
                                 ? '🔥 Elite pressing team — frequently creates chances from high recoveries'
                                 : teamData.high_recoveries_to_shot > 1
@@ -584,20 +1034,33 @@ export function TeamPlayingStyle({ team, teamColor, leagueId, styleKpis }: TeamP
                     {/* Pass Tendency */}
                     <div className="bg-white rounded-3xl p-6 shadow-sm border border-gray-100">
                         <h3 className="text-sm font-bold text-gray-900 mb-4">Pass Tendency</h3>
-                        <div className="space-y-3">
+                        <div className="space-y-4">
                             {[
-                                { label: 'Lateral / Back', value: teamData.lateral_back_pct, color: '#94a3b8' },
-                                { label: 'Long Balls', value: teamData.long_ball_pct, color: '#f97316' },
-                                { label: 'Progressive', value: teamData.progressive_pass_pct, color: teamColor },
+                                { label: 'Lateral / Back', value: teamData.lateral_back_pct, color: '#94a3b8', cValue: compareSource?.lateral_back_pct },
+                                { label: 'Long Balls', value: teamData.long_ball_pct, color: '#f97316', cValue: compareSource?.long_ball_pct },
+                                { label: 'Progressive', value: teamData.progressive_pass_pct, color: teamColor, cValue: compareSource?.progressive_pass_pct },
                             ].map(item => (
-                                <div key={item.label}>
-                                    <div className="flex justify-between mb-1">
-                                        <span className="text-xs font-bold text-gray-700">{item.label}</span>
-                                        <span className="text-xs font-black text-gray-900">{item.value.toFixed(1)}%</span>
+                                <div key={item.label} className="flex flex-col gap-1.5">
+                                    {/* Main Team */}
+                                    <div className="flex items-center gap-2">
+                                        <span className="text-xs font-bold text-gray-700 w-24 truncate shrink-0">{item.label}</span>
+                                        <div className="h-1.5 flex-1 bg-gray-100 rounded-full overflow-hidden flex items-center">
+                                            <div className="h-full rounded-full transition-all duration-700" style={{ width: `${item.value}%`, backgroundColor: item.color }} />
+                                        </div>
+                                        <span className="text-[10px] font-black text-gray-900 w-8 text-right shrink-0">{item.value.toFixed(1)}%</span>
                                     </div>
-                                    <div className="h-2 w-full bg-gray-100 rounded-full overflow-hidden">
-                                        <div className="h-full rounded-full" style={{ width: `${item.value}%`, backgroundColor: item.color }} />
-                                    </div>
+                                    {/* Compare Team */}
+                                    {item.cValue !== undefined && (
+                                        <div className="flex items-center gap-2">
+                                            <div className="w-24 flex items-center gap-1.5 shrink-0 pl-1">
+                                                {compareSourceId && <img src={`https://images.fotmob.com/image_resources/logo/teamlogo/${compareSourceId}.png`} className="w-3.5 h-3.5 object-contain opacity-60 grayscale hover:grayscale-0 transition-all" alt="" />}
+                                            </div>
+                                            <div className="h-1 flex-1 bg-transparent rounded-full overflow-hidden flex items-center border border-gray-100">
+                                                <div className="h-full rounded-full transition-all duration-700" style={{ width: `${item.cValue}%`, backgroundColor: compareTeamColor, opacity: 0.8 }} />
+                                            </div>
+                                            <span className="text-[9px] font-bold w-8 text-right shrink-0" style={{ color: compareTeamColor }}>{item.cValue.toFixed(1)}%</span>
+                                        </div>
+                                    )}
                                 </div>
                             ))}
                         </div>

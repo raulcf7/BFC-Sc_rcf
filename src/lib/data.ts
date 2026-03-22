@@ -1,5 +1,6 @@
 import fs from 'fs';
 import path from 'path';
+import { normalizeTeamName } from './utils';
 
 const DATA_ROOT = path.join(process.cwd(), 'scripts', 'scraping', 'data');
 
@@ -251,6 +252,85 @@ export async function getTeamStyleKpis(leagueId: string) {
         return null;
     } catch (error) {
         console.error(`Error loading team style KPIs for ${leagueId}:`, error);
+        return null;
+    }
+}
+
+// Reverse mapping from folder name to league ID for display
+const EVENTING_LEAGUE_DISPLAY: Record<string, string> = Object.fromEntries(
+    Object.entries(LEAGUE_EVENTING_MAP).map(([id, folder]) => [folder, id])
+);
+
+export async function getAllTeamStyleKpis() {
+    try {
+        const kpiDir = path.join(DATA_ROOT, 'team_style_kpis');
+        if (!fs.existsSync(kpiDir)) return null;
+
+        const files = fs.readdirSync(kpiDir).filter(f => f.endsWith('.json'));
+
+        // Group by league folder, prefer 2025-2026 over 2024-2025
+        const leagueFiles: Record<string, string> = {};
+        for (const file of files) {
+            // Extract league name: everything before the last _YYYY-YYYY.json
+            const match = file.match(/^(.+)_(20\d{2}-20\d{2})\.json$/);
+            if (!match) continue;
+            const [, leagueFolder, season] = match;
+            if (!leagueFiles[leagueFolder] || season > (leagueFiles[leagueFolder].match(/(\d{4}-\d{4})/)?.[1] || '')) {
+                leagueFiles[leagueFolder] = file;
+            }
+        }
+
+        // Load all API teams to get IDs
+        const allTeamsData = await getAllTeams();
+        const REVERSE_LEAGUE_MAP = Object.fromEntries(Object.entries(LEAGUE_EVENTING_MAP).map(([k, v]) => [v, k]));
+
+        // Merge all teams from all leagues
+        const allTeams: Record<string, any> = {};
+        for (const [leagueFolder, fileName] of Object.entries(leagueFiles)) {
+            const filePath = path.join(kpiDir, fileName);
+            const data = JSON.parse(fs.readFileSync(filePath, 'utf-8'));
+            const leagueDisplayName = leagueFolder.replace(/_/g, ' ');
+
+            const leagueId = REVERSE_LEAGUE_MAP[leagueFolder];
+            const leagueTeamsApi = leagueId ? (allTeamsData[leagueId] || []) : [];
+            const normalizedApiKeys = leagueTeamsApi.map((t: any) => ({ key: t.id, norm: normalizeTeamName(t.name) }));
+
+            if (data.teams) {
+                for (const [teamName, kpis] of Object.entries(data.teams)) {
+                    // Try to map to the API ID
+                    const targetNorm = normalizeTeamName(teamName);
+                    let matchedId = null;
+                    
+                    const exactNorm = normalizedApiKeys.find((k: any) => k.norm === targetNorm);
+                    if (exactNorm) {
+                        matchedId = exactNorm.key;
+                    } else {
+                        const startsWithKey = normalizedApiKeys.find((k: any) => 
+                            (k.norm.length >= 2 && targetNorm.startsWith(k.norm)) || 
+                            (targetNorm.length >= 2 && k.norm.startsWith(targetNorm))
+                        );
+                        if (startsWithKey) {
+                            matchedId = startsWithKey.key;
+                        } else {
+                            const containedKeys = normalizedApiKeys.filter((k: any) => 
+                                (k.norm.length > 3 && targetNorm.includes(k.norm)) || 
+                                (targetNorm.length > 3 && k.norm.includes(targetNorm))
+                            );
+                            if (containedKeys.length === 1) {
+                                matchedId = containedKeys[0].key;
+                            }
+                        }
+                    }
+
+                    const key = `${teamName}|||${leagueDisplayName}`;
+                    allTeams[key] = { ...(kpis as any), _league: leagueDisplayName, _id: matchedId };
+                }
+            }
+        }
+
+        return { teams: allTeams };
+    } catch (error) {
+        console.error('Error loading all team style KPIs:', error);
         return null;
     }
 }

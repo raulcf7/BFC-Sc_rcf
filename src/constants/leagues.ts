@@ -7,7 +7,7 @@ export const LEAGUES: League[] = [
     { id: 'fra-1', name: 'Ligue 1', fotmobId: 53, country: 'Francia', flag: '🇫🇷', flagUrl: '/assets/images/countries/fra.png', logo: '/assets/images/leagues/fra-1.png' },
     { id: 'fra-2', name: 'Ligue 2', fotmobId: 110, country: 'Francia', flag: '🇫🇷', flagUrl: '/assets/images/countries/fra.png', logo: '/assets/images/leagues/fra-2.png' },
     { id: 'ger-1', name: 'Bundesliga', fotmobId: 54, country: 'Alemania', flag: '🇩🇪', flagUrl: '/assets/images/countries/ger.png', logo: '/assets/images/leagues/ger-1.png' },
-    { id: 'ger-2', name: '2. Bundesliga', fotmobId: 146, country: 'Alemania', flag: '🇩🇪', flagUrl: '/assets/images/countries/ger.png', logo: '/assets/images/leagues/ger-2.png' },
+    { id: 'ger-2', name: '2 Bundesliga', fotmobId: 146, country: 'Alemania', flag: '🇩🇪', flagUrl: '/assets/images/countries/ger.png', logo: '/assets/images/leagues/ger-2.png' },
     { id: 'ita-1', name: 'Serie A', fotmobId: 55, country: 'Italia', flag: '🇮🇹', flagUrl: '/assets/images/countries/ita.png', logo: '/assets/images/leagues/ita-1.png' },
     { id: 'por-1', name: 'Primeira Liga', fotmobId: 61, country: 'Portugal', flag: '🇵🇹', flagUrl: '/assets/images/countries/por.png', logo: '/assets/images/leagues/por-1.png' },
     { id: 'bel-1', name: 'Jupiler Pro League', fotmobId: 40, country: 'Bélgica', flag: '🇧🇪', flagUrl: '/assets/images/countries/bel.png', logo: '/assets/images/leagues/bel-1.png' },
