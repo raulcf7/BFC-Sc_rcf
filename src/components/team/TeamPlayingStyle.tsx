@@ -341,7 +341,7 @@ function AttackLanes({ lanes, teamColor, compareLanes, compareColor }: { lanes: 
 
 // ─── KPI Card ────────────────────────────────────────────────────────
 
-function KpiCard({ label, value, unit, percentile, teamColor, description, compareValue, compareColor, compareLogoId, inverse, deltaPrecision = 1 }: {
+function KpiCard({ label, value, unit, percentile, teamColor, description, compareValue, compareColor, compareLogoId, inverse }: {
     label: string;
     value: string | number;
     unit?: string;
@@ -352,13 +352,12 @@ function KpiCard({ label, value, unit, percentile, teamColor, description, compa
     compareColor?: string;
     compareLogoId?: string;
     inverse?: boolean;
-    deltaPrecision?: number;
 }) {
     // Delta computation
     const cValF = parseFloat(String(compareValue));
     const valF = parseFloat(String(value));
     const diff = !isNaN(cValF) && !isNaN(valF) ? valF - cValF : 0;
-    const deltaStr = diff > 0 ? `+${diff.toFixed(deltaPrecision)}` : diff.toFixed(deltaPrecision);
+    const deltaStr = diff > 0 ? `+${diff.toFixed(1)}` : diff.toFixed(1);
     
     // Aesthetic badging color: Green for better, Red for worse, Grey for tiny gaps
     const deltaColor = Math.abs(diff) < 0.1 ? '#9ca3af' : (diff > 0 ? (inverse ? '#ef4444' : '#22c55e') : (inverse ? '#22c55e' : '#ef4444'));
@@ -704,12 +703,12 @@ export function TeamPlayingStyle({ team, teamColor, leagueId, styleKpis, allStyl
                     <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                         <KpiCard label="PPDA" value={teamData.ppda.toFixed(1)} compareValue={compareSource?.ppda?.toFixed(1)} compareColor={compareTeamColor} compareLogoId={compareSourceId} percentile={percentiles.ppda} teamColor={teamColor} description="Presión alta: valor bajo = más presión" inverse={true} />
                         <KpiCard label="Field Tilt" value={teamData.field_tilt.toFixed(1)} compareValue={compareSource?.field_tilt?.toFixed(1)} compareColor={compareTeamColor} compareLogoId={compareSourceId} unit="%" percentile={percentiles.field_tilt} teamColor={teamColor} description="Dominio territorial en último tercio" />
-                        <KpiCard label="xG/Shot" value={teamData.xg_per_shot.toFixed(3)} compareValue={compareSource?.xg_per_shot?.toFixed(3)} compareColor={compareTeamColor} compareLogoId={compareSourceId} percentile={percentiles.xg_per_shot} teamColor={teamColor} description="Calidad media de las ocasiones" deltaPrecision={3} />
+                        <KpiCard label="xG/Shot" value={teamData.xg_per_shot.toFixed(3)} compareValue={compareSource?.xg_per_shot?.toFixed(3)} compareColor={compareTeamColor} compareLogoId={compareSourceId} percentile={percentiles.xg_per_shot} teamColor={teamColor} description="Calidad media de las ocasiones" />
                         <KpiCard label="xT Total" value={teamData.xt_total.toFixed(1)} compareValue={compareSource?.xt_total?.toFixed(1)} compareColor={compareTeamColor} compareLogoId={compareSourceId} percentile={percentiles.xt_total} teamColor={teamColor} description="Amenaza creativa por partido" />
                     </div>
 
                     <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-                        <KpiCard label="Direct Speed" value={teamData.direct_speed.toFixed(2)} compareValue={compareSource?.direct_speed?.toFixed(2)} compareColor={compareTeamColor} compareLogoId={compareSourceId} unit="m/s" percentile={percentiles.direct_speed} teamColor={teamColor} description="Velocidad de progresión por secuencia" deltaPrecision={2} />
+                        <KpiCard label="Direct Speed" value={teamData.direct_speed.toFixed(2)} compareValue={compareSource?.direct_speed?.toFixed(2)} compareColor={compareTeamColor} compareLogoId={compareSourceId} unit="m/s" percentile={percentiles.direct_speed} teamColor={teamColor} description="Velocidad de progresión por secuencia" />
                         <KpiCard label="Pases/Seq" value={teamData.passes_per_sequence.toFixed(1)} compareValue={compareSource?.passes_per_sequence?.toFixed(1)} compareColor={compareTeamColor} compareLogoId={compareSourceId} percentile={percentiles.passes_per_sequence} teamColor={teamColor} description="Media de pases antes de perder/rematar" />
                         <KpiCard label="Prog. Pass" value={teamData.progressive_pass_pct.toFixed(1)} compareValue={compareSource?.progressive_pass_pct?.toFixed(1)} compareColor={compareTeamColor} compareLogoId={compareSourceId} unit="%" percentile={percentiles.progressive_pass_pct} teamColor={teamColor} description="Pases que avanzan ≥25m hacia portería" />
                         <KpiCard label="Def. Height" value={teamData.defensive_height.toFixed(1)} compareValue={compareSource?.defensive_height?.toFixed(1)} compareColor={compareTeamColor} compareLogoId={compareSourceId} percentile={percentiles.defensive_height} teamColor={teamColor} description="Altura media de acciones defensivas" />
