@@ -1,32 +1,24 @@
 import { LEAGUES } from "@/constants/leagues";
-import { getLeagueStandings, getLeaguePlayers, getLeagueTOTW, getLeagueTOTWRounds } from "@/lib/data";
-import { Users, Calendar } from "lucide-react";
+import { getLeagueStandings, getLeagueTOTW, getLeagueTOTWRounds } from "@/lib/data";
+import { resolveLeagueId } from "@/lib/entities";
 import { TeamOfTheWeek } from "@/components/TeamOfTheWeek";
 import LeagueContent from "@/components/LeagueContent";
 
-interface PageProps {
-    params: Promise<{ id: string }>;
-}
-
 export default async function LeagueDetailPage({ params }: { params: Promise<{ id: string }> }) {
     const { id } = await params;
+    const leagueId = resolveLeagueId(id) || id;
 
-    const league = LEAGUES.find(l => l.id === id);
-    const leagueData = await getLeagueStandings(id);
-    const totw = await getLeagueTOTW(id);
-    const totwRounds = await getLeagueTOTWRounds(id);
-    const players = await getLeaguePlayers(id);
-
+    const league = LEAGUES.find(l => l.id === leagueId);
+    const leagueData = await getLeagueStandings(leagueId);
+    const totw = await getLeagueTOTW(leagueId);
+    const totwRounds = await getLeagueTOTWRounds(leagueId);
     if (!leagueData) {
         return <div className="p-8 text-center text-red-500 font-bold">League not found</div>;
     }
 
-    const { name: leagueName, table: standings, teamForm, nextOpponent } = leagueData;
+    const { table: standings, teamForm, nextOpponent } = leagueData;
 
     if (!league) return <div className="p-20 text-center font-bold text-2xl">League not found</div>;
-
-    const table = standings || [];
-
     return (
         <div className="space-y-8 animate-in fade-in duration-700">
             {/* League Header */}
@@ -57,7 +49,7 @@ export default async function LeagueDetailPage({ params }: { params: Promise<{ i
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
                 <div className="lg:col-span-8 space-y-6">
                     <LeagueContent
-                        leagueId={id}
+                        leagueId={leagueId}
                         leagueName={league.name}
                         standings={standings}
                         teamForm={teamForm}
@@ -66,22 +58,8 @@ export default async function LeagueDetailPage({ params }: { params: Promise<{ i
                 </div>
 
                 <div className="lg:col-span-4 space-y-8">
-                    {totw && <TeamOfTheWeek initialData={totw} rounds={totwRounds} leagueId={id} />}
+                    {totw && <TeamOfTheWeek initialData={totw} rounds={totwRounds} leagueId={leagueId} />}
                 </div>
-            </div>
-        </div>
-    );
-}
-
-function StatCard({ icon: Icon, label, value, color, bg }: any) {
-    return (
-        <div className="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm flex items-center gap-6 group hover:shadow-lg transition-all border-b-4 hover:border-brentford-yellow active:scale-95">
-            <div className={`${bg} ${color} p-4 rounded-2xl group-hover:rotate-6 transition-transform`}>
-                <Icon size={28} />
-            </div>
-            <div>
-                <p className="text-xs font-bold text-gray-400 uppercase tracking-[0.2em] mb-1">{label}</p>
-                <p className="text-2xl font-black text-gray-900 tracking-tight">{value}</p>
             </div>
         </div>
     );

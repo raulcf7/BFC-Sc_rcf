@@ -10,6 +10,9 @@ import subprocess
 from datetime import datetime
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+SCRIPTS_ROOT = os.path.dirname(SCRIPT_DIR)
+PROJECT_ROOT = os.path.dirname(SCRIPTS_ROOT)
+ANALYSIS_DIR = os.path.join(SCRIPTS_ROOT, "analysis")
 CONFIG_PATH = os.path.join(SCRIPT_DIR, "scoresway_config.json")
 LOG_PATH = os.path.join(SCRIPT_DIR, "data", "pipeline_log.txt")
 
@@ -24,25 +27,29 @@ def log(msg):
         f.write(line + "\n")
 
 
-def run_script(script_name, args=None):
+def run_python_script(script_path, args=None, cwd=None):
     """Run a Python script and return success status."""
-    cmd = [sys.executable, os.path.join(SCRIPT_DIR, script_name)]
+    cmd = [sys.executable, script_path]
     if args:
         cmd.extend(args)
 
     log(f"Running: {' '.join(cmd)}")
 
     try:
-        result = subprocess.run(cmd, capture_output=False, text=True, cwd=SCRIPT_DIR)
+        result = subprocess.run(cmd, capture_output=False, text=True, cwd=cwd or SCRIPT_DIR)
         if result.returncode == 0:
-            log(f"✓ {script_name} completed successfully")
+            log(f"✓ {os.path.basename(script_path)} completed successfully")
             return True
         else:
-            log(f"✗ {script_name} failed with exit code {result.returncode}")
+            log(f"✗ {os.path.basename(script_path)} failed with exit code {result.returncode}")
             return False
     except Exception as e:
-        log(f"✗ Error running {script_name}: {e}")
+        log(f"✗ Error running {os.path.basename(script_path)}: {e}")
         return False
+
+
+def run_script(script_name, args=None):
+    return run_python_script(os.path.join(SCRIPT_DIR, script_name), args=args, cwd=SCRIPT_DIR)
 
 
 def load_config():
@@ -136,6 +143,19 @@ def main():
     success = run_script("fetch_eventing_data.py", extra_args)
     if not success:
         log("Warning: Eventing data fetch had issues")
+
+    # STEP 4: Rebuild the entity dictionary
+    log("\n" + "=" * 60)
+    log("STEP 4: Rebuilding Master Entity Dictionary")
+    log("=" * 60)
+
+    success = run_python_script(
+        os.path.join(ANALYSIS_DIR, "entity_resolution.py"),
+        args=extra_args,
+        cwd=PROJECT_ROOT,
+    )
+    if not success:
+        log("Warning: Entity resolution build had issues")
 
     # Summary
     log("\n" + "=" * 60)

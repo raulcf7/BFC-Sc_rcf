@@ -1,4 +1,5 @@
 import { getTeamDetails, getAllTeams, getLeagueStats, getTeamStyleKpis, getAllTeamStyleKpis } from "@/lib/data";
+import { resolveLeagueId } from "@/lib/entities";
 import { TeamContent } from "@/components/team/TeamContent";
 import Link from "next/link";
 
@@ -10,21 +11,21 @@ interface PageProps {
 export default async function TeamDetailPage({ params, searchParams }: PageProps) {
     const { id } = await params;
     const sParams = await searchParams;
-    let leagueId = sParams.league;
-    let teamData = null;
+    let leagueId = sParams.league ? (resolveLeagueId(sParams.league) || sParams.league) : undefined;
+    let teamData = await getTeamDetails(id, leagueId);
 
-    // First attempt: try to load with provided leagueId
-    if (leagueId) {
-        teamData = await getTeamDetails(id, leagueId);
-    }
-
-    // Fallback: If no leagueId provided OR data not found (wrong leagueId), search in all_teams.json
     if (!teamData) {
         const allTeams = await getAllTeams();
         let foundLeagueId = null;
 
         for (const [lId, teams] of Object.entries(allTeams)) {
-            if (Array.isArray(teams) && teams.some((t: any) => t.id.toString() === id)) {
+            if (
+                Array.isArray(teams) &&
+                teams.some((team) => {
+                    const candidate = team as { id?: string | number; _entity_uid?: string | null };
+                    return candidate.id?.toString() === id || candidate._entity_uid === id;
+                })
+            ) {
                 foundLeagueId = lId;
                 break;
             }
@@ -36,12 +37,11 @@ export default async function TeamDetailPage({ params, searchParams }: PageProps
         }
     }
 
-    // Default fallback for safety (though likely won't work if search failed)
-    leagueId = leagueId || "eng-1";
+    const resolvedLeagueId = String(teamData?._league_id || leagueId || "eng-1");
 
     const [leagueStats, styleKpis, allStyleKpis] = await Promise.all([
-        getLeagueStats(leagueId),
-        getTeamStyleKpis(leagueId),
+        getLeagueStats(resolvedLeagueId),
+        getTeamStyleKpis(resolvedLeagueId),
         getAllTeamStyleKpis(),
     ]);
     const teamColorMapping = leagueStats?.teamColorMapping || {};
@@ -58,7 +58,7 @@ export default async function TeamDetailPage({ params, searchParams }: PageProps
 
     return (
         <div className="animate-in fade-in duration-700">
-            <TeamContent teamData={teamData} leagueId={leagueId} teamColorMapping={teamColorMapping} styleKpis={styleKpis} allStyleKpis={allStyleKpis} />
+            <TeamContent teamData={teamData} leagueId={resolvedLeagueId} teamColorMapping={teamColorMapping} styleKpis={styleKpis} allStyleKpis={allStyleKpis} />
         </div>
     );
 }

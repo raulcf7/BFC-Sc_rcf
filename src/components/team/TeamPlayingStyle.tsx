@@ -1,5 +1,8 @@
 'use client';
 
+/* eslint-disable @typescript-eslint/no-explicit-any */
+/* eslint-disable react-hooks/set-state-in-effect */
+
 import { useState, useMemo, useRef, useEffect } from "react";
 import { motion } from "framer-motion";
 import { normalizeTeamName } from '@/lib/utils';
@@ -26,14 +29,40 @@ interface TeamKpis {
     deep_completions_set_piece_pct: number;
 }
 
+interface TeamKpiMetadata {
+    entity_uid?: string;
+    team_uid?: string;
+    league_uid?: string | null;
+    league_id?: string | null;
+    league_name?: string;
+    team_id?: number | null;
+    team_name?: string;
+    display_name?: string;
+    canonical_name?: string;
+    provider_team_name?: string;
+    provider_name?: string;
+    _league?: string;
+    _id?: number | null;
+    _entity_uid?: string | null;
+}
+
+type TeamKpiEntry = TeamKpis & TeamKpiMetadata;
+
 interface StyleKpisData {
     league: string;
     season: string;
-    teams: Record<string, TeamKpis>;
+    league_uid?: string | null;
+    league_id?: string | null;
+    league_name?: string;
+    entity_dictionary_ready?: boolean;
+    entity_resolution_mode?: 'dictionary' | 'fallback';
+    teams: Record<string, TeamKpiEntry>;
 }
 
 interface AllStyleKpisData {
-    teams: Record<string, TeamKpis & { _league: string }>;
+    entity_dictionary_ready?: boolean;
+    entity_resolution_mode?: 'dictionary' | 'fallback';
+    teams: Record<string, TeamKpiEntry>;
 }
 
 interface TeamPlayingStyleProps {
@@ -75,15 +104,15 @@ function findMatchingTeamKey(targetName: string, availableKeys: string[]): strin
     const normalizedKeys = availableKeys.map(k => ({ key: k, norm: normalizeTeamName(k) }));
 
     // 3. Exact normalized match (e.g. "Atletico Madrid" === "Atlético de Madrid")
-    const exactNorm = normalizedKeys.find(k => k.norm === targetNorm);
-    if (exactNorm) return exactNorm.key;
+    const exactNorm = normalizedKeys.filter(k => k.norm === targetNorm);
+    if (exactNorm.length === 1) return exactNorm[0].key;
     
     // 4. Starts With match (e.g. "PAOK Thessaloniki" starts with "PAOK", "PSV Eindhoven" starts with "PSV")
-    const startsWithKey = normalizedKeys.find(k => 
+    const startsWithKey = normalizedKeys.filter(k => 
         (k.norm.length >= 2 && targetNorm.startsWith(k.norm)) || 
         (targetNorm.length >= 2 && k.norm.startsWith(targetNorm))
     );
-    if (startsWithKey) return startsWithKey.key;
+    if (startsWithKey.length === 1) return startsWithKey[0].key;
 
     // 5. Contained match (Fallback) - Only use if it yields a unique match to avoid "Madrid" matching both Real and Atletico
     const containedKeys = normalizedKeys.filter(k => 
@@ -147,6 +176,66 @@ function teamToVector(kpis: any): number[] {
     const scalars = ALL_KPI_KEYS.map(k => (kpis as any)[k] || 0);
     const lanes = LANE_KEYS.map(k => kpis?.attack_lanes?.[k] || 0);
     return [...scalars, ...lanes];
+}
+
+function getEntryDisplayName(key: string, entry: TeamKpiEntry): string {
+    return entry.display_name || entry.team_name || entry.provider_team_name || key.split('|||')[0] || key;
+}
+
+function getEntryLeagueName(entry: TeamKpiEntry, fallback = ''): string {
+    return entry._league || entry.league_name || fallback;
+}
+
+function getEntryId(entry: TeamKpiEntry): number | null {
+    return entry._id ?? entry.team_id ?? null;
+}
+
+function getEntryEntityUid(key: string, entry: TeamKpiEntry): string {
+    return entry._entity_uid || entry.entity_uid || key;
+}
+
+function toLegacyLeaguePayload(styleKpis: StyleKpisData | null): StyleKpisData | null {
+    if (!styleKpis?.teams) return styleKpis;
+
+    const fallbackLeagueName = styleKpis.league_name || styleKpis.league;
+    const teams = Object.entries(styleKpis.teams).reduce<Record<string, TeamKpiEntry>>((accumulator, [key, entry]) => {
+        const displayName = getEntryDisplayName(key, entry);
+        accumulator[displayName] = {
+            ...entry,
+            _league: getEntryLeagueName(entry, fallbackLeagueName),
+            _id: getEntryId(entry),
+            _entity_uid: getEntryEntityUid(key, entry),
+        };
+        return accumulator;
+    }, {});
+
+    return {
+        ...styleKpis,
+        league: fallbackLeagueName,
+        teams,
+    };
+}
+
+function toLegacyGlobalPayload(allStyleKpis?: AllStyleKpisData | null): AllStyleKpisData | null {
+    if (!allStyleKpis?.teams) return allStyleKpis || null;
+
+    const teams = Object.entries(allStyleKpis.teams).reduce<Record<string, TeamKpiEntry>>((accumulator, [key, entry]) => {
+        const displayName = getEntryDisplayName(key, entry);
+        const leagueName = getEntryLeagueName(entry);
+        const entityUid = getEntryEntityUid(key, entry);
+        const candidateKey = `${displayName}|||${leagueName}`;
+        const storageKey = accumulator[candidateKey] ? `${candidateKey}|||${entityUid}` : candidateKey;
+
+        accumulator[storageKey] = {
+            ...entry,
+            _league: leagueName,
+            _id: getEntryId(entry),
+            _entity_uid: entityUid,
+        };
+        return accumulator;
+    }, {});
+
+    return { teams };
 }
 
 function normalizeVectors(vectors: Map<string, number[]>): Map<string, number[]> {
@@ -403,6 +492,8 @@ function KpiCard({ label, value, unit, percentile, teamColor, description, compa
 // ─── Main Component ──────────────────────────────────────────────────
 
 export function TeamPlayingStyle({ team, teamColor, leagueId, styleKpis, allStyleKpis }: TeamPlayingStyleProps) {
+    const legacyStyleKpis = useMemo(() => toLegacyLeaguePayload(styleKpis), [styleKpis]);
+    const legacyAllStyleKpis = useMemo(() => toLegacyGlobalPayload(allStyleKpis), [allStyleKpis]);
     const [compareTeam, setCompareTeam] = useState<string>('');
     const [isLeagueDropdownOpen, setIsLeagueDropdownOpen] = useState(false);
     const dropdownRef = useRef<HTMLDivElement>(null);
@@ -414,18 +505,18 @@ export function TeamPlayingStyle({ team, teamColor, leagueId, styleKpis, allStyl
     const compareDropdownRef = useRef<HTMLDivElement>(null);
 
     const availableLeagues = useMemo(() => {
-        if (!allStyleKpis?.teams) return [];
+        if (!legacyAllStyleKpis?.teams) return [];
         const leagues = new Set<string>();
-        Object.values(allStyleKpis.teams).forEach((t: any) => {
+        Object.values(legacyAllStyleKpis.teams).forEach((t: any) => {
             if (t._league) leagues.add(t._league);
         });
         return Array.from(leagues).sort();
-    }, [allStyleKpis]);
+    }, [legacyAllStyleKpis]);
 
     const [selectedLeagues, setSelectedLeagues] = useState<Set<string>>(() => {
-        if (!allStyleKpis?.teams) return new Set();
+        if (!legacyAllStyleKpis?.teams) return new Set();
         const leagues = new Set<string>();
-        Object.values(allStyleKpis.teams).forEach((t: any) => {
+        Object.values(legacyAllStyleKpis.teams).forEach((t: any) => {
             if (t._league) leagues.add(t._league);
         });
         return leagues;
@@ -452,11 +543,11 @@ export function TeamPlayingStyle({ team, teamColor, leagueId, styleKpis, allStyl
 
     // Auto-lock compare to own league when switching to league mode
     useEffect(() => {
-        if (contextMode === 'league' && styleKpis?.league) {
+        if (contextMode === 'league' && legacyStyleKpis?.league) {
             const normalize = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
-            const targetNorm = normalize(styleKpis.league);
+            const targetNorm = normalize(legacyStyleKpis.league);
             const match = availableLeagues.find(l => normalize(l) === targetNorm);
-            setCompareLeagueFilter(match || styleKpis.league);
+            setCompareLeagueFilter(match || legacyStyleKpis.league);
             // Only clear compare team if it belongs to a different league
             const current = compareTeamRef.current;
             if (current) {
@@ -466,7 +557,7 @@ export function TeamPlayingStyle({ team, teamColor, leagueId, styleKpis, allStyl
                 }
             }
         }
-    }, [contextMode, styleKpis?.league, availableLeagues]);
+    }, [contextMode, legacyStyleKpis?.league, availableLeagues]);
 
     const isAllSelected = availableLeagues.length > 0 && selectedLeagues.size === availableLeagues.length;
 
@@ -488,22 +579,26 @@ export function TeamPlayingStyle({ team, teamColor, leagueId, styleKpis, allStyl
         setSelectedLeagues(next);
     };
 
-    const teamName = team.details.name;
+    const teamName = team?.details?.name || team?.name || '';
+    const activeTeamUid = team?.details?.entity_uid || team?._entity_uid || null;
 
     // Compute all derived data — population scoped by contextMode
     const { teamData, leagueAvg, allTeams, normalizedTeam, normalizedAvg, normalizedCompare, similarTeams, compareSimilarity, percentiles, activeTeamKey } = useMemo(() => {
         // We need the current league data for the team's own stats
-        if (!styleKpis?.teams) return { teamData: null, leagueAvg: null, allTeams: [], normalizedTeam: [], normalizedAvg: [], normalizedCompare: undefined, similarTeams: [], compareSimilarity: undefined, percentiles: {} as any, activeTeamKey: null };
+        if (!legacyStyleKpis?.teams) return { teamData: null, leagueAvg: null, allTeams: [], normalizedTeam: [], normalizedAvg: [], normalizedCompare: undefined, similarTeams: [], compareSimilarity: undefined, percentiles: {} as any, activeTeamKey: null };
 
-        const leagueTeams = styleKpis.teams;
+        const leagueTeams = legacyStyleKpis.teams;
         const leagueTeamNames = Object.keys(leagueTeams);
-        const matchKey = findMatchingTeamKey(teamName, leagueTeamNames);
+        const entityMatchKey = activeTeamUid
+            ? leagueTeamNames.find((key) => (leagueTeams[key] as any)?._entity_uid === activeTeamUid) || null
+            : null;
+        const matchKey = entityMatchKey || findMatchingTeamKey(teamName, leagueTeamNames);
         if (!matchKey) return { teamData: null, leagueAvg: null, allTeams: [], normalizedTeam: [], normalizedAvg: [], normalizedCompare: undefined, similarTeams: [], compareSimilarity: undefined, percentiles: {} as any, activeTeamKey: null };
 
         const td = leagueTeams[matchKey];
 
         // Build global pool: use allStyleKpis if available, otherwise fallback to league-only
-        const globalTeams = allStyleKpis?.teams || {};
+        const globalTeams = legacyAllStyleKpis?.teams || {};
         const globalKeys = Object.keys(globalTeams);
 
         // ── Context-aware population: scope by contextMode ──
@@ -560,11 +655,16 @@ export function TeamPlayingStyle({ team, teamColor, leagueId, styleKpis, allStyl
         // Find current team's key in the global pool
         let currentGlobalKey: string | null = null;
         for (const gk of globalKeys) {
+            const globalEntry = globalTeams[gk] as any;
             const gName = gk.split('|||')[0];
-            if (gName === matchKey || normalizeTeamName(gName) === normalizeTeamName(matchKey)) {
+            if (
+                (activeTeamUid && globalEntry?._entity_uid === activeTeamUid) ||
+                gName === matchKey ||
+                normalizeTeamName(gName) === normalizeTeamName(matchKey)
+            ) {
                 currentGlobalKey = gk;
             }
-            vectors.set(gk, teamToVector(globalTeams[gk]));
+            vectors.set(gk, teamToVector(globalEntry));
         }
         // Fallback: if we didn't find the current team in global, insert it
         if (!currentGlobalKey) {
@@ -609,7 +709,7 @@ export function TeamPlayingStyle({ team, teamColor, leagueId, styleKpis, allStyl
             percentiles: pcts,
             activeTeamKey: matchKey,
         };
-    }, [styleKpis, allStyleKpis, teamName, compareTeam, contextMode]);
+    }, [legacyStyleKpis, legacyAllStyleKpis, teamName, compareTeam, contextMode, activeTeamUid]);
 
     const displayedSimilarTeams = useMemo(() => {
         return similarTeams
@@ -617,7 +717,7 @@ export function TeamPlayingStyle({ team, teamColor, leagueId, styleKpis, allStyl
             .slice(0, 3);
     }, [similarTeams, selectedLeagues]);
 
-    if (!styleKpis || !teamData) {
+    if (!legacyStyleKpis || !teamData) {
         return (
             <div className="flex flex-col items-center justify-center py-16 text-center">
                 <div className="w-16 h-16 bg-gray-50 rounded-full flex items-center justify-center mb-4">
@@ -630,11 +730,20 @@ export function TeamPlayingStyle({ team, teamColor, leagueId, styleKpis, allStyl
     }
 
     const compareTeamColor = '#6366f1';
-    const compareSourceId = compareTeam ? ((allStyleKpis?.teams?.[compareTeam] as any)?._id || (styleKpis?.teams as any)?.[compareTeam]?._id) : null;
-    const compareSource = compareTeam ? (allStyleKpis?.teams?.[compareTeam] || (styleKpis?.teams as any)?.[compareTeam]) : null;
+    const compareSourceId = compareTeam ? ((legacyAllStyleKpis?.teams?.[compareTeam] as any)?._id || (legacyStyleKpis?.teams as any)?.[compareTeam]?._id) : null;
+    const compareSource = compareTeam ? (legacyAllStyleKpis?.teams?.[compareTeam] || (legacyStyleKpis?.teams as any)?.[compareTeam]) : null;
 
     return (
         <div className="space-y-6">
+            {legacyStyleKpis?.entity_dictionary_ready === false && (
+                <div className="bg-amber-50 border border-amber-200 rounded-2xl px-4 py-3">
+                    <div className="text-[11px] font-black uppercase tracking-wide text-amber-700 mb-1">Entity Resolution Fallback Active</div>
+                    <p className="text-sm text-amber-900">
+                        `master_entities.json` no está generado, así que esta tab está usando matching heurístico temporal.
+                        Los comparadores y similitudes pueden no ser fiables al 100%.
+                    </p>
+                </div>
+            )}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
                 {/* Left Column */}
                 <div className="lg:col-span-8 space-y-6">
@@ -669,7 +778,7 @@ export function TeamPlayingStyle({ team, teamColor, leagueId, styleKpis, allStyl
                                     </div>
                                 </div>
                                 <p className="text-[10px] font-bold text-gray-400 mt-0.5">
-                                    Based on {teamData.matches_analyzed} matches · {styleKpis.season} · {contextMode === 'global' ? 'vs All Leagues' : `vs ${styleKpis.league}`}
+                                    Based on {teamData.matches_analyzed} matches · {legacyStyleKpis.season} · {contextMode === 'global' ? 'vs All Leagues' : `vs ${legacyStyleKpis.league}`}
                                 </p>
                             </div>
                             <div className="flex items-center gap-4 text-[10px] font-bold">
@@ -835,7 +944,7 @@ export function TeamPlayingStyle({ team, teamColor, leagueId, styleKpis, allStyl
                                 >
                                     <div className="flex items-center gap-2 truncate pr-2">
                                         {compareTeam && (() => {
-                                            const tId = (allStyleKpis?.teams?.[compareTeam] as any)?._id || (styleKpis?.teams as any)?.[compareTeam]?._id;
+                                            const tId = (legacyAllStyleKpis?.teams?.[compareTeam] as any)?._id || (legacyStyleKpis?.teams as any)?.[compareTeam]?._id;
                                             return tId ? <img src={`https://images.fotmob.com/image_resources/logo/teamlogo/${tId}.png`} className="w-4 h-4 object-contain" alt="" /> : null;
                                         })()}
                                         <span className={compareTeam ? 'text-gray-900 truncate' : 'text-gray-400 truncate'}>
@@ -851,7 +960,7 @@ export function TeamPlayingStyle({ team, teamColor, leagueId, styleKpis, allStyl
                                     <div className="absolute left-0 mt-1 w-full bg-white border border-gray-100 rounded-xl shadow-xl z-50 py-1 max-h-48 overflow-y-auto custom-scrollbar">
                                         {allTeams.filter(t => t.includes(`|||${compareLeagueFilter}`)).map(t => {
                                             const tName = t.split('|||')[0];
-                                            const tId = (allStyleKpis?.teams?.[t] as any)?._id || (styleKpis?.teams as any)?.[t]?._id || '';
+                                            const tId = (legacyAllStyleKpis?.teams?.[t] as any)?._id || (legacyStyleKpis?.teams as any)?.[t]?._id || '';
                                             return (
                                                 <button 
                                                     key={t}

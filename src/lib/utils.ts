@@ -22,7 +22,9 @@ export function normalizeTeamName(name: string): string {
         .replace(/\bpreu[ßs]+en\b/g, 'preussen')
         .replace(/\bhamkam\b/g, 'hamarkameratene') // Norwegian alias
         .replace(/\batletico mineiro\b/g, 'atletico mg') // Brazil alias
-        .replace(/\b(red bull|rb|atletico|real|sporting|racing|union|borussia|bayern|inter|ac|as|sc|us|sv|vfb|vfl|fsv|tsg|spvgg|ik|aif|ff|bk|if|ifk|bois|fk)\b/g, '')
+        .replace(/\bred bull\b/g, 'redbull')
+        .replace(/\brb\b/g, 'redbull')
+        .replace(/\b(ac|as|sc|us|sv|vfb|vfl|fsv|tsg|spvgg|ik|aif|ff|bk|if|ifk|bois|fk)\b/g, '')
         .replace(/\b(fc|cf|ud|cd|rc|afc|de|la|the|club|1|af)\b/g, '') // remove non-distinguishing words
         .replace(/\bmoscow\b/g, 'moskva') // handle Russian team names translation
         .replace(/\bolympiakos\b/g, 'olympiacos') // handle Greek c/k transliteration

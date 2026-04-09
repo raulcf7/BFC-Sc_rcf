@@ -1,4 +1,5 @@
 import { getPlayerStats, getGlobalTeamColors } from "@/lib/data";
+import { resolvePlayerId } from "@/lib/entities";
 import { PlayerHeader } from "@/components/player/PlayerHeader";
 import { SeasonStats } from "@/components/player/main/SeasonStats";
 import { CoachWinPercentage } from "@/components/player/main/CoachWinPercentage";
@@ -14,6 +15,7 @@ interface PageProps {
 
 export default async function PlayerDetailPage({ params }: PageProps) {
     const { id } = await params;
+    const playerId = resolvePlayerId(id) || id;
     const player = await getPlayerStats(id);
     const globalTeamColors = await getGlobalTeamColors();
 
@@ -39,7 +41,7 @@ export default async function PlayerDetailPage({ params }: PageProps) {
 
                 <div className="lg:col-span-8">
                     {/* Header Component */}
-                    <PlayerHeader player={player} id={id} teamColor={player.primaryTeam?.teamColors?.color || "#0e2c5e"} />
+                    <PlayerHeader player={player} id={playerId} teamColor={player.primaryTeam?.teamColors?.color || "#0e2c5e"} />
 
                     {(() => {
                         const isGoalkeeper = player.positionDescription?.primaryPosition?.key === 'keeper_long';

@@ -1,17 +1,6 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { Sidebar } from "@/components/layout/Sidebar";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
 
 export const metadata: Metadata = {
   title: "Brentford FC Scouting Hub",
@@ -30,9 +19,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="es" suppressHydrationWarning>
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased bg-background min-h-screen`}
-      >
+      <body className="antialiased bg-background min-h-screen">
         <div className="fixed top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-brentford-red via-brentford-yellow to-brentford-black z-[100] shadow-sm" />
         <div className="flex">
           <Sidebar />
