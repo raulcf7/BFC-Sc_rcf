@@ -306,3 +306,75 @@ test("enrichRowsWithBfcStyleFit adds contextual fit without changing aggregate s
     assert.equal(enriched[1].teamStyleSimilarityToBrentford, null);
     assert.equal(enriched[1].aggregateScore, 66);
 });
+
+test("position detail sorts by BFC style fit with unavailable values last", () => {
+    const rows = [
+        buildRow("Alpha", { non_penalty_goals: 1 }, { team_uid: "team:a", team_id: "1", team_name: "A" }),
+        buildRow("Bravo", { non_penalty_goals: 2 }, { team_uid: "team:b", team_id: "2", team_name: "B" }),
+        buildRow("Charlie", { non_penalty_goals: 3 }, { team_uid: "team:c", team_id: "3", team_name: "C" }),
+    ];
+
+    const detail = buildPositionDetailFromRows(rows, {
+        positionId: "forward",
+        styleId: "forward.striker",
+        normalizationMethod: "per90",
+        sortBy: "teamStyleSimilarityToBrentford",
+        limit: 10,
+    }, {
+        bfcStyleFitLookup: new Map([
+            ["team:a", 72],
+            ["team:b", 91],
+        ]),
+    });
+
+    assert.deepEqual(detail.rows.map((row) => row.playerName), ["Bravo", "Alpha", "Charlie"]);
+    assert.equal(detail.rows[0].teamStyleSimilarityToBrentford, 91);
+    assert.equal(detail.rows[2].teamStyleSimilarityToBrentford, null);
+});
+
+test("position detail filters by minimum BFC style fit before limiting", () => {
+    const rows = [
+        buildRow("Alpha", { non_penalty_goals: 1 }, { team_uid: "team:a", team_id: "1", team_name: "A" }),
+        buildRow("Bravo", { non_penalty_goals: 2 }, { team_uid: "team:b", team_id: "2", team_name: "B" }),
+        buildRow("Charlie", { non_penalty_goals: 3 }, { team_uid: "team:c", team_id: "3", team_name: "C" }),
+    ];
+
+    const detail = buildPositionDetailFromRows(rows, {
+        positionId: "forward",
+        styleId: "forward.striker",
+        normalizationMethod: "per90",
+        minStyleFit: 80,
+        limit: 10,
+    }, {
+        bfcStyleFitLookup: new Map([
+            ["team:a", 72],
+            ["team:b", 91],
+        ]),
+    });
+
+    assert.equal(detail.filteredRows, 1);
+    assert.deepEqual(detail.rows.map((row) => row.playerName), ["Bravo"]);
+});
+
+test("BFC style fit enrichment does not change aggregate score", () => {
+    const baseDetail = buildPositionDetailFromRows(forwardRows, {
+        positionId: "forward",
+        styleId: "forward.striker",
+        normalizationMethod: "per90",
+        limit: 10,
+    });
+    const enrichedDetail = buildPositionDetailFromRows(forwardRows, {
+        positionId: "forward",
+        styleId: "forward.striker",
+        normalizationMethod: "per90",
+        limit: 10,
+    }, {
+        bfcStyleFitLookup: new Map([["team", 88]]),
+    });
+
+    assert.deepEqual(
+        enrichedDetail.rows.map((row) => row.aggregateScore),
+        baseDetail.rows.map((row) => row.aggregateScore)
+    );
+    assert.ok(enrichedDetail.rows.every((row) => row.teamStyleSimilarityToBrentford === 88));
+});
