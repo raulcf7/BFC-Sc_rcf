@@ -4,8 +4,7 @@ import { calculateTeamStyleSimilarities, type TeamStyleEntryLike } from "../../.
 import { normalizeTeamName } from "../../../lib/utils";
 import type { PositionScoreRow } from "../domain/types";
 
-const DATA_ROOT = path.join(process.cwd(), "scripts", "scraping", "data");
-const TEAM_STYLE_ROOT = path.join(DATA_ROOT, "team_style_kpis");
+const TEAM_STYLE_ROOT = path.join(process.cwd(), "scripts", "scraping", "data", "team_style_kpis");
 const BRENTFORD_TEAM_ID = "9937";
 const BRENTFORD_LEAGUE_ID = "eng-1";
 
