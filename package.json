@@ -3,9 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --webpack",
+    "dev": "next dev",
+    "dev:webpack": "next dev --webpack",
     "dev:turbo": "next dev",
     "build": "next build",
+    "test:position-kpis": "node --test src/lib/teamStyleSimilarity.test.cjs src/features/position-kpis/config/config.test.cjs src/features/position-kpis/normalization/engine.test.cjs src/features/position-kpis/scoring/engine.test.cjs src/features/position-kpis/application/service.test.cjs src/features/position-kpis/ui/ui-boundary.test.cjs src/components/layout/Sidebar.layout.test.cjs",
     "start": "next start",
     "lint": "eslint"
   },
