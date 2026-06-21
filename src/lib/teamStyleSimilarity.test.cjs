@@ -3,6 +3,8 @@
 require("../features/position-kpis/test-utils/register-ts.cjs");
 
 const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const path = require("node:path");
 const test = require("node:test");
 
 const {
@@ -108,4 +110,14 @@ test("calculateTeamStyleSimilarities returns 100 for the reference team and lowe
     assert.equal(result.get("brentford"), 100);
     assert.ok(result.get("similar") > result.get("distant"));
     assert.ok(result.get("distant") >= 0);
+});
+
+test("TeamPlayingStyle imports shared team style similarity helpers", () => {
+    const source = fs.readFileSync(path.join(__dirname, "../components/team/TeamPlayingStyle.tsx"), "utf8");
+
+    assert.match(source, /teamStyleEntryToVector/);
+    assert.match(source, /normalizeTeamStyleVectors/);
+    assert.match(source, /euclideanTeamStyleDistance/);
+    assert.equal(source.includes("const ALL_KPI_KEYS ="), false);
+    assert.equal(source.includes("function normalizeVectors"), false);
 });

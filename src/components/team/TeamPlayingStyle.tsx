@@ -7,6 +7,11 @@ import { useState, useMemo, useRef, useEffect } from "react";
 import { motion } from "framer-motion";
 import { normalizeTeamName } from '@/lib/utils';
 import { LEAGUES } from '@/constants/leagues';
+import {
+    euclideanTeamStyleDistance,
+    normalizeTeamStyleVectors,
+    teamStyleEntryToVector,
+} from '@/lib/teamStyleSimilarity';
 
 // ─── Types ───────────────────────────────────────────────────────────
 interface TeamKpis {
@@ -141,22 +146,6 @@ function getPercentile(value: number, allValues: number[], inverse: boolean): nu
     return Math.round(((rank + 1) / sorted.length) * 100);
 }
 
-function euclideanDistance(a: number[], b: number[]): number {
-    return Math.sqrt(a.reduce((sum, v, i) => sum + (v - b[i]) ** 2, 0));
-}
-
-// All 20 KPI dimensions for similarity (excl. matches_analyzed)
-const ALL_KPI_KEYS = [
-    'direct_speed', 'passes_per_sequence', 'long_ball_pct', 'progressive_pass_pct',
-    'lateral_back_pct', 'ppda', 'defensive_height', 'high_recoveries',
-    'high_recoveries_to_shot', 'field_tilt', 'xg_per_shot', 'xt_total',
-    'deep_completions_cross_pct', 'deep_completions_open_play_pct', 'deep_completions_set_piece_pct',
-] as const;
-
-const LANE_KEYS = ['far_left', 'left', 'center', 'right', 'far_right'] as const;
-
-const INVERSE_KPIS = new Set(['ppda', 'long_ball_pct']);
-
 function getSimilarityColor(similarity: number): string {
     if (similarity >= 80) return '#3b82f6';
     if (similarity >= 70) return '#22c55e';
@@ -170,12 +159,6 @@ function getLocalRemoteLeagueLogo(name: string) {
     const cleanName = name.replace(/\s+/g, ' ').trim();
     const fotmobId = leagueLogoMap.get(cleanName);
     return fotmobId ? `https://images.fotmob.com/image_resources/logo/leaguelogo/${fotmobId}.png` : null;
-}
-
-function teamToVector(kpis: any): number[] {
-    const scalars = ALL_KPI_KEYS.map(k => (kpis as any)[k] || 0);
-    const lanes = LANE_KEYS.map(k => kpis?.attack_lanes?.[k] || 0);
-    return [...scalars, ...lanes];
 }
 
 function getEntryDisplayName(key: string, entry: TeamKpiEntry): string {
@@ -236,35 +219,6 @@ function toLegacyGlobalPayload(allStyleKpis?: AllStyleKpisData | null): AllStyle
     }, {});
 
     return { teams };
-}
-
-function normalizeVectors(vectors: Map<string, number[]>): Map<string, number[]> {
-    const dim = ALL_KPI_KEYS.length + LANE_KEYS.length;
-    const mins = new Array(dim).fill(Infinity);
-    const maxs = new Array(dim).fill(-Infinity);
-
-    for (const vec of vectors.values()) {
-        for (let i = 0; i < dim; i++) {
-            if (vec[i] < mins[i]) mins[i] = vec[i];
-            if (vec[i] > maxs[i]) maxs[i] = vec[i];
-        }
-    }
-
-    const result = new Map<string, number[]>();
-    for (const [key, vec] of vectors.entries()) {
-        const normalized = vec.map((v, i) => {
-            const range = maxs[i] - mins[i];
-            if (range === 0) return 50;
-            let norm = ((v - mins[i]) / range) * 100;
-            // Determine if this dimension should be inverted
-            if (i < ALL_KPI_KEYS.length && INVERSE_KPIS.has(ALL_KPI_KEYS[i])) {
-                norm = 100 - norm;
-            }
-            return Math.max(5, Math.min(95, norm));
-        });
-        result.set(key, normalized);
-    }
-    return result;
 }
 
 // ─── SVG Radar Chart ─────────────────────────────────────────────────
@@ -430,7 +384,7 @@ function AttackLanes({ lanes, teamColor, compareLanes, compareColor }: { lanes: 
 
 // ─── KPI Card ────────────────────────────────────────────────────────
 
-function KpiCard({ label, value, unit, percentile, teamColor, description, compareValue, compareColor, compareLogoId, inverse }: {
+function KpiCard({ label, value, unit, percentile, teamColor, description, compareValue, compareColor, compareLogoId, inverse, deltaDecimals = 1 }: {
     label: string;
     value: string | number;
     unit?: string;
@@ -441,12 +395,13 @@ function KpiCard({ label, value, unit, percentile, teamColor, description, compa
     compareColor?: string;
     compareLogoId?: string;
     inverse?: boolean;
+    deltaDecimals?: number;
 }) {
     // Delta computation
     const cValF = parseFloat(String(compareValue));
     const valF = parseFloat(String(value));
     const diff = !isNaN(cValF) && !isNaN(valF) ? valF - cValF : 0;
-    const deltaStr = diff > 0 ? `+${diff.toFixed(1)}` : diff.toFixed(1);
+    const deltaStr = diff > 0 ? `+${diff.toFixed(deltaDecimals)}` : diff.toFixed(deltaDecimals);
     
     // Aesthetic badging color: Green for better, Red for worse, Grey for tiny gaps
     const deltaColor = Math.abs(diff) < 0.1 ? '#9ca3af' : (diff > 0 ? (inverse ? '#ef4444' : '#22c55e') : (inverse ? '#22c55e' : '#ef4444'));
@@ -664,21 +619,21 @@ export function TeamPlayingStyle({ team, teamColor, leagueId, styleKpis, allStyl
             ) {
                 currentGlobalKey = gk;
             }
-            vectors.set(gk, teamToVector(globalEntry));
+            vectors.set(gk, teamStyleEntryToVector(globalEntry));
         }
         // Fallback: if we didn't find the current team in global, insert it
         if (!currentGlobalKey) {
             currentGlobalKey = `${matchKey}|||current`;
-            vectors.set(currentGlobalKey, teamToVector(td));
+            vectors.set(currentGlobalKey, teamStyleEntryToVector(td));
         }
 
-        const normVectors = normalizeVectors(vectors);
+        const normVectors = normalizeTeamStyleVectors(vectors);
         const myVec = normVectors.get(currentGlobalKey) || [];
 
         const similar = [...normVectors.entries()]
             .filter(([k]) => k !== currentGlobalKey)
             .map(([k, vec]) => {
-                const dist = euclideanDistance(myVec, vec);
+                const dist = euclideanTeamStyleDistance(myVec, vec);
                 // Scale factor: changed perfectly to 0.55 to make percentages stricter and more varied
                 const similarity = Math.max(0, Math.round(100 - dist * 0.55));
                 const [name, league] = k.split('|||');
@@ -812,12 +767,12 @@ export function TeamPlayingStyle({ team, teamColor, leagueId, styleKpis, allStyl
                     <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                         <KpiCard label="PPDA" value={teamData.ppda.toFixed(1)} compareValue={compareSource?.ppda?.toFixed(1)} compareColor={compareTeamColor} compareLogoId={compareSourceId} percentile={percentiles.ppda} teamColor={teamColor} description="Presión alta: valor bajo = más presión" inverse={true} />
                         <KpiCard label="Field Tilt" value={teamData.field_tilt.toFixed(1)} compareValue={compareSource?.field_tilt?.toFixed(1)} compareColor={compareTeamColor} compareLogoId={compareSourceId} unit="%" percentile={percentiles.field_tilt} teamColor={teamColor} description="Dominio territorial en último tercio" />
-                        <KpiCard label="xG/Shot" value={teamData.xg_per_shot.toFixed(3)} compareValue={compareSource?.xg_per_shot?.toFixed(3)} compareColor={compareTeamColor} compareLogoId={compareSourceId} percentile={percentiles.xg_per_shot} teamColor={teamColor} description="Calidad media de las ocasiones" />
+                        <KpiCard label="xG/Shot" value={teamData.xg_per_shot.toFixed(3)} compareValue={compareSource?.xg_per_shot?.toFixed(3)} compareColor={compareTeamColor} compareLogoId={compareSourceId} percentile={percentiles.xg_per_shot} teamColor={teamColor} description="Calidad media de las ocasiones" deltaDecimals={3} />
                         <KpiCard label="xT Total" value={teamData.xt_total.toFixed(1)} compareValue={compareSource?.xt_total?.toFixed(1)} compareColor={compareTeamColor} compareLogoId={compareSourceId} percentile={percentiles.xt_total} teamColor={teamColor} description="Amenaza creativa por partido" />
                     </div>
 
                     <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-                        <KpiCard label="Direct Speed" value={teamData.direct_speed.toFixed(2)} compareValue={compareSource?.direct_speed?.toFixed(2)} compareColor={compareTeamColor} compareLogoId={compareSourceId} unit="m/s" percentile={percentiles.direct_speed} teamColor={teamColor} description="Velocidad de progresión por secuencia" />
+                        <KpiCard label="Direct Speed" value={teamData.direct_speed.toFixed(2)} compareValue={compareSource?.direct_speed?.toFixed(2)} compareColor={compareTeamColor} compareLogoId={compareSourceId} unit="m/s" percentile={percentiles.direct_speed} teamColor={teamColor} description="Velocidad de progresión por secuencia" deltaDecimals={2} />
                         <KpiCard label="Pases/Seq" value={teamData.passes_per_sequence.toFixed(1)} compareValue={compareSource?.passes_per_sequence?.toFixed(1)} compareColor={compareTeamColor} compareLogoId={compareSourceId} percentile={percentiles.passes_per_sequence} teamColor={teamColor} description="Media de pases antes de perder/rematar" />
                         <KpiCard label="Prog. Pass" value={teamData.progressive_pass_pct.toFixed(1)} compareValue={compareSource?.progressive_pass_pct?.toFixed(1)} compareColor={compareTeamColor} compareLogoId={compareSourceId} unit="%" percentile={percentiles.progressive_pass_pct} teamColor={teamColor} description="Pases que avanzan ≥25m hacia portería" />
                         <KpiCard label="Def. Height" value={teamData.defensive_height.toFixed(1)} compareValue={compareSource?.defensive_height?.toFixed(1)} compareColor={compareTeamColor} compareLogoId={compareSourceId} percentile={percentiles.defensive_height} teamColor={teamColor} description="Altura media de acciones defensivas" />
