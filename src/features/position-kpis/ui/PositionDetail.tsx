@@ -15,7 +15,7 @@ import type { KpiOptaMappingTrace, MetricScoreTrace, PositionScoreRow } from "..
 import type { PositionDetailResult } from "../application/service";
 import { formatMetricValue, formatNumber, formatScore } from "./format";
 import { HorizontalScrollFrame } from "./HorizontalScrollFrame";
-import { getScoreTone } from "./scoreColors";
+import { getScoreTone, getStyleFitTone } from "./scoreColors";
 import {
     buildMetricColumns,
     POSITION_BASE_COLUMNS,
@@ -682,6 +682,7 @@ function RowBlock({
     columnCount: number;
 }) {
     const finalScoreTone = getScoreTone(row.finalScore0To100);
+    const styleFitTone = getStyleFitTone(row.teamStyleSimilarityToBrentford);
 
     return (
         <>
@@ -747,8 +748,8 @@ function RowBlock({
                         <span className="font-bold text-gray-300">-</span>
                     ) : (
                         <span
-                            className="font-black text-gray-900"
-                            title="Team playing style similarity to Brentford FC. Informational only."
+                            className={`inline-flex min-w-16 justify-center rounded-full px-3 py-1.5 text-xs font-black ring-1 ${styleFitTone.subtleClass}`}
+                            title={`BFC Style Fit band: ${styleFitTone.label}. Informational only.`}
                         >
                             {formatStyleFit(row.teamStyleSimilarityToBrentford)}
                         </span>

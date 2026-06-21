@@ -8,7 +8,7 @@ const path = require("node:path");
 const test = require("node:test");
 
 const { buildMetricColumns } = require("./tableConfig.ts");
-const { getScoreTone } = require("./scoreColors.ts");
+const { getScoreTone, getStyleFitTone } = require("./scoreColors.ts");
 const { POSITION_KPI_STYLES_BY_ID } = require("../config/profiles.ts");
 
 const root = path.resolve(__dirname, "../../../..");
@@ -85,6 +85,19 @@ test("score color scale uses distinct intensity bands", () => {
     assert.match(getScoreTone(90).textClass, /text-emerald-800/);
 });
 
+test("BFC style fit color scale uses contextual fit bands", () => {
+    assert.equal(getStyleFitTone(null).label, "no-fit");
+    assert.equal(getStyleFitTone(59.9).label, "low-fit");
+    assert.equal(getStyleFitTone(60).label, "medium-fit");
+    assert.equal(getStyleFitTone(75).label, "high-fit");
+    assert.equal(getStyleFitTone(85).label, "excellent-fit");
+
+    assert.match(getStyleFitTone(45).subtleClass, /bg-red-50/);
+    assert.match(getStyleFitTone(65).subtleClass, /bg-amber-50/);
+    assert.match(getStyleFitTone(80).subtleClass, /bg-emerald-50/);
+    assert.match(getStyleFitTone(90).subtleClass, /bg-indigo-50/);
+});
+
 test("metric score cells use colored text instead of badge backgrounds", () => {
     const source = fs.readFileSync(path.join(root, "src/features/position-kpis/ui/PositionDetail.tsx"), "utf8");
 
@@ -123,5 +136,7 @@ test("position detail renders BFC Style Fit as simple contextual percentage text
     assert.match(source, /Min BFC Style Fit/);
     assert.match(source, /teamStyleSimilarityToBrentford/);
     assert.match(source, /formatStyleFit/);
+    assert.match(source, /getStyleFitTone/);
+    assert.match(source, /styleFitTone\.subtleClass/);
     assert.equal(source.includes("Position score band: ${row.teamStyleSimilarityToBrentford}"), false);
 });
