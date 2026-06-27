@@ -239,3 +239,55 @@
 .bfc-stat-card .val .unit { font-size: 24px; color: var(--bfc-gray); font-weight: 800; }
 .bfc-stat-card .name { font-size: 19px; font-weight: 800; color: var(--bfc-charcoal); margin-top: 10px; }
 .bfc-stat-card .rank { font-size: 16px; font-weight: 700; color: var(--bfc-red); margin-top: 2px; }
+
+/* ─── Entrenador (slide 5) ─── */
+.bfc-coach-name {
+  font-size: 72px;
+  font-weight: 900;
+  line-height: 1;
+  color: var(--bfc-charcoal);
+  margin: 0;
+}
+.bfc-coach-role {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--bfc-red);
+  margin: 10px 0 28px;
+}
+.bfc-block-title {
+  font-size: 20px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--bfc-red);
+  margin: 26px 0 12px;
+}
+.bfc-bullets { list-style: none; padding: 0; margin: 0; }
+.bfc-bullets li {
+  position: relative;
+  padding-left: 30px;
+  font-size: 22px;
+  line-height: 1.4;
+  color: #374151;
+  margin-bottom: 12px;
+}
+.bfc-bullets li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 11px;
+  width: 12px;
+  height: 12px;
+  background: var(--bfc-red);
+  border-radius: 3px;
+}
+.bfc-callout {
+  background: var(--bfc-charcoal);
+  color: #fff;
+  border-radius: 16px;
+  padding: 22px 28px;
+  font-size: 21px;
+  line-height: 1.4;
+  border-left: 8px solid var(--bfc-red);
+}
+.bfc-callout strong { color: var(--bfc-gold); }
