@@ -494,3 +494,27 @@
 .bfc-quad.q-o li::before { background: #2563eb; }
 .bfc-quad.q-a li::before { background: var(--bfc-charcoal); }
 .bfc-quad li strong { color: var(--bfc-charcoal); font-weight: 800; }
+.bfc-quad ul { flex: 1; }
+.bfc-quad-players {
+  display: flex;
+  gap: 16px;
+  padding: 4px 26px 16px;
+  margin-top: auto;
+}
+.bfc-pf { display: flex; flex-direction: column; align-items: center; width: 78px; }
+.bfc-pf img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top center;
+  background: #eef1f4;
+  border: 3px solid #fff;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.15);
+}
+.bfc-quad.q-f .bfc-pf img { border-color: #16a34a; }
+.bfc-quad.q-d .bfc-pf img { border-color: var(--bfc-red); }
+.bfc-quad.q-o .bfc-pf img { border-color: #2563eb; }
+.bfc-quad.q-a .bfc-pf img { border-color: var(--bfc-charcoal); }
+.bfc-pf .pf-n { font-size: 12.5px; font-weight: 800; color: var(--bfc-charcoal); margin-top: 5px; text-align: center; line-height: 1.05; }
+.bfc-pf .pf-a { font-size: 11px; font-weight: 700; color: var(--bfc-gray); }
