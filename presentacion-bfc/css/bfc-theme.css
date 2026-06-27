@@ -518,3 +518,38 @@
 .bfc-quad.q-a .bfc-pf img { border-color: var(--bfc-charcoal); }
 .bfc-pf .pf-n { font-size: 12.5px; font-weight: 800; color: var(--bfc-charcoal); margin-top: 5px; text-align: center; line-height: 1.05; }
 .bfc-pf .pf-a { font-size: 11px; font-weight: 700; color: var(--bfc-gray); }
+
+/* ─── Toma de decisiones (slide 10) ─── */
+.bfc-dec-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; flex: 1; min-height: 0; }
+.bfc-dec { border-radius: 16px; border: 1px solid #eceff3; display: flex; flex-direction: column; overflow: hidden; background: #fff; }
+.bfc-dec-head { padding: 16px 22px; color: #fff; }
+.bfc-dec-head .t { font-size: 24px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.5px; }
+.bfc-dec-head .s { font-size: 15px; font-weight: 700; opacity: 0.9; }
+.bfc-dec.d-ren .bfc-dec-head { background: #2563eb; }
+.bfc-dec.d-loan .bfc-dec-head { background: #f59e0b; }
+.bfc-dec.d-sell .bfc-dec-head { background: var(--bfc-red); }
+.bfc-dec-body { padding: 12px 16px; display: flex; flex-direction: column; gap: 8px; }
+.bfc-dec-chip {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  padding: 9px 12px;
+  background: #f9fafb;
+  border: 1px solid #eef1f4;
+  border-radius: 10px;
+}
+.bfc-dec-chip .cn { font-size: 18px; font-weight: 800; color: var(--bfc-charcoal); }
+.bfc-dec-chip .cn small { font-weight: 700; color: var(--bfc-gray); font-size: 13px; margin-left: 4px; }
+.bfc-dec-chip .cv { font-size: 16px; font-weight: 900; flex-shrink: 0; }
+.bfc-dec.d-sell .cv { color: var(--bfc-red); }
+.bfc-dec.d-ren .cv { color: #2563eb; }
+.bfc-dec.d-loan .cv { color: #b45309; }
+.bfc-dec-note { font-size: 13px; color: var(--bfc-gray); padding: 4px 16px 14px; margin-top: auto; }
+
+.bfc-budget { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 18px; }
+.bfc-budget .bfc-total-card { flex-direction: column; align-items: flex-start; gap: 10px; }
+.bfc-budget .bl { font-size: 18px; font-weight: 800; color: var(--bfc-gold); text-transform: uppercase; letter-spacing: 0.5px; }
+.bfc-budget .bvals { display: flex; gap: 40px; }
+.bfc-budget .bv { font-size: 38px; font-weight: 900; color: #fff; }
+.bfc-budget .bv small { display: block; font-size: 14px; font-weight: 700; color: #9ca3af; letter-spacing: 0; }
