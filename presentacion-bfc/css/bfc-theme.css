@@ -241,6 +241,17 @@
 .bfc-stat-card .rank { font-size: 16px; font-weight: 700; color: var(--bfc-red); margin-top: 2px; }
 
 /* ─── Entrenador (slide 5) ─── */
+.bfc-coach-head { display: flex; align-items: center; gap: 28px; margin-bottom: 8px; }
+.bfc-coach-photo {
+  width: 150px;
+  height: 150px;
+  border-radius: 18px;
+  object-fit: cover;
+  object-position: top center;
+  background: #f1f3f5;
+  border: 3px solid var(--bfc-red);
+  flex-shrink: 0;
+}
 .bfc-coach-name {
   font-size: 72px;
   font-weight: 900;
