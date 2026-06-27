@@ -302,3 +302,93 @@
   border-left: 8px solid var(--bfc-red);
 }
 .bfc-callout strong { color: var(--bfc-gold); }
+
+/* ─── Lista de plantilla por posición (slide 6) ─── */
+.bfc-squad-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+  flex: 1;
+  min-height: 0;
+}
+.bfc-pos-col {
+  background: #f9fafb;
+  border: 1px solid #eceff3;
+  border-top: 8px solid var(--bfc-red);
+  border-radius: 16px;
+  padding: 22px 22px;
+  display: flex;
+  flex-direction: column;
+}
+.bfc-pos-col h3 {
+  font-size: 22px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--bfc-red);
+  margin: 0 0 4px;
+}
+.bfc-pos-col .count { font-size: 14px; font-weight: 700; color: var(--bfc-gray); margin-bottom: 14px; }
+.bfc-player-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #eef1f4;
+}
+.bfc-player-row:last-child { border-bottom: none; }
+.bfc-player-row .pname { font-size: 18.5px; font-weight: 700; color: var(--bfc-charcoal); }
+.bfc-player-row .page {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--bfc-gray);
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 2px 8px;
+  flex-shrink: 0;
+  margin-left: 8px;
+}
+
+/* ─── Reparto de minutos por niveles (slide 7) ─── */
+.bfc-tier-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  flex: 1;
+  min-height: 0;
+}
+.bfc-tier {
+  border-radius: 16px;
+  border: 1px solid #eceff3;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #fff;
+}
+.bfc-tier-head { padding: 18px 20px; color: #fff; }
+.bfc-tier-head .t { font-size: 24px; font-weight: 900; }
+.bfc-tier-head .r { font-size: 15px; font-weight: 700; opacity: 0.9; }
+.bfc-tier-head .c { font-size: 14px; font-weight: 700; opacity: 0.9; margin-top: 2px; }
+.bfc-tier.t-a .bfc-tier-head { background: #16a34a; }
+.bfc-tier.t-b .bfc-tier-head { background: #f59e0b; }
+.bfc-tier.t-r .bfc-tier-head { background: #f97316; }
+.bfc-tier.t-x .bfc-tier-head { background: #6b7280; }
+.bfc-tier-body { padding: 12px 16px; display: flex; flex-direction: column; gap: 7px; overflow: hidden; }
+.bfc-chip {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  padding: 6px 10px;
+  background: #f9fafb;
+  border: 1px solid #eef1f4;
+  border-radius: 10px;
+}
+.bfc-chip .cn { font-size: 16.5px; font-weight: 700; color: var(--bfc-charcoal); line-height: 1.15; }
+.bfc-chip .cn small { display: block; font-size: 12px; font-weight: 600; color: var(--bfc-gray); }
+.bfc-chip .cp { font-size: 16px; font-weight: 900; flex-shrink: 0; }
+.bfc-tier.t-a .cp { color: #16a34a; }
+.bfc-tier.t-b .cp { color: #f59e0b; }
+.bfc-tier.t-r .cp { color: #f97316; }
+.bfc-tier.t-x .cp { color: #6b7280; }
