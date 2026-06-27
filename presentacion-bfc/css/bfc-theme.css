@@ -88,3 +88,154 @@
   margin: 40px 0 0; border-radius: 2px;
 }
 .bfc-cover .bfc-meta { margin-top: 64px; font-size: 26px; color: #bdbdbd; }
+
+/* ─── Título principal de slide de contenido ─── */
+.bfc-slide-title {
+  font-size: 52px;
+  font-weight: 900;
+  color: var(--bfc-charcoal);
+  margin: 0 0 8px;
+}
+.bfc-slide-lead {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--bfc-gray);
+  margin: 0 0 32px;
+}
+
+/* ─── Rejilla de dos columnas ─── */
+.bfc-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  flex: 1;
+  min-height: 0;
+}
+
+/* ─── Grupo de KPIs (slide 2) ─── */
+.bfc-kpi-group {
+  background: #f9fafb;
+  border: 1px solid #eceff3;
+  border-radius: 20px;
+  padding: 32px 36px;
+}
+.bfc-kpi-group.is-offensive { border-top: 8px solid var(--bfc-red); }
+.bfc-kpi-group.is-defensive { border-top: 8px solid var(--bfc-charcoal); }
+.bfc-kpi-group h3 {
+  font-size: 28px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin: 0 0 24px;
+}
+.bfc-kpi-group.is-offensive h3 { color: var(--bfc-red); }
+.bfc-kpi-group.is-defensive h3 { color: var(--bfc-charcoal); }
+.bfc-kpi-item {
+  display: flex;
+  flex-direction: column;
+  padding: 14px 0;
+  border-bottom: 1px solid #eceff3;
+}
+.bfc-kpi-item:last-child { border-bottom: none; }
+.bfc-kpi-item .name { font-size: 23px; font-weight: 800; color: var(--bfc-charcoal); }
+.bfc-kpi-item .desc { font-size: 17px; color: var(--bfc-gray); margin-top: 2px; }
+
+/* ─── Barras comparativas vs media liga (slide 3) ─── */
+.bfc-bars { display: flex; flex-direction: column; gap: 22px; flex: 1; }
+.bfc-bar-row { display: grid; grid-template-columns: 300px 1fr 120px; align-items: center; gap: 24px; }
+.bfc-bar-row .label { font-size: 22px; font-weight: 800; color: var(--bfc-charcoal); }
+.bfc-bar-row .label small { display: block; font-size: 15px; font-weight: 600; color: var(--bfc-gray); }
+.bfc-bar-track {
+  position: relative;
+  height: 30px;
+  background: #eef1f4;
+  border-radius: 6px;
+  overflow: visible;
+}
+.bfc-bar-fill {
+  height: 100%;
+  background: var(--bfc-red);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 10px;
+  color: #fff;
+  font-size: 17px;
+  font-weight: 900;
+}
+.bfc-bar-avg {
+  position: absolute;
+  top: -6px;
+  bottom: -6px;
+  width: 3px;
+  background: var(--bfc-charcoal);
+}
+.bfc-bar-avg::after {
+  content: "media liga";
+  position: absolute;
+  top: -22px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--bfc-charcoal);
+  white-space: nowrap;
+}
+.bfc-rank {
+  font-size: 16px;
+  font-weight: 900;
+  text-align: center;
+  padding: 6px 0;
+  border-radius: 8px;
+  color: #fff;
+}
+.bfc-rank small { font-weight: 700; opacity: 0.85; }
+.bfc-rank.elite { background: #16a34a; }
+.bfc-rank.high  { background: #f59e0b; }
+.bfc-rank.low   { background: #6b7280; }
+.bfc-legend { display: flex; gap: 28px; font-size: 17px; color: var(--bfc-gray); margin-top: 6px; }
+.bfc-legend .dot { display: inline-block; width: 16px; height: 16px; border-radius: 4px; margin-right: 8px; vertical-align: -2px; }
+
+/* ─── Clasificación de estilo (slide 4) ─── */
+.bfc-style-hero {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 56px;
+  flex: 1;
+  align-items: center;
+}
+.bfc-style-tag {
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--bfc-gray);
+  margin: 0 0 8px;
+}
+.bfc-style-name {
+  font-size: 88px;
+  font-weight: 900;
+  line-height: 1.0;
+  color: var(--bfc-charcoal);
+  margin: 0;
+}
+.bfc-style-name .accent { color: var(--bfc-red); }
+.bfc-style-desc {
+  font-size: 24px;
+  line-height: 1.45;
+  color: #374151;
+  margin-top: 28px;
+}
+.bfc-style-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+.bfc-stat-card {
+  background: #f9fafb;
+  border: 1px solid #eceff3;
+  border-left: 8px solid var(--bfc-red);
+  border-radius: 16px;
+  padding: 24px 28px;
+}
+.bfc-stat-card .val { font-size: 52px; font-weight: 900; color: var(--bfc-charcoal); line-height: 1; }
+.bfc-stat-card .val .unit { font-size: 24px; color: var(--bfc-gray); font-weight: 800; }
+.bfc-stat-card .name { font-size: 19px; font-weight: 800; color: var(--bfc-charcoal); margin-top: 10px; }
+.bfc-stat-card .rank { font-size: 16px; font-weight: 700; color: var(--bfc-red); margin-top: 2px; }
