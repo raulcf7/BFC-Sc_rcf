@@ -3,6 +3,8 @@ import requests
 import os
 import time
 
+from fotmob_api import build_api_url, has_non_empty_section
+
 def fetch_league_stats():
     mapping_path = 'scripts/scraping/league_mapping.json'
     teams_mapping_path = 'scripts/scraping/all_teams.json'
@@ -34,7 +36,7 @@ def fetch_league_stats():
         # Add some common variations or fuzzy matching logic if needed, but standard names should work mostly
         
         # Endpoint identified during research
-        url = f"https://www.fotmob.com/api/leagues?id={fotmob_id}&type=teams&stats=all"
+        url = build_api_url("leagues", id=fotmob_id, type="teams", stats="all")
         
         try:
             response = requests.get(url, headers=headers)
@@ -44,11 +46,15 @@ def fetch_league_stats():
                 # The data we need is under the 'stats' key
                 if 'stats' in data:
                     stats_data = data['stats']
+                    if not isinstance(stats_data, dict) or not has_non_empty_section(stats_data, "players", "teams"):
+                        print(f"  Warning: No usable stats sections found for {league['name']}")
+                        time.sleep(0.5)
+                        continue
                     
                     # Fix Team IDs in topThree
-                    if 'teams' in stats_data:
+                    if isinstance(stats_data.get('teams'), list):
                         for stat in stats_data['teams']:
-                            for team in stat.get('topThree', []):
+                            for team in stat.get('topThree') or []:
                                 if team.get('id') == 0 or not team.get('id'):
                                     name = team.get('name')
                                     if name in team_lookup:

@@ -3,22 +3,23 @@
 import { useState, useEffect } from 'react';
 
 interface SafeImageProps extends React.ImgHTMLAttributes<HTMLImageElement> {
-    fallbackSrc?: string;
+    fallbackSrc?: string | string[];
 }
 
 export function SafeImage({ src, fallbackSrc, alt, className, ...props }: SafeImageProps) {
     const [imgSrc, setImgSrc] = useState(src);
-    const [hasError, setHasError] = useState(false);
+    const [fallbackIndex, setFallbackIndex] = useState(0);
+    const fallbackSources = Array.isArray(fallbackSrc) ? fallbackSrc.filter(Boolean) : fallbackSrc ? [fallbackSrc] : [];
 
     useEffect(() => {
         setImgSrc(src);
-        setHasError(false);
+        setFallbackIndex(0);
     }, [src]);
 
     const handleError = () => {
-        if (!hasError && fallbackSrc) {
-            setImgSrc(fallbackSrc);
-            setHasError(true);
+        if (fallbackIndex < fallbackSources.length) {
+            setImgSrc(fallbackSources[fallbackIndex]);
+            setFallbackIndex((current) => current + 1);
         }
     };
 

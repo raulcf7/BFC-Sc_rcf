@@ -31,10 +31,13 @@ export function Sidebar() {
 
     return (
         <>
-            {/* Mobile Toggle */}
+            {/* Menu Toggle */}
             <button
                 onClick={() => setIsOpen(!isOpen)}
-                className="fixed top-4 left-4 z-50 p-2 bg-brentford-red text-white rounded-md lg:hidden"
+                className="fixed top-5 left-5 z-50 p-2.5 bg-brentford-red text-white rounded-md shadow-lg shadow-red-200 transition-colors hover:bg-brentford-red-dark"
+                aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
+                aria-expanded={isOpen}
+                type="button"
             >
                 {isOpen ? <X size={24} /> : <Menu size={24} />}
             </button>
@@ -42,16 +45,19 @@ export function Sidebar() {
             {/* Sidebar Overlay */}
             {isOpen && (
                 <div
-                    className="fixed inset-0 bg-black/50 z-40 lg:hidden"
+                    className="fixed inset-0 bg-black/40 z-40"
                     onClick={() => setIsOpen(false)}
+                    aria-hidden="true"
                 />
             )}
 
             {/* Sidebar Container */}
             <aside className={cn(
-                "fixed top-0 left-0 h-full w-64 bg-sidebar-bg border-r border-gray-200 z-45 transition-transform duration-300 ease-in-out lg:translate-x-0",
+                "fixed top-0 left-0 h-full w-64 bg-sidebar-bg border-r border-gray-200 z-45 transition-transform duration-300 ease-in-out",
                 isOpen ? "translate-x-0" : "-translate-x-full"
-            )}>
+            )}
+                aria-hidden={!isOpen}
+            >
                 <div className="flex flex-col h-full">
                     {/* Logo Section */}
                     <div className="pt-6 pb-0 px-4 flex items-center justify-center">

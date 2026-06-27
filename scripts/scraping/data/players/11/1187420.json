@@ -1,0 +1,4345 @@
+{
+    "id": 1187420,
+    "name": "Capita",
+    "birthDate": {
+        "utcTime": "2002-01-10T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2029-06-30T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 6604,
+        "teamName": "Sporting Kansas City",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#8da7d6",
+            "colorAlternate": "#A8BFEE",
+            "colorAway": "#103858",
+            "colorAwayAlternate": "#00559d"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Right Midfielder",
+                    "key": "rightmidfielder"
+                },
+                "strPosShort": {
+                    "label": "RM",
+                    "key": "rightmidfielder_short"
+                },
+                "occurences": 5,
+                "position": "72",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.42,
+                    "ratio": 0.4
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Left Midfielder",
+                    "key": "leftmidfielder"
+                },
+                "strPosShort": {
+                    "label": "LM",
+                    "key": "leftmidfielder_short"
+                },
+                "occurences": 1,
+                "position": "78",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Right Winger",
+                    "key": "rightwinger"
+                },
+                "strPosShort": {
+                    "label": "RW",
+                    "key": "rightwinger_short"
+                },
+                "occurences": 3,
+                "position": "82",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.26,
+                    "ratio": 0.32
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Left Winger",
+                    "key": "leftwinger"
+                },
+                "strPosShort": {
+                    "label": "LW",
+                    "key": "leftwinger_short"
+                },
+                "occurences": 16,
+                "position": "87",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.17,
+                    "top": 0.26
+                }
+            }
+        ],
+        "primaryPosition": {
+            "label": "Left Winger",
+            "key": "leftwinger"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Right Midfielder",
+                "key": "rightmidfielder"
+            },
+            {
+                "label": "Right Winger",
+                "key": "rightwinger"
+            }
+        ]
+    },
+    "injuryInformation": null,
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 172,
+                "key": null,
+                "fallback": "172 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 7,
+                "options": {},
+                "key": null,
+                "fallback": 7
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 24,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "24"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "left",
+                "fallback": "Left"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Angola"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "ANG"
+            },
+            "countryCode": "ANG"
+        },
+        {
+            "value": {
+                "numberValue": 1518071,
+                "key": null,
+                "fallback": "€1.5m"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "2029-06-30",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2029-06-30T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 130,
+        "leagueName": "Major League Soccer",
+        "season": "2026",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 1
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 0
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 7
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 8
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 528
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 6.84
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 2
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": null,
+    "recentMatches": [
+        {
+            "teamId": 6604,
+            "teamName": "Sporting Kansas City",
+            "opponentTeamId": 6514,
+            "opponentTeamName": "Red Bull New York",
+            "isHomeTeam": true,
+            "id": 5071201,
+            "matchDate": {
+                "utcTime": "2026-05-24T00:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/red-bull-new-york-vs-sporting-kansas-city/1f8fsd#5071201",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 82,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6604,
+            "teamName": "Sporting Kansas City",
+            "opponentTeamId": 1218886,
+            "opponentTeamName": "Austin FC",
+            "isHomeTeam": false,
+            "id": 5071187,
+            "matchDate": {
+                "utcTime": "2026-05-17T00:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/sporting-kansas-city-vs-austin-fc/9kyqi4mv#5071187",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6604,
+            "teamName": "Sporting Kansas City",
+            "opponentTeamId": 6637,
+            "opponentTeamName": "LA Galaxy",
+            "isHomeTeam": true,
+            "id": 5071174,
+            "matchDate": {
+                "utcTime": "2026-05-14T00:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/sporting-kansas-city-vs-la-galaxy/1g76oy#5071174",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 45,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6604,
+            "teamName": "Sporting Kansas City",
+            "opponentTeamId": 307690,
+            "opponentTeamName": "Portland Timbers",
+            "isHomeTeam": false,
+            "id": 5071160,
+            "matchDate": {
+                "utcTime": "2026-05-10T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/sporting-kansas-city-vs-portland-timbers/motubfd#5071160",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 6,
+            "awayScore": 0,
+            "minutesPlayed": 76,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6604,
+            "teamName": "Sporting Kansas City",
+            "opponentTeamId": 130394,
+            "opponentTeamName": "Seattle Sounders FC",
+            "isHomeTeam": true,
+            "id": 5071138,
+            "matchDate": {
+                "utcTime": "2026-05-02T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/sporting-kansas-city-vs-seattle-sounders-fc/4b7652p#5071138",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 74,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6604,
+            "teamName": "Sporting Kansas City",
+            "opponentTeamId": 6397,
+            "opponentTeamName": "Chicago Fire FC",
+            "isHomeTeam": false,
+            "id": 5071129,
+            "matchDate": {
+                "utcTime": "2026-04-26T00:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/chicago-fire-fc-vs-sporting-kansas-city/1ebord#5071129",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 5,
+            "awayScore": 0,
+            "minutesPlayed": 86,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6604,
+            "teamName": "Sporting Kansas City",
+            "opponentTeamId": 307691,
+            "opponentTeamName": "Vancouver Whitecaps",
+            "isHomeTeam": false,
+            "id": 5071095,
+            "matchDate": {
+                "utcTime": "2026-04-18T02:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/sporting-kansas-city-vs-vancouver-whitecaps/mou11xs#5071095",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 87,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6604,
+            "teamName": "Sporting Kansas City",
+            "opponentTeamId": 614321,
+            "opponentTeamName": "Colorado Springs Switchbacks FC",
+            "isHomeTeam": false,
+            "id": 5291900,
+            "matchDate": {
+                "utcTime": "2026-04-15T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sporting-kansas-city-vs-colorado-springs-switchbacks-fc/2gk4t3bj#5291900",
+            "leagueId": 9441,
+            "leagueName": "US Open Cup",
+            "stage": "1/16",
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 6604,
+            "teamName": "Sporting Kansas City",
+            "opponentTeamId": 6603,
+            "opponentTeamName": "San Jose Earthquakes",
+            "isHomeTeam": true,
+            "id": 5071092,
+            "matchDate": {
+                "utcTime": "2026-04-12T00:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/san-jose-earthquakes-vs-sporting-kansas-city/1fxjq8#5071092",
+            "leagueId": 130,
+            "leagueName": "Major League Soccer",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 33,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5769,
+            "teamName": "Radomiak Radom",
+            "opponentTeamId": 8322,
+            "opponentTeamName": "Arka Gdynia",
+            "isHomeTeam": true,
+            "id": 4803585,
+            "matchDate": {
+                "utcTime": "2026-03-05T19:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/radomiak-radom-vs-arka-gdynia/1n47d0#4803585",
+            "leagueId": 196,
+            "leagueName": "Ekstraklasa",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 75,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5769,
+            "teamName": "Radomiak Radom",
+            "opponentTeamId": 177361,
+            "opponentTeamName": "Termalica Nieciecza",
+            "isHomeTeam": false,
+            "id": 4803624,
+            "matchDate": {
+                "utcTime": "2026-03-01T11:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/radomiak-radom-vs-termalica-nieciecza/7pbgwzs#4803624",
+            "leagueId": 196,
+            "leagueName": "Ekstraklasa",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 67,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5769,
+            "teamName": "Radomiak Radom",
+            "opponentTeamId": 1957,
+            "opponentTeamName": "Jagiellonia Białystok",
+            "isHomeTeam": false,
+            "id": 4803610,
+            "matchDate": {
+                "utcTime": "2026-02-22T13:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/jagiellonia-biaystok-vs-radomiak-radom/hrwea#4803610",
+            "leagueId": 196,
+            "leagueName": "Ekstraklasa",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5769,
+            "teamName": "Radomiak Radom",
+            "opponentTeamId": 8245,
+            "opponentTeamName": "Korona Kielce",
+            "isHomeTeam": true,
+            "id": 4803604,
+            "matchDate": {
+                "utcTime": "2026-02-13T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/radomiak-radom-vs-korona-kielce/1mh0d2#4803604",
+            "leagueId": 196,
+            "leagueName": "Ekstraklasa",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5769,
+            "teamName": "Radomiak Radom",
+            "opponentTeamId": 4024,
+            "opponentTeamName": "Raków Częstochowa",
+            "isHomeTeam": false,
+            "id": 4803598,
+            "matchDate": {
+                "utcTime": "2026-02-08T13:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/rakow-czestochowa-vs-radomiak-radom/sjzsa#4803598",
+            "leagueId": 196,
+            "leagueName": "Ekstraklasa",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 60,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5769,
+            "teamName": "Radomiak Radom",
+            "opponentTeamId": 8020,
+            "opponentTeamName": "Górnik Zabrze",
+            "isHomeTeam": true,
+            "id": 4803569,
+            "matchDate": {
+                "utcTime": "2025-11-28T19:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/radomiak-radom-vs-gornik-zabrze/1klynb#4803569",
+            "leagueId": 196,
+            "leagueName": "Ekstraklasa",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 0,
+            "minutesPlayed": 71,
+            "goals": 1,
+            "assists": 1,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5769,
+            "teamName": "Radomiak Radom",
+            "opponentTeamId": 2182,
+            "opponentTeamName": "Lech Poznań",
+            "isHomeTeam": false,
+            "id": 4803557,
+            "matchDate": {
+                "utcTime": "2025-11-23T13:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/lech-poznan-vs-radomiak-radom/itpc1#4803557",
+            "leagueId": 196,
+            "leagueName": "Ekstraklasa",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 1,
+            "minutesPlayed": 83,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5769,
+            "teamName": "Radomiak Radom",
+            "opponentTeamId": 2186,
+            "opponentTeamName": "Cracovia",
+            "isHomeTeam": true,
+            "id": 4803552,
+            "matchDate": {
+                "utcTime": "2025-11-07T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/cracovia-vs-radomiak-radom/iudvr#4803552",
+            "leagueId": 196,
+            "leagueName": "Ekstraklasa",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 72,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5769,
+            "teamName": "Radomiak Radom",
+            "opponentTeamId": 8030,
+            "opponentTeamName": "Lechia Gdańsk",
+            "isHomeTeam": false,
+            "id": 4803539,
+            "matchDate": {
+                "utcTime": "2025-11-03T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/radomiak-radom-vs-lechia-gdansk/1kox3e#4803539",
+            "leagueId": 196,
+            "leagueName": "Ekstraklasa",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 80,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.3",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 5769,
+            "teamName": "Radomiak Radom",
+            "opponentTeamId": 8243,
+            "opponentTeamName": "Wisła Płock",
+            "isHomeTeam": true,
+            "id": 4803533,
+            "matchDate": {
+                "utcTime": "2025-10-27T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/radomiak-radom-vs-wisa-pock/1mgeqh#4803533",
+            "leagueId": 196,
+            "leagueName": "Ekstraklasa",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 62,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5769,
+            "teamName": "Radomiak Radom",
+            "opponentTeamId": 8024,
+            "opponentTeamName": "Widzew Łódź",
+            "isHomeTeam": false,
+            "id": 4803524,
+            "matchDate": {
+                "utcTime": "2025-10-17T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/radomiak-radom-vs-widzew-odz/1kn57t#4803524",
+            "leagueId": 196,
+            "leagueName": "Ekstraklasa",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 67,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5769,
+            "teamName": "Radomiak Radom",
+            "opponentTeamId": 8021,
+            "opponentTeamName": "Zagłębie Lubin",
+            "isHomeTeam": true,
+            "id": 4803515,
+            "matchDate": {
+                "utcTime": "2025-10-04T15:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/radomiak-radom-vs-zagebie-lubin/1km9ae#4803515",
+            "leagueId": 196,
+            "leagueName": "Ekstraklasa",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 20,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5769,
+            "teamName": "Radomiak Radom",
+            "opponentTeamId": 89466,
+            "opponentTeamName": "Motor Lublin",
+            "isHomeTeam": false,
+            "id": 4803504,
+            "matchDate": {
+                "utcTime": "2025-09-29T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/radomiak-radom-vs-motor-lublin/2300kg0#4803504",
+            "leagueId": 196,
+            "leagueName": "Ekstraklasa",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 77,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5769,
+            "teamName": "Radomiak Radom",
+            "opponentTeamId": 8028,
+            "opponentTeamName": "Piast Gliwice",
+            "isHomeTeam": true,
+            "id": 4803496,
+            "matchDate": {
+                "utcTime": "2025-09-20T10:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/radomiak-radom-vs-piast-gliwice/1kobsr#4803496",
+            "leagueId": 196,
+            "leagueName": "Ekstraklasa",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 22,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5769,
+            "teamName": "Radomiak Radom",
+            "opponentTeamId": 8673,
+            "opponentTeamName": "Legia Warszawa",
+            "isHomeTeam": false,
+            "id": 4803485,
+            "matchDate": {
+                "utcTime": "2025-09-14T12:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/radomiak-radom-vs-legia-warszawa/1q3jm0#4803485",
+            "leagueId": 196,
+            "leagueName": "Ekstraklasa",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 1,
+            "minutesPlayed": 56,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5769,
+            "teamName": "Radomiak Radom",
+            "opponentTeamId": 4023,
+            "opponentTeamName": "GKS Katowice",
+            "isHomeTeam": false,
+            "id": 4803475,
+            "matchDate": {
+                "utcTime": "2025-08-29T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/gks-katowice-vs-radomiak-radom/sjs89#4803475",
+            "leagueId": 196,
+            "leagueName": "Ekstraklasa",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 2,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5769,
+            "teamName": "Radomiak Radom",
+            "opponentTeamId": 8245,
+            "opponentTeamName": "Korona Kielce",
+            "isHomeTeam": false,
+            "id": 4803449,
+            "matchDate": {
+                "utcTime": "2025-08-08T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/radomiak-radom-vs-korona-kielce/1mh0d2#4803449",
+            "leagueId": 196,
+            "leagueName": "Ekstraklasa",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 40,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5769,
+            "teamName": "Radomiak Radom",
+            "opponentTeamId": 4024,
+            "opponentTeamName": "Raków Częstochowa",
+            "isHomeTeam": true,
+            "id": 4803441,
+            "matchDate": {
+                "utcTime": "2025-08-03T15:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/rakow-czestochowa-vs-radomiak-radom/sjzsa#4803441",
+            "leagueId": 196,
+            "leagueName": "Ekstraklasa",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 74,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5769,
+            "teamName": "Radomiak Radom",
+            "opponentTeamId": 8322,
+            "opponentTeamName": "Arka Gdynia",
+            "isHomeTeam": false,
+            "id": 4803428,
+            "matchDate": {
+                "utcTime": "2025-07-25T18:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/radomiak-radom-vs-arka-gdynia/1n47d0#4803428",
+            "leagueId": 196,
+            "leagueName": "Ekstraklasa",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 78,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 5769,
+            "teamName": "Radomiak Radom",
+            "opponentTeamId": 8023,
+            "opponentTeamName": "Pogoń Szczecin",
+            "isHomeTeam": true,
+            "id": 4803425,
+            "matchDate": {
+                "utcTime": "2025-07-20T18:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/radomiak-radom-vs-pogon-szczecin/1kmukn#4803425",
+            "leagueId": 196,
+            "leagueName": "Ekstraklasa",
+            "stage": null,
+            "homeScore": 5,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 1187420,
+                        "teamId": 6604,
+                        "team": "Sporting Kansas City",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2026-03-13T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "9",
+                        "goals": "1",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1187420,
+                        "teamId": 5769,
+                        "team": "Radomiak Radom",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        },
+                        "startDate": "2024-08-02T00:00:00",
+                        "endDate": "2026-03-13T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "38",
+                        "goals": "12",
+                        "assists": "2",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1187420,
+                        "teamId": 1074320,
+                        "team": "Estrela da Amadora",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        },
+                        "startDate": "2024-07-01T00:00:00",
+                        "endDate": "2024-08-02T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1187420,
+                        "teamId": 459591,
+                        "team": "Hapoel Jerusalem FC",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2023-08-31T00:00:00",
+                        "endDate": "2024-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "21",
+                        "goals": "1",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1187420,
+                        "teamId": 1074320,
+                        "team": "Estrela da Amadora",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2022-08-23T00:00:00",
+                        "endDate": "2023-08-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "12",
+                        "goals": "2",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1187420,
+                        "teamId": 8639,
+                        "team": "Lille",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        },
+                        "startDate": "2022-07-01T00:00:00",
+                        "endDate": "2022-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1187420,
+                        "teamId": 7992,
+                        "team": "Trofense",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2022-01-31T00:00:00",
+                        "endDate": "2022-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "10",
+                        "goals": "4",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1187420,
+                        "teamId": 8639,
+                        "team": "Lille",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2021-09-09T00:00:00",
+                        "endDate": "2022-01-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1187420,
+                        "teamId": 213344,
+                        "team": "Lille B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        },
+                        "startDate": "2021-07-01T00:00:00",
+                        "endDate": "2022-01-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "10",
+                        "goals": "2",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1187420,
+                        "teamId": 274581,
+                        "team": "Royal Excel Mouscron",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2020-09-11T00:00:00",
+                        "endDate": "2021-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "4",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1187420,
+                        "teamId": 213344,
+                        "team": "Lille B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2020-07-01T00:00:00",
+                        "endDate": "2020-09-11T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1187420,
+                        "teamId": 7992,
+                        "team": "Trofense",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2020-01-31T00:00:00",
+                        "endDate": "2020-06-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1187420,
+                        "teamId": -1,
+                        "team": "CD Primeiro de Agosto",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2019-11-01T00:00:00",
+                        "endDate": "2020-01-31T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2026",
+                        "appearances": "9",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.72"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 130,
+                                "leagueName": "MLS",
+                                "seasonName": "2026",
+                                "tournamentId": 29580,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "8",
+                                "rating": {
+                                    "rating": "6.84"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9441,
+                                "leagueName": "Open Cup",
+                                "seasonName": "2026",
+                                "tournamentId": 31883,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "5.77"
+                                }
+                            }
+                        ],
+                        "teamId": 6604,
+                        "team": "Sporting Kansas City",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "21",
+                        "goals": "6",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "7.01"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 196,
+                                "leagueName": "Ekstraklasa",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27045,
+                                "goals": "6",
+                                "assists": "1",
+                                "appearances": "20",
+                                "rating": {
+                                    "rating": "7.01"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Cup",
+                                "seasonName": "2025/2026",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 5769,
+                        "team": "Radomiak Radom",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "17",
+                        "goals": "6",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.89"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 196,
+                                "leagueName": "Ekstraklasa",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23622,
+                                "goals": "6",
+                                "assists": "1",
+                                "appearances": "17",
+                                "rating": {
+                                    "rating": "6.89"
+                                }
+                            }
+                        ],
+                        "teamId": 5769,
+                        "team": "Radomiak Radom",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free transfer",
+                            "localizationKey": "free_transfer"
+                        }
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "21",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 127,
+                                "leagueName": "Ligat ha'Al",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 21023,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "20",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "State Cup",
+                                "seasonName": "2023/2024",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 459591,
+                        "team": "Hapoel Jerusalem FC",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 187,
+                                "leagueName": "League Cup",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 21169,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 1074320,
+                        "team": "Estrela da Amadora",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022/2023",
+                        "appearances": "11",
+                        "goals": "2",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 185,
+                                "leagueName": "Liga Portugal 2",
+                                "seasonName": "2022/2023",
+                                "tournamentId": 17954,
+                                "goals": "2",
+                                "assists": "undefined",
+                                "appearances": "11",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 1074320,
+                        "team": "Estrela da Amadora",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2021/2022",
+                        "appearances": "10",
+                        "goals": "4",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 185,
+                                "leagueName": "Liga Portugal 2",
+                                "seasonName": "2021/2022",
+                                "tournamentId": 16583,
+                                "goals": "4",
+                                "assists": "undefined",
+                                "appearances": "10",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 7992,
+                        "team": "Trofense",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2021/2022",
+                        "appearances": "10",
+                        "goals": "2",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "National 3",
+                                "seasonName": "2021/2022",
+                                "tournamentId": -1,
+                                "goals": "2",
+                                "assists": "undefined",
+                                "appearances": "10",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 213344,
+                        "team": "Lille B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2020/2021",
+                        "appearances": "4",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.14"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 40,
+                                "leagueName": "First Division A",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15312,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "6.14"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 149,
+                                "leagueName": "Cup",
+                                "seasonName": "2020/2021",
+                                "tournamentId": 15704,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 274581,
+                        "team": "Royal Excel Mouscron",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2020/2021",
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "National 3",
+                                "seasonName": "2020/2021",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 213344,
+                        "team": "Lille B",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2019/2020",
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Campeonato de Portugal Prio",
+                                "seasonName": "2019/2020",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 7992,
+                        "team": "Trofense",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            },
+            "national team": {
+                "teamEntries": [
+                    {
+                        "participantId": 1187420,
+                        "teamId": 6712,
+                        "team": "Angola",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2021-11-03T00:00:00",
+                        "endDate": "2025-12-03T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "3",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1187420,
+                        "teamId": -1,
+                        "team": "Angola Under 17",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2019-03-29T00:00:00",
+                        "endDate": "2019-11-30T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "9",
+                        "goals": "4",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2023",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10608,
+                                "leagueName": "Africa Cup of Nations Qualification",
+                                "seasonName": "2023",
+                                "tournamentId": 23214,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 6712,
+                        "team": "Angola",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022",
+                        "appearances": "2",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10196,
+                                "leagueName": "World Cup Qualification CAF",
+                                "seasonName": "2022",
+                                "tournamentId": 17236,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 6712,
+                        "team": "Angola",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2019",
+                        "appearances": "9",
+                        "goals": "4",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 306,
+                                "leagueName": "World Cup U17",
+                                "seasonName": "2019",
+                                "tournamentId": 14228,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "CAF U17 Cup of Nations",
+                                "seasonName": "2019",
+                                "tournamentId": -1,
+                                "goals": "4",
+                                "assists": "0",
+                                "appearances": "5",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": -1,
+                        "team": "Angola Under 17",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_att_mid_wingers",
+        "title": "Stats compared to other attacking midfielders/wingers",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.11
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.29
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.96
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.82
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.88
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.09
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "capita",
+        "pageurl": "/players/1187420/capita",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Capita?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Capita is 24 years old. Born on Thu Jan 10 2002."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Capita?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Capita is 172 cm tall. Or 5 ft 8 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Capita born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Capita was born Thu Jan 10 2002 and is now 24 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Capita's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Capita's preferred foot is left."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Capita's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Capita's transfer value is estimated to be around €1.5m."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Capita from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Capita is from Angola."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Capita scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Capita has scored 1 goals in the Major League Soccer."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Capita",
+            "birthDate": "2002-01-10T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/1187420/capita",
+            "nationality": {
+                "@type": "Country",
+                "name": "Angola"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Sporting Kansas City"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "172"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "69"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Major League Soccer 2026",
+                    "item": "https://www.fotmob.com/leagues/130/overview/major-league-soccer-2026"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Sporting Kansas City",
+                    "item": "https://www.fotmob.com/teams/6604/overview/sporting-kansas-city"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Capita",
+                    "item": "https://www.fotmob.com/leagues/1187420/overview/capita"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2026",
+            "tournaments": [
+                {
+                    "name": "Major League Soccer",
+                    "tournamentId": 130,
+                    "entryId": "0-0",
+                    "hasDeepStats": true
+                },
+                {
+                    "name": "US Open Cup",
+                    "tournamentId": 9441,
+                    "entryId": "0-1",
+                    "hasDeepStats": true
+                }
+            ]
+        },
+        {
+            "seasonName": "2025/2026",
+            "tournaments": [
+                {
+                    "name": "Ekstraklasa",
+                    "tournamentId": 196,
+                    "entryId": "1-0",
+                    "hasDeepStats": true
+                }
+            ]
+        },
+        {
+            "seasonName": "2024/2025",
+            "tournaments": [
+                {
+                    "name": "Ekstraklasa",
+                    "tournamentId": 196,
+                    "entryId": "2-0",
+                    "hasDeepStats": true
+                }
+            ]
+        },
+        {
+            "seasonName": "2022/2023",
+            "tournaments": [
+                {
+                    "name": "Africa Cup of Nations Qualification qualification",
+                    "tournamentId": 10608,
+                    "entryId": "3-0",
+                    "hasDeepStats": true
+                }
+            ]
+        },
+        {
+            "seasonName": "2020/2021",
+            "tournaments": [
+                {
+                    "name": "First Division A",
+                    "tournamentId": 40,
+                    "entryId": "4-0",
+                    "hasDeepStats": true
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2922881087,
+                "playerName": "Capita",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6604,
+                "playerId": 1187420,
+                "x": 92.2,
+                "y": 35.9825,
+                "min": 68,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 29.379523808,
+                "goalCrossedZ": 4.8280000072,
+                "expectedGoals": 0.076664999127388,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.64813823210945,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.530240264329385
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6604,
+                "awayTeamId": 6603,
+                "homeTeamName": "Sporting Kansas City",
+                "awayTeamName": "San Jose Earthquakes",
+                "homeScore": 1,
+                "awayScore": 3,
+                "matchId": 5071092,
+                "matchDate": "2026-04-12T00:30:00Z",
+                "teamColor": "#8da7d6",
+                "teamColorDark": "#A8BFEE"
+            },
+            {
+                "id": 2929371119,
+                "playerName": "Capita",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "FastBreak",
+                "teamId": 6604,
+                "playerId": 1187420,
+                "x": 94.9649122793,
+                "y": 49.6058598705,
+                "min": 40,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 42.1771875,
+                "goalCrossedZ": 6.2704827704,
+                "expectedGoals": 0.0371470414102078,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.116816101603586,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.408262026025262
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6397,
+                "awayTeamId": 6604,
+                "homeTeamName": "Chicago Fire FC",
+                "awayTeamName": "Sporting Kansas City",
+                "homeScore": 5,
+                "awayScore": 0,
+                "matchId": 5071129,
+                "matchDate": "2026-04-26T00:30:00Z",
+                "teamColor": "#8da7d6",
+                "teamColorDark": "#A8BFEE"
+            },
+            {
+                "id": 2929390687,
+                "playerName": "Capita",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 6604,
+                "playerId": 1187420,
+                "x": 97.1842105256,
+                "y": 45.6122292954,
+                "min": 62,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 40.637619048,
+                "goalCrossedZ": 5.7925517344,
+                "expectedGoals": 0.0416886247694492,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.223948455454881,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.441946851298199
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6397,
+                "awayTeamId": 6604,
+                "homeTeamName": "Chicago Fire FC",
+                "awayTeamName": "Sporting Kansas City",
+                "homeScore": 5,
+                "awayScore": 0,
+                "matchId": 5071129,
+                "matchDate": "2026-04-26T00:30:00Z",
+                "teamColor": "#8da7d6",
+                "teamColorDark": "#A8BFEE"
+            },
+            {
+                "id": 2932434907,
+                "playerName": "Capita",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FastBreak",
+                "teamId": 6604,
+                "playerId": 1187420,
+                "x": 94.2894736826,
+                "y": 41.4834375,
+                "min": 65,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 97.6666666661,
+                "blockedY": 38.536428573,
+                "goalCrossedY": 32.78,
+                "goalCrossedZ": 0.3274736826,
+                "expectedGoals": 0.230598226189613,
+                "expectedGoalsOnTarget": 0.261234998703003,
+                "onGoalShot": {
+                    "x": 1.32275132275132,
+                    "y": 0.0866332493650794,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6604,
+                "awayTeamId": 130394,
+                "homeTeamName": "Sporting Kansas City",
+                "awayTeamName": "Seattle Sounders FC",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 5071138,
+                "matchDate": "2026-05-02T18:30:00Z",
+                "teamColor": "#8da7d6",
+                "teamColorDark": "#A8BFEE"
+            },
+            {
+                "id": 2935744985,
+                "playerName": "Capita",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "IndividualPlay",
+                "teamId": 6604,
+                "playerId": 1187420,
+                "x": 99.0175438595,
+                "y": 13.9801273886,
+                "min": 45,
+                "minAdded": 1,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 65.0483412305,
+                "goalCrossedZ": 0.6228421022,
+                "expectedGoals": 0.0104071646928787,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.0200603986401746,
+                    "zoomRatio": 0.121745634394367
+                },
+                "box": "InsideBox",
+                "homeTeamId": 307690,
+                "awayTeamId": 6604,
+                "homeTeamName": "Portland Timbers",
+                "awayTeamName": "Sporting Kansas City",
+                "homeScore": 6,
+                "awayScore": 0,
+                "matchId": 5071160,
+                "matchDate": "2026-05-10T02:30:00Z",
+                "teamColor": "#8da7d6",
+                "teamColorDark": "#A8BFEE"
+            },
+            {
+                "id": 2935753651,
+                "playerName": "Capita",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6604,
+                "playerId": 1187420,
+                "x": 94.4824561388,
+                "y": 17.9737579637,
+                "min": 58,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 104.1465517242,
+                "blockedY": 33.61875,
+                "goalCrossedY": 34.1525,
+                "goalCrossedZ": 1.3034736778,
+                "expectedGoals": 0.0405799746513367,
+                "expectedGoalsOnTarget": 0.0206675585359335,
+                "onGoalShot": {
+                    "x": 0.959656084656084,
+                    "y": 0.344834306296296,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 307690,
+                "awayTeamId": 6604,
+                "homeTeamName": "Portland Timbers",
+                "awayTeamName": "Sporting Kansas City",
+                "homeScore": 6,
+                "awayScore": 0,
+                "matchId": 5071160,
+                "matchDate": "2026-05-10T02:30:00Z",
+                "teamColor": "#8da7d6",
+                "teamColorDark": "#A8BFEE"
+            },
+            {
+                "id": 2937553645,
+                "playerName": "Capita",
+                "eventType": "Goal",
+                "shotType": "LeftFoot",
+                "situation": "FastBreak",
+                "teamId": 6604,
+                "playerId": 1187420,
+                "x": 96.7982456132,
+                "y": 32.475,
+                "min": 32,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 32.6275,
+                "goalCrossedZ": 0.1219999994,
+                "expectedGoals": 0.364613831043243,
+                "expectedGoalsOnTarget": 0.349488168954849,
+                "onGoalShot": {
+                    "x": 1.36309523809524,
+                    "y": 0.0322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6604,
+                "awayTeamId": 6637,
+                "homeTeamName": "Sporting Kansas City",
+                "awayTeamName": "LA Galaxy",
+                "homeScore": 3,
+                "awayScore": 1,
+                "matchId": 5071174,
+                "matchDate": "2026-05-14T00:30:00Z",
+                "teamColor": "#8da7d6",
+                "teamColorDark": "#A8BFEE"
+            },
+            {
+                "id": 2937562659,
+                "playerName": "Capita",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 6604,
+                "playerId": 1187420,
+                "x": 90.4,
+                "y": 29.715714284,
+                "min": 45,
+                "minAdded": 0,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 95.3508771917,
+                "blockedY": 30.41625,
+                "goalCrossedY": 32.6275,
+                "goalCrossedZ": 0.2696842092,
+                "expectedGoals": 0.0787086561322212,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.36309523809524,
+                    "y": 0.0713450288888889,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6604,
+                "awayTeamId": 6637,
+                "homeTeamName": "Sporting Kansas City",
+                "awayTeamName": "LA Galaxy",
+                "homeScore": 3,
+                "awayScore": 1,
+                "matchId": 5071174,
+                "matchDate": "2026-05-14T00:30:00Z",
+                "teamColor": "#8da7d6",
+                "teamColorDark": "#A8BFEE"
+            },
+            {
+                "id": 2938705983,
+                "playerName": "Capita",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 6604,
+                "playerId": 1187420,
+                "x": 93,
+                "y": 37.27875,
+                "min": 27,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 39.881190477,
+                "goalCrossedZ": 2.8902068976,
+                "expectedGoals": 0.0852706432342529,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.110223024625e-16,
+                    "y": 0.491432288905272,
+                    "zoomRatio": 0.642727015012135
+                },
+                "box": "InsideBox",
+                "homeTeamId": 1218886,
+                "awayTeamId": 6604,
+                "homeTeamName": "Austin FC",
+                "awayTeamName": "Sporting Kansas City",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 5071187,
+                "matchDate": "2026-05-17T00:30:00Z",
+                "teamColor": "#8da7d6",
+                "teamColorDark": "#A8BFEE"
+            },
+            {
+                "id": 2941126933,
+                "playerName": "Capita",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 6604,
+                "playerId": 1187420,
+                "x": 92.2,
+                "y": 26.5165625,
+                "min": 60,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.577586207,
+                "blockedY": 33.46625,
+                "goalCrossedY": 34,
+                "goalCrossedZ": 0.3274736826,
+                "expectedGoals": 0.0937102511525154,
+                "expectedGoalsOnTarget": 0.0451395064592361,
+                "onGoalShot": {
+                    "x": 1,
+                    "y": 0.0866332493650794,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 6604,
+                "awayTeamId": 6514,
+                "homeTeamName": "Sporting Kansas City",
+                "awayTeamName": "Red Bull New York",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 5071201,
+                "matchDate": "2026-05-24T00:30:00Z",
+                "teamColor": "#8da7d6",
+                "teamColorDark": "#A8BFEE"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0.17045454545454547,
+                            "percentileRank": 55.4140127388535,
+                            "percentileRankPer90": 79.61783439490446,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.18057953904975546,
+                            "percentileRank": 75.79617834394905,
+                            "percentileRankPer90": 84.07643312101911,
+                            "statFormat": "fraction",
+                            "statValue": "1.06",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.11531250382011587,
+                            "percentileRank": 61.78343949044586,
+                            "percentileRankPer90": 68.78980891719745,
+                            "statFormat": "fraction",
+                            "statValue": "0.68",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.18057953904975546,
+                            "percentileRank": 76.43312101910828,
+                            "percentileRankPer90": 85.35031847133759,
+                            "statFormat": "fraction",
+                            "statValue": "1.06",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 1.7045454545454546,
+                            "percentileRank": 67.51592356687898,
+                            "percentileRankPer90": 82.16560509554141,
+                            "statFormat": "number",
+                            "statValue": "10",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.6818181818181819,
+                            "percentileRank": 72.61146496815286,
+                            "percentileRankPer90": 82.16560509554141,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.04353785548697819,
+                            "percentileRank": 23.56687898089172,
+                            "percentileRankPer90": 24.203821656050955,
+                            "statFormat": "fraction",
+                            "statValue": "0.26",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 11.931818181818182,
+                            "percentileRank": 11.464968152866243,
+                            "percentileRankPer90": 0.6369426751592357,
+                            "statFormat": "number",
+                            "statValue": "70",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 71.42857142857143,
+                            "percentileRank": 5.7324840764331215,
+                            "percentileRankPer90": 5.7324840764331215,
+                            "statFormat": "percent",
+                            "statValue": "71.4",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 0.8522727272727273,
+                            "percentileRank": 25.477707006369428,
+                            "percentileRankPer90": 21.019108280254777,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 38.46153846153846,
+                            "percentileRank": 16.560509554140125,
+                            "percentileRankPer90": 16.560509554140125,
+                            "statFormat": "percent",
+                            "statValue": "38.5",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 0.6818181818181819,
+                            "percentileRank": 26.11464968152866,
+                            "percentileRankPer90": 34.394904458598724,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 0.17045454545454547,
+                            "percentileRank": 31.210191082802545,
+                            "percentileRankPer90": 47.13375796178344,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 14.285714285714286,
+                            "percentileRank": 39.490445859872615,
+                            "percentileRankPer90": 39.490445859872615,
+                            "statFormat": "percent",
+                            "statValue": "14.3",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 1.875,
+                            "percentileRank": 86.62420382165605,
+                            "percentileRankPer90": 96.17834394904459,
+                            "statFormat": "number",
+                            "statValue": "11",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 47.82608695652174,
+                            "percentileRank": 51.59235668789809,
+                            "percentileRankPer90": 51.59235668789809,
+                            "statFormat": "percent",
+                            "statValue": "47.8",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 7.159090909090909,
+                            "percentileRank": 59.23566878980891,
+                            "percentileRankPer90": 93.63057324840764,
+                            "statFormat": "number",
+                            "statValue": "42",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 50.602409638554214,
+                            "percentileRank": 54.14012738853503,
+                            "percentileRankPer90": 54.14012738853503,
+                            "statFormat": "percent",
+                            "statValue": "50.6",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 0.5113636363636364,
+                            "percentileRank": 33.12101910828025,
+                            "percentileRankPer90": 38.853503184713375,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 50,
+                            "percentileRank": 57.324840764331206,
+                            "percentileRankPer90": 57.324840764331206,
+                            "statFormat": "percent",
+                            "statValue": "50.0",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 41.07954545454545,
+                            "percentileRank": 24.203821656050955,
+                            "percentileRankPer90": 3.821656050955414,
+                            "statFormat": "number",
+                            "statValue": "241",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 3.920454545454546,
+                            "percentileRank": 80.89171974522293,
+                            "percentileRankPer90": 89.171974522293,
+                            "statFormat": "number",
+                            "statValue": "23",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 1.1931818181818181,
+                            "percentileRank": 41.40127388535032,
+                            "percentileRankPer90": 29.936305732484076,
+                            "statFormat": "number",
+                            "statValue": "7",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 1.3636363636363638,
+                            "percentileRank": 45.85987261146497,
+                            "percentileRankPer90": 64.3312101910828,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "defensive_actions",
+                            "per90": 6.647727272727273,
+                            "percentileRank": 56.68789808917197,
+                            "percentileRankPer90": 85.98726114649682,
+                            "statFormat": "number",
+                            "statValue": "39",
+                            "title": "Defensive actions"
+                        },
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 3.409090909090909,
+                            "percentileRank": 69.42675159235668,
+                            "percentileRankPer90": 94.90445859872611,
+                            "statFormat": "number",
+                            "statValue": "20",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 1.534090909090909,
+                            "percentileRank": 59.87261146496815,
+                            "percentileRankPer90": 81.52866242038218,
+                            "statFormat": "number",
+                            "statValue": "9",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 2.7272727272727275,
+                            "percentileRank": 19.745222929936308,
+                            "percentileRankPer90": 10.191082802547772,
+                            "statFormat": "number",
+                            "statValue": "16",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 5.113636363636363,
+                            "percentileRank": 42.675159235668794,
+                            "percentileRankPer90": 58.59872611464968,
+                            "statFormat": "number",
+                            "statValue": "30",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "poss_won_att_3rd_team_title",
+                            "per90": 0.34090909090909094,
+                            "percentileRank": 26.751592356687897,
+                            "percentileRankPer90": 31.210191082802545,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Possession won final 3rd"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 0.5113636363636364,
+                            "percentileRank": 65.60509554140127,
+                            "percentileRankPer90": 73.88535031847134,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Dribbled past"
+                        },
+                        {
+                            "localizedTitleId": "clearances",
+                            "per90": 1.7045454545454546,
+                            "percentileRank": 54.14012738853503,
+                            "percentileRankPer90": 68.15286624203821,
+                            "statFormat": "number",
+                            "statValue": "10",
+                            "title": "Clearances"
+                        },
+                        {
+                            "localizedTitleId": "clean_sheet_team_title",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Clean sheets"
+                        },
+                        {
+                            "localizedTitleId": "goals_conceded_while_on_pitch",
+                            "per90": 3.068181818181818,
+                            "percentileRank": 25.477707006369428,
+                            "percentileRankPer90": 6.369426751592357,
+                            "statFormat": "number",
+                            "statValue": "18",
+                            "title": "Goals conceded while on pitch"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_against_while_on_pitch",
+                            "per90": 1.6030909798362039,
+                            "percentileRank": 60.509554140127385,
+                            "percentileRankPer90": 36.30573248407643,
+                            "statFormat": "fraction",
+                            "statValue": "9.40",
+                            "title": "xG against while on pitch"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0.34090909090909094,
+                            "percentileRank": 28.662420382165603,
+                            "percentileRankPer90": 28.02547770700637,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0.17045454545454547,
+                    "percentileRank": 55.4140127388535,
+                    "percentileRankPer90": 79.61783439490446,
+                    "statFormat": "number",
+                    "statValue": "1",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.8425,
+                    "percentileRank": 55.4140127388535,
+                    "percentileRankPer90": 55.4140127388535,
+                    "statFormat": "fraction",
+                    "statValue": "6.84",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 8,
+                    "percentileRank": 18.471337579617835,
+                    "percentileRankPer90": 18.471337579617835,
+                    "statFormat": "number",
+                    "statValue": "8",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 7,
+                    "percentileRank": 38.853503184713375,
+                    "percentileRankPer90": 90.44585987261146,
+                    "statFormat": "number",
+                    "statValue": "7",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 36.94267515923567,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "528",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "heatmap": {
+            "coordinates": [
+                {
+                    "x": 83.27,
+                    "y": 3.54
+                },
+                {
+                    "x": 92.1,
+                    "y": 44.14
+                },
+                {
+                    "x": 71.11,
+                    "y": 7.67
+                },
+                {
+                    "x": 80.12,
+                    "y": 25.42
+                },
+                {
+                    "x": 94.58,
+                    "y": 35.98
+                },
+                {
+                    "x": 94.58,
+                    "y": 35.98
+                },
+                {
+                    "x": 85.06,
+                    "y": 20.36
+                },
+                {
+                    "x": 92,
+                    "y": 33.16
+                },
+                {
+                    "x": 74.71,
+                    "y": 46.59
+                },
+                {
+                    "x": 80.35,
+                    "y": 44.98
+                },
+                {
+                    "x": 93.6,
+                    "y": 56.91
+                },
+                {
+                    "x": 8.01,
+                    "y": 3.02
+                },
+                {
+                    "x": 8.01,
+                    "y": 3.02
+                },
+                {
+                    "x": 13.3,
+                    "y": 7.87
+                },
+                {
+                    "x": 6.18,
+                    "y": 4.33
+                },
+                {
+                    "x": 11.2,
+                    "y": 9.25
+                },
+                {
+                    "x": 5.41,
+                    "y": 5.25
+                },
+                {
+                    "x": 60.12,
+                    "y": 11.41
+                },
+                {
+                    "x": 61.88,
+                    "y": 12.4
+                },
+                {
+                    "x": 37.04,
+                    "y": 9.77
+                },
+                {
+                    "x": 21.28,
+                    "y": 7.54
+                },
+                {
+                    "x": 64.8,
+                    "y": 38.96
+                },
+                {
+                    "x": 60.23,
+                    "y": 3.67
+                },
+                {
+                    "x": 87,
+                    "y": 41.95
+                },
+                {
+                    "x": 86.14,
+                    "y": 40.97
+                },
+                {
+                    "x": 23.3,
+                    "y": 23.02
+                },
+                {
+                    "x": 64.35,
+                    "y": 22.88
+                },
+                {
+                    "x": 26.34,
+                    "y": 22.6
+                },
+                {
+                    "x": 32.88,
+                    "y": 3.28
+                },
+                {
+                    "x": 37.27,
+                    "y": 2.82
+                },
+                {
+                    "x": 21.16,
+                    "y": 19.02
+                },
+                {
+                    "x": 21.16,
+                    "y": 19.02
+                },
+                {
+                    "x": 72.57,
+                    "y": 15.24
+                },
+                {
+                    "x": 65.37,
+                    "y": 9.58
+                },
+                {
+                    "x": 71.11,
+                    "y": 21.2
+                },
+                {
+                    "x": 58.9,
+                    "y": 21.83
+                },
+                {
+                    "x": 66.38,
+                    "y": 3.41
+                },
+                {
+                    "x": 8.3,
+                    "y": 12.92
+                },
+                {
+                    "x": 7.62,
+                    "y": 11.94
+                },
+                {
+                    "x": 99.31,
+                    "y": 5.97
+                },
+                {
+                    "x": 68.86,
+                    "y": 3.02
+                },
+                {
+                    "x": 13.7,
+                    "y": 9.84
+                },
+                {
+                    "x": 62.55,
+                    "y": 3.21
+                },
+                {
+                    "x": 9.07,
+                    "y": 11.15
+                },
+                {
+                    "x": 9.07,
+                    "y": 11.15
+                },
+                {
+                    "x": 67.62,
+                    "y": 57.64
+                },
+                {
+                    "x": 72.01,
+                    "y": 58.1
+                },
+                {
+                    "x": 38.62,
+                    "y": 51.92
+                },
+                {
+                    "x": 38.62,
+                    "y": 51.92
+                },
+                {
+                    "x": 26.01,
+                    "y": 40.47
+                },
+                {
+                    "x": 15.6,
+                    "y": 4.92
+                },
+                {
+                    "x": 46.6,
+                    "y": 8.46
+                },
+                {
+                    "x": 60.94,
+                    "y": 2.03
+                },
+                {
+                    "x": 80.23,
+                    "y": 19.52
+                },
+                {
+                    "x": 58.7,
+                    "y": 6.56
+                },
+                {
+                    "x": 54.74,
+                    "y": 30.29
+                },
+                {
+                    "x": 21.16,
+                    "y": 7.61
+                },
+                {
+                    "x": 25.78,
+                    "y": 15.17
+                },
+                {
+                    "x": 68.07,
+                    "y": 4
+                },
+                {
+                    "x": 61.45,
+                    "y": 4.99
+                },
+                {
+                    "x": 58.4,
+                    "y": 6.69
+                },
+                {
+                    "x": 57.68,
+                    "y": 5.97
+                },
+                {
+                    "x": 60.63,
+                    "y": 4.66
+                },
+                {
+                    "x": 82.71,
+                    "y": 4.59
+                },
+                {
+                    "x": 80.35,
+                    "y": 11.81
+                },
+                {
+                    "x": 75.16,
+                    "y": 22.46
+                },
+                {
+                    "x": 91.8,
+                    "y": 8.79
+                },
+                {
+                    "x": 90.5,
+                    "y": 19.09
+                },
+                {
+                    "x": 69.87,
+                    "y": 16.08
+                },
+                {
+                    "x": 42.45,
+                    "y": 18.67
+                },
+                {
+                    "x": 42,
+                    "y": 21.41
+                },
+                {
+                    "x": 42,
+                    "y": 21.41
+                },
+                {
+                    "x": 87.21,
+                    "y": 24.96
+                },
+                {
+                    "x": 15.3,
+                    "y": 10.89
+                },
+                {
+                    "x": 8.78,
+                    "y": 7.61
+                },
+                {
+                    "x": 9.36,
+                    "y": 5.12
+                },
+                {
+                    "x": 17.79,
+                    "y": 18.95
+                },
+                {
+                    "x": 5.6,
+                    "y": 13.05
+                },
+                {
+                    "x": 11.7,
+                    "y": 8.33
+                },
+                {
+                    "x": 11.6,
+                    "y": 4
+                },
+                {
+                    "x": 6.66,
+                    "y": 2.82
+                },
+                {
+                    "x": 43.66,
+                    "y": 7.28
+                },
+                {
+                    "x": 43.66,
+                    "y": 7.28
+                },
+                {
+                    "x": 24.88,
+                    "y": 4.85
+                },
+                {
+                    "x": 39.75,
+                    "y": 6.69
+                },
+                {
+                    "x": 60.12,
+                    "y": 2.95
+                },
+                {
+                    "x": 30.74,
+                    "y": 33.92
+                },
+                {
+                    "x": 27.02,
+                    "y": 39.97
+                },
+                {
+                    "x": 15.8,
+                    "y": 37.74
+                },
+                {
+                    "x": 16.71,
+                    "y": 42.52
+                },
+                {
+                    "x": 94.96,
+                    "y": 18.39
+                },
+                {
+                    "x": 64.58,
+                    "y": 4.46
+                },
+                {
+                    "x": 57.18,
+                    "y": 13.71
+                },
+                {
+                    "x": 22.29,
+                    "y": 18.81
+                },
+                {
+                    "x": 46.6,
+                    "y": 6.62
+                },
+                {
+                    "x": 21.05,
+                    "y": 19.8
+                },
+                {
+                    "x": 40.2,
+                    "y": 5.18
+                },
+                {
+                    "x": 78.88,
+                    "y": 2.36
+                },
+                {
+                    "x": 43.55,
+                    "y": 3.8
+                },
+                {
+                    "x": 15.2,
+                    "y": 33.62
+                },
+                {
+                    "x": 97.18,
+                    "y": 22.39
+                },
+                {
+                    "x": 103.86,
+                    "y": 20.43
+                },
+                {
+                    "x": 75.39,
+                    "y": 4.46
+                },
+                {
+                    "x": 57.58,
+                    "y": 19.16
+                },
+                {
+                    "x": 34.79,
+                    "y": 5.97
+                },
+                {
+                    "x": 31.64,
+                    "y": 9.58
+                },
+                {
+                    "x": 89.9,
+                    "y": 20.64
+                },
+                {
+                    "x": 81.81,
+                    "y": 23.93
+                },
+                {
+                    "x": 52.91,
+                    "y": 47.08
+                },
+                {
+                    "x": 29.72,
+                    "y": 50.03
+                },
+                {
+                    "x": 78.32,
+                    "y": 62.1
+                },
+                {
+                    "x": 67.73,
+                    "y": 55.73
+                },
+                {
+                    "x": 72.57,
+                    "y": 52.9
+                },
+                {
+                    "x": 46.4,
+                    "y": 56.85
+                },
+                {
+                    "x": 48.54,
+                    "y": 59.87
+                },
+                {
+                    "x": 61.45,
+                    "y": 61.64
+                },
+                {
+                    "x": 73.14,
+                    "y": 43.3
+                },
+                {
+                    "x": 77.53,
+                    "y": 44.14
+                },
+                {
+                    "x": 48.84,
+                    "y": 63.15
+                },
+                {
+                    "x": 59.62,
+                    "y": 64.98
+                },
+                {
+                    "x": 60.23,
+                    "y": 65.25
+                },
+                {
+                    "x": 62.78,
+                    "y": 63.61
+                },
+                {
+                    "x": 56.57,
+                    "y": 59.47
+                },
+                {
+                    "x": 99.97,
+                    "y": 46.17
+                },
+                {
+                    "x": 9.94,
+                    "y": 31.18
+                },
+                {
+                    "x": 1.52,
+                    "y": 11.94
+                },
+                {
+                    "x": 70.32,
+                    "y": 47.01
+                },
+                {
+                    "x": 20.38,
+                    "y": 60.13
+                },
+                {
+                    "x": 88.29,
+                    "y": 28.71
+                },
+                {
+                    "x": 85.92,
+                    "y": 42.18
+                },
+                {
+                    "x": 47.11,
+                    "y": 65.57
+                },
+                {
+                    "x": 14.9,
+                    "y": 47.43
+                },
+                {
+                    "x": 14.9,
+                    "y": 47.43
+                },
+                {
+                    "x": 14.3,
+                    "y": 50.59
+                },
+                {
+                    "x": 31.52,
+                    "y": 58.55
+                },
+                {
+                    "x": 54.13,
+                    "y": 65.38
+                },
+                {
+                    "x": 52.4,
+                    "y": 65.05
+                },
+                {
+                    "x": 81.58,
+                    "y": 51.85
+                },
+                {
+                    "x": 81.7,
+                    "y": 65.05
+                },
+                {
+                    "x": 90.6,
+                    "y": 51.08
+                },
+                {
+                    "x": 94.29,
+                    "y": 26.52
+                },
+                {
+                    "x": 22.97,
+                    "y": 21.83
+                },
+                {
+                    "x": 43.55,
+                    "y": 59.47
+                },
+                {
+                    "x": 43.55,
+                    "y": 59.47
+                },
+                {
+                    "x": 87.32,
+                    "y": 52.83
+                },
+                {
+                    "x": 86.89,
+                    "y": 65.31
+                },
+                {
+                    "x": 36.82,
+                    "y": 54.75
+                },
+                {
+                    "x": 36.37,
+                    "y": 57.11
+                },
+                {
+                    "x": 8.2,
+                    "y": 51.78
+                },
+                {
+                    "x": 86.14,
+                    "y": 62.62
+                },
+                {
+                    "x": 44.88,
+                    "y": 59.93
+                },
+                {
+                    "x": 47.52,
+                    "y": 48.27
+                },
+                {
+                    "x": 39.41,
+                    "y": 64.79
+                },
+                {
+                    "x": 49.15,
+                    "y": 51.71
+                },
+                {
+                    "x": 23.53,
+                    "y": 58.42
+                },
+                {
+                    "x": 22.63,
+                    "y": 60.33
+                },
+                {
+                    "x": 23.19,
+                    "y": 59.21
+                },
+                {
+                    "x": 23.87,
+                    "y": 59.6
+                },
+                {
+                    "x": 100.45,
+                    "y": 58.95
+                },
+                {
+                    "x": 99.4,
+                    "y": 57.18
+                },
+                {
+                    "x": 8.39,
+                    "y": 62.16
+                },
+                {
+                    "x": 33.66,
+                    "y": 61.7
+                },
+                {
+                    "x": 23.53,
+                    "y": 60.26
+                },
+                {
+                    "x": 102.44,
+                    "y": 60.78
+                },
+                {
+                    "x": 99.02,
+                    "y": 54.02
+                },
+                {
+                    "x": 8.3,
+                    "y": 64.06
+                },
+                {
+                    "x": 8.88,
+                    "y": 64.85
+                },
+                {
+                    "x": 89.5,
+                    "y": 16.85
+                },
+                {
+                    "x": 45.28,
+                    "y": 64.98
+                },
+                {
+                    "x": 3.6,
+                    "y": 48.77
+                },
+                {
+                    "x": 2.47,
+                    "y": 50.87
+                },
+                {
+                    "x": 45.08,
+                    "y": 64.2
+                },
+                {
+                    "x": 39.97,
+                    "y": 65.7
+                },
+                {
+                    "x": 94.48,
+                    "y": 50.03
+                },
+                {
+                    "x": 96.8,
+                    "y": 59.01
+                },
+                {
+                    "x": 34.68,
+                    "y": 54.49
+                },
+                {
+                    "x": 88.7,
+                    "y": 50.03
+                },
+                {
+                    "x": 75.95,
+                    "y": 25.94
+                },
+                {
+                    "x": 46.5,
+                    "y": 35.98
+                },
+                {
+                    "x": 59.21,
+                    "y": 54.55
+                },
+                {
+                    "x": 74.38,
+                    "y": 31.03
+                },
+                {
+                    "x": 30.4,
+                    "y": 58.16
+                },
+                {
+                    "x": 28.26,
+                    "y": 60.33
+                },
+                {
+                    "x": 16.5,
+                    "y": 67.61
+                },
+                {
+                    "x": 68.41,
+                    "y": 65.44
+                },
+                {
+                    "x": 69.65,
+                    "y": 60.33
+                },
+                {
+                    "x": 82.15,
+                    "y": 58.55
+                },
+                {
+                    "x": 91.5,
+                    "y": 60.65
+                },
+                {
+                    "x": 102.34,
+                    "y": 55.93
+                },
+                {
+                    "x": 102.34,
+                    "y": 48.91
+                },
+                {
+                    "x": 70.21,
+                    "y": 65.38
+                },
+                {
+                    "x": 75.16,
+                    "y": 61.7
+                },
+                {
+                    "x": 93.5,
+                    "y": 50.73
+                },
+                {
+                    "x": 10.61,
+                    "y": 37.43
+                },
+                {
+                    "x": 10.71,
+                    "y": 37.51
+                },
+                {
+                    "x": 60.63,
+                    "y": 65.64
+                },
+                {
+                    "x": 69.98,
+                    "y": 66.88
+                },
+                {
+                    "x": 11.9,
+                    "y": 61.77
+                },
+                {
+                    "x": 27.25,
+                    "y": 57.51
+                },
+                {
+                    "x": 48.23,
+                    "y": 63.01
+                },
+                {
+                    "x": 48.23,
+                    "y": 63.01
+                },
+                {
+                    "x": 2.18,
+                    "y": 4.92
+                },
+                {
+                    "x": 3.89,
+                    "y": 3.41
+                },
+                {
+                    "x": 4.74,
+                    "y": 56.39
+                },
+                {
+                    "x": 10.71,
+                    "y": 40.47
+                },
+                {
+                    "x": 1.9,
+                    "y": 51.22
+                },
+                {
+                    "x": 96.8,
+                    "y": 35.52
+                },
+                {
+                    "x": 91.9,
+                    "y": 67.21
+                },
+                {
+                    "x": 78.21,
+                    "y": 67.54
+                },
+                {
+                    "x": 38.17,
+                    "y": 55.47
+                },
+                {
+                    "x": 47.21,
+                    "y": 65.38
+                },
+                {
+                    "x": 20.6,
+                    "y": 59.47
+                },
+                {
+                    "x": 103.01,
+                    "y": 65.57
+                },
+                {
+                    "x": 99.5,
+                    "y": 63.93
+                },
+                {
+                    "x": 90.4,
+                    "y": 38.28
+                },
+                {
+                    "x": 69.2,
+                    "y": 59.6
+                },
+                {
+                    "x": 50.37,
+                    "y": 22.88
+                },
+                {
+                    "x": 83.05,
+                    "y": 21.2
+                },
+                {
+                    "x": 37.83,
+                    "y": 40.55
+                },
+                {
+                    "x": 38.96,
+                    "y": 17.2
+                },
+                {
+                    "x": 62.89,
+                    "y": 14.61
+                },
+                {
+                    "x": 49.76,
+                    "y": 58.75
+                },
+                {
+                    "x": 8.78,
+                    "y": 57.9
+                },
+                {
+                    "x": 8.39,
+                    "y": 57.51
+                },
+                {
+                    "x": 2.84,
+                    "y": 57.37
+                },
+                {
+                    "x": 45.28,
+                    "y": 59.93
+                },
+                {
+                    "x": 45.28,
+                    "y": 59.93
+                },
+                {
+                    "x": 52.4,
+                    "y": 61.24
+                },
+                {
+                    "x": 53.21,
+                    "y": 56.26
+                },
+                {
+                    "x": 54.63,
+                    "y": 61.97
+                },
+                {
+                    "x": 47.62,
+                    "y": 60.06
+                },
+                {
+                    "x": 44.77,
+                    "y": 55.01
+                },
+                {
+                    "x": 57.99,
+                    "y": 46.45
+                },
+                {
+                    "x": 57.99,
+                    "y": 46.45
+                },
+                {
+                    "x": 14.1,
+                    "y": 45.4
+                },
+                {
+                    "x": 101.49,
+                    "y": 63.74
+                },
+                {
+                    "x": 93,
+                    "y": 30.72
+                },
+                {
+                    "x": 46.71,
+                    "y": 50.87
+                },
+                {
+                    "x": 98.54,
+                    "y": 54.82
+                },
+                {
+                    "x": 40.42,
+                    "y": 60.85
+                },
+                {
+                    "x": 64.58,
+                    "y": 65.11
+                },
+                {
+                    "x": 60.73,
+                    "y": 64.13
+                },
+                {
+                    "x": 97.96,
+                    "y": 62.75
+                },
+                {
+                    "x": 101.11,
+                    "y": 22.18
+                },
+                {
+                    "x": 103.48,
+                    "y": 26.34
+                },
+                {
+                    "x": 33.21,
+                    "y": 59.47
+                },
+                {
+                    "x": 32.31,
+                    "y": 63.8
+                },
+                {
+                    "x": 72.01,
+                    "y": 33.39
+                },
+                {
+                    "x": 55.24,
+                    "y": 65.77
+                },
+                {
+                    "x": 92.5,
+                    "y": 48.55
+                },
+                {
+                    "x": 71.11,
+                    "y": 63.34
+                },
+                {
+                    "x": 88.6,
+                    "y": 63.15
+                },
+                {
+                    "x": 41.66,
+                    "y": 10.82
+                },
+                {
+                    "x": 85.82,
+                    "y": 63.93
+                },
+                {
+                    "x": 87.86,
+                    "y": 62.49
+                },
+                {
+                    "x": 87.96,
+                    "y": 52.48
+                },
+                {
+                    "x": 89.6,
+                    "y": 65.11
+                },
+                {
+                    "x": 40.65,
+                    "y": 63.01
+                },
+                {
+                    "x": 40.65,
+                    "y": 63.01
+                },
+                {
+                    "x": 57.28,
+                    "y": 10.23
+                },
+                {
+                    "x": 56.46,
+                    "y": 7.28
+                },
+                {
+                    "x": 25.56,
+                    "y": 43.65
+                },
+                {
+                    "x": 77.19,
+                    "y": 57.24
+                },
+                {
+                    "x": 76.63,
+                    "y": 47.71
+                },
+                {
+                    "x": 87.64,
+                    "y": 64.2
+                },
+                {
+                    "x": 39.97,
+                    "y": 52.62
+                },
+                {
+                    "x": 26.91,
+                    "y": 47.92
+                },
+                {
+                    "x": 26.01,
+                    "y": 50.45
+                },
+                {
+                    "x": 7.72,
+                    "y": 31.56
+                },
+                {
+                    "x": 88.8,
+                    "y": 65.25
+                },
+                {
+                    "x": 46.6,
+                    "y": 63.01
+                },
+                {
+                    "x": 58.29,
+                    "y": 64.33
+                },
+                {
+                    "x": 55.85,
+                    "y": 62.03
+                },
+                {
+                    "x": 70.66,
+                    "y": 41.89
+                },
+                {
+                    "x": 59.82,
+                    "y": 38.62
+                },
+                {
+                    "x": 61.34,
+                    "y": 38.03
+                },
+                {
+                    "x": 76.97,
+                    "y": 51.99
+                },
+                {
+                    "x": 70.32,
+                    "y": 52.69
+                },
+                {
+                    "x": 71.67,
+                    "y": 53.88
+                },
+                {
+                    "x": 43.66,
+                    "y": 54.09
+                },
+                {
+                    "x": 41.32,
+                    "y": 53.95
+                },
+                {
+                    "x": 45.28,
+                    "y": 35.37
+                },
+                {
+                    "x": 72.69,
+                    "y": 61.44
+                },
+                {
+                    "x": 81.7,
+                    "y": 63.8
+                },
+                {
+                    "x": 87.86,
+                    "y": 54.88
+                },
+                {
+                    "x": 37.04,
+                    "y": 62.16
+                },
+                {
+                    "x": 95.16,
+                    "y": 51.78
+                },
+                {
+                    "x": 96.8,
+                    "y": 57.44
+                },
+                {
+                    "x": 42.11,
+                    "y": 62.62
+                },
+                {
+                    "x": 72.57,
+                    "y": 57.83
+                },
+                {
+                    "x": 72.57,
+                    "y": 57.83
+                },
+                {
+                    "x": 69.76,
+                    "y": 55.73
+                },
+                {
+                    "x": 92.2,
+                    "y": 41.48
+                },
+                {
+                    "x": 97.38,
+                    "y": 41.77
+                },
+                {
+                    "x": 75.73,
+                    "y": 58.75
+                },
+                {
+                    "x": 92.7,
+                    "y": 63.54
+                },
+                {
+                    "x": 95.74,
+                    "y": 61.97
+                },
+                {
+                    "x": 97.18,
+                    "y": 61.7
+                },
+                {
+                    "x": 84.85,
+                    "y": 51.71
+                },
+                {
+                    "x": 76.29,
+                    "y": 52.83
+                },
+                {
+                    "x": 67.73,
+                    "y": 49.05
+                },
+                {
+                    "x": 95.25,
+                    "y": 62.42
+                },
+                {
+                    "x": 93.7,
+                    "y": 61.9
+                },
+                {
+                    "x": 100.83,
+                    "y": 62.62
+                },
+                {
+                    "x": 101.11,
+                    "y": 62.16
+                },
+                {
+                    "x": 96.41,
+                    "y": 64.46
+                },
+                {
+                    "x": 81.7,
+                    "y": 62.36
+                },
+                {
+                    "x": 36.71,
+                    "y": 49.75
+                },
+                {
+                    "x": 59.82,
+                    "y": 34.53
+                }
+            ]
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null,
+    "relatedLinksData": {
+        "teammates": [
+            {
+                "id": 1091999,
+                "name": "Or Blorian"
+            },
+            {
+                "id": 1083233,
+                "name": "John Pulskamp"
+            },
+            {
+                "id": 1710543,
+                "name": "Ian James"
+            },
+            {
+                "id": 1035206,
+                "name": "Lasse Berg Johnsen"
+            },
+            {
+                "id": 659201,
+                "name": "Manu García"
+            },
+            {
+                "id": 1082905,
+                "name": "Jacob Davis"
+            },
+            {
+                "id": 749491,
+                "name": "Dejan Joveljic"
+            },
+            {
+                "id": 1244938,
+                "name": "Calvin Harris"
+            },
+            {
+                "id": 1710544,
+                "name": "Jack Kortkamp"
+            },
+            {
+                "id": 1351033,
+                "name": "Justin Reynolds"
+            },
+            {
+                "id": 1468886,
+                "name": "Macielo Tschantret"
+            },
+            {
+                "id": 1083287,
+                "name": "Jansen Miller"
+            },
+            {
+                "id": 1710542,
+                "name": "Jacob Bartlett"
+            },
+            {
+                "id": 1439990,
+                "name": "Stephen Afrifa"
+            },
+            {
+                "id": 1625713,
+                "name": "Taylor Calheira"
+            },
+            {
+                "id": 1907812,
+                "name": "Kwaku Agyabeng"
+            },
+            {
+                "id": 1023070,
+                "name": "Zorhan Bassong"
+            },
+            {
+                "id": 1246605,
+                "name": "Ethan Bartlow"
+            },
+            {
+                "id": 1600922,
+                "name": "Wyatt Meyer"
+            },
+            {
+                "id": 846521,
+                "name": "Stefan Cleveland"
+            },
+            {
+                "id": 1642172,
+                "name": "Ryan Schewe"
+            },
+            {
+                "id": 1734140,
+                "name": "Diego Borges"
+            },
+            {
+                "id": 861720,
+                "name": "Magomed-Shapi Suleymanov"
+            },
+            {
+                "id": 1440010,
+                "name": "Jayden Reid"
+            }
+        ],
+        "mensNationalTeam": [
+            {
+                "id": 115494,
+                "name": "Hugo Marques"
+            },
+            {
+                "id": 255251,
+                "name": "Signori António"
+            },
+            {
+                "id": 470806,
+                "name": "Núrio Fortuna"
+            },
+            {
+                "id": 201102,
+                "name": "Jonathan Buatu"
+            },
+            {
+                "id": 266105,
+                "name": "Clinton Mata"
+            },
+            {
+                "id": 954962,
+                "name": "David Carmo"
+            },
+            {
+                "id": 1206806,
+                "name": "Kialonda Gaspar"
+            },
+            {
+                "id": 1525007,
+                "name": "Maestro"
+            },
+            {
+                "id": 613334,
+                "name": "M'Bala Nzola"
+            },
+            {
+                "id": 851625,
+                "name": "Chico Banza"
+            },
+            {
+                "id": 650164,
+                "name": "Gelson Dala"
+            },
+            {
+                "id": 507589,
+                "name": "Ary Papel"
+            },
+            {
+                "id": 1158225,
+                "name": "Milson"
+            },
+            {
+                "id": 1694541,
+                "name": "Agostinho Calunga"
+            },
+            {
+                "id": 1230671,
+                "name": "Pedro Bondo"
+            },
+            {
+                "id": 931052,
+                "name": "Tó Carneiro"
+            },
+            {
+                "id": 536457,
+                "name": "Manuel Benson"
+            },
+            {
+                "id": 1372284,
+                "name": "Beni"
+            },
+            {
+                "id": 45376,
+                "name": "Fredy"
+            },
+            {
+                "id": 915264,
+                "name": "Randy Nteka"
+            },
+            {
+                "id": 1089744,
+                "name": "Zito Luvumbo"
+            },
+            {
+                "id": 962114,
+                "name": "Mabululu"
+            },
+            {
+                "id": 1453679,
+                "name": "Manuel Keliano"
+            },
+            {
+                "id": 736105,
+                "name": "Eddie Afonso"
+            },
+            {
+                "id": 422139,
+                "name": "Neblú"
+            },
+            {
+                "id": 859042,
+                "name": "Show"
+            },
+            {
+                "id": 953535,
+                "name": "Mário Balbúrdia"
+            },
+            {
+                "id": 1188665,
+                "name": "Rui Modesto"
+            }
+        ],
+        "womensNationalTeam": []
+    },
+    "dataProvider": "enet"
+}

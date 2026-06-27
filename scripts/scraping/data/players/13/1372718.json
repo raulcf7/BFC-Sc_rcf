@@ -1,0 +1,5279 @@
+{
+    "id": 1372718,
+    "name": "José Herrera",
+    "birthDate": {
+        "utcTime": "2003-04-16T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 109705,
+        "teamName": "Red Bull Bragantino",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#D2003C",
+            "colorAlternate": "#ffffff",
+            "colorAway": "#000000",
+            "colorAwayAlternate": "#D2003C"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Right Midfielder",
+                    "key": "rightmidfielder"
+                },
+                "strPosShort": {
+                    "label": "RM",
+                    "key": "rightmidfielder_short"
+                },
+                "occurences": 4,
+                "position": "72",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.42,
+                    "ratio": 0.34285714285714286
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Right Winger",
+                    "key": "rightwinger"
+                },
+                "strPosShort": {
+                    "label": "RW",
+                    "key": "rightwinger_short"
+                },
+                "occurences": 15,
+                "position": "83",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.26
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Attacking Midfielder",
+                    "key": "centerattackingmidfielder"
+                },
+                "strPosShort": {
+                    "label": "AM",
+                    "key": "centerattackingmidfielder_short"
+                },
+                "occurences": 3,
+                "position": "85",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.26,
+                    "ratio": 0.30714285714285716
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Left Winger",
+                    "key": "leftwinger"
+                },
+                "strPosShort": {
+                    "label": "LW",
+                    "key": "leftwinger_short"
+                },
+                "occurences": 3,
+                "position": "87",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.17,
+                    "top": 0.26,
+                    "ratio": 0.30714285714285716
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Striker",
+                    "key": "striker"
+                },
+                "strPosShort": {
+                    "label": "ST",
+                    "key": "striker_short"
+                },
+                "occurences": 3,
+                "position": "104",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.1,
+                    "ratio": 0.30714285714285716
+                }
+            }
+        ],
+        "primaryPosition": {
+            "label": "Right Winger",
+            "key": "rightwinger"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Right Midfielder",
+                "key": "rightmidfielder"
+            },
+            {
+                "label": "Attacking Midfielder",
+                "key": "centerattackingmidfielder"
+            },
+            {
+                "label": "Left Winger",
+                "key": "leftwinger"
+            },
+            {
+                "label": "Striker",
+                "key": "striker"
+            }
+        ]
+    },
+    "injuryInformation": null,
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 172,
+                "key": null,
+                "fallback": "172 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 32,
+                "options": {},
+                "key": null,
+                "fallback": 32
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 23,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "23"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "left",
+                "fallback": "Left"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Argentina"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "ARG"
+            },
+            "countryCode": "ARG"
+        },
+        {
+            "value": {
+                "numberValue": 1050000,
+                "key": null,
+                "fallback": "€1.1m"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 268,
+        "leagueName": "Serie A",
+        "season": "2026",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 1
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 0
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 10
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 14
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 727
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 6.61
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 3
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": null,
+    "recentMatches": [
+        {
+            "teamId": 109705,
+            "teamName": "Red Bull Bragantino",
+            "opponentTeamId": 8702,
+            "opponentTeamName": "Internacional",
+            "isHomeTeam": true,
+            "id": 5103538,
+            "matchDate": {
+                "utcTime": "2026-05-31T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/internacional-vs-red-bull-bragantino/37xoeze#5103538",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 73,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 109705,
+            "teamName": "Red Bull Bragantino",
+            "opponentTeamId": 49681,
+            "opponentTeamName": "Carabobo FC",
+            "isHomeTeam": true,
+            "id": 5261453,
+            "matchDate": {
+                "utcTime": "2026-05-28T00:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/carabobo-fc-vs-red-bull-bragantino/5u2hm0g#5261453",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana",
+            "stage": "Group Stage - Round 6",
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 66,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 109705,
+            "teamName": "Red Bull Bragantino",
+            "opponentTeamId": 10276,
+            "opponentTeamName": "Vasco da Gama",
+            "isHomeTeam": false,
+            "id": 5103525,
+            "matchDate": {
+                "utcTime": "2026-05-24T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/vasco-da-gama-vs-red-bull-bragantino/3b1frdg#5103525",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 109705,
+            "teamName": "Red Bull Bragantino",
+            "opponentTeamId": 10076,
+            "opponentTeamName": "River Plate",
+            "isHomeTeam": false,
+            "id": 5261452,
+            "matchDate": {
+                "utcTime": "2026-05-21T00:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/river-plate-vs-red-bull-bragantino/3an5v54#5261452",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana",
+            "stage": "Group Stage - Round 5",
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 87,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 109705,
+            "teamName": "Red Bull Bragantino",
+            "opponentTeamId": 7733,
+            "opponentTeamName": "Vitoria",
+            "isHomeTeam": true,
+            "id": 5103518,
+            "matchDate": {
+                "utcTime": "2026-05-17T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/vitoria-vs-red-bull-bragantino/361n8ye#5103518",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 71,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 109705,
+            "teamName": "Red Bull Bragantino",
+            "opponentTeamId": 163782,
+            "opponentTeamName": "Mirassol",
+            "isHomeTeam": false,
+            "id": 1000010275,
+            "matchDate": {
+                "utcTime": "2026-05-13T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/red-bull-bragantino-vs-mirassol/h6hq59a#1000010275",
+            "leagueId": 9067,
+            "leagueName": "Copa do Brasil",
+            "stage": "5th Round",
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 75,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.1",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 109705,
+            "teamName": "Red Bull Bragantino",
+            "opponentTeamId": 8514,
+            "opponentTeamName": "Santos FC",
+            "isHomeTeam": false,
+            "id": 5103506,
+            "matchDate": {
+                "utcTime": "2026-05-10T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/santos-fc-vs-red-bull-bragantino/37kfo2s#5103506",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 109705,
+            "teamName": "Red Bull Bragantino",
+            "opponentTeamId": 49678,
+            "opponentTeamName": "Blooming",
+            "isHomeTeam": false,
+            "id": 5261449,
+            "matchDate": {
+                "utcTime": "2026-05-08T00:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/blooming-vs-red-bull-bragantino/5u27d2a#5261449",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana",
+            "stage": "Group Stage - Round 4",
+            "homeScore": 0,
+            "awayScore": 6,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 109705,
+            "teamName": "Red Bull Bragantino",
+            "opponentTeamId": 197693,
+            "opponentTeamName": "Chapecoense AF",
+            "isHomeTeam": false,
+            "id": 5103503,
+            "matchDate": {
+                "utcTime": "2026-05-03T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/red-bull-bragantino-vs-chapecoense-af/lpdpohe#5103503",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 85,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 109705,
+            "teamName": "Red Bull Bragantino",
+            "opponentTeamId": 10076,
+            "opponentTeamName": "River Plate",
+            "isHomeTeam": true,
+            "id": 5261447,
+            "matchDate": {
+                "utcTime": "2026-05-01T00:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/river-plate-vs-red-bull-bragantino/3an5v54#5261447",
+            "leagueId": 299,
+            "leagueName": "Copa Sudamericana",
+            "stage": "Group Stage - Round 3",
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 81,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 109705,
+            "teamName": "Red Bull Bragantino",
+            "opponentTeamId": 10283,
+            "opponentTeamName": "Palmeiras",
+            "isHomeTeam": true,
+            "id": 5103488,
+            "matchDate": {
+                "utcTime": "2026-04-26T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/palmeiras-vs-red-bull-bragantino/3b1xrfv#5103488",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 29,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 109705,
+            "teamName": "Red Bull Bragantino",
+            "opponentTeamId": 163782,
+            "opponentTeamName": "Mirassol",
+            "isHomeTeam": false,
+            "id": 5103458,
+            "matchDate": {
+                "utcTime": "2026-04-05T23:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/red-bull-bragantino-vs-mirassol/h6hq59a#5103458",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 35,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 109705,
+            "teamName": "Red Bull Bragantino",
+            "opponentTeamId": 9770,
+            "opponentTeamName": "Flamengo",
+            "isHomeTeam": true,
+            "id": 5103448,
+            "matchDate": {
+                "utcTime": "2026-04-03T00:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/flamengo-vs-red-bull-bragantino/3a1b4ew#5103448",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 65,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 109705,
+            "teamName": "Red Bull Bragantino",
+            "opponentTeamId": 8517,
+            "opponentTeamName": "Botafogo RJ",
+            "isHomeTeam": true,
+            "id": 5103438,
+            "matchDate": {
+                "utcTime": "2026-03-21T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/botafogo-rj-vs-red-bull-bragantino/37kn9qm#5103438",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 22,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 109705,
+            "teamName": "Red Bull Bragantino",
+            "opponentTeamId": 7877,
+            "opponentTeamName": "Bahia",
+            "isHomeTeam": false,
+            "id": 5103432,
+            "matchDate": {
+                "utcTime": "2026-03-18T22:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/bahia-vs-red-bull-bragantino/36bpxse#5103432",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 109705,
+            "teamName": "Red Bull Bragantino",
+            "opponentTeamId": 10277,
+            "opponentTeamName": "Sao Paulo",
+            "isHomeTeam": true,
+            "id": 5103418,
+            "matchDate": {
+                "utcTime": "2026-03-15T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/sao-paulo-vs-red-bull-bragantino/3b1ibya#5103418",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 73,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 109705,
+            "teamName": "Red Bull Bragantino",
+            "opponentTeamId": 9769,
+            "opponentTeamName": "Gremio",
+            "isHomeTeam": false,
+            "id": 5103410,
+            "matchDate": {
+                "utcTime": "2026-03-13T00:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/gremio-vs-red-bull-bragantino/3a18k84#5103410",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 63,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 109705,
+            "teamName": "Red Bull Bragantino",
+            "opponentTeamId": 10273,
+            "opponentTeamName": "Athletico Paranaense",
+            "isHomeTeam": true,
+            "id": 5103398,
+            "matchDate": {
+                "utcTime": "2026-02-25T22:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/athletico-paranaense-vs-red-bull-bragantino/3b181n4#5103398",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 9,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 109705,
+            "teamName": "Red Bull Bragantino",
+            "opponentTeamId": 10277,
+            "opponentTeamName": "Sao Paulo",
+            "isHomeTeam": true,
+            "id": 5185146,
+            "matchDate": {
+                "utcTime": "2026-02-21T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/sao-paulo-vs-red-bull-bragantino/3b1ibya#5185146",
+            "leagueId": 10244,
+            "leagueName": "Paulista A1 Playoff",
+            "stage": "1/4",
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 35,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 109705,
+            "teamName": "Red Bull Bragantino",
+            "opponentTeamId": 581838,
+            "opponentTeamName": "Novorizontino",
+            "isHomeTeam": true,
+            "id": 5081671,
+            "matchDate": {
+                "utcTime": "2026-02-15T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/red-bull-bragantino-vs-novorizontino/31ujymgy#5081671",
+            "leagueId": 10244,
+            "leagueName": "Paulista A1",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 14,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 109705,
+            "teamName": "Red Bull Bragantino",
+            "opponentTeamId": 9808,
+            "opponentTeamName": "Corinthians",
+            "isHomeTeam": false,
+            "id": 5103387,
+            "matchDate": {
+                "utcTime": "2026-02-12T23:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/corinthians-vs-red-bull-bragantino/3a40g51#5103387",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 22,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 109705,
+            "teamName": "Red Bull Bragantino",
+            "opponentTeamId": 606359,
+            "opponentTeamName": "Velo Clube",
+            "isHomeTeam": false,
+            "id": 5081669,
+            "matchDate": {
+                "utcTime": "2026-02-08T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/red-bull-bragantino-vs-velo-clube/39ryxicn#5081669",
+            "leagueId": 10244,
+            "leagueName": "Paulista A1",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 23,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 109705,
+            "teamName": "Red Bull Bragantino",
+            "opponentTeamId": 10272,
+            "opponentTeamName": "Atletico MG",
+            "isHomeTeam": true,
+            "id": 5103378,
+            "matchDate": {
+                "utcTime": "2026-02-04T22:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/atletico-mg-vs-red-bull-bragantino/3b15h2e#5103378",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 109705,
+            "teamName": "Red Bull Bragantino",
+            "opponentTeamId": 231931,
+            "opponentTeamName": "Sao Bernardo",
+            "isHomeTeam": true,
+            "id": 5081655,
+            "matchDate": {
+                "utcTime": "2026-02-01T21:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/red-bull-bragantino-vs-sao-bernardo/qt4u2bp#5081655",
+            "leagueId": 10244,
+            "leagueName": "Paulista A1",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 24,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8287,
+            "teamName": "Fortaleza",
+            "opponentTeamId": 9808,
+            "opponentTeamName": "Corinthians",
+            "isHomeTeam": true,
+            "id": 4732823,
+            "matchDate": {
+                "utcTime": "2025-12-03T22:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fortaleza-vs-corinthians/2phdh4#4732823",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 80,
+            "goals": 1,
+            "assists": 1,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8287,
+            "teamName": "Fortaleza",
+            "opponentTeamId": 10272,
+            "opponentTeamName": "Atletico MG",
+            "isHomeTeam": true,
+            "id": 4732803,
+            "matchDate": {
+                "utcTime": "2025-11-30T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fortaleza-vs-atletico-mg/2ujlzz#4732803",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 67,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8287,
+            "teamName": "Fortaleza",
+            "opponentTeamId": 109705,
+            "opponentTeamName": "Red Bull Bragantino",
+            "isHomeTeam": false,
+            "id": 4732809,
+            "matchDate": {
+                "utcTime": "2025-11-26T22:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fortaleza-vs-red-bull-bragantino/374h14j#4732809",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 62,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8287,
+            "teamName": "Fortaleza",
+            "opponentTeamId": 7877,
+            "opponentTeamName": "Bahia",
+            "isHomeTeam": false,
+            "id": 4732792,
+            "matchDate": {
+                "utcTime": "2025-11-20T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/bahia-vs-fortaleza/25sd4p#4732792",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 3,
+            "minutesPlayed": 86,
+            "goals": 1,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.7",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 8287,
+            "teamName": "Fortaleza",
+            "opponentTeamId": 10272,
+            "opponentTeamName": "Atletico MG",
+            "isHomeTeam": false,
+            "id": 4732630,
+            "matchDate": {
+                "utcTime": "2025-11-12T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fortaleza-vs-atletico-mg/2ujlzz#4732630",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 3,
+            "minutesPlayed": 72,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8287,
+            "teamName": "Fortaleza",
+            "opponentTeamId": 9769,
+            "opponentTeamName": "Gremio",
+            "isHomeTeam": true,
+            "id": 4732783,
+            "matchDate": {
+                "utcTime": "2025-11-09T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fortaleza-vs-gremio/2p29hp#4732783",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8287,
+            "teamName": "Fortaleza",
+            "opponentTeamId": 172341,
+            "opponentTeamName": "Ceara",
+            "isHomeTeam": false,
+            "id": 4732773,
+            "matchDate": {
+                "utcTime": "2025-11-06T23:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fortaleza-vs-ceara/7hsjegh#4732773",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 69,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8287,
+            "teamName": "Fortaleza",
+            "opponentTeamId": 8514,
+            "opponentTeamName": "Santos FC",
+            "isHomeTeam": false,
+            "id": 4732758,
+            "matchDate": {
+                "utcTime": "2025-11-01T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fortaleza-vs-santos-fc/2c1ewj#4732758",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 65,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8287,
+            "teamName": "Fortaleza",
+            "opponentTeamId": 9770,
+            "opponentTeamName": "Flamengo",
+            "isHomeTeam": true,
+            "id": 4732753,
+            "matchDate": {
+                "utcTime": "2025-10-25T22:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fortaleza-vs-flamengo/2p2nfb#4732753",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 71,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8287,
+            "teamName": "Fortaleza",
+            "opponentTeamId": 9781,
+            "opponentTeamName": "Cruzeiro",
+            "isHomeTeam": false,
+            "id": 4732849,
+            "matchDate": {
+                "utcTime": "2025-10-19T00:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fortaleza-vs-cruzeiro/2p6wqv#4732849",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 64,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8287,
+            "teamName": "Fortaleza",
+            "opponentTeamId": 10276,
+            "opponentTeamName": "Vasco da Gama",
+            "isHomeTeam": true,
+            "id": 4732743,
+            "matchDate": {
+                "utcTime": "2025-10-16T00:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fortaleza-vs-vasco-da-gama/2ul7ad#4732743",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8287,
+            "teamName": "Fortaleza",
+            "opponentTeamId": 10274,
+            "opponentTeamName": "Juventude",
+            "isHomeTeam": false,
+            "id": 4732734,
+            "matchDate": {
+                "utcTime": "2025-10-05T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fortaleza-vs-juventude/2uken4#4732734",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8287,
+            "teamName": "Fortaleza",
+            "opponentTeamId": 10277,
+            "opponentTeamName": "Sao Paulo",
+            "isHomeTeam": true,
+            "id": 4732844,
+            "matchDate": {
+                "utcTime": "2025-10-02T22:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fortaleza-vs-sao-paulo/2ullm1#4732844",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8287,
+            "teamName": "Fortaleza",
+            "opponentTeamId": 6305,
+            "opponentTeamName": "Sport Recife",
+            "isHomeTeam": true,
+            "id": 4732723,
+            "matchDate": {
+                "utcTime": "2025-09-27T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sport-recife-vs-fortaleza/1re7kv#4732723",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 22,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8287,
+            "teamName": "Fortaleza",
+            "opponentTeamId": 10079,
+            "opponentTeamName": "Velez Sarsfield",
+            "isHomeTeam": false,
+            "id": 4799761,
+            "matchDate": {
+                "utcTime": "2025-08-19T22:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fortaleza-vs-velez-sarsfield/2sf8hs#4799761",
+            "leagueId": 45,
+            "leagueName": "Copa Libertadores",
+            "stage": "1/8",
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8287,
+            "teamName": "Fortaleza",
+            "opponentTeamId": 9863,
+            "opponentTeamName": "Fluminense",
+            "isHomeTeam": false,
+            "id": 4732665,
+            "matchDate": {
+                "utcTime": "2025-08-16T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fortaleza-vs-fluminense/2q2qmk#4732665",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 63,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8287,
+            "teamName": "Fortaleza",
+            "opponentTeamId": 10079,
+            "opponentTeamName": "Velez Sarsfield",
+            "isHomeTeam": true,
+            "id": 4799750,
+            "matchDate": {
+                "utcTime": "2025-08-12T22:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fortaleza-vs-velez-sarsfield/2sf8hs#4799750",
+            "leagueId": 45,
+            "leagueName": "Copa Libertadores",
+            "stage": "1/8",
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 7,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8287,
+            "teamName": "Fortaleza",
+            "opponentTeamId": 8517,
+            "opponentTeamName": "Botafogo RJ",
+            "isHomeTeam": true,
+            "id": 4732663,
+            "matchDate": {
+                "utcTime": "2025-08-09T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fortaleza-vs-botafogo-rj/2c2hsv#4732663",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 5,
+            "minutesPlayed": 58,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8287,
+            "teamName": "Fortaleza",
+            "opponentTeamId": 9808,
+            "opponentTeamName": "Corinthians",
+            "isHomeTeam": false,
+            "id": 4732647,
+            "matchDate": {
+                "utcTime": "2025-08-03T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/fortaleza-vs-corinthians/2phdh4#4732647",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 13,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8287,
+            "teamName": "Fortaleza",
+            "opponentTeamId": 9769,
+            "opponentTeamName": "Gremio",
+            "isHomeTeam": false,
+            "id": 4732611,
+            "matchDate": {
+                "utcTime": "2025-07-29T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fortaleza-vs-gremio/2p29hp#4732611",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 62,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8287,
+            "teamName": "Fortaleza",
+            "opponentTeamId": 109705,
+            "opponentTeamName": "Red Bull Bragantino",
+            "isHomeTeam": true,
+            "id": 4732643,
+            "matchDate": {
+                "utcTime": "2025-07-26T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fortaleza-vs-red-bull-bragantino/374h14j#4732643",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8287,
+            "teamName": "Fortaleza",
+            "opponentTeamId": 7877,
+            "opponentTeamName": "Bahia",
+            "isHomeTeam": true,
+            "id": 4732623,
+            "matchDate": {
+                "utcTime": "2025-07-19T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/bahia-vs-fortaleza/25sd4p#4732623",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 21,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8287,
+            "teamName": "Fortaleza",
+            "opponentTeamId": 172341,
+            "opponentTeamName": "Ceara",
+            "isHomeTeam": true,
+            "id": 4732603,
+            "matchDate": {
+                "utcTime": "2025-07-13T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fortaleza-vs-ceara/7hsjegh#4732603",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 1372718,
+                        "teamId": 109705,
+                        "team": "Red Bull Bragantino",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2026-01-30T00:00:00Z",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "22",
+                        "goals": "2",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1372718,
+                        "teamId": 8287,
+                        "team": "Fortaleza",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2025-07-10T00:00:00Z",
+                        "endDate": "2026-01-30T00:00:00Z",
+                        "active": false,
+                        "role": null,
+                        "appearances": "21",
+                        "goals": "2",
+                        "assists": "3",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1372718,
+                        "teamId": 10086,
+                        "team": "Argentinos Juniors",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2022-02-14T00:00:00Z",
+                        "endDate": "2025-07-10T00:00:00Z",
+                        "active": false,
+                        "role": null,
+                        "appearances": "91",
+                        "goals": "10",
+                        "assists": "7",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2026",
+                        "appearances": "22",
+                        "goals": "2",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.65"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2026",
+                                "tournamentId": 1000000388,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "14",
+                                "rating": {
+                                    "rating": "6.61"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 299,
+                                "leagueName": "Copa Sudamericana",
+                                "seasonName": "2026",
+                                "tournamentId": 1000000460,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": "6.64"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10244,
+                                "leagueName": "Paulista A1",
+                                "seasonName": "2026",
+                                "tournamentId": 29797,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": "6.44"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9067,
+                                "leagueName": "Copa do Brasil",
+                                "seasonName": "2026",
+                                "tournamentId": 1000000381,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "8.08"
+                                }
+                            }
+                        ],
+                        "teamId": 109705,
+                        "team": "Red Bull Bragantino",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2025",
+                        "appearances": "21",
+                        "goals": "2",
+                        "assists": "3",
+                        "rating": {
+                            "rating": "6.64"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2025",
+                                "tournamentId": 1000000389,
+                                "goals": "2",
+                                "assists": "3",
+                                "appearances": "19",
+                                "rating": {
+                                    "rating": "6.70"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 45,
+                                "leagueName": "Copa Libertadores",
+                                "seasonName": "2025",
+                                "tournamentId": 1000000203,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "6.16"
+                                }
+                            }
+                        ],
+                        "teamId": 8287,
+                        "team": "Fortaleza",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2025",
+                        "appearances": "19",
+                        "goals": "5",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.97"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 112,
+                                "leagueName": "Liga Profesional",
+                                "seasonName": "2025",
+                                "tournamentId": 1000000207,
+                                "goals": "4",
+                                "assists": "2",
+                                "appearances": "17",
+                                "rating": {
+                                    "rating": "6.94"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9305,
+                                "leagueName": "Copa Argentina",
+                                "seasonName": "2025",
+                                "tournamentId": 1000000211,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "7.25"
+                                }
+                            }
+                        ],
+                        "teamId": 10086,
+                        "team": "Argentinos Juniors",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024",
+                        "appearances": "38",
+                        "goals": "4",
+                        "assists": "3",
+                        "rating": {
+                            "rating": "6.67"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 112,
+                                "leagueName": "Liga Profesional",
+                                "seasonName": "2024",
+                                "tournamentId": 1000000057,
+                                "goals": "4",
+                                "assists": "3",
+                                "appearances": "32",
+                                "rating": {
+                                    "rating": "6.72"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 299,
+                                "leagueName": "Copa Sudamericana",
+                                "seasonName": "2024",
+                                "tournamentId": 1000000189,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": "6.28"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9305,
+                                "leagueName": "Copa Argentina",
+                                "seasonName": "2024",
+                                "tournamentId": 1000000130,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 10086,
+                        "team": "Argentinos Juniors",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023",
+                        "appearances": "14",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.29"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 112,
+                                "leagueName": "Liga Profesional",
+                                "seasonName": "2023",
+                                "tournamentId": 18412,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "13",
+                                "rating": {
+                                    "rating": "6.33"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 45,
+                                "leagueName": "Copa Libertadores",
+                                "seasonName": "2023",
+                                "tournamentId": 18580,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "5.86"
+                                }
+                            }
+                        ],
+                        "teamId": 10086,
+                        "team": "Argentinos Juniors",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2022",
+                        "appearances": "20",
+                        "goals": "1",
+                        "assists": "2",
+                        "rating": {
+                            "rating": "6.61"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 112,
+                                "leagueName": "Liga Profesional",
+                                "seasonName": "2022",
+                                "tournamentId": 17683,
+                                "goals": "1",
+                                "assists": "2",
+                                "appearances": "20",
+                                "rating": {
+                                    "rating": "6.61"
+                                }
+                            }
+                        ],
+                        "teamId": 10086,
+                        "team": "Argentinos Juniors",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_att_mid_wingers",
+        "title": "Stats compared to other attacking midfielders/wingers",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.27
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.83
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.92
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.36
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.83
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.35
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "jose-herrera",
+        "pageurl": "/players/1372718/jose-herrera",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is José Herrera?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "José Herrera is 23 years old. Born on Wed Apr 16 2003."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is José Herrera?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "José Herrera is 172 cm tall. Or 5 ft 8 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was José Herrera born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "José Herrera was born Wed Apr 16 2003 and is now 23 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is José Herrera's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "José Herrera's preferred foot is left."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is José Herrera's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "José Herrera's transfer value is estimated to be around €1.1m."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is José Herrera from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "José Herrera is from Argentina."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has José Herrera scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "José Herrera has scored 1 goals in the Serie A."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "José Herrera",
+            "birthDate": "2003-04-16T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/1372718/jose-herrera",
+            "nationality": {
+                "@type": "Country",
+                "name": "Argentina"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Red Bull Bragantino"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "172"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "69"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Serie A 2026",
+                    "item": "https://www.fotmob.com/leagues/268/overview/serie-2026"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Red Bull Bragantino",
+                    "item": "https://www.fotmob.com/teams/109705/overview/red-bull-bragantino"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "José Herrera",
+                    "item": "https://www.fotmob.com/leagues/1372718/overview/jose-herrera"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2026",
+            "tournaments": [
+                {
+                    "name": "Serie A",
+                    "tournamentId": 268,
+                    "entryId": "0-0",
+                    "hasDeepStats": true
+                },
+                {
+                    "name": "Paulista A1",
+                    "tournamentId": 10244,
+                    "entryId": "0-1",
+                    "hasDeepStats": true
+                },
+                {
+                    "name": "Copa do Brasil",
+                    "tournamentId": 9067,
+                    "entryId": "0-2",
+                    "hasDeepStats": true
+                },
+                {
+                    "name": "Copa Sudamericana",
+                    "tournamentId": 299,
+                    "entryId": "0-3",
+                    "hasDeepStats": true
+                }
+            ]
+        },
+        {
+            "seasonName": "2025",
+            "tournaments": [
+                {
+                    "name": "Serie A",
+                    "tournamentId": 268,
+                    "entryId": "1-0",
+                    "hasDeepStats": true
+                },
+                {
+                    "name": "Liga Profesional Apertura",
+                    "tournamentId": 112,
+                    "entryId": "1-1",
+                    "hasDeepStats": true
+                },
+                {
+                    "name": "Cup",
+                    "tournamentId": 9305,
+                    "entryId": "1-2",
+                    "hasDeepStats": true
+                },
+                {
+                    "name": "Copa Libertadores",
+                    "tournamentId": 45,
+                    "entryId": "1-3",
+                    "hasDeepStats": true
+                }
+            ]
+        },
+        {
+            "seasonName": "2024",
+            "tournaments": [
+                {
+                    "name": "Liga Profesional",
+                    "tournamentId": 112,
+                    "entryId": "2-0",
+                    "hasDeepStats": true
+                },
+                {
+                    "name": "Copa de la Liga Profesional",
+                    "tournamentId": 10007,
+                    "entryId": "2-1",
+                    "hasDeepStats": true
+                },
+                {
+                    "name": "Cup",
+                    "tournamentId": 9305,
+                    "entryId": "2-2",
+                    "hasDeepStats": true
+                },
+                {
+                    "name": "Copa Sudamericana",
+                    "tournamentId": 299,
+                    "entryId": "2-3",
+                    "hasDeepStats": true
+                }
+            ]
+        },
+        {
+            "seasonName": "2023",
+            "tournaments": [
+                {
+                    "name": "Liga Profesional",
+                    "tournamentId": 112,
+                    "entryId": "3-0",
+                    "hasDeepStats": true
+                },
+                {
+                    "name": "Copa Libertadores",
+                    "tournamentId": 45,
+                    "entryId": "3-1",
+                    "hasDeepStats": true
+                }
+            ]
+        },
+        {
+            "seasonName": "2022",
+            "tournaments": [
+                {
+                    "name": "Liga Profesional",
+                    "tournamentId": 112,
+                    "entryId": "4-0",
+                    "hasDeepStats": true
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2910424169,
+                "playerName": "José Herrera",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 109705,
+                "playerId": 1372718,
+                "x": 78.3179611664,
+                "y": 48.1345222902,
+                "min": 10,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 104.525862069,
+                "blockedY": 34.305,
+                "goalCrossedY": 33.77125,
+                "goalCrossedZ": 1.059473679,
+                "expectedGoals": 0.0191412009298801,
+                "expectedGoalsOnTarget": 0.00886652618646622,
+                "onGoalShot": {
+                    "x": 1.06051587301587,
+                    "y": 0.280284042063492,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9769,
+                "awayTeamId": 109705,
+                "homeTeamName": "Gremio",
+                "awayTeamName": "Red Bull Bragantino",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 5103410,
+                "matchDate": "2026-03-13T00:30:00Z",
+                "teamColor": "#D2003C",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2910428721,
+                "playerName": "José Herrera",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 109705,
+                "playerId": 1372718,
+                "x": 90,
+                "y": 30.22,
+                "min": 36,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 104.525862069,
+                "blockedY": 33.00875,
+                "goalCrossedY": 34.305,
+                "goalCrossedZ": 0.8925263114,
+                "expectedGoals": 0.0549310743808746,
+                "expectedGoalsOnTarget": 0.0487197153270245,
+                "onGoalShot": {
+                    "x": 0.919312169312169,
+                    "y": 0.236118071798942,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9769,
+                "awayTeamId": 109705,
+                "homeTeamName": "Gremio",
+                "awayTeamName": "Red Bull Bragantino",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 5103410,
+                "matchDate": "2026-03-13T00:30:00Z",
+                "teamColor": "#D2003C",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2910433703,
+                "playerName": "José Herrera",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "FastBreak",
+                "teamId": 109705,
+                "playerId": 1372718,
+                "x": 39.9713592192,
+                "y": 23.7189808963,
+                "min": 54,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 24.84,
+                "goalCrossedZ": 1.60526315,
+                "expectedGoals": 0.0172286499291658,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.175247068777293,
+                    "zoomRatio": 0.412663755458516
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9769,
+                "awayTeamId": 109705,
+                "homeTeamName": "Gremio",
+                "awayTeamName": "Red Bull Bragantino",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 5103410,
+                "matchDate": "2026-03-13T00:30:00Z",
+                "teamColor": "#D2003C",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2910434045,
+                "playerName": "José Herrera",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 109705,
+                "playerId": 1372718,
+                "x": 92.2,
+                "y": 38.620476192,
+                "min": 56,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 104.4310344828,
+                "blockedY": 33.46625,
+                "goalCrossedY": 33.00875,
+                "goalCrossedZ": 1.1365263102,
+                "expectedGoals": 0.0624343119561672,
+                "expectedGoalsOnTarget": 0.0395032688975334,
+                "onGoalShot": {
+                    "x": 1.26223544973545,
+                    "y": 0.300668336031746,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 9769,
+                "awayTeamId": 109705,
+                "homeTeamName": "Gremio",
+                "awayTeamName": "Red Bull Bragantino",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 5103410,
+                "matchDate": "2026-03-13T00:30:00Z",
+                "teamColor": "#D2003C",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2912441923,
+                "playerName": "José Herrera",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 109705,
+                "playerId": 1372718,
+                "x": 82.4849514568,
+                "y": 19.7253503212,
+                "min": 2,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 27.698571428,
+                "goalCrossedZ": 0.1797894728,
+                "expectedGoals": 0.0296369157731533,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.0285315418155945,
+                    "zoomRatio": 0.599863976368184
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 109705,
+                "awayTeamId": 10277,
+                "homeTeamName": "Red Bull Bragantino",
+                "awayTeamName": "Sao Paulo",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 5103418,
+                "matchDate": "2026-03-15T23:30:00Z",
+                "teamColor": "#D2003C",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2912460541,
+                "playerName": "José Herrera",
+                "eventType": "Goal",
+                "shotType": "LeftFoot",
+                "situation": "FromCorner",
+                "teamId": 109705,
+                "playerId": 1372718,
+                "x": 88.9,
+                "y": 36.8975,
+                "min": 36,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 36.745,
+                "goalCrossedZ": 0.4879999976,
+                "expectedGoals": 0.058286789804697,
+                "expectedGoalsOnTarget": 0.67559015750885,
+                "onGoalShot": {
+                    "x": 0.273809523809523,
+                    "y": 0.129100528465608,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 109705,
+                "awayTeamId": 10277,
+                "homeTeamName": "Red Bull Bragantino",
+                "awayTeamName": "Sao Paulo",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 5103418,
+                "matchDate": "2026-03-15T23:30:00Z",
+                "teamColor": "#D2003C",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2914884621,
+                "playerName": "José Herrera",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "FromCorner",
+                "teamId": 109705,
+                "playerId": 1372718,
+                "x": 87.3191176468,
+                "y": 20.9864968186,
+                "min": 88,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 37.756,
+                "goalCrossedZ": 4.8280000072,
+                "expectedGoals": 0.0351554900407791,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.4731263405235,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.530240264329385
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 109705,
+                "awayTeamId": 8517,
+                "homeTeamName": "Red Bull Bragantino",
+                "awayTeamName": "Botafogo RJ",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 5103438,
+                "matchDate": "2026-03-21T19:00:00Z",
+                "teamColor": "#D2003C",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2914886609,
+                "playerName": "José Herrera",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 109705,
+                "playerId": 1372718,
+                "x": 87.963235294,
+                "y": 21.9673885388,
+                "min": 90,
+                "minAdded": 2,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 89.5,
+                "blockedY": 23.2285350362,
+                "goalCrossedY": 37.05,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0108299059793353,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.193121693121694,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 109705,
+                "awayTeamId": 8517,
+                "homeTeamName": "Red Bull Bragantino",
+                "awayTeamName": "Botafogo RJ",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 5103438,
+                "matchDate": "2026-03-21T19:00:00Z",
+                "teamColor": "#D2003C",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2918301727,
+                "playerName": "José Herrera",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 109705,
+                "playerId": 1372718,
+                "x": 76.966504856,
+                "y": 29.883809522,
+                "min": 37,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 81.5839805832,
+                "blockedY": 30.304,
+                "goalCrossedY": 35.14375,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0193597134202719,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.697420634920634,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 109705,
+                "awayTeamId": 9770,
+                "homeTeamName": "Red Bull Bragantino",
+                "awayTeamName": "Flamengo",
+                "homeScore": 3,
+                "awayScore": 0,
+                "matchId": 5103448,
+                "matchDate": "2026-04-03T00:30:00Z",
+                "teamColor": "#D2003C",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2918302981,
+                "playerName": "José Herrera",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 109705,
+                "playerId": 1372718,
+                "x": 88.2852941176,
+                "y": 19.8654777098,
+                "min": 45,
+                "minAdded": 1,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 104.051724138,
+                "blockedY": 32.475,
+                "goalCrossedY": 32.0175,
+                "goalCrossedZ": 0.160526315,
+                "expectedGoals": 0.0219342801719904,
+                "expectedGoalsOnTarget": 0.0426208190619946,
+                "onGoalShot": {
+                    "x": 1.5244708994709,
+                    "y": 0.0424672791005291,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 109705,
+                "awayTeamId": 9770,
+                "homeTeamName": "Red Bull Bragantino",
+                "awayTeamName": "Flamengo",
+                "homeScore": 3,
+                "awayScore": 0,
+                "matchId": 5103448,
+                "matchDate": "2026-04-03T00:30:00Z",
+                "teamColor": "#D2003C",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2920270725,
+                "playerName": "José Herrera",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 109705,
+                "playerId": 1372718,
+                "x": 85.6014705876,
+                "y": 23.8591082849,
+                "min": 31,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 28.37095238,
+                "goalCrossedZ": 0.3595789456,
+                "expectedGoals": 0.0376609042286873,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.0638791799029052,
+                    "zoomRatio": 0.671516792035951
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 163782,
+                "awayTeamId": 109705,
+                "homeTeamName": "Mirassol",
+                "awayTeamName": "Red Bull Bragantino",
+                "homeScore": 0,
+                "awayScore": 1,
+                "matchId": 5103458,
+                "matchDate": "2026-04-05T23:00:00Z",
+                "teamColor": "#D2003C",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2930146669,
+                "playerName": "José Herrera",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 109705,
+                "playerId": 1372718,
+                "x": 89.9,
+                "y": 39.208809525,
+                "min": 63,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 104.7155172414,
+                "blockedY": 39.124761906,
+                "goalCrossedY": 39.292857144,
+                "goalCrossedZ": 0.8925263114,
+                "expectedGoals": 0.0351007059216499,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.110223024625e-16,
+                    "y": 0.168628452859676,
+                    "zoomRatio": 0.714170040331624
+                },
+                "box": "InsideBox",
+                "homeTeamId": 109705,
+                "awayTeamId": 10283,
+                "homeTeamName": "Red Bull Bragantino",
+                "awayTeamName": "Palmeiras",
+                "homeScore": 0,
+                "awayScore": 1,
+                "matchId": 5103488,
+                "matchDate": "2026-04-26T21:30:00Z",
+                "teamColor": "#D2003C",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2933356897,
+                "playerName": "José Herrera",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "SetPiece",
+                "teamId": 109705,
+                "playerId": 1372718,
+                "x": 73.024757284,
+                "y": 41.225952381,
+                "min": 67,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 81.0208737872,
+                "blockedY": 39.292857144,
+                "goalCrossedY": 33.8475,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0129968402907252,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.04034391534392,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 197693,
+                "awayTeamId": 109705,
+                "homeTeamName": "Chapecoense AF",
+                "awayTeamName": "Red Bull Bragantino",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 5103503,
+                "matchDate": "2026-05-03T21:30:00Z",
+                "teamColor": "#D2003C",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2936442987,
+                "playerName": "José Herrera",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 109705,
+                "playerId": 1372718,
+                "x": 91.1,
+                "y": 21.547006373,
+                "min": 33,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 93.6,
+                "blockedY": 23.5788535077,
+                "goalCrossedY": 34.61,
+                "goalCrossedZ": 0.770526312,
+                "expectedGoals": 0.403881877660751,
+                "expectedGoalsOnTarget": 0.20497153699398,
+                "onGoalShot": {
+                    "x": 0.838624338624339,
+                    "y": 0.20384293968254,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8514,
+                "awayTeamId": 109705,
+                "homeTeamName": "Santos FC",
+                "awayTeamName": "Red Bull Bragantino",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 5103506,
+                "matchDate": "2026-05-10T21:30:00Z",
+                "teamColor": "#D2003C",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2939447037,
+                "playerName": "José Herrera",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 109705,
+                "playerId": 1372718,
+                "x": 77.7548543704,
+                "y": 23.2985987305,
+                "min": 45,
+                "minAdded": 0,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 35.22,
+                "goalCrossedZ": 6.513793116,
+                "expectedGoals": 0.0136470245197415,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.873154800662326,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.393012174997054
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 109705,
+                "awayTeamId": 7733,
+                "homeTeamName": "Red Bull Bragantino",
+                "awayTeamName": "Vitoria",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 5103518,
+                "matchDate": "2026-05-17T21:30:00Z",
+                "teamColor": "#D2003C",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2939468177,
+                "playerName": "José Herrera",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 109705,
+                "playerId": 1372718,
+                "x": 85.4941176464,
+                "y": 26.5165625,
+                "min": 63,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 91.5,
+                "blockedY": 27.026190476,
+                "goalCrossedY": 24.955625,
+                "goalCrossedZ": 1.7850526228,
+                "expectedGoals": 0.0569381713867188,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.197366056007187,
+                    "zoomRatio": 0.417939326929721
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 109705,
+                "awayTeamId": 7733,
+                "homeTeamName": "Red Bull Bragantino",
+                "awayTeamName": "Vitoria",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 5103518,
+                "matchDate": "2026-05-17T21:30:00Z",
+                "teamColor": "#D2003C",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2941636149,
+                "playerName": "José Herrera",
+                "eventType": "AttemptSaved",
+                "shotType": "Header",
+                "situation": "RegularPlay",
+                "teamId": 109705,
+                "playerId": 1372718,
+                "x": 97.6666666661,
+                "y": 26.942142857,
+                "min": 50,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 98.9210526314,
+                "blockedY": 28.118809523,
+                "goalCrossedY": 33.085,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0400515757501125,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.24206349206349,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 10276,
+                "awayTeamId": 109705,
+                "homeTeamName": "Vasco da Gama",
+                "awayTeamName": "Red Bull Bragantino",
+                "homeScore": 0,
+                "awayScore": 3,
+                "matchId": 5103525,
+                "matchDate": "2026-05-24T23:30:00Z",
+                "teamColor": "#D2003C",
+                "teamColorDark": "#ffffff"
+            },
+            {
+                "id": 2942942729,
+                "playerName": "José Herrera",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 109705,
+                "playerId": 1372718,
+                "x": 83.0480582528,
+                "y": 28.959285713,
+                "min": 48,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 40.637619048,
+                "goalCrossedZ": 1.2456842044,
+                "expectedGoals": 0.0415682643651962,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": -2.22044604925e-16,
+                    "y": 0.187670337118148,
+                    "zoomRatio": 0.569481311395682
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 109705,
+                "awayTeamId": 8702,
+                "homeTeamName": "Red Bull Bragantino",
+                "awayTeamName": "Internacional",
+                "homeScore": 3,
+                "awayScore": 1,
+                "matchId": 5103538,
+                "matchDate": "2026-05-31T14:00:00Z",
+                "teamColor": "#D2003C",
+                "teamColorDark": "#ffffff"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0.12379642365887208,
+                            "percentileRank": 34.45378151260504,
+                            "percentileRankPer90": 44.537815126050425,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.12026822558459423,
+                            "percentileRank": 41.17647058823529,
+                            "percentileRankPer90": 30.252100840336134,
+                            "statFormat": "fraction",
+                            "statValue": "0.97",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.12634662998624485,
+                            "percentileRank": 47.89915966386555,
+                            "percentileRankPer90": 42.016806722689076,
+                            "statFormat": "fraction",
+                            "statValue": "1.02",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.12026822558459423,
+                            "percentileRank": 47.05882352941176,
+                            "percentileRankPer90": 34.45378151260504,
+                            "statFormat": "fraction",
+                            "statValue": "0.97",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 2.2283356258596974,
+                            "percentileRank": 67.22689075630252,
+                            "percentileRankPer90": 59.66386554621849,
+                            "statFormat": "number",
+                            "statValue": "18",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.7427785419532323,
+                            "percentileRank": 57.98319327731093,
+                            "percentileRankPer90": 52.10084033613446,
+                            "statFormat": "number",
+                            "statValue": "6",
+                            "title": "Shots on target"
+                        },
+                        {
+                            "localizedTitleId": "headed_shots",
+                            "per90": 0.12379642365887208,
+                            "percentileRank": 45.378151260504204,
+                            "percentileRankPer90": 58.82352941176471,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Headed shots"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.0947017658872077,
+                            "percentileRank": 49.57983193277311,
+                            "percentileRankPer90": 36.134453781512605,
+                            "statFormat": "fraction",
+                            "statValue": "0.76",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 16.09353507565337,
+                            "percentileRank": 38.655462184873954,
+                            "percentileRankPer90": 10.084033613445378,
+                            "statFormat": "number",
+                            "statValue": "130",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 68.78306878306879,
+                            "percentileRank": 0.8403361344537815,
+                            "percentileRankPer90": 0.8403361344537815,
+                            "statFormat": "percent",
+                            "statValue": "68.8",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 0.9903713892709767,
+                            "percentileRank": 57.14285714285714,
+                            "percentileRankPer90": 56.30252100840336,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 44.44444444444444,
+                            "percentileRank": 27.73109243697479,
+                            "percentileRankPer90": 27.73109243697479,
+                            "statFormat": "percent",
+                            "statValue": "44.4",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 1.2379642365887207,
+                            "percentileRank": 52.10084033613446,
+                            "percentileRankPer90": 46.21848739495798,
+                            "statFormat": "number",
+                            "statValue": "10",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "big_chance_created_team_title",
+                            "per90": 0.24759284731774417,
+                            "percentileRank": 56.30252100840336,
+                            "percentileRankPer90": 57.14285714285714,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Big chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 0.7427785419532323,
+                            "percentileRank": 68.90756302521008,
+                            "percentileRankPer90": 62.18487394957983,
+                            "statFormat": "number",
+                            "statValue": "6",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 24,
+                            "percentileRank": 55.46218487394958,
+                            "percentileRankPer90": 55.46218487394958,
+                            "statFormat": "percent",
+                            "statValue": "24.0",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 1.2379642365887207,
+                            "percentileRank": 60.50420168067227,
+                            "percentileRankPer90": 54.621848739495796,
+                            "statFormat": "number",
+                            "statValue": "10",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 43.47826086956522,
+                            "percentileRank": 39.49579831932773,
+                            "percentileRankPer90": 39.49579831932773,
+                            "statFormat": "percent",
+                            "statValue": "43.5",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 4.704264099037139,
+                            "percentileRank": 61.34453781512605,
+                            "percentileRankPer90": 39.49579831932773,
+                            "statFormat": "number",
+                            "statValue": "38",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 38.775510204081634,
+                            "percentileRank": 19.327731092436977,
+                            "percentileRankPer90": 19.327731092436977,
+                            "statFormat": "percent",
+                            "statValue": "38.8",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 0.37138927097661617,
+                            "percentileRank": 37.81512605042017,
+                            "percentileRankPer90": 35.294117647058826,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 21.428571428571427,
+                            "percentileRank": 26.89075630252101,
+                            "percentileRankPer90": 26.89075630252101,
+                            "statFormat": "percent",
+                            "statValue": "21.4",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 43.57634112792297,
+                            "percentileRank": 51.26050420168067,
+                            "percentileRankPer90": 23.52941176470588,
+                            "statFormat": "number",
+                            "statValue": "352",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 3.4662998624484183,
+                            "percentileRank": 69.74789915966386,
+                            "percentileRankPer90": 59.66386554621849,
+                            "statFormat": "number",
+                            "statValue": "28",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 1.361760660247593,
+                            "percentileRank": 26.89075630252101,
+                            "percentileRankPer90": 42.016806722689076,
+                            "statFormat": "number",
+                            "statValue": "11",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 1.1141678129298487,
+                            "percentileRank": 43.69747899159664,
+                            "percentileRankPer90": 21.84873949579832,
+                            "statFormat": "number",
+                            "statValue": "9",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "defensive_actions",
+                            "per90": 4.085281980742779,
+                            "percentileRank": 84.87394957983193,
+                            "percentileRankPer90": 86.5546218487395,
+                            "statFormat": "number",
+                            "statValue": "33",
+                            "title": "Defensive actions"
+                        },
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 1.9807427785419534,
+                            "percentileRank": 81.5126050420168,
+                            "percentileRankPer90": 79.83193277310924,
+                            "statFormat": "number",
+                            "statValue": "16",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 0.37138927097661617,
+                            "percentileRank": 52.10084033613446,
+                            "percentileRankPer90": 44.537815126050425,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "blocked_shots",
+                            "per90": 0.37138927097661617,
+                            "percentileRank": 94.11764705882352,
+                            "percentileRankPer90": 92.43697478991596,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Blocked scoring attempt"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 2.3521320495185694,
+                            "percentileRank": 3.361344537815126,
+                            "percentileRankPer90": 5.042016806722689,
+                            "statFormat": "number",
+                            "statValue": "19",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 4.456671251719395,
+                            "percentileRank": 72.26890756302521,
+                            "percentileRankPer90": 73.94957983193278,
+                            "statFormat": "number",
+                            "statValue": "36",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 0.8665749656121046,
+                            "percentileRank": 29.411764705882355,
+                            "percentileRankPer90": 42.857142857142854,
+                            "statFormat": "number",
+                            "statValue": "7",
+                            "title": "Dribbled past"
+                        },
+                        {
+                            "localizedTitleId": "clearances",
+                            "per90": 1.361760660247593,
+                            "percentileRank": 91.59663865546219,
+                            "percentileRankPer90": 90.75630252100841,
+                            "statFormat": "number",
+                            "statValue": "11",
+                            "title": "Clearances"
+                        },
+                        {
+                            "localizedTitleId": "clean_sheet_team_title",
+                            "per90": 0.12379642365887208,
+                            "percentileRank": 78.15126050420169,
+                            "percentileRankPer90": 91.59663865546219,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Clean sheets"
+                        },
+                        {
+                            "localizedTitleId": "goals_conceded_while_on_pitch",
+                            "per90": 1.1141678129298487,
+                            "percentileRank": 42.857142857142854,
+                            "percentileRankPer90": 65.54621848739495,
+                            "statFormat": "number",
+                            "statValue": "9",
+                            "title": "Goals conceded while on pitch"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_against_while_on_pitch",
+                            "per90": 1.1389394773039891,
+                            "percentileRank": 41.17647058823529,
+                            "percentileRankPer90": 65.54621848739495,
+                            "statFormat": "fraction",
+                            "statValue": "9.20",
+                            "title": "xG against while on pitch"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0.37138927097661617,
+                            "percentileRank": 6.722689075630252,
+                            "percentileRankPer90": 15.126050420168067,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0.12379642365887208,
+                    "percentileRank": 34.45378151260504,
+                    "percentileRankPer90": 44.537815126050425,
+                    "statFormat": "number",
+                    "statValue": "1",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.605384615384615,
+                    "percentileRank": 39.49579831932773,
+                    "percentileRankPer90": 39.49579831932773,
+                    "statFormat": "fraction",
+                    "statValue": "6.61",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 14,
+                    "percentileRank": 56.30252100840336,
+                    "percentileRankPer90": 56.30252100840336,
+                    "statFormat": "number",
+                    "statValue": "14",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 10,
+                    "percentileRank": 60.50420168067227,
+                    "percentileRankPer90": 89.91596638655463,
+                    "statFormat": "number",
+                    "statValue": "10",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 56.30252100840336,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "727",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "heatmap": {
+            "coordinates": [
+                {
+                    "x": 27.13,
+                    "y": 58.49
+                },
+                {
+                    "x": 21.28,
+                    "y": 63.41
+                },
+                {
+                    "x": 90.9,
+                    "y": 63.08
+                },
+                {
+                    "x": 53.41,
+                    "y": 52.55
+                },
+                {
+                    "x": 32.99,
+                    "y": 44.28
+                },
+                {
+                    "x": 73.81,
+                    "y": 37.68
+                },
+                {
+                    "x": 81.47,
+                    "y": 34.99
+                },
+                {
+                    "x": 96.99,
+                    "y": 15.1
+                },
+                {
+                    "x": 27.25,
+                    "y": 51.5
+                },
+                {
+                    "x": 58.6,
+                    "y": 59.87
+                },
+                {
+                    "x": 70.77,
+                    "y": 62.62
+                },
+                {
+                    "x": 60.02,
+                    "y": 46.45
+                },
+                {
+                    "x": 77.42,
+                    "y": 26.17
+                },
+                {
+                    "x": 67.39,
+                    "y": 40.81
+                },
+                {
+                    "x": 91,
+                    "y": 50.59
+                },
+                {
+                    "x": 71,
+                    "y": 47.92
+                },
+                {
+                    "x": 61.76,
+                    "y": 59.93
+                },
+                {
+                    "x": 70.21,
+                    "y": 58.36
+                },
+                {
+                    "x": 27.25,
+                    "y": 43.1
+                },
+                {
+                    "x": 91.7,
+                    "y": 43.44
+                },
+                {
+                    "x": 77.53,
+                    "y": 50.8
+                },
+                {
+                    "x": 41.89,
+                    "y": 55.01
+                },
+                {
+                    "x": 46.6,
+                    "y": 60.65
+                },
+                {
+                    "x": 44.37,
+                    "y": 55.54
+                },
+                {
+                    "x": 47.01,
+                    "y": 57.96
+                },
+                {
+                    "x": 97.67,
+                    "y": 41.06
+                },
+                {
+                    "x": 97.67,
+                    "y": 41.06
+                },
+                {
+                    "x": 104.05,
+                    "y": 42.18
+                },
+                {
+                    "x": 66.38,
+                    "y": 51.43
+                },
+                {
+                    "x": 42.79,
+                    "y": 65.11
+                },
+                {
+                    "x": 94.87,
+                    "y": 63.41
+                },
+                {
+                    "x": 83.61,
+                    "y": 67.28
+                },
+                {
+                    "x": 2.66,
+                    "y": 37.05
+                },
+                {
+                    "x": 44.98,
+                    "y": 56.72
+                },
+                {
+                    "x": 75.39,
+                    "y": 9.58
+                },
+                {
+                    "x": 93.7,
+                    "y": 48.91
+                },
+                {
+                    "x": 4.17,
+                    "y": 29.72
+                },
+                {
+                    "x": 4.17,
+                    "y": 29.72
+                },
+                {
+                    "x": 58.6,
+                    "y": 62.23
+                },
+                {
+                    "x": 61.88,
+                    "y": 57.31
+                },
+                {
+                    "x": 11.1,
+                    "y": 40.05
+                },
+                {
+                    "x": 23.75,
+                    "y": 41.6
+                },
+                {
+                    "x": 73.25,
+                    "y": 61.77
+                },
+                {
+                    "x": 36.82,
+                    "y": 57.9
+                },
+                {
+                    "x": 51.59,
+                    "y": 65.7
+                },
+                {
+                    "x": 64.8,
+                    "y": 65.25
+                },
+                {
+                    "x": 35.8,
+                    "y": 64.65
+                },
+                {
+                    "x": 36.93,
+                    "y": 64.65
+                },
+                {
+                    "x": 44.27,
+                    "y": 59.54
+                },
+                {
+                    "x": 62.78,
+                    "y": 40.3
+                },
+                {
+                    "x": 69.76,
+                    "y": 42.24
+                },
+                {
+                    "x": 54.84,
+                    "y": 2.95
+                },
+                {
+                    "x": 65.82,
+                    "y": 28.45
+                },
+                {
+                    "x": 40.42,
+                    "y": 11.41
+                },
+                {
+                    "x": 79.78,
+                    "y": 17.34
+                },
+                {
+                    "x": 78.43,
+                    "y": 30.14
+                },
+                {
+                    "x": 31.19,
+                    "y": 56
+                },
+                {
+                    "x": 72.57,
+                    "y": 59.54
+                },
+                {
+                    "x": 81.7,
+                    "y": 52.27
+                },
+                {
+                    "x": 79.11,
+                    "y": 64
+                },
+                {
+                    "x": 59.11,
+                    "y": 62.03
+                },
+                {
+                    "x": 46.81,
+                    "y": 64.46
+                },
+                {
+                    "x": 39.07,
+                    "y": 63.67
+                },
+                {
+                    "x": 43.86,
+                    "y": 65.44
+                },
+                {
+                    "x": 56.16,
+                    "y": 49.19
+                },
+                {
+                    "x": 83.05,
+                    "y": 60.26
+                },
+                {
+                    "x": 77.75,
+                    "y": 44.7
+                },
+                {
+                    "x": 57.18,
+                    "y": 61.64
+                },
+                {
+                    "x": 57.18,
+                    "y": 61.64
+                },
+                {
+                    "x": 98.92,
+                    "y": 53.32
+                },
+                {
+                    "x": 96.7,
+                    "y": 53.6
+                },
+                {
+                    "x": 86.89,
+                    "y": 43.44
+                },
+                {
+                    "x": 55.65,
+                    "y": 37.73
+                },
+                {
+                    "x": 84.17,
+                    "y": 17.2
+                },
+                {
+                    "x": 82.71,
+                    "y": 17.34
+                },
+                {
+                    "x": 98.73,
+                    "y": 57.37
+                },
+                {
+                    "x": 102.72,
+                    "y": 53.25
+                },
+                {
+                    "x": 90.4,
+                    "y": 39.21
+                },
+                {
+                    "x": 37.27,
+                    "y": 49.12
+                },
+                {
+                    "x": 37.16,
+                    "y": 48.91
+                },
+                {
+                    "x": 61.04,
+                    "y": 59.67
+                },
+                {
+                    "x": 61.24,
+                    "y": 59.47
+                },
+                {
+                    "x": 49.35,
+                    "y": 26.29
+                },
+                {
+                    "x": 71.11,
+                    "y": 5.58
+                },
+                {
+                    "x": 104.53,
+                    "y": 67.67
+                },
+                {
+                    "x": 96.22,
+                    "y": 62.62
+                },
+                {
+                    "x": 96.99,
+                    "y": 37.74
+                },
+                {
+                    "x": 85.49,
+                    "y": 41.48
+                },
+                {
+                    "x": 88.29,
+                    "y": 63.67
+                },
+                {
+                    "x": 94.96,
+                    "y": 19.59
+                },
+                {
+                    "x": 83.16,
+                    "y": 37.76
+                },
+                {
+                    "x": 48.13,
+                    "y": 47.99
+                },
+                {
+                    "x": 15.5,
+                    "y": 28.71
+                },
+                {
+                    "x": 28.71,
+                    "y": 26.29
+                },
+                {
+                    "x": 34.45,
+                    "y": 26.46
+                },
+                {
+                    "x": 78.43,
+                    "y": 30.33
+                },
+                {
+                    "x": 59.11,
+                    "y": 52.62
+                },
+                {
+                    "x": 20.38,
+                    "y": 61.05
+                },
+                {
+                    "x": 24.43,
+                    "y": 48.77
+                },
+                {
+                    "x": 24.43,
+                    "y": 48.77
+                },
+                {
+                    "x": 16.2,
+                    "y": 57.64
+                },
+                {
+                    "x": 11.1,
+                    "y": 64.59
+                },
+                {
+                    "x": 40.31,
+                    "y": 52.41
+                },
+                {
+                    "x": 73.93,
+                    "y": 68
+                },
+                {
+                    "x": 88.18,
+                    "y": 63.01
+                },
+                {
+                    "x": 40.53,
+                    "y": 60.72
+                },
+                {
+                    "x": 51.48,
+                    "y": 62.62
+                },
+                {
+                    "x": 89.2,
+                    "y": 60.59
+                },
+                {
+                    "x": 102.91,
+                    "y": 41.06
+                },
+                {
+                    "x": 44.77,
+                    "y": 62.29
+                },
+                {
+                    "x": 98.54,
+                    "y": 57.11
+                },
+                {
+                    "x": 91.1,
+                    "y": 46.45
+                },
+                {
+                    "x": 90.7,
+                    "y": 56.46
+                },
+                {
+                    "x": 103.29,
+                    "y": 50.03
+                },
+                {
+                    "x": 62.21,
+                    "y": 19.66
+                },
+                {
+                    "x": 11.3,
+                    "y": 54.23
+                },
+                {
+                    "x": 61.04,
+                    "y": 56.78
+                },
+                {
+                    "x": 85.71,
+                    "y": 61.18
+                },
+                {
+                    "x": 75.84,
+                    "y": 63.28
+                },
+                {
+                    "x": 74.49,
+                    "y": 63.93
+                },
+                {
+                    "x": 96.32,
+                    "y": 57.51
+                },
+                {
+                    "x": 91.2,
+                    "y": 50.45
+                },
+                {
+                    "x": 95.64,
+                    "y": 57.64
+                },
+                {
+                    "x": 66.94,
+                    "y": 48.34
+                },
+                {
+                    "x": 59.41,
+                    "y": 64.06
+                },
+                {
+                    "x": 98.54,
+                    "y": 57.51
+                },
+                {
+                    "x": 103.58,
+                    "y": 56.91
+                },
+                {
+                    "x": 89.9,
+                    "y": 28.79
+                },
+                {
+                    "x": 79.22,
+                    "y": 65.97
+                },
+                {
+                    "x": 63.68,
+                    "y": 41.77
+                },
+                {
+                    "x": 64.35,
+                    "y": 42.52
+                },
+                {
+                    "x": 71.79,
+                    "y": 59.87
+                },
+                {
+                    "x": 97.28,
+                    "y": 58.75
+                },
+                {
+                    "x": 29.5,
+                    "y": 59.41
+                },
+                {
+                    "x": 40.2,
+                    "y": 42.35
+                },
+                {
+                    "x": 64.02,
+                    "y": 48.13
+                },
+                {
+                    "x": 70.88,
+                    "y": 48.62
+                },
+                {
+                    "x": 43.55,
+                    "y": 44.63
+                },
+                {
+                    "x": 8.3,
+                    "y": 56.46
+                },
+                {
+                    "x": 80.91,
+                    "y": 58.55
+                },
+                {
+                    "x": 80.35,
+                    "y": 29.38
+                },
+                {
+                    "x": 100.92,
+                    "y": 59.67
+                },
+                {
+                    "x": 73.14,
+                    "y": 61.38
+                },
+                {
+                    "x": 96.51,
+                    "y": 57.57
+                },
+                {
+                    "x": 57.07,
+                    "y": 59.54
+                },
+                {
+                    "x": 62.21,
+                    "y": 60.98
+                },
+                {
+                    "x": 11.9,
+                    "y": 59.34
+                },
+                {
+                    "x": 23.53,
+                    "y": 53.11
+                },
+                {
+                    "x": 94.77,
+                    "y": 45.4
+                },
+                {
+                    "x": 82.71,
+                    "y": 60.46
+                },
+                {
+                    "x": 92,
+                    "y": 63.61
+                },
+                {
+                    "x": 96.32,
+                    "y": 49.12
+                },
+                {
+                    "x": 36.37,
+                    "y": 57.37
+                },
+                {
+                    "x": 78.09,
+                    "y": 54.55
+                },
+                {
+                    "x": 78.09,
+                    "y": 54.55
+                },
+                {
+                    "x": 69.42,
+                    "y": 61.31
+                },
+                {
+                    "x": 71.34,
+                    "y": 62.23
+                },
+                {
+                    "x": 75.16,
+                    "y": 54.62
+                },
+                {
+                    "x": 38.62,
+                    "y": 60.78
+                },
+                {
+                    "x": 70.1,
+                    "y": 61.64
+                },
+                {
+                    "x": 77.08,
+                    "y": 52.55
+                },
+                {
+                    "x": 77.98,
+                    "y": 55.01
+                },
+                {
+                    "x": 44.67,
+                    "y": 47.5
+                },
+                {
+                    "x": 85.6,
+                    "y": 44.14
+                },
+                {
+                    "x": 91.2,
+                    "y": 64.26
+                },
+                {
+                    "x": 98.15,
+                    "y": 50.52
+                },
+                {
+                    "x": 103.96,
+                    "y": 50.45
+                },
+                {
+                    "x": 73.81,
+                    "y": 55.08
+                },
+                {
+                    "x": 77.53,
+                    "y": 54.82
+                },
+                {
+                    "x": 57.18,
+                    "y": 63.54
+                },
+                {
+                    "x": 58.7,
+                    "y": 33.39
+                },
+                {
+                    "x": 19.29,
+                    "y": 53.25
+                },
+                {
+                    "x": 41.77,
+                    "y": 61.64
+                },
+                {
+                    "x": 69.08,
+                    "y": 41.48
+                },
+                {
+                    "x": 73.81,
+                    "y": 44.14
+                },
+                {
+                    "x": 50.87,
+                    "y": 51.43
+                },
+                {
+                    "x": 42.45,
+                    "y": 47.43
+                },
+                {
+                    "x": 44.98,
+                    "y": 66.56
+                },
+                {
+                    "x": 54.02,
+                    "y": 64.98
+                },
+                {
+                    "x": 71.11,
+                    "y": 50.66
+                },
+                {
+                    "x": 35.24,
+                    "y": 64.59
+                },
+                {
+                    "x": 44.27,
+                    "y": 67.08
+                },
+                {
+                    "x": 38.73,
+                    "y": 57.31
+                },
+                {
+                    "x": 69.31,
+                    "y": 59.21
+                },
+                {
+                    "x": 41.1,
+                    "y": 37.95
+                },
+                {
+                    "x": 76.97,
+                    "y": 38.12
+                },
+                {
+                    "x": 81.02,
+                    "y": 38.62
+                },
+                {
+                    "x": 49.35,
+                    "y": 12.4
+                },
+                {
+                    "x": 88.29,
+                    "y": 48.13
+                },
+                {
+                    "x": 88.8,
+                    "y": 51.15
+                },
+                {
+                    "x": 88.8,
+                    "y": 51.15
+                },
+                {
+                    "x": 25.56,
+                    "y": 65.31
+                },
+                {
+                    "x": 67.28,
+                    "y": 65.25
+                },
+                {
+                    "x": 53.52,
+                    "y": 64.52
+                },
+                {
+                    "x": 27.36,
+                    "y": 57.24
+                },
+                {
+                    "x": 72.01,
+                    "y": 63.74
+                },
+                {
+                    "x": 92.1,
+                    "y": 57.05
+                },
+                {
+                    "x": 21.05,
+                    "y": 66.23
+                },
+                {
+                    "x": 26.23,
+                    "y": 58.49
+                },
+                {
+                    "x": 27.47,
+                    "y": 58.95
+                },
+                {
+                    "x": 83.39,
+                    "y": 61.83
+                },
+                {
+                    "x": 74.71,
+                    "y": 56.26
+                },
+                {
+                    "x": 22.18,
+                    "y": 56.32
+                },
+                {
+                    "x": 30.62,
+                    "y": 52.9
+                },
+                {
+                    "x": 30.62,
+                    "y": 52.9
+                },
+                {
+                    "x": 81.81,
+                    "y": 65.9
+                },
+                {
+                    "x": 73.36,
+                    "y": 5.38
+                },
+                {
+                    "x": 96.61,
+                    "y": 23.51
+                },
+                {
+                    "x": 66.15,
+                    "y": 4.59
+                },
+                {
+                    "x": 80.23,
+                    "y": 8
+                },
+                {
+                    "x": 66.15,
+                    "y": 3.02
+                },
+                {
+                    "x": 82.03,
+                    "y": 3.48
+                },
+                {
+                    "x": 95.45,
+                    "y": 11.68
+                },
+                {
+                    "x": 95.25,
+                    "y": 16.64
+                },
+                {
+                    "x": 87.32,
+                    "y": 47.01
+                },
+                {
+                    "x": 80.01,
+                    "y": 8.4
+                },
+                {
+                    "x": 87.96,
+                    "y": 46.03
+                },
+                {
+                    "x": 24.65,
+                    "y": 4.26
+                },
+                {
+                    "x": 72.8,
+                    "y": 8.4
+                },
+                {
+                    "x": 101.59,
+                    "y": 9.18
+                },
+                {
+                    "x": 77.19,
+                    "y": 4.85
+                },
+                {
+                    "x": 74.71,
+                    "y": 3.08
+                },
+                {
+                    "x": 91.7,
+                    "y": 2.43
+                },
+                {
+                    "x": 29.95,
+                    "y": 2.82
+                },
+                {
+                    "x": 49.25,
+                    "y": 63.67
+                },
+                {
+                    "x": 58.09,
+                    "y": 62.42
+                },
+                {
+                    "x": 42.11,
+                    "y": 58.29
+                },
+                {
+                    "x": 44.16,
+                    "y": 51.57
+                },
+                {
+                    "x": 57.18,
+                    "y": 35.3
+                },
+                {
+                    "x": 39.41,
+                    "y": 44.28
+                },
+                {
+                    "x": 9.36,
+                    "y": 56.98
+                },
+                {
+                    "x": 80.01,
+                    "y": 32.17
+                },
+                {
+                    "x": 70.66,
+                    "y": 59.93
+                },
+                {
+                    "x": 64.13,
+                    "y": 62.42
+                },
+                {
+                    "x": 64.13,
+                    "y": 62.42
+                },
+                {
+                    "x": 70.21,
+                    "y": 37.2
+                },
+                {
+                    "x": 76.74,
+                    "y": 35.75
+                },
+                {
+                    "x": 42.11,
+                    "y": 63.01
+                },
+                {
+                    "x": 27.36,
+                    "y": 20.36
+                },
+                {
+                    "x": 70.43,
+                    "y": 62.36
+                },
+                {
+                    "x": 94.1,
+                    "y": 61.44
+                },
+                {
+                    "x": 94.29,
+                    "y": 61.18
+                },
+                {
+                    "x": 44.98,
+                    "y": 50.45
+                },
+                {
+                    "x": 64.47,
+                    "y": 42.99
+                },
+                {
+                    "x": 71.9,
+                    "y": 26.69
+                },
+                {
+                    "x": 77.98,
+                    "y": 43.86
+                },
+                {
+                    "x": 84.85,
+                    "y": 58.75
+                },
+                {
+                    "x": 66.61,
+                    "y": 63.15
+                },
+                {
+                    "x": 46.6,
+                    "y": 30.57
+                },
+                {
+                    "x": 82.48,
+                    "y": 48.27
+                },
+                {
+                    "x": 64.69,
+                    "y": 57.31
+                },
+                {
+                    "x": 39.3,
+                    "y": 61.05
+                },
+                {
+                    "x": 64.13,
+                    "y": 60.92
+                },
+                {
+                    "x": 69.76,
+                    "y": 26.57
+                },
+                {
+                    "x": 94.68,
+                    "y": 26.63
+                },
+                {
+                    "x": 68.07,
+                    "y": 60.06
+                },
+                {
+                    "x": 60.33,
+                    "y": 54.55
+                },
+                {
+                    "x": 54.53,
+                    "y": 31.71
+                },
+                {
+                    "x": 70.21,
+                    "y": 64.46
+                },
+                {
+                    "x": 48.03,
+                    "y": 42.47
+                },
+                {
+                    "x": 88.9,
+                    "y": 31.1
+                },
+                {
+                    "x": 81.92,
+                    "y": 26.69
+                },
+                {
+                    "x": 85.39,
+                    "y": 57.37
+                },
+                {
+                    "x": 71.11,
+                    "y": 56.98
+                },
+                {
+                    "x": 75.5,
+                    "y": 42.99
+                },
+                {
+                    "x": 77.08,
+                    "y": 42.29
+                },
+                {
+                    "x": 53.72,
+                    "y": 66.03
+                },
+                {
+                    "x": 31.41,
+                    "y": 65.51
+                },
+                {
+                    "x": 49.55,
+                    "y": 34.61
+                },
+                {
+                    "x": 76.29,
+                    "y": 58.55
+                },
+                {
+                    "x": 73.36,
+                    "y": 63.01
+                },
+                {
+                    "x": 73.02,
+                    "y": 54.49
+                },
+                {
+                    "x": 82.26,
+                    "y": 53.25
+                },
+                {
+                    "x": 56.06,
+                    "y": 51.01
+                },
+                {
+                    "x": 56.06,
+                    "y": 51.01
+                },
+                {
+                    "x": 104.53,
+                    "y": 67.67
+                },
+                {
+                    "x": 63.23,
+                    "y": 56.78
+                },
+                {
+                    "x": 72.24,
+                    "y": 60.92
+                },
+                {
+                    "x": 41.55,
+                    "y": 58.82
+                },
+                {
+                    "x": 52.5,
+                    "y": 63.47
+                },
+                {
+                    "x": 44.77,
+                    "y": 25.88
+                },
+                {
+                    "x": 77.3,
+                    "y": 18.11
+                },
+                {
+                    "x": 76.4,
+                    "y": 18.53
+                },
+                {
+                    "x": 38.85,
+                    "y": 28.2
+                },
+                {
+                    "x": 52.6,
+                    "y": 34.23
+                },
+                {
+                    "x": 78.32,
+                    "y": 19.87
+                },
+                {
+                    "x": 64.24,
+                    "y": 20.29
+                },
+                {
+                    "x": 63.68,
+                    "y": 20.08
+                },
+                {
+                    "x": 62.1,
+                    "y": 47.01
+                },
+                {
+                    "x": 101.21,
+                    "y": 55.54
+                },
+                {
+                    "x": 104.53,
+                    "y": 0.33
+                },
+                {
+                    "x": 103.58,
+                    "y": 52.34
+                },
+                {
+                    "x": 21.73,
+                    "y": 44.14
+                },
+                {
+                    "x": 21.73,
+                    "y": 44.14
+                },
+                {
+                    "x": 77.87,
+                    "y": 63.54
+                },
+                {
+                    "x": 89.3,
+                    "y": 58.16
+                },
+                {
+                    "x": 90,
+                    "y": 37.78
+                },
+                {
+                    "x": 77.42,
+                    "y": 56.85
+                },
+                {
+                    "x": 65.82,
+                    "y": 64.26
+                },
+                {
+                    "x": 18,
+                    "y": 57.9
+                },
+                {
+                    "x": 45.69,
+                    "y": 24.96
+                },
+                {
+                    "x": 41.1,
+                    "y": 59.08
+                },
+                {
+                    "x": 46.2,
+                    "y": 60.06
+                },
+                {
+                    "x": 64.69,
+                    "y": 62.75
+                },
+                {
+                    "x": 65.82,
+                    "y": 39.12
+                },
+                {
+                    "x": 75.62,
+                    "y": 64.79
+                },
+                {
+                    "x": 44.06,
+                    "y": 57.37
+                },
+                {
+                    "x": 39.97,
+                    "y": 44.28
+                },
+                {
+                    "x": 39.97,
+                    "y": 44.28
+                },
+                {
+                    "x": 44.67,
+                    "y": 56.13
+                },
+                {
+                    "x": 76.74,
+                    "y": 51.85
+                },
+                {
+                    "x": 76.4,
+                    "y": 45.82
+                },
+                {
+                    "x": 73.36,
+                    "y": 35.83
+                },
+                {
+                    "x": 92.2,
+                    "y": 29.38
+                },
+                {
+                    "x": 80.68,
+                    "y": 44.42
+                },
+                {
+                    "x": 95.25,
+                    "y": 56.72
+                },
+                {
+                    "x": 93.9,
+                    "y": 61.57
+                },
+                {
+                    "x": 89.5,
+                    "y": 49.19
+                },
+                {
+                    "x": 9.17,
+                    "y": 2.95
+                },
+                {
+                    "x": 9.07,
+                    "y": 2.95
+                },
+                {
+                    "x": 39.75,
+                    "y": 10.89
+                },
+                {
+                    "x": 37.94,
+                    "y": 8.4
+                },
+                {
+                    "x": 78.99,
+                    "y": 16.08
+                },
+                {
+                    "x": 21.61,
+                    "y": 6.17
+                },
+                {
+                    "x": 12.9,
+                    "y": 7.74
+                },
+                {
+                    "x": 10.04,
+                    "y": 27.19
+                },
+                {
+                    "x": 11.9,
+                    "y": 6.95
+                },
+                {
+                    "x": 75.84,
+                    "y": 9.71
+                },
+                {
+                    "x": 12.7,
+                    "y": 9.77
+                },
+                {
+                    "x": 68.07,
+                    "y": 64.85
+                },
+                {
+                    "x": 47.82,
+                    "y": 51.29
+                },
+                {
+                    "x": 52.8,
+                    "y": 63.28
+                },
+                {
+                    "x": 48.84,
+                    "y": 32.09
+                },
+                {
+                    "x": 71.67,
+                    "y": 61.18
+                },
+                {
+                    "x": 61.65,
+                    "y": 58.75
+                },
+                {
+                    "x": 42.67,
+                    "y": 41.06
+                },
+                {
+                    "x": 53.72,
+                    "y": 68
+                },
+                {
+                    "x": 73.48,
+                    "y": 58.95
+                },
+                {
+                    "x": 69.08,
+                    "y": 35.45
+                },
+                {
+                    "x": 71,
+                    "y": 66.23
+                },
+                {
+                    "x": 93.3,
+                    "y": 58.29
+                },
+                {
+                    "x": 93.4,
+                    "y": 65.25
+                },
+                {
+                    "x": 69.98,
+                    "y": 52.41
+                },
+                {
+                    "x": 67.73,
+                    "y": 52.55
+                },
+                {
+                    "x": 77.98,
+                    "y": 44.07
+                },
+                {
+                    "x": 95.45,
+                    "y": 52.34
+                },
+                {
+                    "x": 71.56,
+                    "y": 54.75
+                },
+                {
+                    "x": 70.77,
+                    "y": 60.06
+                },
+                {
+                    "x": 31.86,
+                    "y": 54.75
+                },
+                {
+                    "x": 97.38,
+                    "y": 60.92
+                },
+                {
+                    "x": 97.96,
+                    "y": 60.85
+                },
+                {
+                    "x": 95.35,
+                    "y": 57.77
+                },
+                {
+                    "x": 86.89,
+                    "y": 51.85
+                },
+                {
+                    "x": 85.06,
+                    "y": 58.69
+                },
+                {
+                    "x": 90.7,
+                    "y": 59.34
+                },
+                {
+                    "x": 76.29,
+                    "y": 31.56
+                },
+                {
+                    "x": 96.03,
+                    "y": 62.23
+                },
+                {
+                    "x": 36.93,
+                    "y": 57.18
+                },
+                {
+                    "x": 37.49,
+                    "y": 55.54
+                },
+                {
+                    "x": 43.66,
+                    "y": 57.9
+                },
+                {
+                    "x": 43.66,
+                    "y": 57.9
+                },
+                {
+                    "x": 23.64,
+                    "y": 62.75
+                },
+                {
+                    "x": 10.23,
+                    "y": 64.39
+                },
+                {
+                    "x": 33.1,
+                    "y": 55.54
+                },
+                {
+                    "x": 30.06,
+                    "y": 63.67
+                },
+                {
+                    "x": 74.38,
+                    "y": 65.64
+                },
+                {
+                    "x": 97.86,
+                    "y": 58.29
+                },
+                {
+                    "x": 59.01,
+                    "y": 43.72
+                },
+                {
+                    "x": 83.05,
+                    "y": 39.04
+                },
+                {
+                    "x": 31.64,
+                    "y": 31.64
+                },
+                {
+                    "x": 31.64,
+                    "y": 31.64
+                },
+                {
+                    "x": 89.8,
+                    "y": 62.49
+                },
+                {
+                    "x": 97.76,
+                    "y": 56.19
+                },
+                {
+                    "x": 96.61,
+                    "y": 54.75
+                },
+                {
+                    "x": 26.91,
+                    "y": 27.03
+                },
+                {
+                    "x": 10.71,
+                    "y": 63.93
+                },
+                {
+                    "x": 81.92,
+                    "y": 12.33
+                },
+                {
+                    "x": 96.12,
+                    "y": 16.08
+                },
+                {
+                    "x": 76.97,
+                    "y": 54.95
+                },
+                {
+                    "x": 79.89,
+                    "y": 59.87
+                },
+                {
+                    "x": 95.06,
+                    "y": 54.82
+                }
+            ]
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null,
+    "relatedLinksData": {
+        "teammates": [
+            {
+                "id": 768389,
+                "name": "Cleiton"
+            },
+            {
+                "id": 1132936,
+                "name": "Guzmán Rodríguez"
+            },
+            {
+                "id": 920420,
+                "name": "Eduardo Santos"
+            },
+            {
+                "id": 1231596,
+                "name": "Alix"
+            },
+            {
+                "id": 1249293,
+                "name": "Fabinho"
+            },
+            {
+                "id": 319589,
+                "name": "Gabriel"
+            },
+            {
+                "id": 960494,
+                "name": "Eric Ramires"
+            },
+            {
+                "id": 215051,
+                "name": "Eduardo Sasha"
+            },
+            {
+                "id": 1033279,
+                "name": "Isidro Pitta"
+            },
+            {
+                "id": 896256,
+                "name": "Fernando"
+            },
+            {
+                "id": 1209100,
+                "name": "Vanderlan"
+            },
+            {
+                "id": 535597,
+                "name": "Pedro Henrique"
+            },
+            {
+                "id": 1959875,
+                "name": "Rafael Lima"
+            },
+            {
+                "id": 1375764,
+                "name": "Ignacio Sosa"
+            },
+            {
+                "id": 1262152,
+                "name": "Gustavo Marques"
+            },
+            {
+                "id": 1638434,
+                "name": "Vinicinho"
+            },
+            {
+                "id": 409017,
+                "name": "Tiago Volpi"
+            },
+            {
+                "id": 1317192,
+                "name": "Bruninho"
+            },
+            {
+                "id": 1382475,
+                "name": "Rodriguinho"
+            },
+            {
+                "id": 1256634,
+                "name": "Lucas Barbosa"
+            },
+            {
+                "id": 1448300,
+                "name": "Gustavinho"
+            },
+            {
+                "id": 704019,
+                "name": "Agustín Sant'Anna"
+            },
+            {
+                "id": 1745019,
+                "name": "Fernando Costa"
+            },
+            {
+                "id": 1137456,
+                "name": "Praxedes"
+            },
+            {
+                "id": 1719148,
+                "name": "Davi Gomes"
+            },
+            {
+                "id": 1856987,
+                "name": "Yuri Leles"
+            },
+            {
+                "id": 844510,
+                "name": "Juninho Capixaba"
+            },
+            {
+                "id": 1407217,
+                "name": "Henry Mosquera"
+            },
+            {
+                "id": 1212487,
+                "name": "José Hurtado"
+            },
+            {
+                "id": 789877,
+                "name": "Matheus Fernandes"
+            },
+            {
+                "id": 1174680,
+                "name": "Fabrício"
+            },
+            {
+                "id": 1777124,
+                "name": "Yuri"
+            },
+            {
+                "id": 1959873,
+                "name": "Breno de Moraes"
+            },
+            {
+                "id": 1959871,
+                "name": "Luis Gustavo"
+            },
+            {
+                "id": 1786209,
+                "name": "Cauê Santos"
+            },
+            {
+                "id": 1927927,
+                "name": "Ryan Augusto"
+            },
+            {
+                "id": 1816828,
+                "name": "Weimar Vivas"
+            },
+            {
+                "id": 1959874,
+                "name": "Chrystian Delfino"
+            },
+            {
+                "id": 1634836,
+                "name": "Gabriel Lopes"
+            },
+            {
+                "id": 1959876,
+                "name": "Filipe"
+            },
+            {
+                "id": 1959878,
+                "name": "Vini Krygsman"
+            },
+            {
+                "id": 1946524,
+                "name": "Jhuan Nunes"
+            },
+            {
+                "id": 1157961,
+                "name": "João Neto"
+            }
+        ],
+        "mensNationalTeam": [
+            {
+                "id": 389050,
+                "name": "Juan Musso"
+            },
+            {
+                "id": 785411,
+                "name": "Marcos Senesi"
+            },
+            {
+                "id": 195750,
+                "name": "Nicolás Tagliafico"
+            },
+            {
+                "id": 687008,
+                "name": "Gonzalo Montiel"
+            },
+            {
+                "id": 237606,
+                "name": "Leandro Paredes"
+            },
+            {
+                "id": 847983,
+                "name": "Lisandro Martínez"
+            },
+            {
+                "id": 324578,
+                "name": "Rodrigo De Paul"
+            },
+            {
+                "id": 1272440,
+                "name": "Valentín Barco"
+            },
+            {
+                "id": 974753,
+                "name": "Julián Álvarez"
+            },
+            {
+                "id": 30981,
+                "name": "Lionel Messi"
+            },
+            {
+                "id": 604126,
+                "name": "Giovani Lo Celso"
+            },
+            {
+                "id": 245555,
+                "name": "Gerónimo Rulli"
+            },
+            {
+                "id": 789066,
+                "name": "Cristian Romero"
+            },
+            {
+                "id": 693599,
+                "name": "Exequiel Palacios"
+            },
+            {
+                "id": 841672,
+                "name": "Nicolás González"
+            },
+            {
+                "id": 955271,
+                "name": "Thiago Almada"
+            },
+            {
+                "id": 1226147,
+                "name": "Giuliano Simeone"
+            },
+            {
+                "id": 1347574,
+                "name": "Nico Paz"
+            },
+            {
+                "id": 174321,
+                "name": "Nicolás Otamendi"
+            },
+            {
+                "id": 831489,
+                "name": "Alexis Mac Allister"
+            },
+            {
+                "id": 1216079,
+                "name": "José López"
+            },
+            {
+                "id": 690230,
+                "name": "Lautaro Martínez"
+            },
+            {
+                "id": 268375,
+                "name": "Emiliano Martínez"
+            },
+            {
+                "id": 1137705,
+                "name": "Enzo Fernández"
+            },
+            {
+                "id": 812652,
+                "name": "Facundo Medina"
+            },
+            {
+                "id": 726345,
+                "name": "Nahuel Molina"
+            }
+        ],
+        "womensNationalTeam": [
+            {
+                "id": 1839134,
+                "name": "Priscila Siben"
+            },
+            {
+                "id": 1055845,
+                "name": "Solana Pereyra"
+            },
+            {
+                "id": 1055830,
+                "name": "Adriana Sachs"
+            },
+            {
+                "id": 1055828,
+                "name": "Eliana Stábile"
+            },
+            {
+                "id": 1611576,
+                "name": "Catalina Roggerone"
+            },
+            {
+                "id": 1544914,
+                "name": "Justina Morcillo"
+            },
+            {
+                "id": 1366906,
+                "name": "Vanina Preininger"
+            },
+            {
+                "id": 1044333,
+                "name": "Aldana Cometti"
+            },
+            {
+                "id": 1691630,
+                "name": "Margarita Giménez"
+            },
+            {
+                "id": 1366901,
+                "name": "Daiana Falfán"
+            },
+            {
+                "id": 1691629,
+                "name": "Kishi Núñez"
+            },
+            {
+                "id": 1055840,
+                "name": "Dalila Ippólito"
+            },
+            {
+                "id": 1466031,
+                "name": "Maricel Pereyra"
+            },
+            {
+                "id": 1510804,
+                "name": "Lara Esponda"
+            },
+            {
+                "id": 1366907,
+                "name": "Sophía Braun"
+            },
+            {
+                "id": 1691627,
+                "name": "Milagros Martín"
+            },
+            {
+                "id": 1044176,
+                "name": "Flor Bonsegundo"
+            },
+            {
+                "id": 1691628,
+                "name": "Sofía Domínguez"
+            },
+            {
+                "id": 1798437,
+                "name": "Francisca Altgelt"
+            },
+            {
+                "id": 1888963,
+                "name": "Catalina Ongaro"
+            },
+            {
+                "id": 1691631,
+                "name": "Agostina Holzheier"
+            },
+            {
+                "id": 1360361,
+                "name": "Paulina Gramaglia"
+            },
+            {
+                "id": 1510816,
+                "name": "Abigaíl Cháves"
+            }
+        ]
+    },
+    "dataProvider": "opta"
+}

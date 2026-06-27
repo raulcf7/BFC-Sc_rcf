@@ -58,6 +58,33 @@ def save_checkpoint(checkpoint):
         json.dump(checkpoint, f, indent=2)
 
 
+def mark_completed(checkpoint, checkpoint_key):
+    if checkpoint_key not in checkpoint["completed_matches"]:
+        checkpoint["completed_matches"].append(checkpoint_key)
+        save_checkpoint(checkpoint)
+
+
+def load_existing_eventing_match_ids(league_dir):
+    match_ids = set()
+    if not os.path.exists(league_dir):
+        return match_ids
+
+    for filename in os.listdir(league_dir):
+        if not filename.endswith(".json") or filename.startswith("_"):
+            continue
+        file_path = os.path.join(league_dir, filename)
+        try:
+            with open(file_path, "r", encoding="utf-8") as f:
+                payload = json.load(f)
+        except Exception:
+            continue
+        match_id = payload.get("matchInfo", {}).get("matchId")
+        if match_id:
+            match_ids.add(str(match_id))
+
+    return match_ids
+
+
 def fetch_eventing_for_match(driver, match_info, tournament_id):
     """
     Navigate to a match's player-stats page and capture the eventing data
@@ -214,6 +241,7 @@ def main():
     target_league = None
     target_season = None
     target_match = None
+    force = "--force" in sys.argv
 
     for i, arg in enumerate(sys.argv):
         if arg == "--league" and i + 1 < len(sys.argv):
@@ -290,11 +318,12 @@ def main():
                 print(f"{'='*60}")
 
                 matches = fixtures_index.get("matches", [])
+                existing_match_ids = load_existing_eventing_match_ids(league_dir)
                 for match_info in matches:
                         match_id = match_info["matchId"]
                         checkpoint_key = f"{league['id']}_{season}_{match_id}"
 
-                        if checkpoint_key in checkpoint["completed_matches"]:
+                        if checkpoint_key in checkpoint["completed_matches"] and str(match_id) in existing_match_ids and not force:
                             continue
 
                         filename = build_filename(
@@ -304,14 +333,20 @@ def main():
                         )
 
                         output_path = os.path.join(league_dir, filename)
-                        if os.path.exists(output_path):
-                            checkpoint["completed_matches"].append(checkpoint_key)
-                            save_checkpoint(checkpoint)
+                        if os.path.exists(output_path) and not force:
+                            existing_match_ids.add(str(match_id))
+                            mark_completed(checkpoint, checkpoint_key)
                             continue
 
                         print(f"    Fetching: {match_info.get('homeTeam', '?')} vs {match_info.get('awayTeam', '?')}...")
 
-                        eventing = fetch_eventing_for_match(driver, match_info, tournament_id)
+                        try:
+                            eventing = fetch_eventing_for_match(driver, match_info, tournament_id)
+                        except Exception as e:
+                            print(f"      ✗ Fetch error: {e}")
+                            total_failed += 1
+                            time.sleep(1)
+                            continue
 
                         if eventing["raw"]:
                             # Update tournament_id if discovered
@@ -351,9 +386,9 @@ def main():
 
                                 print(f"      ✓ {filename} ({processed['totalEvents']} events)")
                                 total_processed += 1
+                                existing_match_ids.add(str(match_id))
 
-                                checkpoint["completed_matches"].append(checkpoint_key)
-                                save_checkpoint(checkpoint)
+                                mark_completed(checkpoint, checkpoint_key)
                             else:
                                 print(f"      ✗ Failed to process")
                                 total_failed += 1

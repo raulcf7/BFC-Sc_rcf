@@ -1,0 +1,2841 @@
+{
+    "id": 1500991,
+    "name": "Max Nielsen",
+    "birthDate": {
+        "utcTime": "2004-10-25T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "contractEnd": {
+        "utcTime": "2030-12-31T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 8127,
+        "teamName": "Mjällby",
+        "onLoan": false,
+        "teamColors": {
+            "color": "#e09d00",
+            "colorAlternate": "#FCDF00",
+            "colorAway": "#000000",
+            "colorAwayAlternate": "#ffffff"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Center Back",
+                    "key": "centerback"
+                },
+                "strPosShort": {
+                    "label": "CB",
+                    "key": "centerback_short"
+                },
+                "occurences": 1,
+                "position": "35",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Right Wing-Back",
+                    "key": "right_wing_back"
+                },
+                "strPosShort": {
+                    "label": "RWB",
+                    "key": "right_wing_back_short"
+                },
+                "occurences": 11,
+                "position": "51",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.58
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Left Wing-Back",
+                    "key": "left_wing_back"
+                },
+                "strPosShort": {
+                    "label": "LWB",
+                    "key": "left_wing_back_short"
+                },
+                "occurences": 2,
+                "position": "59",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.17,
+                    "top": 0.58,
+                    "ratio": 0.30526315789473685
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Right Midfielder",
+                    "key": "rightmidfielder"
+                },
+                "strPosShort": {
+                    "label": "RM",
+                    "key": "rightmidfielder_short"
+                },
+                "occurences": 5,
+                "position": "71",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.42,
+                    "ratio": 0.4631578947368421
+                }
+            }
+        ],
+        "primaryPosition": {
+            "label": "Right Wing-Back",
+            "key": "right_wing_back"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Left Wing-Back",
+                "key": "left_wing_back"
+            },
+            {
+                "label": "Right Midfielder",
+                "key": "rightmidfielder"
+            }
+        ]
+    },
+    "injuryInformation": {
+        "name": "Injured",
+        "key": "injury_6",
+        "expectedReturn": {
+            "expectedReturnKey": "expected_return_date_mid",
+            "expectedReturnDateParam": "July 2026",
+            "expectedReturnFallback": "Mid July 2026"
+        },
+        "lastUpdated": {
+            "utcTime": "2026-05-09T00:00:00.000Z",
+            "timezone": null
+        }
+    },
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 25,
+                "options": {},
+                "key": null,
+                "fallback": 25
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 21,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "21"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "right",
+                "fallback": "Right"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Denmark"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "DEN"
+            },
+            "countryCode": "DEN"
+        },
+        {
+            "value": {
+                "numberValue": 505088,
+                "key": null,
+                "fallback": "€505.1k"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        },
+        {
+            "value": {
+                "dateValue": "2030-12-31",
+                "key": null,
+                "fallback": {
+                    "utcTime": "2030-12-31T00:00:00.000Z",
+                    "timezone": "UTC"
+                }
+            },
+            "title": "Contract end",
+            "translationKey": "contract_end"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 67,
+        "leagueName": "Allsvenskan",
+        "season": "2026",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 0
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 0
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 2
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 4
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 179
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 6.56
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 0
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": null,
+    "recentMatches": [
+        {
+            "teamId": 8127,
+            "teamName": "Mjällby",
+            "opponentTeamId": 10237,
+            "opponentTeamName": "Malmö FF",
+            "isHomeTeam": false,
+            "id": 5107480,
+            "matchDate": {
+                "utcTime": "2026-05-03T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/mjallby-vs-malmo-ff/2seg11#5107480",
+            "leagueId": 67,
+            "leagueName": "Allsvenskan",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 3,
+            "minutesPlayed": 26,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8127,
+            "teamName": "Mjällby",
+            "opponentTeamId": 8310,
+            "opponentTeamName": "Halmstads BK",
+            "isHomeTeam": true,
+            "id": 5107474,
+            "matchDate": {
+                "utcTime": "2026-04-27T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/mjallby-vs-halmstads-bk/28fqx9#5107474",
+            "leagueId": 67,
+            "leagueName": "Allsvenskan",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8127,
+            "teamName": "Mjällby",
+            "opponentTeamId": 8297,
+            "opponentTeamName": "GAIS",
+            "isHomeTeam": false,
+            "id": 5107462,
+            "matchDate": {
+                "utcTime": "2026-04-23T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/mjallby-vs-gais/28b63h#5107462",
+            "leagueId": 67,
+            "leagueName": "Allsvenskan",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 61,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8127,
+            "teamName": "Mjällby",
+            "opponentTeamId": 8501,
+            "opponentTeamName": "Brommapojkarna",
+            "isHomeTeam": true,
+            "id": 5107457,
+            "matchDate": {
+                "utcTime": "2026-04-18T13:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/mjallby-vs-brommapojkarna/2abfnb#5107457",
+            "leagueId": 67,
+            "leagueName": "Allsvenskan",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 13,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8127,
+            "teamName": "Mjällby",
+            "opponentTeamId": 10002,
+            "opponentTeamName": "Örgryte",
+            "isHomeTeam": true,
+            "id": 5107447,
+            "matchDate": {
+                "utcTime": "2026-04-11T13:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/mjallby-vs-orgryte/2pujco#5107447",
+            "leagueId": 67,
+            "leagueName": "Allsvenskan",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 79,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 8127,
+            "teamName": "Mjällby",
+            "opponentTeamId": 8248,
+            "opponentTeamName": "Hammarby",
+            "isHomeTeam": false,
+            "id": 5107438,
+            "matchDate": {
+                "utcTime": "2026-04-04T13:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/mjallby-vs-hammarby/27txzw#5107438",
+            "leagueId": 67,
+            "leagueName": "Allsvenskan",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8127,
+            "teamName": "Mjällby",
+            "opponentTeamId": 8297,
+            "opponentTeamName": "GAIS",
+            "isHomeTeam": true,
+            "id": 5247805,
+            "matchDate": {
+                "utcTime": "2026-03-22T15:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/mjallby-vs-gais/28b63h#5247805",
+            "leagueId": 171,
+            "leagueName": "Cup",
+            "stage": "1/2",
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8127,
+            "teamName": "Mjällby",
+            "opponentTeamId": 10237,
+            "opponentTeamName": "Malmö FF",
+            "isHomeTeam": true,
+            "id": 5231354,
+            "matchDate": {
+                "utcTime": "2026-03-14T14:15:00.000Z"
+            },
+            "matchPageUrl": "/matches/mjallby-vs-malmo-ff/2seg11#5231354",
+            "leagueId": 171,
+            "leagueName": "Cup",
+            "stage": "1/4",
+            "homeScore": 4,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 8127,
+            "teamName": "Mjällby",
+            "opponentTeamId": 9892,
+            "opponentTeamName": "Kalmar FF",
+            "isHomeTeam": true,
+            "id": 5071537,
+            "matchDate": {
+                "utcTime": "2026-02-21T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/mjallby-vs-kalmar-ff/2onym2#5071537",
+            "leagueId": 171,
+            "leagueName": "Cup Grp. 1",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 4,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9950,
+            "teamName": "Hobro",
+            "opponentTeamId": 8453,
+            "opponentTeamName": "B 93",
+            "isHomeTeam": false,
+            "id": 4812129,
+            "matchDate": {
+                "utcTime": "2025-11-28T18:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/b-93-vs-hobro/2stuno#4812129",
+            "leagueId": 85,
+            "leagueName": "1. Division",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 83,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9950,
+            "teamName": "Hobro",
+            "opponentTeamId": 10240,
+            "opponentTeamName": "Hvidovre",
+            "isHomeTeam": true,
+            "id": 4812123,
+            "matchDate": {
+                "utcTime": "2025-11-20T17:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/hobro-vs-hvidovre/3dcyhb#4812123",
+            "leagueId": 85,
+            "leagueName": "1. Division",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9950,
+            "teamName": "Hobro",
+            "opponentTeamId": 8109,
+            "opponentTeamName": "Aarhus Fremad",
+            "isHomeTeam": true,
+            "id": 4812122,
+            "matchDate": {
+                "utcTime": "2025-11-07T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/aarhus-fremad-vs-hobro/2p3ffk#4812122",
+            "leagueId": 85,
+            "leagueName": "1. Division",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9950,
+            "teamName": "Hobro",
+            "opponentTeamId": 9907,
+            "opponentTeamName": "Lyngby",
+            "isHomeTeam": false,
+            "id": 4812115,
+            "matchDate": {
+                "utcTime": "2025-11-02T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/lyngby-vs-hobro/39e1fb#4812115",
+            "leagueId": 85,
+            "leagueName": "1. Division",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9950,
+            "teamName": "Hobro",
+            "opponentTeamId": 8391,
+            "opponentTeamName": "FC København",
+            "isHomeTeam": true,
+            "id": 4982557,
+            "matchDate": {
+                "utcTime": "2025-10-29T16:45:00.000Z"
+            },
+            "matchPageUrl": "/matches/fc-kobenhavn-vs-hobro/2s5fq5#4982557",
+            "leagueId": 242,
+            "leagueName": "DBU Pokalen",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 4,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 9950,
+            "teamName": "Hobro",
+            "opponentTeamId": 9940,
+            "opponentTeamName": "Hillerød",
+            "isHomeTeam": true,
+            "id": 4812110,
+            "matchDate": {
+                "utcTime": "2025-10-25T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/hillerod-vs-hobro/39s3h5#4812110",
+            "leagueId": 85,
+            "leagueName": "1. Division",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 28,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9950,
+            "teamName": "Hobro",
+            "opponentTeamId": 8285,
+            "opponentTeamName": "Esbjerg fB",
+            "isHomeTeam": false,
+            "id": 4812099,
+            "matchDate": {
+                "utcTime": "2025-10-16T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/esbjerg-fb-vs-hobro/2qzvwo#4812099",
+            "leagueId": 85,
+            "leagueName": "1. Division",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9950,
+            "teamName": "Hobro",
+            "opponentTeamId": 9814,
+            "opponentTeamName": "AC Horsens",
+            "isHomeTeam": false,
+            "id": 4812098,
+            "matchDate": {
+                "utcTime": "2025-10-03T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/ac-horsens-vs-hobro/38ajsw#4812098",
+            "leagueId": 85,
+            "leagueName": "1. Division",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 3,
+            "minutesPlayed": 72,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9950,
+            "teamName": "Hobro",
+            "opponentTeamId": 6308,
+            "opponentTeamName": "Kolding IF",
+            "isHomeTeam": true,
+            "id": 4812089,
+            "matchDate": {
+                "utcTime": "2025-09-28T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/kolding-if-vs-hobro/26p28x#4812089",
+            "leagueId": 85,
+            "leagueName": "1. Division",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9950,
+            "teamName": "Hobro",
+            "opponentTeamId": 8109,
+            "opponentTeamName": "Aarhus Fremad",
+            "isHomeTeam": false,
+            "id": 4956707,
+            "matchDate": {
+                "utcTime": "2025-09-24T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/aarhus-fremad-vs-hobro/2p3ffk#4956707",
+            "leagueId": 242,
+            "leagueName": "DBU Pokalen",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9950,
+            "teamName": "Hobro",
+            "opponentTeamId": 8109,
+            "opponentTeamName": "Aarhus Fremad",
+            "isHomeTeam": false,
+            "id": 4812082,
+            "matchDate": {
+                "utcTime": "2025-09-20T11:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/aarhus-fremad-vs-hobro/2p3ffk#4812082",
+            "leagueId": 85,
+            "leagueName": "1. Division",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9950,
+            "teamName": "Hobro",
+            "opponentTeamId": 9907,
+            "opponentTeamName": "Lyngby",
+            "isHomeTeam": true,
+            "id": 4812075,
+            "matchDate": {
+                "utcTime": "2025-09-11T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/lyngby-vs-hobro/39e1fb#4812075",
+            "leagueId": 85,
+            "leagueName": "1. Division",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 4,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9950,
+            "teamName": "Hobro",
+            "opponentTeamId": 10240,
+            "opponentTeamName": "Hvidovre",
+            "isHomeTeam": false,
+            "id": 4812071,
+            "matchDate": {
+                "utcTime": "2025-08-29T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/hobro-vs-hvidovre/3dcyhb#4812071",
+            "leagueId": 85,
+            "leagueName": "1. Division",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9950,
+            "teamName": "Hobro",
+            "opponentTeamId": 8285,
+            "opponentTeamName": "Esbjerg fB",
+            "isHomeTeam": true,
+            "id": 4812068,
+            "matchDate": {
+                "utcTime": "2025-08-24T13:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/esbjerg-fb-vs-hobro/2qzvwo#4812068",
+            "leagueId": 85,
+            "leagueName": "1. Division",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9950,
+            "teamName": "Hobro",
+            "opponentTeamId": 9814,
+            "opponentTeamName": "AC Horsens",
+            "isHomeTeam": true,
+            "id": 4812060,
+            "matchDate": {
+                "utcTime": "2025-08-20T16:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/ac-horsens-vs-hobro/38ajsw#4812060",
+            "leagueId": 85,
+            "leagueName": "1. Division",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9950,
+            "teamName": "Hobro",
+            "opponentTeamId": 9940,
+            "opponentTeamName": "Hillerød",
+            "isHomeTeam": false,
+            "id": 4812056,
+            "matchDate": {
+                "utcTime": "2025-08-16T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/hillerod-vs-hobro/39s3h5#4812056",
+            "leagueId": 85,
+            "leagueName": "1. Division",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9950,
+            "teamName": "Hobro",
+            "opponentTeamId": 8453,
+            "opponentTeamName": "B 93",
+            "isHomeTeam": true,
+            "id": 4812045,
+            "matchDate": {
+                "utcTime": "2025-08-08T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/b-93-vs-hobro/2stuno#4812045",
+            "leagueId": 85,
+            "leagueName": "1. Division",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 4,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9950,
+            "teamName": "Hobro",
+            "opponentTeamId": 8470,
+            "opponentTeamName": "AaB",
+            "isHomeTeam": false,
+            "id": 4812040,
+            "matchDate": {
+                "utcTime": "2025-08-01T17:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/aab-vs-hobro/2t0k68#4812040",
+            "leagueId": 85,
+            "leagueName": "1. Division",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.4",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 9950,
+            "teamName": "Hobro",
+            "opponentTeamId": 9969,
+            "opponentTeamName": "Middelfart",
+            "isHomeTeam": true,
+            "id": 4812038,
+            "matchDate": {
+                "utcTime": "2025-07-27T12:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/hobro-vs-middelfart/3a4gw9#4812038",
+            "leagueId": 85,
+            "leagueName": "1. Division",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.3",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 9950,
+            "teamName": "Hobro",
+            "opponentTeamId": 8289,
+            "opponentTeamName": "HB Køge",
+            "isHomeTeam": false,
+            "id": 4812027,
+            "matchDate": {
+                "utcTime": "2025-07-18T16:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/hb-koge-vs-hobro/2r1g72#4812027",
+            "leagueId": 85,
+            "leagueName": "1. Division",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 1500991,
+                        "teamId": 8127,
+                        "team": "Mjällby",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2026-01-01T00:00:00",
+                        "endDate": null,
+                        "active": true,
+                        "role": null,
+                        "appearances": "5",
+                        "goals": "0",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1500991,
+                        "teamId": 9950,
+                        "team": "Hobro",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2023-06-15T00:00:00",
+                        "endDate": "2026-01-01T00:00:00",
+                        "active": false,
+                        "role": null,
+                        "appearances": "55",
+                        "goals": "2",
+                        "assists": "4",
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2026",
+                        "appearances": "4",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.56"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 67,
+                                "leagueName": "Allsvenskan",
+                                "seasonName": "2026",
+                                "tournamentId": 30261,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": "6.56"
+                                }
+                            }
+                        ],
+                        "teamId": 8127,
+                        "team": "Mjällby",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "1",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": null
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Svenska Cupen",
+                                "seasonName": "2025/2026",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8127,
+                        "team": "Mjällby",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2025/2026",
+                        "appearances": "19",
+                        "goals": "1",
+                        "assists": "3",
+                        "rating": {
+                            "rating": "6.91"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 85,
+                                "leagueName": "1. Division",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27117,
+                                "goals": "1",
+                                "assists": "3",
+                                "appearances": "18",
+                                "rating": {
+                                    "rating": "6.91"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 242,
+                                "leagueName": "DBU Pokalen",
+                                "seasonName": "2025/2026",
+                                "tournamentId": 27306,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9950,
+                        "team": "Hobro",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024/2025",
+                        "appearances": "26",
+                        "goals": "1",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.42"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 85,
+                                "leagueName": "1. Division",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23688,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "24",
+                                "rating": {
+                                    "rating": "6.42"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 242,
+                                "leagueName": "DBU Pokalen",
+                                "seasonName": "2024/2025",
+                                "tournamentId": 23829,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9950,
+                        "team": "Hobro",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2023/2024",
+                        "appearances": "10",
+                        "goals": "0",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.47"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 85,
+                                "leagueName": "1. Division",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 21015,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "9",
+                                "rating": {
+                                    "rating": "6.47"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 242,
+                                "leagueName": "DBU Pokalen",
+                                "seasonName": "2023/2024",
+                                "tournamentId": 21258,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 9950,
+                        "team": "Hobro",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_fullbacks",
+        "title": "Stats compared to other fullbacks",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.77
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.2
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.04
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.56
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.56
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.08
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "max-nielsen",
+        "pageurl": "/players/1500991/max-nielsen",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Max Nielsen?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Max Nielsen is 21 years old. Born on Mon Oct 25 2004."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Max Nielsen born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Max Nielsen was born Mon Oct 25 2004 and is now 21 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Max Nielsen's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Max Nielsen's preferred foot is right."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Max Nielsen's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Max Nielsen's transfer value is estimated to be around €505.1k."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Max Nielsen from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Max Nielsen is from Denmark."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Max Nielsen scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Max Nielsen has scored 0 goals in the Allsvenskan."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Max Nielsen",
+            "birthDate": "2004-10-25T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/1500991/max-nielsen",
+            "nationality": {
+                "@type": "Country",
+                "name": "Denmark"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Mjällby"
+            },
+            "gender": "https://schema.org/Male",
+            "height": null,
+            "weight": null
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Allsvenskan 2026",
+                    "item": "https://www.fotmob.com/leagues/67/overview/allsvenskan-2026"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Mjällby",
+                    "item": "https://www.fotmob.com/teams/8127/overview/mjallby"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Max Nielsen",
+                    "item": "https://www.fotmob.com/leagues/1500991/overview/max-nielsen"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2026",
+            "tournaments": [
+                {
+                    "name": "Allsvenskan",
+                    "tournamentId": 67,
+                    "entryId": "0-0",
+                    "hasDeepStats": true
+                }
+            ]
+        },
+        {
+            "seasonName": "2025/2026",
+            "tournaments": [
+                {
+                    "name": "1. Division",
+                    "tournamentId": 85,
+                    "entryId": "1-0",
+                    "hasDeepStats": true
+                },
+                {
+                    "name": "DBU Pokalen",
+                    "tournamentId": 242,
+                    "entryId": "1-1",
+                    "hasDeepStats": true
+                }
+            ]
+        },
+        {
+            "seasonName": "2024/2025",
+            "tournaments": [
+                {
+                    "name": "1. Division",
+                    "tournamentId": 85,
+                    "entryId": "2-0",
+                    "hasDeepStats": true
+                }
+            ]
+        },
+        {
+            "seasonName": "2023/2024",
+            "tournaments": [
+                {
+                    "name": "1. Division",
+                    "tournamentId": 85,
+                    "entryId": "3-0",
+                    "hasDeepStats": true
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2922175875,
+                "playerName": "Max Nielsen",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "SetPiece",
+                "teamId": 8127,
+                "playerId": 1500991,
+                "x": 77.1917475744,
+                "y": 37.5075,
+                "min": 15,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 24.1393630621,
+                "goalCrossedZ": 5.0626206976,
+                "expectedGoals": 0.0233975276350975,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.513417209200907,
+                    "zoomRatio": 0.383342376745596
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8127,
+                "awayTeamId": 10002,
+                "homeTeamName": "Mjällby",
+                "awayTeamName": "Örgryte",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 5107447,
+                "matchDate": "2026-04-11T13:00:00Z",
+                "teamColor": "#e09d00",
+                "teamColorDark": "#FCDF00"
+            },
+            {
+                "id": 2922285999,
+                "playerName": "Max Nielsen",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "SetPiece",
+                "teamId": 8127,
+                "playerId": 1500991,
+                "x": 84.85,
+                "y": 21.4068789844,
+                "min": 71,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 91,
+                "blockedY": 25.186875,
+                "goalCrossedY": 34.53375,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.00874350778758526,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.858796296296295,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 8127,
+                "awayTeamId": 10002,
+                "homeTeamName": "Mjällby",
+                "awayTeamName": "Örgryte",
+                "homeScore": 0,
+                "awayScore": 2,
+                "matchId": 5107447,
+                "matchDate": "2026-04-11T13:00:00Z",
+                "teamColor": "#e09d00",
+                "teamColorDark": "#FCDF00"
+            },
+            {
+                "id": 2925461287,
+                "playerName": "Max Nielsen",
+                "eventType": "Miss",
+                "shotType": "Header",
+                "situation": "FromCorner",
+                "teamId": 8127,
+                "playerId": 1500991,
+                "x": 100.6379310348,
+                "y": 31.4075,
+                "min": 89,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 26.942142857,
+                "goalCrossedZ": 1.1622105206,
+                "expectedGoals": 0.15566149353981,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.164669034389947,
+                    "zoomRatio": 0.535573322527364
+                },
+                "box": "InsideBox",
+                "homeTeamId": 8127,
+                "awayTeamId": 8501,
+                "homeTeamName": "Mjällby",
+                "awayTeamName": "Brommapojkarna",
+                "homeScore": 3,
+                "awayScore": 0,
+                "matchId": 5107457,
+                "matchDate": "2026-04-18T13:00:00Z",
+                "teamColor": "#e09d00",
+                "teamColorDark": "#FCDF00"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.09442457606672575,
+                            "percentileRank": 32.098765432098766,
+                            "percentileRankPer90": 67.90123456790124,
+                            "statFormat": "fraction",
+                            "statValue": "0.19",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.09442457606672575,
+                            "percentileRank": 32.098765432098766,
+                            "percentileRankPer90": 69.1358024691358,
+                            "statFormat": "fraction",
+                            "statValue": "0.19",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 1.5083798882681565,
+                            "percentileRank": 19.753086419753085,
+                            "percentileRankPer90": 66.66666666666666,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "headed_shots",
+                            "per90": 0.5027932960893855,
+                            "percentileRank": 65.4320987654321,
+                            "percentileRankPer90": 95.06172839506173,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Headed shots"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.1785525563042923,
+                            "percentileRank": 30.864197530864196,
+                            "percentileRankPer90": 80.24691358024691,
+                            "statFormat": "fraction",
+                            "statValue": "0.36",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 17.094972067039105,
+                            "percentileRank": 2.4691358024691357,
+                            "percentileRankPer90": 3.7037037037037033,
+                            "statFormat": "number",
+                            "statValue": "34",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 66.66666666666667,
+                            "percentileRank": 1.2345679012345678,
+                            "percentileRankPer90": 1.2345679012345678,
+                            "statFormat": "percent",
+                            "statValue": "66.7",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 1.5083798882681565,
+                            "percentileRank": 22.22222222222222,
+                            "percentileRankPer90": 71.60493827160494,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "big_chance_created_team_title",
+                            "per90": 0.5027932960893855,
+                            "percentileRank": 41.9753086419753,
+                            "percentileRankPer90": 86.41975308641975,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Big chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 0.5027932960893855,
+                            "percentileRank": 33.33333333333333,
+                            "percentileRankPer90": 69.1358024691358,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 33.333333333333336,
+                            "percentileRank": 70.37037037037037,
+                            "percentileRankPer90": 70.37037037037037,
+                            "statFormat": "percent",
+                            "statValue": "33.3",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 2.513966480446927,
+                            "percentileRank": 60.49382716049383,
+                            "percentileRankPer90": 97.53086419753086,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 71.42857142857143,
+                            "percentileRank": 85.18518518518519,
+                            "percentileRankPer90": 85.18518518518519,
+                            "statFormat": "percent",
+                            "statValue": "71.4",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 6.033519553072626,
+                            "percentileRank": 9.876543209876543,
+                            "percentileRankPer90": 74.07407407407408,
+                            "statFormat": "number",
+                            "statValue": "12",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 54.54545454545455,
+                            "percentileRank": 62.96296296296296,
+                            "percentileRankPer90": 62.96296296296296,
+                            "statFormat": "percent",
+                            "statValue": "54.5",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 51.28491620111731,
+                            "percentileRank": 7.4074074074074066,
+                            "percentileRankPer90": 19.753086419753085,
+                            "statFormat": "number",
+                            "statValue": "102",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 5.53072625698324,
+                            "percentileRank": 51.85185185185185,
+                            "percentileRankPer90": 96.29629629629629,
+                            "statFormat": "number",
+                            "statValue": "11",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 1.5083798882681565,
+                            "percentileRank": 62.96296296296296,
+                            "percentileRankPer90": 14.814814814814813,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 2.513966480446927,
+                            "percentileRank": 27.160493827160494,
+                            "percentileRankPer90": 91.35802469135803,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "defensive_actions",
+                            "per90": 3.016759776536313,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "6",
+                            "title": "Defensive actions"
+                        },
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 1.005586592178771,
+                            "percentileRank": 1.2345679012345678,
+                            "percentileRankPer90": 6.172839506172839,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 1.5083798882681565,
+                            "percentileRank": 22.22222222222222,
+                            "percentileRankPer90": 76.5432098765432,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 1.5083798882681565,
+                            "percentileRank": 82.71604938271605,
+                            "percentileRankPer90": 45.67901234567901,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 3.016759776536313,
+                            "percentileRank": 1.2345679012345678,
+                            "percentileRankPer90": 11.11111111111111,
+                            "statFormat": "number",
+                            "statValue": "6",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 0.5027932960893855,
+                            "percentileRank": 82.71604938271605,
+                            "percentileRankPer90": 74.07407407407408,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Dribbled past"
+                        },
+                        {
+                            "localizedTitleId": "clearances",
+                            "per90": 0.5027932960893855,
+                            "percentileRank": 1.2345679012345678,
+                            "percentileRankPer90": 8.641975308641975,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Clearances"
+                        },
+                        {
+                            "localizedTitleId": "clean_sheet_team_title",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Clean sheets"
+                        },
+                        {
+                            "localizedTitleId": "goals_conceded_while_on_pitch",
+                            "per90": 1.5083798882681565,
+                            "percentileRank": 85.18518518518519,
+                            "percentileRankPer90": 53.086419753086425,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Goals conceded while on pitch"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_against_while_on_pitch",
+                            "per90": 1.7696815895634659,
+                            "percentileRank": 86.41975308641975,
+                            "percentileRankPer90": 24.691358024691358,
+                            "statFormat": "fraction",
+                            "statValue": "3.52",
+                            "title": "xG against while on pitch"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.5625,
+                    "percentileRank": 22.22222222222222,
+                    "percentileRankPer90": 22.22222222222222,
+                    "statFormat": "fraction",
+                    "statValue": "6.56",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 4,
+                    "percentileRank": 1.2345679012345678,
+                    "percentileRankPer90": 1.2345679012345678,
+                    "statFormat": "number",
+                    "statValue": "4",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 2,
+                    "percentileRank": 8.641975308641975,
+                    "percentileRankPer90": 49.382716049382715,
+                    "statFormat": "number",
+                    "statValue": "2",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 9.876543209876543,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "179",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "heatmap": {
+            "coordinates": [
+                {
+                    "x": 81.7,
+                    "y": 51.29
+                },
+                {
+                    "x": 90.4,
+                    "y": 62.82
+                },
+                {
+                    "x": 91.1,
+                    "y": 64
+                },
+                {
+                    "x": 32.76,
+                    "y": 64.59
+                },
+                {
+                    "x": 60.84,
+                    "y": 61.11
+                },
+                {
+                    "x": 72.69,
+                    "y": 65.11
+                },
+                {
+                    "x": 96.61,
+                    "y": 60.19
+                },
+                {
+                    "x": 85.17,
+                    "y": 53.88
+                },
+                {
+                    "x": 74.15,
+                    "y": 64.39
+                },
+                {
+                    "x": 28.82,
+                    "y": 58.16
+                },
+                {
+                    "x": 28.82,
+                    "y": 58.16
+                },
+                {
+                    "x": 97.38,
+                    "y": 52.62
+                },
+                {
+                    "x": 94.87,
+                    "y": 48.34
+                },
+                {
+                    "x": 23.98,
+                    "y": 41.83
+                },
+                {
+                    "x": 36.59,
+                    "y": 52.06
+                },
+                {
+                    "x": 36.59,
+                    "y": 52.06
+                },
+                {
+                    "x": 78.32,
+                    "y": 60.85
+                },
+                {
+                    "x": 77.19,
+                    "y": 30.49
+                },
+                {
+                    "x": 70.21,
+                    "y": 55.87
+                },
+                {
+                    "x": 67.73,
+                    "y": 58.82
+                },
+                {
+                    "x": 89.9,
+                    "y": 58.95
+                },
+                {
+                    "x": 97.76,
+                    "y": 56.59
+                },
+                {
+                    "x": 87.21,
+                    "y": 63.01
+                },
+                {
+                    "x": 91.4,
+                    "y": 59.74
+                },
+                {
+                    "x": 94.77,
+                    "y": 61.64
+                },
+                {
+                    "x": 59.31,
+                    "y": 60
+                },
+                {
+                    "x": 63.68,
+                    "y": 24.7
+                },
+                {
+                    "x": 97.18,
+                    "y": 20.15
+                },
+                {
+                    "x": 103.58,
+                    "y": 21.06
+                },
+                {
+                    "x": 19.08,
+                    "y": 68
+                },
+                {
+                    "x": 65.93,
+                    "y": 60.72
+                },
+                {
+                    "x": 99.88,
+                    "y": 56.19
+                },
+                {
+                    "x": 103.48,
+                    "y": 41.77
+                },
+                {
+                    "x": 26.91,
+                    "y": 49.4
+                },
+                {
+                    "x": 91,
+                    "y": 5.64
+                },
+                {
+                    "x": 88.39,
+                    "y": 4.99
+                },
+                {
+                    "x": 91.4,
+                    "y": 59.15
+                },
+                {
+                    "x": 97.57,
+                    "y": 45.12
+                },
+                {
+                    "x": 0,
+                    "y": 68
+                },
+                {
+                    "x": 42.34,
+                    "y": 54.42
+                },
+                {
+                    "x": 65.03,
+                    "y": 60.33
+                },
+                {
+                    "x": 59.72,
+                    "y": 65.44
+                },
+                {
+                    "x": 73.02,
+                    "y": 68
+                },
+                {
+                    "x": 78.99,
+                    "y": 63.21
+                },
+                {
+                    "x": 73.14,
+                    "y": 58.95
+                },
+                {
+                    "x": 54.84,
+                    "y": 68
+                },
+                {
+                    "x": 72.24,
+                    "y": 59.47
+                },
+                {
+                    "x": 29.61,
+                    "y": 64.92
+                },
+                {
+                    "x": 68.18,
+                    "y": 58.42
+                },
+                {
+                    "x": 71,
+                    "y": 57.44
+                },
+                {
+                    "x": 94.39,
+                    "y": 55.67
+                },
+                {
+                    "x": 91.5,
+                    "y": 51.92
+                },
+                {
+                    "x": 92.7,
+                    "y": 49.19
+                },
+                {
+                    "x": 79.11,
+                    "y": 57.18
+                },
+                {
+                    "x": 81.25,
+                    "y": 60.26
+                },
+                {
+                    "x": 76.74,
+                    "y": 63.01
+                },
+                {
+                    "x": 84.85,
+                    "y": 46.59
+                },
+                {
+                    "x": 78.66,
+                    "y": 39.97
+                },
+                {
+                    "x": 29.16,
+                    "y": 55.41
+                },
+                {
+                    "x": 62.33,
+                    "y": 63.28
+                },
+                {
+                    "x": 69.2,
+                    "y": 61.97
+                },
+                {
+                    "x": 27.13,
+                    "y": 64.06
+                },
+                {
+                    "x": 3.79,
+                    "y": 53.32
+                },
+                {
+                    "x": 65.7,
+                    "y": 54.42
+                },
+                {
+                    "x": 9.94,
+                    "y": 63.54
+                },
+                {
+                    "x": 28.26,
+                    "y": 61.77
+                },
+                {
+                    "x": 74.26,
+                    "y": 66.36
+                },
+                {
+                    "x": 67.84,
+                    "y": 51.22
+                },
+                {
+                    "x": 68.75,
+                    "y": 48.48
+                },
+                {
+                    "x": 100.64,
+                    "y": 36.59
+                },
+                {
+                    "x": 42.22,
+                    "y": 54.88
+                },
+                {
+                    "x": 76.97,
+                    "y": 55.87
+                },
+                {
+                    "x": 77.19,
+                    "y": 63.54
+                },
+                {
+                    "x": 67.28,
+                    "y": 68
+                },
+                {
+                    "x": 80.01,
+                    "y": 59.34
+                },
+                {
+                    "x": 34.9,
+                    "y": 68
+                },
+                {
+                    "x": 60.94,
+                    "y": 57.51
+                },
+                {
+                    "x": 76.52,
+                    "y": 57.11
+                },
+                {
+                    "x": 94.48,
+                    "y": 52.97
+                },
+                {
+                    "x": 26.34,
+                    "y": 61.83
+                },
+                {
+                    "x": 69.87,
+                    "y": 61.83
+                },
+                {
+                    "x": 83.16,
+                    "y": 50.66
+                },
+                {
+                    "x": 86.89,
+                    "y": 48.55
+                },
+                {
+                    "x": 59.62,
+                    "y": 62.88
+                },
+                {
+                    "x": 2.28,
+                    "y": 47.64
+                },
+                {
+                    "x": 28.6,
+                    "y": 60.72
+                },
+                {
+                    "x": 44.77,
+                    "y": 66.36
+                },
+                {
+                    "x": 55.75,
+                    "y": 65.7
+                },
+                {
+                    "x": 46.81,
+                    "y": 65.7
+                },
+                {
+                    "x": 39.75,
+                    "y": 64.06
+                },
+                {
+                    "x": 18.11,
+                    "y": 56.85
+                },
+                {
+                    "x": 21.73,
+                    "y": 66.49
+                },
+                {
+                    "x": 85.06,
+                    "y": 57.57
+                },
+                {
+                    "x": 25.22,
+                    "y": 65.11
+                },
+                {
+                    "x": 13.8,
+                    "y": 56.46
+                },
+                {
+                    "x": 27.36,
+                    "y": 68
+                },
+                {
+                    "x": 83.72,
+                    "y": 63.54
+                },
+                {
+                    "x": 27.58,
+                    "y": 64.46
+                },
+                {
+                    "x": 34,
+                    "y": 66.69
+                },
+                {
+                    "x": 82.94,
+                    "y": 39.46
+                },
+                {
+                    "x": 89.7,
+                    "y": 39.8
+                },
+                {
+                    "x": 49.86,
+                    "y": 66.75
+                },
+                {
+                    "x": 49.55,
+                    "y": 66.69
+                },
+                {
+                    "x": 19.83,
+                    "y": 58.62
+                },
+                {
+                    "x": 36.25,
+                    "y": 41.66
+                },
+                {
+                    "x": 55.24,
+                    "y": 64.13
+                },
+                {
+                    "x": 94.19,
+                    "y": 57.7
+                },
+                {
+                    "x": 103.39,
+                    "y": 47.92
+                },
+                {
+                    "x": 40.2,
+                    "y": 62.42
+                },
+                {
+                    "x": 46.1,
+                    "y": 62.82
+                },
+                {
+                    "x": 69.76,
+                    "y": 50.24
+                },
+                {
+                    "x": 93.9,
+                    "y": 61.31
+                },
+                {
+                    "x": 67.28,
+                    "y": 51.5
+                },
+                {
+                    "x": 72.35,
+                    "y": 50.87
+                },
+                {
+                    "x": 31.41,
+                    "y": 60.59
+                },
+                {
+                    "x": 93.6,
+                    "y": 48.06
+                },
+                {
+                    "x": 100.16,
+                    "y": 51.08
+                },
+                {
+                    "x": 64.58,
+                    "y": 68
+                },
+                {
+                    "x": 36.37,
+                    "y": 53.11
+                },
+                {
+                    "x": 17.47,
+                    "y": 59.8
+                }
+            ]
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null,
+    "relatedLinksData": {
+        "teammates": [
+            {
+                "id": 1738342,
+                "name": "Olle Nilsson Loev"
+            },
+            {
+                "id": 1351944,
+                "name": "Amar Dzevlan"
+            },
+            {
+                "id": 1242910,
+                "name": "Ludvig Svanberg"
+            },
+            {
+                "id": 1782168,
+                "name": "Christian Tchouante"
+            },
+            {
+                "id": 895755,
+                "name": "Axel Norén"
+            },
+            {
+                "id": 1285706,
+                "name": "Abdullah Iqbal"
+            },
+            {
+                "id": 1338075,
+                "name": "Ludwig Thorell"
+            },
+            {
+                "id": 1016854,
+                "name": "Viktor Gustafson"
+            },
+            {
+                "id": 1410905,
+                "name": "Teo Helge"
+            },
+            {
+                "id": 1129328,
+                "name": "Jeppe Kjær"
+            },
+            {
+                "id": 831481,
+                "name": "Timo Stavitski"
+            },
+            {
+                "id": 1158671,
+                "name": "Robin Wallinder"
+            },
+            {
+                "id": 948856,
+                "name": "Villiam Granath"
+            },
+            {
+                "id": 1363108,
+                "name": "Bork Classønn Bang-Kittilsen"
+            },
+            {
+                "id": 1272349,
+                "name": "Elliot Stroud"
+            },
+            {
+                "id": 1016855,
+                "name": "Jacob Bergström"
+            },
+            {
+                "id": 1612310,
+                "name": "Abdoulie Manneh"
+            },
+            {
+                "id": 1508446,
+                "name": "Måns Isaksson"
+            },
+            {
+                "id": 1735708,
+                "name": "Ibrahim Adewale"
+            },
+            {
+                "id": 479207,
+                "name": "Jesper Gustavsson"
+            },
+            {
+                "id": 1155663,
+                "name": "Áki Samuelsen"
+            },
+            {
+                "id": 169544,
+                "name": "Tom Pettersson"
+            },
+            {
+                "id": 1586415,
+                "name": "Ludvig Tidstrand"
+            },
+            {
+                "id": 1746619,
+                "name": "Olle Lindberg"
+            },
+            {
+                "id": 1338860,
+                "name": "Hugo Fagerberg"
+            },
+            {
+                "id": 967867,
+                "name": "Tony Miettinen"
+            },
+            {
+                "id": 213852,
+                "name": "Alexander Lundin"
+            },
+            {
+                "id": 1685232,
+                "name": "Romeo Leandersson"
+            }
+        ],
+        "mensNationalTeam": [
+            {
+                "id": 1183740,
+                "name": "Andreas Jungdal"
+            },
+            {
+                "id": 503659,
+                "name": "Joachim Andersen"
+            },
+            {
+                "id": 1333331,
+                "name": "Oliver Provstgaard"
+            },
+            {
+                "id": 1436942,
+                "name": "Lucas Høgsberg"
+            },
+            {
+                "id": 759097,
+                "name": "Joakim Mæhle"
+            },
+            {
+                "id": 449232,
+                "name": "Andreas Christensen"
+            },
+            {
+                "id": 1481910,
+                "name": "Thomas Jørgensen"
+            },
+            {
+                "id": 1353000,
+                "name": "Adam Daghim"
+            },
+            {
+                "id": 1016093,
+                "name": "Gustav Isaksen"
+            },
+            {
+                "id": 1199272,
+                "name": "Rasmus Højlund"
+            },
+            {
+                "id": 157723,
+                "name": "Christian Eriksen"
+            },
+            {
+                "id": 1258092,
+                "name": "William Osula"
+            },
+            {
+                "id": 1436856,
+                "name": "Victor Froholdt"
+            },
+            {
+                "id": 722207,
+                "name": "Rasmus Kristensen"
+            },
+            {
+                "id": 528811,
+                "name": "Jens Stage"
+            },
+            {
+                "id": 1188247,
+                "name": "Jacob Trenskow"
+            },
+            {
+                "id": 967941,
+                "name": "Mads Hermansen"
+            },
+            {
+                "id": 1526560,
+                "name": "Patrick Dorgu"
+            },
+            {
+                "id": 734287,
+                "name": "Alexander Bah"
+            },
+            {
+                "id": 934960,
+                "name": "Kasper Waarts Høgh"
+            },
+            {
+                "id": 1133381,
+                "name": "Albert Grønbæk"
+            },
+            {
+                "id": 950199,
+                "name": "Morten Hjulmand"
+            },
+            {
+                "id": 1273298,
+                "name": "Victor Bak"
+            },
+            {
+                "id": 1200984,
+                "name": "Filip Jörgensen"
+            },
+            {
+                "id": 266523,
+                "name": "Pierre-Emile Højbjerg"
+            }
+        ],
+        "womensNationalTeam": [
+            {
+                "id": 873478,
+                "name": "Lene Christensen"
+            },
+            {
+                "id": 577840,
+                "name": "Sara Thrige"
+            },
+            {
+                "id": 289679,
+                "name": "Stine Ballisager Pedersen"
+            },
+            {
+                "id": 935493,
+                "name": "Emma Skou Færge"
+            },
+            {
+                "id": 210836,
+                "name": "Simone Boye"
+            },
+            {
+                "id": 1077559,
+                "name": "Josefine Hasbo"
+            },
+            {
+                "id": 743074,
+                "name": "Caroline Møller Hansen"
+            },
+            {
+                "id": 931206,
+                "name": "Janni Thomsen"
+            },
+            {
+                "id": 985424,
+                "name": "Isabella Bryld Obaze"
+            },
+            {
+                "id": 566231,
+                "name": "Amalie Vangsgaard"
+            },
+            {
+                "id": 200707,
+                "name": "Pernille Harder"
+            },
+            {
+                "id": 1030313,
+                "name": "Olivia Holdt"
+            },
+            {
+                "id": 741210,
+                "name": "Rikke Marie Madsen"
+            },
+            {
+                "id": 487124,
+                "name": "Stine Sandbech"
+            },
+            {
+                "id": 179618,
+                "name": "Sofie Junge"
+            },
+            {
+                "id": 966277,
+                "name": "Sofie Bruun Bredgaard"
+            },
+            {
+                "id": 492532,
+                "name": "Frederikke Thøgersen"
+            },
+            {
+                "id": 935490,
+                "name": "Maja Bay Østergaard"
+            },
+            {
+                "id": 1142455,
+                "name": "Kathrine Kühl Møller"
+            },
+            {
+                "id": 571269,
+                "name": "Sara Holmgaard"
+            },
+            {
+                "id": 1039015,
+                "name": "Cecilie Fløe"
+            },
+            {
+                "id": 1036591,
+                "name": "Cornelia Kramer"
+            },
+            {
+                "id": 685121,
+                "name": "Mille Gejl"
+            },
+            {
+                "id": 1077498,
+                "name": "Freja Thisgaard"
+            },
+            {
+                "id": 728914,
+                "name": "Sofie Svava"
+            }
+        ]
+    },
+    "nextMatch": {
+        "matchId": 5688251,
+        "homeId": 8391,
+        "awayId": 8127,
+        "homeName": "FC København",
+        "awayName": "Mjällby",
+        "matchDate": "2026-06-27T12:00:00Z",
+        "statusId": 1,
+        "leagueId": 489,
+        "parentLeagueId": 489,
+        "leagueName": "Club Friendlies",
+        "status": {
+            "utcTime": "2026-06-27T12:00:00.000Z",
+            "started": false,
+            "cancelled": false,
+            "finished": false
+        },
+        "stadium": {
+            "venue": "FC Københavns træningsanlæg",
+            "city": "Frederiksberg",
+            "lat": 55.674989113,
+            "long": 12.496980429
+        },
+        "matchUrl": "/matches/mjallby-vs-fc-kobenhavn/298cv0#5688251"
+    },
+    "dataProvider": "enet"
+}

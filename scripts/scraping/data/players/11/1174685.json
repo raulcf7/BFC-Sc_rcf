@@ -1,0 +1,4921 @@
+{
+    "id": 1174685,
+    "name": "Ênio",
+    "birthDate": {
+        "utcTime": "2001-03-03T00:00:00.000Z",
+        "timezone": "UTC"
+    },
+    "isCoach": false,
+    "isCaptain": false,
+    "gender": "male",
+    "primaryTeam": {
+        "teamId": 197693,
+        "teamName": "Chapecoense AF",
+        "onLoan": true,
+        "teamColors": {
+            "color": "#007828",
+            "colorAlternate": "#007828",
+            "colorAway": "#101010",
+            "colorAwayAlternate": "#ffffff"
+        }
+    },
+    "positionDescription": {
+        "positions": [
+            {
+                "strPos": {
+                    "label": "Right Midfielder",
+                    "key": "rightmidfielder"
+                },
+                "strPosShort": {
+                    "label": "RM",
+                    "key": "rightmidfielder_short"
+                },
+                "occurences": 1,
+                "position": "72",
+                "isMainPosition": false,
+                "pitchPositionData": null
+            },
+            {
+                "strPos": {
+                    "label": "Right Winger",
+                    "key": "rightwinger"
+                },
+                "strPosShort": {
+                    "label": "RW",
+                    "key": "rightwinger_short"
+                },
+                "occurences": 6,
+                "position": "83",
+                "isMainPosition": true,
+                "pitchPositionData": {
+                    "right": 0.83,
+                    "top": 0.26
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Attacking Midfielder",
+                    "key": "centerattackingmidfielder"
+                },
+                "strPosShort": {
+                    "label": "AM",
+                    "key": "centerattackingmidfielder_short"
+                },
+                "occurences": 2,
+                "position": "86",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.5,
+                    "top": 0.26,
+                    "ratio": 0.38181818181818183
+                }
+            },
+            {
+                "strPos": {
+                    "label": "Left Winger",
+                    "key": "leftwinger"
+                },
+                "strPosShort": {
+                    "label": "LW",
+                    "key": "leftwinger_short"
+                },
+                "occurences": 2,
+                "position": "88",
+                "isMainPosition": false,
+                "pitchPositionData": {
+                    "right": 0.17,
+                    "top": 0.26,
+                    "ratio": 0.38181818181818183
+                }
+            }
+        ],
+        "primaryPosition": {
+            "label": "Right Winger",
+            "key": "rightwinger"
+        },
+        "nonPrimaryPositions": [
+            {
+                "label": "Attacking Midfielder",
+                "key": "centerattackingmidfielder"
+            },
+            {
+                "label": "Left Winger",
+                "key": "leftwinger"
+            }
+        ]
+    },
+    "injuryInformation": null,
+    "internationalDuty": null,
+    "playerInformation": [
+        {
+            "value": {
+                "numberValue": 168,
+                "key": null,
+                "fallback": "168 cm"
+            },
+            "title": "Height",
+            "translationKey": "height_sentencecase"
+        },
+        {
+            "value": {
+                "numberValue": 97,
+                "options": {},
+                "key": null,
+                "fallback": 97
+            },
+            "title": "Shirt",
+            "translationKey": "shirt"
+        },
+        {
+            "value": {
+                "numberValue": 25,
+                "options": {
+                    "style": "unit",
+                    "unit": "year",
+                    "unitDisplay": "long"
+                },
+                "key": null,
+                "fallback": "25"
+            },
+            "title": "Age",
+            "translationKey": "age_sentencecase"
+        },
+        {
+            "value": {
+                "key": "right",
+                "fallback": "Right"
+            },
+            "title": "Preferred foot",
+            "translationKey": "preferred_foot"
+        },
+        {
+            "value": {
+                "key": null,
+                "fallback": "Brazil"
+            },
+            "title": "Country",
+            "translationKey": "country_sentencecase",
+            "icon": {
+                "type": "country",
+                "id": "BRA"
+            },
+            "countryCode": "BRA"
+        },
+        {
+            "value": {
+                "numberValue": 742250,
+                "key": null,
+                "fallback": "€742.3k"
+            },
+            "title": "Market value",
+            "translationKey": "transfer_value"
+        }
+    ],
+    "mainLeague": {
+        "leagueId": 268,
+        "leagueName": "Serie A",
+        "season": "2026",
+        "stats": [
+            {
+                "title": "Goals",
+                "localizedTitleId": "goals",
+                "value": 1
+            },
+            {
+                "title": "Assists",
+                "localizedTitleId": "assists",
+                "value": 0
+            },
+            {
+                "title": "Started",
+                "localizedTitleId": "started",
+                "value": 7
+            },
+            {
+                "title": "Matches",
+                "localizedTitleId": "matches_uppercase",
+                "value": 9
+            },
+            {
+                "title": "Minutes played",
+                "localizedTitleId": "minutes_played",
+                "value": 639
+            },
+            {
+                "title": "Rating",
+                "localizedTitleId": "rating",
+                "value": 6.95
+            },
+            {
+                "title": "Yellow cards",
+                "localizedTitleId": "yellow_cards",
+                "value": 2
+            },
+            {
+                "title": "Red cards",
+                "localizedTitleId": "red_cards",
+                "value": 0
+            }
+        ]
+    },
+    "trophies": {
+        "playerTrophies": [
+            {
+                "ccode": "BRA",
+                "teamId": 8517,
+                "teamName": "Botafogo RJ",
+                "tournaments": [
+                    {
+                        "ccode": "BRA",
+                        "leagueId": 8814,
+                        "leagueName": "Serie B",
+                        "seasonsWon": [
+                            "2021"
+                        ],
+                        "seasonsRunnerUp": []
+                    }
+                ]
+            }
+        ],
+        "coachTrophies": []
+    },
+    "recentMatches": [
+        {
+            "teamId": 197693,
+            "teamName": "Chapecoense AF",
+            "opponentTeamId": 10283,
+            "opponentTeamName": "Palmeiras",
+            "isHomeTeam": false,
+            "id": 5103537,
+            "matchDate": {
+                "utcTime": "2026-05-31T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/palmeiras-vs-chapecoense-af/9xocb69#5103537",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 82,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 197693,
+            "teamName": "Chapecoense AF",
+            "opponentTeamId": 9781,
+            "opponentTeamName": "Cruzeiro",
+            "isHomeTeam": false,
+            "id": 5103529,
+            "matchDate": {
+                "utcTime": "2026-05-24T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/cruzeiro-vs-chapecoense-af/9vy58ls#5103529",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 197693,
+            "teamName": "Chapecoense AF",
+            "opponentTeamId": 1626,
+            "opponentTeamName": "Remo",
+            "isHomeTeam": true,
+            "id": 5103523,
+            "matchDate": {
+                "utcTime": "2026-05-17T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/remo-vs-chapecoense-af/94ipij5#5103523",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 3,
+            "minutesPlayed": 74,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 197693,
+            "teamName": "Chapecoense AF",
+            "opponentTeamId": 8517,
+            "opponentTeamName": "Botafogo RJ",
+            "isHomeTeam": true,
+            "id": 1000010274,
+            "matchDate": {
+                "utcTime": "2026-05-14T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/botafogo-rj-vs-chapecoense-af/9rmhgco#1000010274",
+            "leagueId": 9067,
+            "leagueName": "Copa do Brasil",
+            "stage": "5th Round",
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 63,
+            "goals": 0,
+            "assists": 1,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 197693,
+            "teamName": "Chapecoense AF",
+            "opponentTeamId": 163782,
+            "opponentTeamName": "Mirassol",
+            "isHomeTeam": false,
+            "id": 5103508,
+            "matchDate": {
+                "utcTime": "2026-05-10T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/mirassol-vs-chapecoense-af/u0h9hkz#5103508",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 79,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 197693,
+            "teamName": "Chapecoense AF",
+            "opponentTeamId": 109705,
+            "opponentTeamName": "Red Bull Bragantino",
+            "isHomeTeam": true,
+            "id": 5103503,
+            "matchDate": {
+                "utcTime": "2026-05-03T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/red-bull-bragantino-vs-chapecoense-af/lpdpohe#5103503",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 197693,
+            "teamName": "Chapecoense AF",
+            "opponentTeamId": 9863,
+            "opponentTeamName": "Fluminense",
+            "isHomeTeam": false,
+            "id": 5103484,
+            "matchDate": {
+                "utcTime": "2026-04-26T23:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-chapecoense-af/9w89yi9#5103484",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 20,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 197693,
+            "teamName": "Chapecoense AF",
+            "opponentTeamId": 8517,
+            "opponentTeamName": "Botafogo RJ",
+            "isHomeTeam": false,
+            "id": 1000010290,
+            "matchDate": {
+                "utcTime": "2026-04-21T20:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/botafogo-rj-vs-chapecoense-af/9rmhgco#1000010290",
+            "leagueId": 9067,
+            "leagueName": "Copa do Brasil",
+            "stage": "5th Round",
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 17,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.0",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 197693,
+            "teamName": "Chapecoense AF",
+            "opponentTeamId": 8517,
+            "opponentTeamName": "Botafogo RJ",
+            "isHomeTeam": true,
+            "id": 5103483,
+            "matchDate": {
+                "utcTime": "2026-04-18T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/botafogo-rj-vs-chapecoense-af/9rmhgco#5103483",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 4,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 197693,
+            "teamName": "Chapecoense AF",
+            "opponentTeamId": 10273,
+            "opponentTeamName": "Athletico Paranaense",
+            "isHomeTeam": false,
+            "id": 5103471,
+            "matchDate": {
+                "utcTime": "2026-04-12T14:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/athletico-paranaense-vs-chapecoense-af/9xn3qge#5103471",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 69,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 197693,
+            "teamName": "Chapecoense AF",
+            "opponentTeamId": 7733,
+            "opponentTeamName": "Vitoria",
+            "isHomeTeam": true,
+            "id": 5103463,
+            "matchDate": {
+                "utcTime": "2026-04-05T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/vitoria-vs-chapecoense-af/9oyew9c#5103463",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 90,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "8.3",
+                "isTopRating": true
+            },
+            "playerOfTheMatch": true,
+            "onBench": false
+        },
+        {
+            "teamId": 197693,
+            "teamName": "Chapecoense AF",
+            "opponentTeamId": 10272,
+            "opponentTeamName": "Atletico MG",
+            "isHomeTeam": true,
+            "id": 5103453,
+            "matchDate": {
+                "utcTime": "2026-04-02T22:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/atletico-mg-vs-chapecoense-af/9xmz9zk#5103453",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 4,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 197693,
+            "teamName": "Chapecoense AF",
+            "opponentTeamId": 8702,
+            "opponentTeamName": "Internacional",
+            "isHomeTeam": false,
+            "id": 5103440,
+            "matchDate": {
+                "utcTime": "2026-03-22T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/internacional-vs-chapecoense-af/9s97hm0#5103440",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 197693,
+            "teamName": "Chapecoense AF",
+            "opponentTeamId": 9808,
+            "opponentTeamName": "Corinthians",
+            "isHomeTeam": true,
+            "id": 5103433,
+            "matchDate": {
+                "utcTime": "2026-03-20T00:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/corinthians-vs-chapecoense-af/9w1hbaj#5103433",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 197693,
+            "teamName": "Chapecoense AF",
+            "opponentTeamId": 9769,
+            "opponentTeamName": "Gremio",
+            "isHomeTeam": true,
+            "id": 5103423,
+            "matchDate": {
+                "utcTime": "2026-03-16T23:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/gremio-vs-chapecoense-af/9vwnvla#5103423",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 197693,
+            "teamName": "Chapecoense AF",
+            "opponentTeamId": 10277,
+            "opponentTeamName": "Sao Paulo",
+            "isHomeTeam": false,
+            "id": 5103406,
+            "matchDate": {
+                "utcTime": "2026-03-12T23:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sao-paulo-vs-chapecoense-af/9xnlkc0#5103406",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10274,
+            "teamName": "Juventude",
+            "opponentTeamId": 8514,
+            "opponentTeamName": "Santos FC",
+            "isHomeTeam": true,
+            "id": 4732824,
+            "matchDate": {
+                "utcTime": "2025-12-03T22:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/santos-fc-vs-juventude/2x39to#4732824",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 3,
+            "minutesPlayed": 1,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10274,
+            "teamName": "Juventude",
+            "opponentTeamId": 7877,
+            "opponentTeamName": "Bahia",
+            "isHomeTeam": true,
+            "id": 4732814,
+            "matchDate": {
+                "utcTime": "2025-11-28T22:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/bahia-vs-juventude/2q333l#4732814",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 5,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10274,
+            "teamName": "Juventude",
+            "opponentTeamId": 10277,
+            "opponentTeamName": "Sao Paulo",
+            "isHomeTeam": false,
+            "id": 4732798,
+            "matchDate": {
+                "utcTime": "2025-11-23T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/juventude-vs-sao-paulo/3hql29#4732798",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10274,
+            "teamName": "Juventude",
+            "opponentTeamId": 9781,
+            "opponentTeamName": "Cruzeiro",
+            "isHomeTeam": true,
+            "id": 4732794,
+            "matchDate": {
+                "utcTime": "2025-11-20T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/cruzeiro-vs-juventude/3bqq7d#4732794",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 3,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10274,
+            "teamName": "Juventude",
+            "opponentTeamId": 10276,
+            "opponentTeamName": "Vasco da Gama",
+            "isHomeTeam": false,
+            "id": 4732776,
+            "matchDate": {
+                "utcTime": "2025-11-08T21:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/juventude-vs-vasco-da-gama/3hq57d#4732776",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10274,
+            "teamName": "Juventude",
+            "opponentTeamId": 6305,
+            "opponentTeamName": "Sport Recife",
+            "isHomeTeam": false,
+            "id": 4732774,
+            "matchDate": {
+                "utcTime": "2025-11-05T22:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sport-recife-vs-juventude/29ty6f#4732774",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 28,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.8",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10274,
+            "teamName": "Juventude",
+            "opponentTeamId": 10283,
+            "opponentTeamName": "Palmeiras",
+            "isHomeTeam": true,
+            "id": 4732764,
+            "matchDate": {
+                "utcTime": "2025-11-02T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/juventude-vs-palmeiras/3ht886#4732764",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 31,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10274,
+            "teamName": "Juventude",
+            "opponentTeamId": 9769,
+            "opponentTeamName": "Gremio",
+            "isHomeTeam": false,
+            "id": 4732751,
+            "matchDate": {
+                "utcTime": "2025-10-26T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/gremio-vs-juventude/3blkjv#4732751",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 25,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.9",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10274,
+            "teamName": "Juventude",
+            "opponentTeamId": 109705,
+            "opponentTeamName": "Red Bull Bragantino",
+            "isHomeTeam": true,
+            "id": 4732852,
+            "matchDate": {
+                "utcTime": "2025-10-20T22:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/juventude-vs-red-bull-bragantino/3b1am7v#4732852",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 9,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10274,
+            "teamName": "Juventude",
+            "opponentTeamId": 9863,
+            "opponentTeamName": "Fluminense",
+            "isHomeTeam": false,
+            "id": 4732735,
+            "matchDate": {
+                "utcTime": "2025-10-17T00:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fluminense-vs-juventude/3cq1t0#4732735",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 0,
+            "minutesPlayed": 38,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10274,
+            "teamName": "Juventude",
+            "opponentTeamId": 10283,
+            "opponentTeamName": "Palmeiras",
+            "isHomeTeam": false,
+            "id": 4732587,
+            "matchDate": {
+                "utcTime": "2025-10-11T22:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/juventude-vs-palmeiras/3ht886#4732587",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 1,
+            "minutesPlayed": 53,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "5.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10274,
+            "teamName": "Juventude",
+            "opponentTeamId": 8287,
+            "opponentTeamName": "Fortaleza",
+            "isHomeTeam": true,
+            "id": 4732734,
+            "matchDate": {
+                "utcTime": "2025-10-05T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/fortaleza-vs-juventude/2uken4#4732734",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10274,
+            "teamName": "Juventude",
+            "opponentTeamId": 10272,
+            "opponentTeamName": "Atletico MG",
+            "isHomeTeam": false,
+            "id": 4732841,
+            "matchDate": {
+                "utcTime": "2025-10-01T00:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/atletico-mg-vs-juventude/3hods5#4732841",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 0,
+            "minutesPlayed": 56,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10274,
+            "teamName": "Juventude",
+            "opponentTeamId": 8702,
+            "opponentTeamName": "Internacional",
+            "isHomeTeam": true,
+            "id": 4732724,
+            "matchDate": {
+                "utcTime": "2025-09-27T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/internacional-vs-juventude/2z7d3i#4732724",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 1,
+            "minutesPlayed": 45,
+            "goals": 1,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "7.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10274,
+            "teamName": "Juventude",
+            "opponentTeamId": 9770,
+            "opponentTeamName": "Flamengo",
+            "isHomeTeam": true,
+            "id": 4732704,
+            "matchDate": {
+                "utcTime": "2025-09-14T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/flamengo-vs-juventude/3bm00o#4732704",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 2,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 1,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10274,
+            "teamName": "Juventude",
+            "opponentTeamId": 172341,
+            "opponentTeamName": "Ceara",
+            "isHomeTeam": false,
+            "id": 4732693,
+            "matchDate": {
+                "utcTime": "2025-08-30T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/juventude-vs-ceara/7nrhw2x#4732693",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 17,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.6",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10274,
+            "teamName": "Juventude",
+            "opponentTeamId": 8517,
+            "opponentTeamName": "Botafogo RJ",
+            "isHomeTeam": true,
+            "id": 4732684,
+            "matchDate": {
+                "utcTime": "2025-08-24T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/botafogo-rj-vs-juventude/2x4hbl#4732684",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 1,
+            "awayScore": 3,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10274,
+            "teamName": "Juventude",
+            "opponentTeamId": 10276,
+            "opponentTeamName": "Vasco da Gama",
+            "isHomeTeam": true,
+            "id": 4732614,
+            "matchDate": {
+                "utcTime": "2025-08-20T22:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/juventude-vs-vasco-da-gama/3hq57d#4732614",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 33,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10274,
+            "teamName": "Juventude",
+            "opponentTeamId": 7733,
+            "opponentTeamName": "Vitoria",
+            "isHomeTeam": false,
+            "id": 4732672,
+            "matchDate": {
+                "utcTime": "2025-08-16T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/vitoria-vs-juventude/2oja5l#4732672",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 2,
+            "minutesPlayed": 23,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.5",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10274,
+            "teamName": "Juventude",
+            "opponentTeamId": 9808,
+            "opponentTeamName": "Corinthians",
+            "isHomeTeam": true,
+            "id": 4732664,
+            "matchDate": {
+                "utcTime": "2025-08-11T23:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/corinthians-vs-juventude/3c2cbv#4732664",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 1,
+            "minutesPlayed": 45,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.1",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10274,
+            "teamName": "Juventude",
+            "opponentTeamId": 8514,
+            "opponentTeamName": "Santos FC",
+            "isHomeTeam": false,
+            "id": 4732648,
+            "matchDate": {
+                "utcTime": "2025-08-04T23:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/santos-fc-vs-juventude/2x39to#4732648",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 1,
+            "minutesPlayed": 83,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.7",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10274,
+            "teamName": "Juventude",
+            "opponentTeamId": 7877,
+            "opponentTeamName": "Bahia",
+            "isHomeTeam": false,
+            "id": 4732642,
+            "matchDate": {
+                "utcTime": "2025-07-27T21:30:00.000Z"
+            },
+            "matchPageUrl": "/matches/bahia-vs-juventude/2q333l#4732642",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 3,
+            "awayScore": 0,
+            "minutesPlayed": 27,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.2",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10274,
+            "teamName": "Juventude",
+            "opponentTeamId": 10277,
+            "opponentTeamName": "Sao Paulo",
+            "isHomeTeam": true,
+            "id": 4732634,
+            "matchDate": {
+                "utcTime": "2025-07-24T22:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/juventude-vs-sao-paulo/3hql29#4732634",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 0,
+            "awayScore": 1,
+            "minutesPlayed": 28,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": "6.3",
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": false
+        },
+        {
+            "teamId": 10274,
+            "teamName": "Juventude",
+            "opponentTeamId": 9781,
+            "opponentTeamName": "Cruzeiro",
+            "isHomeTeam": false,
+            "id": 4732620,
+            "matchDate": {
+                "utcTime": "2025-07-20T19:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/cruzeiro-vs-juventude/3bqq7d#4732620",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 4,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        },
+        {
+            "teamId": 10274,
+            "teamName": "Juventude",
+            "opponentTeamId": 6305,
+            "opponentTeamName": "Sport Recife",
+            "isHomeTeam": true,
+            "id": 4732604,
+            "matchDate": {
+                "utcTime": "2025-07-14T23:00:00.000Z"
+            },
+            "matchPageUrl": "/matches/sport-recife-vs-juventude/29ty6f#4732604",
+            "leagueId": 268,
+            "leagueName": "Serie A",
+            "stage": null,
+            "homeScore": 2,
+            "awayScore": 0,
+            "minutesPlayed": 0,
+            "goals": 0,
+            "assists": 0,
+            "yellowCards": 0,
+            "redCards": 0,
+            "ratingProps": {
+                "rating": 0,
+                "isTopRating": false
+            },
+            "playerOfTheMatch": false,
+            "onBench": true
+        }
+    ],
+    "careerHistory": {
+        "showFootnote": false,
+        "careerItems": {
+            "senior": {
+                "teamEntries": [
+                    {
+                        "participantId": 1174685,
+                        "teamId": 197693,
+                        "team": "Chapecoense AF",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2026-01-05T00:00:00Z",
+                        "endDate": "2026-12-31T00:00:00Z",
+                        "active": true,
+                        "role": null,
+                        "appearances": "17",
+                        "goals": "1",
+                        "assists": "1",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1174685,
+                        "teamId": 10274,
+                        "team": "Juventude",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2025-01-03T00:00:00Z",
+                        "endDate": "2026-01-05T00:00:00Z",
+                        "active": false,
+                        "role": null,
+                        "appearances": "36",
+                        "goals": "4",
+                        "assists": "1",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1174685,
+                        "teamId": 1340094,
+                        "team": "Amazonas FC",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free agent",
+                            "localizationKey": "transfer_type_free_agent"
+                        },
+                        "startDate": "2024-01-01T00:00:00Z",
+                        "endDate": "2025-01-03T00:00:00Z",
+                        "active": false,
+                        "role": null,
+                        "appearances": "38",
+                        "goals": "2",
+                        "assists": "4",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1174685,
+                        "teamId": -1,
+                        "team": "RWD Molenbeek",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2023-07-01T00:00:00Z",
+                        "endDate": "2023-12-31T00:00:00Z",
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1174685,
+                        "teamId": 8517,
+                        "team": "Botafogo RJ",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        },
+                        "startDate": "2023-07-01T00:00:00Z",
+                        "endDate": "2023-07-01T00:00:00Z",
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1174685,
+                        "teamId": -1,
+                        "team": "RWD Molenbeek",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        },
+                        "startDate": "2022-08-25T00:00:00Z",
+                        "endDate": "2023-06-30T00:00:00Z",
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1174685,
+                        "teamId": 8517,
+                        "team": "Botafogo RJ",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null,
+                        "startDate": "2020-01-01T00:00:00Z",
+                        "endDate": "2022-09-01T00:00:00Z",
+                        "active": false,
+                        "role": null,
+                        "appearances": "32",
+                        "goals": "2",
+                        "assists": "0",
+                        "hasUncertainData": false
+                    },
+                    {
+                        "participantId": 1174685,
+                        "teamId": 8517,
+                        "team": "Botafogo RJ",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "back from loan",
+                            "localizationKey": "transfer_type_back_from_loan"
+                        },
+                        "startDate": "2022-07-01T00:00:00Z",
+                        "endDate": "2022-08-25T00:00:00Z",
+                        "active": false,
+                        "role": null,
+                        "appearances": null,
+                        "goals": null,
+                        "assists": null,
+                        "hasUncertainData": false
+                    }
+                ],
+                "seasonEntries": [
+                    {
+                        "seasonName": "2026",
+                        "appearances": "17",
+                        "goals": "1",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.96"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2026",
+                                "tournamentId": 1000000388,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "9",
+                                "rating": {
+                                    "rating": "6.95"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9067,
+                                "leagueName": "Copa do Brasil",
+                                "seasonName": "2026",
+                                "tournamentId": 1000000381,
+                                "goals": "0",
+                                "assists": "1",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "7.04"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Catarinense 1",
+                                "seasonName": "2026",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueName": "Copa Sul-Sudeste",
+                                "seasonName": "2026",
+                                "tournamentId": -1,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 197693,
+                        "team": "Chapecoense AF",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "on loan",
+                            "localizationKey": "on_loan"
+                        }
+                    },
+                    {
+                        "seasonName": "2025",
+                        "appearances": "36",
+                        "goals": "4",
+                        "assists": "1",
+                        "rating": {
+                            "rating": "6.49"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2025",
+                                "tournamentId": 1000000389,
+                                "goals": "3",
+                                "assists": "0",
+                                "appearances": "26",
+                                "rating": {
+                                    "rating": "6.42"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10274,
+                                "leagueName": "Gaúcho",
+                                "seasonName": "2025",
+                                "tournamentId": 1000000193,
+                                "goals": "1",
+                                "assists": "1",
+                                "appearances": "9",
+                                "rating": {
+                                    "rating": "6.72"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9067,
+                                "leagueName": "Copa do Brasil",
+                                "seasonName": "2025",
+                                "tournamentId": 1000000379,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 10274,
+                        "team": "Juventude",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2024",
+                        "appearances": "38",
+                        "goals": "2",
+                        "assists": "4",
+                        "rating": {
+                            "rating": "6.73"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 8814,
+                                "leagueName": "Serie B",
+                                "seasonName": "2024",
+                                "tournamentId": 1000000137,
+                                "goals": "2",
+                                "assists": "4",
+                                "appearances": "36",
+                                "rating": {
+                                    "rating": "6.78"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9067,
+                                "leagueName": "Copa do Brasil",
+                                "seasonName": "2024",
+                                "tournamentId": 1000000098,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "2",
+                                "rating": {
+                                    "rating": "5.99"
+                                }
+                            }
+                        ],
+                        "teamId": 1340094,
+                        "team": "Amazonas FC",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": {
+                            "text": "free agent",
+                            "localizationKey": "transfer_type_free_agent"
+                        }
+                    },
+                    {
+                        "seasonName": "2021",
+                        "appearances": "25",
+                        "goals": "2",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.33"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 8814,
+                                "leagueName": "Serie B",
+                                "seasonName": "2021",
+                                "tournamentId": 16202,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "11",
+                                "rating": {
+                                    "rating": "6.17"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10272,
+                                "leagueName": "Carioca",
+                                "seasonName": "2021",
+                                "tournamentId": 17376,
+                                "goals": "1",
+                                "assists": "undefined",
+                                "appearances": "13",
+                                "rating": {
+                                    "rating": null
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 9067,
+                                "leagueName": "Copa do Brasil",
+                                "seasonName": "2021",
+                                "tournamentId": 1000000380,
+                                "goals": "1",
+                                "assists": "0",
+                                "appearances": "1",
+                                "rating": {
+                                    "rating": "8.17"
+                                }
+                            }
+                        ],
+                        "teamId": 8517,
+                        "team": "Botafogo RJ",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    },
+                    {
+                        "seasonName": "2020",
+                        "appearances": "7",
+                        "goals": "0",
+                        "assists": "0",
+                        "rating": {
+                            "rating": "6.96"
+                        },
+                        "tournamentStats": [
+                            {
+                                "isFriendly": false,
+                                "leagueId": 268,
+                                "leagueName": "Serie A",
+                                "seasonName": "2020",
+                                "tournamentId": 1000000385,
+                                "goals": "0",
+                                "assists": "0",
+                                "appearances": "4",
+                                "rating": {
+                                    "rating": "6.96"
+                                }
+                            },
+                            {
+                                "isFriendly": false,
+                                "leagueId": 10272,
+                                "leagueName": "Carioca",
+                                "seasonName": "2020",
+                                "tournamentId": 17378,
+                                "goals": "0",
+                                "assists": "undefined",
+                                "appearances": "3",
+                                "rating": {
+                                    "rating": null
+                                }
+                            }
+                        ],
+                        "teamId": 8517,
+                        "team": "Botafogo RJ",
+                        "teamGender": "male",
+                        "showTeamGender": false,
+                        "transferType": null
+                    }
+                ]
+            }
+        },
+        "fullCareer": true
+    },
+    "traits": {
+        "key": "stats_comparison_att_mid_wingers",
+        "title": "Stats compared to other attacking midfielders/wingers",
+        "items": [
+            {
+                "key": "chances_created",
+                "title": "Chances created",
+                "value": 0.82
+            },
+            {
+                "key": "aerials_won",
+                "title": "Aerial duels",
+                "value": 0.45
+            },
+            {
+                "key": "defensive_actions",
+                "title": "Defensive actions",
+                "value": 0.09
+            },
+            {
+                "key": "goals",
+                "title": "Goals",
+                "value": 0.52
+            },
+            {
+                "key": "shot_attempts",
+                "title": "Shot attempts",
+                "value": 0.61
+            },
+            {
+                "key": "touches",
+                "title": "Touches",
+                "value": 0.51
+            }
+        ]
+    },
+    "meta": {
+        "seopath": "enio",
+        "pageurl": "/players/1174685/enio",
+        "faqJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "How old is Ênio?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Ênio is 25 years old. Born on Sat Mar 03 2001."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How tall is Ênio?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Ênio is 168 cm tall. Or 5 ft 6 in."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "When was Ênio born?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Ênio was born Sat Mar 03 2001 and is now 25 years old."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Which is Ênio's preferred foot?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Ênio's preferred foot is right."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How much is Ênio's transfer value?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Ênio's transfer value is estimated to be around €742.3k."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Where is Ênio from?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Ênio is from Brazil."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "How many goals has Ênio scored this season?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Ênio has scored 1 goals in the Serie A."
+                    }
+                }
+            ]
+        },
+        "personJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Ênio",
+            "birthDate": "2001-03-03T00:00:00.000Z",
+            "url": "https://www.fotmob.com/players/1174685/enio",
+            "nationality": {
+                "@type": "Country",
+                "name": "Brazil"
+            },
+            "affiliation": {
+                "@type": "SportsTeam",
+                "name": "Chapecoense AF (on loan)"
+            },
+            "gender": "https://schema.org/Male",
+            "height": {
+                "@type": "QuantitativeValue",
+                "unitText": "cm",
+                "value": "168"
+            },
+            "weight": {
+                "@type": "QuantitativeValue",
+                "unitText": "kg",
+                "value": "64"
+            }
+        },
+        "breadcrumbJSONLD": {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://www.fotmob.com"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Serie A 2026",
+                    "item": "https://www.fotmob.com/leagues/268/overview/serie-2026"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Chapecoense AF (on loan)",
+                    "item": "https://www.fotmob.com/teams/197693/overview/chapecoense-af-loan"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "Ênio",
+                    "item": "https://www.fotmob.com/leagues/1174685/overview/enio"
+                }
+            ]
+        }
+    },
+    "coachStats": null,
+    "statSeasons": [
+        {
+            "seasonName": "2026",
+            "tournaments": [
+                {
+                    "name": "Serie A",
+                    "tournamentId": 268,
+                    "entryId": "0-0",
+                    "hasDeepStats": true
+                },
+                {
+                    "name": "Copa do Brasil",
+                    "tournamentId": 9067,
+                    "entryId": "0-1",
+                    "hasDeepStats": true
+                }
+            ]
+        },
+        {
+            "seasonName": "2025",
+            "tournaments": [
+                {
+                    "name": "Serie A",
+                    "tournamentId": 268,
+                    "entryId": "1-0",
+                    "hasDeepStats": true
+                },
+                {
+                    "name": "Gaucho",
+                    "tournamentId": 10274,
+                    "entryId": "1-1",
+                    "hasDeepStats": true
+                }
+            ]
+        },
+        {
+            "seasonName": "2024",
+            "tournaments": [
+                {
+                    "name": "Serie B",
+                    "tournamentId": 8814,
+                    "entryId": "2-0",
+                    "hasDeepStats": true
+                },
+                {
+                    "name": "Cup",
+                    "tournamentId": 9067,
+                    "entryId": "2-1",
+                    "hasDeepStats": true
+                }
+            ]
+        },
+        {
+            "seasonName": "2021",
+            "tournaments": [
+                {
+                    "name": "Serie B",
+                    "tournamentId": 8814,
+                    "entryId": "3-0",
+                    "hasDeepStats": true
+                },
+                {
+                    "name": "Carioca Taca Rio Playoff",
+                    "tournamentId": 10272,
+                    "entryId": "3-1",
+                    "hasDeepStats": true
+                },
+                {
+                    "name": "Cup",
+                    "tournamentId": 9067,
+                    "entryId": "3-2",
+                    "hasDeepStats": true
+                }
+            ]
+        },
+        {
+            "seasonName": "2020",
+            "tournaments": [
+                {
+                    "name": "Serie A",
+                    "tournamentId": 268,
+                    "entryId": "4-0",
+                    "hasDeepStats": true
+                }
+            ]
+        }
+    ],
+    "firstSeasonStats": {
+        "sectionOrder": [
+            "top-stat-card",
+            "shotmap",
+            "stats-section"
+        ],
+        "shotmap": [
+            {
+                "id": 2918281817,
+                "playerName": "Ênio",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FastBreak",
+                "teamId": 197693,
+                "playerId": 1174685,
+                "x": 91.7,
+                "y": 35.75375,
+                "min": 50,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 94.3859649107,
+                "blockedY": 35.90625,
+                "goalCrossedY": 36.05875,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.134213730692863,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.455357142857142,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 197693,
+                "awayTeamId": 10272,
+                "homeTeamName": "Chapecoense AF",
+                "awayTeamName": "Atletico MG",
+                "homeScore": 0,
+                "awayScore": 4,
+                "matchId": 5103453,
+                "matchDate": "2026-04-02T22:00:00Z",
+                "teamColor": "#007828",
+                "teamColorDark": "#007828"
+            },
+            {
+                "id": 2920176931,
+                "playerName": "Ênio",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "FromCorner",
+                "teamId": 197693,
+                "playerId": 1174685,
+                "x": 92.7,
+                "y": 17.4132484093,
+                "min": 43,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.6724137932,
+                "blockedY": 31.4075,
+                "goalCrossedY": 32.09375,
+                "goalCrossedZ": 1.5474736766,
+                "expectedGoals": 0.0110653433948755,
+                "expectedGoalsOnTarget": 0.0683448985219002,
+                "onGoalShot": {
+                    "x": 1.50429894179894,
+                    "y": 0.409384570529101,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 197693,
+                "awayTeamId": 7733,
+                "homeTeamName": "Chapecoense AF",
+                "awayTeamName": "Vitoria",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 5103463,
+                "matchDate": "2026-04-05T19:00:00Z",
+                "teamColor": "#007828",
+                "teamColorDark": "#007828"
+            },
+            {
+                "id": 2920206815,
+                "playerName": "Ênio",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 197693,
+                "playerId": 1174685,
+                "x": 96.1228070165,
+                "y": 16.5724840777,
+                "min": 75,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "blockedX": 103.8620689656,
+                "blockedY": 32.24625,
+                "goalCrossedY": 31.63625,
+                "goalCrossedZ": 0.2825263144,
+                "expectedGoals": 0.0229230057448149,
+                "expectedGoalsOnTarget": 0.0827155560255051,
+                "onGoalShot": {
+                    "x": 1.62533068783069,
+                    "y": 0.0747424112169312,
+                    "zoomRatio": 1
+                },
+                "box": "InsideBox",
+                "homeTeamId": 197693,
+                "awayTeamId": 7733,
+                "homeTeamName": "Chapecoense AF",
+                "awayTeamName": "Vitoria",
+                "homeScore": 1,
+                "awayScore": 1,
+                "matchId": 5103463,
+                "matchDate": "2026-04-05T19:00:00Z",
+                "teamColor": "#007828",
+                "teamColorDark": "#007828"
+            },
+            {
+                "id": 2923134597,
+                "playerName": "Ênio",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 197693,
+                "playerId": 1174685,
+                "x": 74.8266990312,
+                "y": 16.1521019119,
+                "min": 1,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 84.1742718448,
+                "blockedY": 20.9164331243,
+                "goalCrossedY": 32.78,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0153537159785628,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.32275132275132,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10273,
+                "awayTeamId": 197693,
+                "homeTeamName": "Athletico Paranaense",
+                "awayTeamName": "Chapecoense AF",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 5103471,
+                "matchDate": "2026-04-12T14:00:00Z",
+                "teamColor": "#007828",
+                "teamColorDark": "#007828"
+            },
+            {
+                "id": 2923197291,
+                "playerName": "Ênio",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 197693,
+                "playerId": 1174685,
+                "x": 86.889705882,
+                "y": 48.4147770674,
+                "min": 46,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 89.5,
+                "blockedY": 46.6631847099,
+                "goalCrossedY": 35.60125,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0147929536178708,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.576388888888889,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 10273,
+                "awayTeamId": 197693,
+                "homeTeamName": "Athletico Paranaense",
+                "awayTeamName": "Chapecoense AF",
+                "homeScore": 2,
+                "awayScore": 0,
+                "matchId": 5103471,
+                "matchDate": "2026-04-12T14:00:00Z",
+                "teamColor": "#007828",
+                "teamColorDark": "#007828"
+            },
+            {
+                "id": 2930205173,
+                "playerName": "Ênio",
+                "eventType": "Goal",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 197693,
+                "playerId": 1174685,
+                "x": 77.6422330112,
+                "y": 30.22,
+                "min": 78,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 36.05875,
+                "goalCrossedZ": 1.829999991,
+                "expectedGoals": 0.0429408401250839,
+                "expectedGoalsOnTarget": 0.506462097167969,
+                "onGoalShot": {
+                    "x": 0.455357142857142,
+                    "y": 0.484126981746032,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9863,
+                "awayTeamId": 197693,
+                "homeTeamName": "Fluminense",
+                "awayTeamName": "Chapecoense AF",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 5103484,
+                "matchDate": "2026-04-26T23:30:00Z",
+                "teamColor": "#007828",
+                "teamColorDark": "#007828"
+            },
+            {
+                "id": 2930210179,
+                "playerName": "Ênio",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 197693,
+                "playerId": 1174685,
+                "x": 83.4985436896,
+                "y": 43.044375,
+                "min": 90,
+                "minAdded": 7,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 103.577586207,
+                "blockedY": 35.0675,
+                "goalCrossedY": 32.85625,
+                "goalCrossedZ": 0.1219999994,
+                "expectedGoals": 0.0313029512763023,
+                "expectedGoalsOnTarget": 0.0443541593849659,
+                "onGoalShot": {
+                    "x": 1.30257936507937,
+                    "y": 0.0322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9863,
+                "awayTeamId": 197693,
+                "homeTeamName": "Fluminense",
+                "awayTeamName": "Chapecoense AF",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 5103484,
+                "matchDate": "2026-04-26T23:30:00Z",
+                "teamColor": "#007828",
+                "teamColorDark": "#007828"
+            },
+            {
+                "id": 2933319897,
+                "playerName": "Ênio",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 197693,
+                "playerId": 1174685,
+                "x": 78.9936893216,
+                "y": 47.15363057,
+                "min": 21,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 85.4941176464,
+                "blockedY": 44.5612738809,
+                "goalCrossedY": 35.83,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0216726902872324,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.515873015873016,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 197693,
+                "awayTeamId": 109705,
+                "homeTeamName": "Chapecoense AF",
+                "awayTeamName": "Red Bull Bragantino",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 5103503,
+                "matchDate": "2026-05-03T21:30:00Z",
+                "teamColor": "#007828",
+                "teamColorDark": "#007828"
+            },
+            {
+                "id": 2933335637,
+                "playerName": "Ênio",
+                "eventType": "AttemptSaved",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 197693,
+                "playerId": 1174685,
+                "x": 83.0480582528,
+                "y": 21.2667515958,
+                "min": 45,
+                "minAdded": 2,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": true,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 87.8558823528,
+                "blockedY": 23.8591082849,
+                "goalCrossedY": 34.07625,
+                "goalCrossedZ": 1.219999994,
+                "expectedGoals": 0.0207238234579563,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.979828042328042,
+                    "y": 0.322751321164021,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 197693,
+                "awayTeamId": 109705,
+                "homeTeamName": "Chapecoense AF",
+                "awayTeamName": "Red Bull Bragantino",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 5103503,
+                "matchDate": "2026-05-03T21:30:00Z",
+                "teamColor": "#007828",
+                "teamColorDark": "#007828"
+            },
+            {
+                "id": 2933346473,
+                "playerName": "Ênio",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 197693,
+                "playerId": 1174685,
+                "x": 85.1720588228,
+                "y": 48.6950318446,
+                "min": 46,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 26.942142857,
+                "goalCrossedZ": 1.1622105206,
+                "expectedGoals": 0.0201940257102251,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 2,
+                    "y": 0.164669034389947,
+                    "zoomRatio": 0.535573322527364
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 197693,
+                "awayTeamId": 109705,
+                "homeTeamName": "Chapecoense AF",
+                "awayTeamName": "Red Bull Bragantino",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 5103503,
+                "matchDate": "2026-05-03T21:30:00Z",
+                "teamColor": "#007828",
+                "teamColorDark": "#007828"
+            },
+            {
+                "id": 2933353443,
+                "playerName": "Ênio",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 197693,
+                "playerId": 1174685,
+                "x": 102.4396551726,
+                "y": 45.6122292954,
+                "min": 60,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": true,
+                "goalCrossedY": 38.78857143,
+                "goalCrossedZ": 0.2696842092,
+                "expectedGoals": 0.0743128061294556,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0,
+                    "y": 0.0563183014271127,
+                    "zoomRatio": 0.78937947470484
+                },
+                "box": "InsideBox",
+                "homeTeamId": 197693,
+                "awayTeamId": 109705,
+                "homeTeamName": "Chapecoense AF",
+                "awayTeamName": "Red Bull Bragantino",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 5103503,
+                "matchDate": "2026-05-03T21:30:00Z",
+                "teamColor": "#007828",
+                "teamColorDark": "#007828"
+            },
+            {
+                "id": 2933358881,
+                "playerName": "Ênio",
+                "eventType": "Post",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 197693,
+                "playerId": 1174685,
+                "x": 76.40339806,
+                "y": 21.8272611502,
+                "min": 70,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 35.75375,
+                "goalCrossedZ": 2.497,
+                "expectedGoals": 0.0175906233489513,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.536044973544974,
+                    "y": 0.66058201058201,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 197693,
+                "awayTeamId": 109705,
+                "homeTeamName": "Chapecoense AF",
+                "awayTeamName": "Red Bull Bragantino",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 5103503,
+                "matchDate": "2026-05-03T21:30:00Z",
+                "teamColor": "#007828",
+                "teamColorDark": "#007828"
+            },
+            {
+                "id": 2933364627,
+                "playerName": "Ênio",
+                "eventType": "Miss",
+                "shotType": "LeftFoot",
+                "situation": "RegularPlay",
+                "teamId": 197693,
+                "playerId": 1174685,
+                "x": 83.160679612,
+                "y": 35.60125,
+                "min": 78,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 42.00375,
+                "goalCrossedZ": 6.7571034616,
+                "expectedGoals": 0.0870731920003891,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 0.197802855715697,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.378860559786933
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 197693,
+                "awayTeamId": 109705,
+                "homeTeamName": "Chapecoense AF",
+                "awayTeamName": "Red Bull Bragantino",
+                "homeScore": 1,
+                "awayScore": 2,
+                "matchId": 5103503,
+                "matchDate": "2026-05-03T21:30:00Z",
+                "teamColor": "#007828",
+                "teamColorDark": "#007828"
+            },
+            {
+                "id": 2939432219,
+                "playerName": "Ênio",
+                "eventType": "AttemptSaved",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 197693,
+                "playerId": 1174685,
+                "x": 84.6247572816,
+                "y": 30.22,
+                "min": 13,
+                "period": "FirstHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": true,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "blockedX": 102.8189655174,
+                "blockedY": 34.38125,
+                "goalCrossedY": 34.99125,
+                "goalCrossedZ": 0.5265263132,
+                "expectedGoals": 0.073845200240612,
+                "expectedGoalsOnTarget": 0.0353424772620201,
+                "onGoalShot": {
+                    "x": 0.73776455026455,
+                    "y": 0.139292675449735,
+                    "zoomRatio": 1
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 197693,
+                "awayTeamId": 1626,
+                "homeTeamName": "Chapecoense AF",
+                "awayTeamName": "Remo",
+                "homeScore": 2,
+                "awayScore": 3,
+                "matchId": 5103523,
+                "matchDate": "2026-05-17T21:30:00Z",
+                "teamColor": "#007828",
+                "teamColorDark": "#007828"
+            },
+            {
+                "id": 2941523201,
+                "playerName": "Ênio",
+                "eventType": "Miss",
+                "shotType": "RightFoot",
+                "situation": "RegularPlay",
+                "teamId": 197693,
+                "playerId": 1174685,
+                "x": 76.40339806,
+                "y": 45.6122292954,
+                "min": 61,
+                "period": "SecondHalf",
+                "isOwnGoal": false,
+                "isBlocked": false,
+                "isOnTarget": false,
+                "isSavedOffLine": false,
+                "isFromInsideBox": false,
+                "goalCrossedY": 33.31375,
+                "goalCrossedZ": 6.1488275976,
+                "expectedGoals": 0.0179991014301777,
+                "expectedGoalsOnTarget": 0,
+                "onGoalShot": {
+                    "x": 1.07558545062205,
+                    "y": 0.677248677248677,
+                    "zoomRatio": 0.416339531295237
+                },
+                "box": "OutsideBox",
+                "homeTeamId": 9781,
+                "awayTeamId": 197693,
+                "homeTeamName": "Cruzeiro",
+                "awayTeamName": "Chapecoense AF",
+                "homeScore": 2,
+                "awayScore": 1,
+                "matchId": 5103529,
+                "matchDate": "2026-05-24T19:00:00Z",
+                "teamColor": "#007828",
+                "teamColorDark": "#007828"
+            }
+        ],
+        "statsSection": {
+            "id": "stats-section",
+            "items": [
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "goals",
+                            "per90": 0.14084507042253522,
+                            "percentileRank": 34.45378151260504,
+                            "percentileRankPer90": 45.378151260504204,
+                            "statFormat": "number",
+                            "statValue": "1",
+                            "title": "Goals"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals",
+                            "per90": 0.08533802816901408,
+                            "percentileRank": 29.411764705882355,
+                            "percentileRankPer90": 19.327731092436977,
+                            "statFormat": "fraction",
+                            "statValue": "0.61",
+                            "title": "xG"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_on_target",
+                            "per90": 0.10383098591549295,
+                            "percentileRank": 36.97478991596639,
+                            "percentileRankPer90": 31.932773109243694,
+                            "statFormat": "fraction",
+                            "statValue": "0.74",
+                            "title": "xGOT"
+                        },
+                        {
+                            "localizedTitleId": "non_penalty_xg",
+                            "per90": 0.08533802816901408,
+                            "percentileRank": 31.932773109243694,
+                            "percentileRankPer90": 21.008403361344538,
+                            "statFormat": "fraction",
+                            "statValue": "0.61",
+                            "title": "xG excl. penalty"
+                        },
+                        {
+                            "localizedTitleId": "shots",
+                            "per90": 2.112676056338028,
+                            "percentileRank": 57.98319327731093,
+                            "percentileRankPer90": 51.26050420168067,
+                            "statFormat": "number",
+                            "statValue": "15",
+                            "title": "Shots"
+                        },
+                        {
+                            "localizedTitleId": "ShotsOnTarget",
+                            "per90": 0.7042253521126761,
+                            "percentileRank": 52.10084033613446,
+                            "percentileRankPer90": 50.42016806722689,
+                            "statFormat": "number",
+                            "statValue": "5",
+                            "title": "Shots on target"
+                        }
+                    ],
+                    "localizedTitleId": "shooting",
+                    "title": "Shooting",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "assists",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Assists"
+                        },
+                        {
+                            "localizedTitleId": "expected_assists",
+                            "per90": 0.2359445718309859,
+                            "percentileRank": 84.87394957983193,
+                            "percentileRankPer90": 87.39495798319328,
+                            "statFormat": "fraction",
+                            "statValue": "1.68",
+                            "title": "xA"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes",
+                            "per90": 27.04225352112676,
+                            "percentileRank": 53.78151260504202,
+                            "percentileRankPer90": 58.82352941176471,
+                            "statFormat": "number",
+                            "statValue": "192",
+                            "title": "Accurate passes"
+                        },
+                        {
+                            "localizedTitleId": "successful_passes_accuracy",
+                            "per90": 83.84279475982532,
+                            "percentileRank": 62.18487394957983,
+                            "percentileRankPer90": 62.18487394957983,
+                            "statFormat": "percent",
+                            "statValue": "83.8",
+                            "title": "Pass accuracy"
+                        },
+                        {
+                            "localizedTitleId": "long_balls_accurate",
+                            "per90": 1.971830985915493,
+                            "percentileRank": 79.83193277310924,
+                            "percentileRankPer90": 85.71428571428571,
+                            "statFormat": "number",
+                            "statValue": "14",
+                            "title": "Accurate long balls"
+                        },
+                        {
+                            "localizedTitleId": "long_ball_succeeeded_accuracy",
+                            "per90": 70,
+                            "percentileRank": 77.31092436974791,
+                            "percentileRankPer90": 77.31092436974791,
+                            "statFormat": "percent",
+                            "statValue": "70.0",
+                            "title": "Long ball accuracy"
+                        },
+                        {
+                            "localizedTitleId": "chances_created",
+                            "per90": 2.3943661971830985,
+                            "percentileRank": 76.47058823529412,
+                            "percentileRankPer90": 84.87394957983193,
+                            "statFormat": "number",
+                            "statValue": "17",
+                            "title": "Chances created"
+                        },
+                        {
+                            "localizedTitleId": "big_chance_created_team_title",
+                            "per90": 0.4225352112676056,
+                            "percentileRank": 75.63025210084034,
+                            "percentileRankPer90": 84.03361344537815,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Big chances created"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded",
+                            "per90": 1.1267605633802817,
+                            "percentileRank": 78.99159663865547,
+                            "percentileRankPer90": 75.63025210084034,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Successful crosses"
+                        },
+                        {
+                            "localizedTitleId": "crosses_succeeeded_accuracy",
+                            "per90": 38.095238095238095,
+                            "percentileRank": 89.07563025210085,
+                            "percentileRankPer90": 89.07563025210085,
+                            "statFormat": "percent",
+                            "statValue": "38.1",
+                            "title": "Cross accuracy"
+                        }
+                    ],
+                    "localizedTitleId": "passing",
+                    "title": "Passing",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "dribbles_succeeded",
+                            "per90": 1.267605633802817,
+                            "percentileRank": 56.30252100840336,
+                            "percentileRankPer90": 56.30252100840336,
+                            "statFormat": "number",
+                            "statValue": "9",
+                            "title": "Dribbles"
+                        },
+                        {
+                            "localizedTitleId": "won_contest_subtitle",
+                            "per90": 69.23076923076923,
+                            "percentileRank": 91.59663865546219,
+                            "percentileRankPer90": 91.59663865546219,
+                            "statFormat": "percent",
+                            "statValue": "69.2",
+                            "title": "Dribbles success rate"
+                        },
+                        {
+                            "localizedTitleId": "duel_won",
+                            "per90": 5.352112676056338,
+                            "percentileRank": 61.34453781512605,
+                            "percentileRankPer90": 57.14285714285714,
+                            "statFormat": "number",
+                            "statValue": "38",
+                            "title": "Duels won"
+                        },
+                        {
+                            "localizedTitleId": "duel_won_percent",
+                            "per90": 56.71641791044776,
+                            "percentileRank": 90.75630252100841,
+                            "percentileRankPer90": 90.75630252100841,
+                            "statFormat": "percent",
+                            "statValue": "56.7",
+                            "title": "Duels won %"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won",
+                            "per90": 0.28169014084507044,
+                            "percentileRank": 26.05042016806723,
+                            "percentileRankPer90": 24.369747899159663,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Aerials won"
+                        },
+                        {
+                            "localizedTitleId": "aerials_won_percent",
+                            "per90": 40,
+                            "percentileRank": 61.34453781512605,
+                            "percentileRankPer90": 61.34453781512605,
+                            "statFormat": "percent",
+                            "statValue": "40.0",
+                            "title": "Aerials won %"
+                        },
+                        {
+                            "localizedTitleId": "touches",
+                            "per90": 50.14084507042254,
+                            "percentileRank": 52.10084033613446,
+                            "percentileRankPer90": 49.57983193277311,
+                            "statFormat": "number",
+                            "statValue": "356",
+                            "title": "Touches"
+                        },
+                        {
+                            "localizedTitleId": "touches_opp_box",
+                            "per90": 1.8309859154929575,
+                            "percentileRank": 36.97478991596639,
+                            "percentileRankPer90": 21.84873949579832,
+                            "statFormat": "number",
+                            "statValue": "13",
+                            "title": "Touches in opposition box"
+                        },
+                        {
+                            "localizedTitleId": "dispossessed",
+                            "per90": 1.6901408450704225,
+                            "percentileRank": 22.689075630252102,
+                            "percentileRankPer90": 26.05042016806723,
+                            "statFormat": "number",
+                            "statValue": "12",
+                            "title": "Dispossessed"
+                        },
+                        {
+                            "localizedTitleId": "fouls_won",
+                            "per90": 3.380281690140845,
+                            "percentileRank": 85.71428571428571,
+                            "percentileRankPer90": 90.75630252100841,
+                            "statFormat": "number",
+                            "statValue": "24",
+                            "title": "Fouls won"
+                        }
+                    ],
+                    "localizedTitleId": "possession",
+                    "title": "Possession",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "defensive_actions",
+                            "per90": 1.1267605633802817,
+                            "percentileRank": 21.84873949579832,
+                            "percentileRankPer90": 10.084033613445378,
+                            "statFormat": "number",
+                            "statValue": "8",
+                            "title": "Defensive actions"
+                        },
+                        {
+                            "localizedTitleId": "matchstats.headers.tackles",
+                            "per90": 0.4225352112676056,
+                            "percentileRank": 13.445378151260504,
+                            "percentileRankPer90": 5.042016806722689,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Tackles"
+                        },
+                        {
+                            "localizedTitleId": "interceptions",
+                            "per90": 0.4225352112676056,
+                            "percentileRank": 52.10084033613446,
+                            "percentileRankPer90": 52.10084033613446,
+                            "statFormat": "number",
+                            "statValue": "3",
+                            "title": "Interceptions"
+                        },
+                        {
+                            "localizedTitleId": "fouls",
+                            "per90": 0.9859154929577465,
+                            "percentileRank": 49.57983193277311,
+                            "percentileRankPer90": 72.26890756302521,
+                            "statFormat": "number",
+                            "statValue": "7",
+                            "title": "Fouls committed"
+                        },
+                        {
+                            "localizedTitleId": "recoveries",
+                            "per90": 4.225352112676056,
+                            "percentileRank": 58.82352941176471,
+                            "percentileRankPer90": 67.22689075630252,
+                            "statFormat": "number",
+                            "statValue": "30",
+                            "title": "Recoveries"
+                        },
+                        {
+                            "localizedTitleId": "dribbled_past",
+                            "per90": 0.5633802816901409,
+                            "percentileRank": 50.42016806722689,
+                            "percentileRankPer90": 67.22689075630252,
+                            "statFormat": "number",
+                            "statValue": "4",
+                            "title": "Dribbled past"
+                        },
+                        {
+                            "localizedTitleId": "clearances",
+                            "per90": 0.28169014084507044,
+                            "percentileRank": 26.05042016806723,
+                            "percentileRankPer90": 19.327731092436977,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Clearances"
+                        },
+                        {
+                            "localizedTitleId": "clean_sheet_team_title",
+                            "per90": 0,
+                            "percentileRank": 0,
+                            "percentileRankPer90": 0,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Clean sheets"
+                        },
+                        {
+                            "localizedTitleId": "goals_conceded_while_on_pitch",
+                            "per90": 1.6901408450704225,
+                            "percentileRank": 30.252100840336134,
+                            "percentileRankPer90": 22.689075630252102,
+                            "statFormat": "number",
+                            "statValue": "12",
+                            "title": "Goals conceded while on pitch"
+                        },
+                        {
+                            "localizedTitleId": "expected_goals_against_while_on_pitch",
+                            "per90": 1.4320422535211268,
+                            "percentileRank": 36.134453781512605,
+                            "percentileRankPer90": 36.97478991596639,
+                            "statFormat": "fraction",
+                            "statValue": "10.17",
+                            "title": "xG against while on pitch"
+                        }
+                    ],
+                    "localizedTitleId": "defending",
+                    "title": "Defending",
+                    "type": "stat-values"
+                },
+                {
+                    "display": "stats-group",
+                    "items": [
+                        {
+                            "localizedTitleId": "yellow_cards",
+                            "per90": 0.28169014084507044,
+                            "percentileRank": 21.84873949579832,
+                            "percentileRankPer90": 28.57142857142857,
+                            "statFormat": "number",
+                            "statValue": "2",
+                            "title": "Yellow cards"
+                        },
+                        {
+                            "localizedTitleId": "red_cards",
+                            "per90": 0,
+                            "percentileRank": 100,
+                            "percentileRankPer90": 100,
+                            "statFormat": "number",
+                            "statValue": "0",
+                            "title": "Red cards"
+                        }
+                    ],
+                    "localizedTitleId": "discipline",
+                    "title": "Discipline",
+                    "type": "stat-values"
+                }
+            ],
+            "localizedTitleId": "season_performance",
+            "title": "Season performance",
+            "type": "grouped-stat-values"
+        },
+        "topStatCard": {
+            "display": "stats-group",
+            "id": "top-stat-card",
+            "items": [
+                {
+                    "localizedTitleId": "goals",
+                    "per90": 0.14084507042253522,
+                    "percentileRank": 34.45378151260504,
+                    "percentileRankPer90": 45.378151260504204,
+                    "statFormat": "number",
+                    "statValue": "1",
+                    "title": "Goals"
+                },
+                {
+                    "localizedTitleId": "assists",
+                    "per90": 0,
+                    "percentileRank": 0,
+                    "percentileRankPer90": 0,
+                    "statFormat": "number",
+                    "statValue": "0",
+                    "title": "Assists"
+                },
+                {
+                    "localizedTitleId": "rating",
+                    "per90": 6.954444444444444,
+                    "percentileRank": 73.10924369747899,
+                    "percentileRankPer90": 73.10924369747899,
+                    "statFormat": "fraction",
+                    "statValue": "6.95",
+                    "title": "Rating"
+                },
+                {
+                    "localizedTitleId": "matches_uppercase",
+                    "per90": 9,
+                    "percentileRank": 21.84873949579832,
+                    "percentileRankPer90": 21.84873949579832,
+                    "statFormat": "number",
+                    "statValue": "9",
+                    "title": "Matches"
+                },
+                {
+                    "localizedTitleId": "player_started_matches",
+                    "per90": 7,
+                    "percentileRank": 47.89915966386555,
+                    "percentileRankPer90": 38.655462184873954,
+                    "statFormat": "number",
+                    "statValue": "7",
+                    "title": "Started"
+                },
+                {
+                    "localizedTitleId": "minutes_played",
+                    "per90": 90,
+                    "percentileRank": 51.26050420168067,
+                    "percentileRankPer90": 100,
+                    "statFormat": "number",
+                    "statValue": "639",
+                    "title": "Minutes"
+                }
+            ],
+            "type": "stat-values"
+        },
+        "heatmap": {
+            "coordinates": [
+                {
+                    "x": 48.43,
+                    "y": 47.64
+                },
+                {
+                    "x": 24.43,
+                    "y": 9.45
+                },
+                {
+                    "x": 75.84,
+                    "y": 5.58
+                },
+                {
+                    "x": 68.52,
+                    "y": 58.95
+                },
+                {
+                    "x": 15.4,
+                    "y": 59.08
+                },
+                {
+                    "x": 17.79,
+                    "y": 60.52
+                },
+                {
+                    "x": 48.43,
+                    "y": 50.17
+                },
+                {
+                    "x": 48.94,
+                    "y": 50.03
+                },
+                {
+                    "x": 55.85,
+                    "y": 44.49
+                },
+                {
+                    "x": 56.57,
+                    "y": 55.73
+                },
+                {
+                    "x": 51.08,
+                    "y": 57.18
+                },
+                {
+                    "x": 21.5,
+                    "y": 54.36
+                },
+                {
+                    "x": 13.6,
+                    "y": 59.34
+                },
+                {
+                    "x": 16.1,
+                    "y": 57.96
+                },
+                {
+                    "x": 18.11,
+                    "y": 57.57
+                },
+                {
+                    "x": 16.5,
+                    "y": 57.37
+                },
+                {
+                    "x": 16.93,
+                    "y": 56.72
+                },
+                {
+                    "x": 55.35,
+                    "y": 54.55
+                },
+                {
+                    "x": 72.69,
+                    "y": 18.6
+                },
+                {
+                    "x": 72.69,
+                    "y": 18.6
+                },
+                {
+                    "x": 75.39,
+                    "y": 12
+                },
+                {
+                    "x": 85.49,
+                    "y": 7.41
+                },
+                {
+                    "x": 67.28,
+                    "y": 4.99
+                },
+                {
+                    "x": 38.62,
+                    "y": 16.71
+                },
+                {
+                    "x": 64.8,
+                    "y": 4.13
+                },
+                {
+                    "x": 83.5,
+                    "y": 19.66
+                },
+                {
+                    "x": 46.6,
+                    "y": 5.71
+                },
+                {
+                    "x": 45.99,
+                    "y": 48.06
+                },
+                {
+                    "x": 36.93,
+                    "y": 65.57
+                },
+                {
+                    "x": 45.49,
+                    "y": 64.2
+                },
+                {
+                    "x": 79.33,
+                    "y": 61.44
+                },
+                {
+                    "x": 55.14,
+                    "y": 46.24
+                },
+                {
+                    "x": 61.04,
+                    "y": 50.38
+                },
+                {
+                    "x": 79.67,
+                    "y": 45.54
+                },
+                {
+                    "x": 28.93,
+                    "y": 58.95
+                },
+                {
+                    "x": 29.61,
+                    "y": 58.49
+                },
+                {
+                    "x": 60.12,
+                    "y": 65.18
+                },
+                {
+                    "x": 47.21,
+                    "y": 34.08
+                },
+                {
+                    "x": 48.54,
+                    "y": 29.13
+                },
+                {
+                    "x": 32.65,
+                    "y": 61.83
+                },
+                {
+                    "x": 80.12,
+                    "y": 48.7
+                },
+                {
+                    "x": 44.88,
+                    "y": 25.24
+                },
+                {
+                    "x": 69.76,
+                    "y": 9.25
+                },
+                {
+                    "x": 59.92,
+                    "y": 47.01
+                },
+                {
+                    "x": 66.61,
+                    "y": 11.09
+                },
+                {
+                    "x": 79.22,
+                    "y": 11.02
+                },
+                {
+                    "x": 89.9,
+                    "y": 7.08
+                },
+                {
+                    "x": 63.79,
+                    "y": 60.06
+                },
+                {
+                    "x": 59.01,
+                    "y": 57.31
+                },
+                {
+                    "x": 75.39,
+                    "y": 37.36
+                },
+                {
+                    "x": 74.04,
+                    "y": 64.06
+                },
+                {
+                    "x": 85.28,
+                    "y": 54.16
+                },
+                {
+                    "x": 32.54,
+                    "y": 62.62
+                },
+                {
+                    "x": 72.46,
+                    "y": 31.64
+                },
+                {
+                    "x": 76.74,
+                    "y": 42.47
+                },
+                {
+                    "x": 68.41,
+                    "y": 63.87
+                },
+                {
+                    "x": 68.63,
+                    "y": 42.87
+                },
+                {
+                    "x": 69.87,
+                    "y": 30.42
+                },
+                {
+                    "x": 69.65,
+                    "y": 15.94
+                },
+                {
+                    "x": 93.8,
+                    "y": 48.77
+                },
+                {
+                    "x": 44.77,
+                    "y": 43.44
+                },
+                {
+                    "x": 42.79,
+                    "y": 16.36
+                },
+                {
+                    "x": 5.5,
+                    "y": 46.59
+                },
+                {
+                    "x": 4.36,
+                    "y": 50.66
+                },
+                {
+                    "x": 35.47,
+                    "y": 33.92
+                },
+                {
+                    "x": 47.32,
+                    "y": 37.68
+                },
+                {
+                    "x": 30.51,
+                    "y": 37.05
+                },
+                {
+                    "x": 33.89,
+                    "y": 24.56
+                },
+                {
+                    "x": 62.1,
+                    "y": 20.08
+                },
+                {
+                    "x": 60.84,
+                    "y": 15.87
+                },
+                {
+                    "x": 73.48,
+                    "y": 6.17
+                },
+                {
+                    "x": 80.68,
+                    "y": 4.59
+                },
+                {
+                    "x": 87.21,
+                    "y": 3.41
+                },
+                {
+                    "x": 71.56,
+                    "y": 3.67
+                },
+                {
+                    "x": 100.16,
+                    "y": 2.16
+                },
+                {
+                    "x": 99.5,
+                    "y": 6.89
+                },
+                {
+                    "x": 47.82,
+                    "y": 16.15
+                },
+                {
+                    "x": 66.38,
+                    "y": 47.99
+                },
+                {
+                    "x": 60.94,
+                    "y": 45.68
+                },
+                {
+                    "x": 48.64,
+                    "y": 17.97
+                },
+                {
+                    "x": 54.53,
+                    "y": 3.08
+                },
+                {
+                    "x": 86.57,
+                    "y": 16.43
+                },
+                {
+                    "x": 38.62,
+                    "y": 11.02
+                },
+                {
+                    "x": 76.4,
+                    "y": 22.39
+                },
+                {
+                    "x": 58.8,
+                    "y": 45.4
+                },
+                {
+                    "x": 34.9,
+                    "y": 65.57
+                },
+                {
+                    "x": 52.4,
+                    "y": 34.08
+                },
+                {
+                    "x": 65.03,
+                    "y": 12.33
+                },
+                {
+                    "x": 64.35,
+                    "y": 9.77
+                },
+                {
+                    "x": 41.77,
+                    "y": 50.73
+                },
+                {
+                    "x": 69.31,
+                    "y": 15.66
+                },
+                {
+                    "x": 101.4,
+                    "y": 6.95
+                },
+                {
+                    "x": 39.52,
+                    "y": 30.34
+                },
+                {
+                    "x": 77.3,
+                    "y": 10.1
+                },
+                {
+                    "x": 48.84,
+                    "y": 4.33
+                },
+                {
+                    "x": 91.7,
+                    "y": 2.43
+                },
+                {
+                    "x": 91.5,
+                    "y": 0
+                },
+                {
+                    "x": 74.15,
+                    "y": 20.15
+                },
+                {
+                    "x": 30.29,
+                    "y": 9.64
+                },
+                {
+                    "x": 90.9,
+                    "y": 4.66
+                },
+                {
+                    "x": 26.57,
+                    "y": 37.68
+                },
+                {
+                    "x": 100.45,
+                    "y": 12.13
+                },
+                {
+                    "x": 27.47,
+                    "y": 22.18
+                },
+                {
+                    "x": 94.48,
+                    "y": 17.13
+                },
+                {
+                    "x": 51.08,
+                    "y": 58.16
+                },
+                {
+                    "x": 46.81,
+                    "y": 63.34
+                },
+                {
+                    "x": 69.65,
+                    "y": 49.33
+                },
+                {
+                    "x": 84.62,
+                    "y": 37.78
+                },
+                {
+                    "x": 38.39,
+                    "y": 51.57
+                },
+                {
+                    "x": 57.79,
+                    "y": 39.29
+                },
+                {
+                    "x": 67.73,
+                    "y": 19.87
+                },
+                {
+                    "x": 77.53,
+                    "y": 55.8
+                },
+                {
+                    "x": 22.97,
+                    "y": 36.44
+                },
+                {
+                    "x": 52.3,
+                    "y": 19.59
+                },
+                {
+                    "x": 65.37,
+                    "y": 8.46
+                },
+                {
+                    "x": 68.63,
+                    "y": 11.15
+                },
+                {
+                    "x": 70.55,
+                    "y": 11.15
+                },
+                {
+                    "x": 50.47,
+                    "y": 26.34
+                },
+                {
+                    "x": 93.5,
+                    "y": 17.76
+                },
+                {
+                    "x": 73.81,
+                    "y": 8.46
+                },
+                {
+                    "x": 48.74,
+                    "y": 16.85
+                },
+                {
+                    "x": 51.08,
+                    "y": 3.74
+                },
+                {
+                    "x": 68.97,
+                    "y": 19.45
+                },
+                {
+                    "x": 77.42,
+                    "y": 12.2
+                },
+                {
+                    "x": 62.33,
+                    "y": 45.89
+                },
+                {
+                    "x": 65.7,
+                    "y": 48.77
+                },
+                {
+                    "x": 66.83,
+                    "y": 49.4
+                },
+                {
+                    "x": 76.85,
+                    "y": 23.37
+                },
+                {
+                    "x": 32.31,
+                    "y": 34
+                },
+                {
+                    "x": 63.23,
+                    "y": 48.41
+                },
+                {
+                    "x": 55.04,
+                    "y": 62.95
+                },
+                {
+                    "x": 48.64,
+                    "y": 65.44
+                },
+                {
+                    "x": 37.04,
+                    "y": 57.96
+                },
+                {
+                    "x": 41.1,
+                    "y": 54.23
+                },
+                {
+                    "x": 59.82,
+                    "y": 35.52
+                },
+                {
+                    "x": 43.76,
+                    "y": 25.36
+                },
+                {
+                    "x": 59.41,
+                    "y": 28.96
+                },
+                {
+                    "x": 46.5,
+                    "y": 49.4
+                },
+                {
+                    "x": 42.9,
+                    "y": 59.28
+                },
+                {
+                    "x": 69.53,
+                    "y": 51.36
+                },
+                {
+                    "x": 74.26,
+                    "y": 61.64
+                },
+                {
+                    "x": 78.32,
+                    "y": 62.42
+                },
+                {
+                    "x": 101.59,
+                    "y": 25.01
+                },
+                {
+                    "x": 77.64,
+                    "y": 63.28
+                },
+                {
+                    "x": 74.38,
+                    "y": 59.34
+                },
+                {
+                    "x": 68.07,
+                    "y": 46.03
+                },
+                {
+                    "x": 73.93,
+                    "y": 40.05
+                },
+                {
+                    "x": 48.23,
+                    "y": 37.36
+                },
+                {
+                    "x": 68.41,
+                    "y": 14.96
+                },
+                {
+                    "x": 67.06,
+                    "y": 18.95
+                },
+                {
+                    "x": 70.88,
+                    "y": 4.2
+                },
+                {
+                    "x": 69.76,
+                    "y": 1.77
+                },
+                {
+                    "x": 65.03,
+                    "y": 1.38
+                },
+                {
+                    "x": 85.82,
+                    "y": 61.51
+                },
+                {
+                    "x": 57.79,
+                    "y": 21.13
+                },
+                {
+                    "x": 50.06,
+                    "y": 46.24
+                },
+                {
+                    "x": 50.06,
+                    "y": 43.72
+                },
+                {
+                    "x": 33.66,
+                    "y": 59.6
+                },
+                {
+                    "x": 28.93,
+                    "y": 54.02
+                },
+                {
+                    "x": 31.98,
+                    "y": 57.18
+                },
+                {
+                    "x": 61.34,
+                    "y": 30.72
+                },
+                {
+                    "x": 67.73,
+                    "y": 47.01
+                },
+                {
+                    "x": 61.45,
+                    "y": 41.14
+                },
+                {
+                    "x": 61.34,
+                    "y": 39.88
+                },
+                {
+                    "x": 54.84,
+                    "y": 50.03
+                },
+                {
+                    "x": 48.03,
+                    "y": 49.82
+                },
+                {
+                    "x": 32.99,
+                    "y": 37.58
+                },
+                {
+                    "x": 32.99,
+                    "y": 37.58
+                },
+                {
+                    "x": 60.53,
+                    "y": 20.29
+                },
+                {
+                    "x": 34.34,
+                    "y": 14.75
+                },
+                {
+                    "x": 27.47,
+                    "y": 46.17
+                },
+                {
+                    "x": 27.7,
+                    "y": 50.31
+                },
+                {
+                    "x": 52.7,
+                    "y": 34.08
+                },
+                {
+                    "x": 81.13,
+                    "y": 63.61
+                },
+                {
+                    "x": 39.75,
+                    "y": 64.26
+                },
+                {
+                    "x": 8.88,
+                    "y": 57.96
+                },
+                {
+                    "x": 97.47,
+                    "y": 60.26
+                },
+                {
+                    "x": 63.9,
+                    "y": 57.51
+                },
+                {
+                    "x": 65.7,
+                    "y": 54.23
+                },
+                {
+                    "x": 72.8,
+                    "y": 39.04
+                },
+                {
+                    "x": 60.12,
+                    "y": 46.03
+                },
+                {
+                    "x": 55.65,
+                    "y": 3.41
+                },
+                {
+                    "x": 45.28,
+                    "y": 4.99
+                },
+                {
+                    "x": 40.2,
+                    "y": 34.53
+                },
+                {
+                    "x": 59.01,
+                    "y": 24.7
+                },
+                {
+                    "x": 32.88,
+                    "y": 33.62
+                },
+                {
+                    "x": 42.22,
+                    "y": 21.41
+                },
+                {
+                    "x": 39.75,
+                    "y": 15.03
+                },
+                {
+                    "x": 34.68,
+                    "y": 18.39
+                },
+                {
+                    "x": 44.57,
+                    "y": 16.57
+                },
+                {
+                    "x": 54.53,
+                    "y": 5.12
+                },
+                {
+                    "x": 63.79,
+                    "y": 54.36
+                },
+                {
+                    "x": 48.43,
+                    "y": 40.55
+                },
+                {
+                    "x": 77.98,
+                    "y": 15.45
+                },
+                {
+                    "x": 77.64,
+                    "y": 37.78
+                },
+                {
+                    "x": 22.18,
+                    "y": 58.55
+                },
+                {
+                    "x": 17.57,
+                    "y": 58.69
+                },
+                {
+                    "x": 40.87,
+                    "y": 44.77
+                },
+                {
+                    "x": 70.43,
+                    "y": 42.06
+                },
+                {
+                    "x": 44.06,
+                    "y": 11.28
+                },
+                {
+                    "x": 44.57,
+                    "y": 13.05
+                },
+                {
+                    "x": 44.57,
+                    "y": 13.05
+                },
+                {
+                    "x": 83.5,
+                    "y": 24.96
+                },
+                {
+                    "x": 104.53,
+                    "y": 0.33
+                },
+                {
+                    "x": 15.8,
+                    "y": 56.06
+                },
+                {
+                    "x": 44.88,
+                    "y": 39.38
+                },
+                {
+                    "x": 46.6,
+                    "y": 33.39
+                },
+                {
+                    "x": 72.12,
+                    "y": 54.36
+                },
+                {
+                    "x": 77.08,
+                    "y": 53.46
+                },
+                {
+                    "x": 74.83,
+                    "y": 51.85
+                },
+                {
+                    "x": 81.13,
+                    "y": 64.26
+                },
+                {
+                    "x": 78.54,
+                    "y": 60.98
+                },
+                {
+                    "x": 79.11,
+                    "y": 56.72
+                },
+                {
+                    "x": 65.7,
+                    "y": 23.44
+                },
+                {
+                    "x": 64.47,
+                    "y": 25.82
+                },
+                {
+                    "x": 82.37,
+                    "y": 67.67
+                },
+                {
+                    "x": 80.57,
+                    "y": 63.01
+                },
+                {
+                    "x": 75.95,
+                    "y": 65.44
+                },
+                {
+                    "x": 71.67,
+                    "y": 53.74
+                },
+                {
+                    "x": 73.81,
+                    "y": 65.84
+                },
+                {
+                    "x": 70.43,
+                    "y": 63.41
+                },
+                {
+                    "x": 64.13,
+                    "y": 26.29
+                },
+                {
+                    "x": 62.55,
+                    "y": 32.25
+                },
+                {
+                    "x": 64.69,
+                    "y": 61.44
+                },
+                {
+                    "x": 25.56,
+                    "y": 22.04
+                },
+                {
+                    "x": 19.08,
+                    "y": 15.31
+                },
+                {
+                    "x": 11.4,
+                    "y": 3.02
+                },
+                {
+                    "x": 87.64,
+                    "y": 2.62
+                },
+                {
+                    "x": 82.37,
+                    "y": 2.62
+                },
+                {
+                    "x": 85.49,
+                    "y": 47.22
+                },
+                {
+                    "x": 86.89,
+                    "y": 47.43
+                },
+                {
+                    "x": 18.86,
+                    "y": 61.44
+                },
+                {
+                    "x": 87.32,
+                    "y": 18.67
+                },
+                {
+                    "x": 86.89,
+                    "y": 19.59
+                },
+                {
+                    "x": 13.7,
+                    "y": 21.97
+                },
+                {
+                    "x": 14.6,
+                    "y": 21.62
+                },
+                {
+                    "x": 13.9,
+                    "y": 20.43
+                },
+                {
+                    "x": 66.38,
+                    "y": 7.48
+                },
+                {
+                    "x": 57.89,
+                    "y": 2.56
+                },
+                {
+                    "x": 65.82,
+                    "y": 6.95
+                },
+                {
+                    "x": 71.9,
+                    "y": 5.31
+                },
+                {
+                    "x": 56.57,
+                    "y": 38.79
+                },
+                {
+                    "x": 64.58,
+                    "y": 60.85
+                },
+                {
+                    "x": 88.5,
+                    "y": 47.5
+                },
+                {
+                    "x": 12.6,
+                    "y": 48.48
+                },
+                {
+                    "x": 12.4,
+                    "y": 46.73
+                },
+                {
+                    "x": 66.72,
+                    "y": 53.04
+                },
+                {
+                    "x": 29.84,
+                    "y": 43.72
+                },
+                {
+                    "x": 81.47,
+                    "y": 68
+                },
+                {
+                    "x": 80.57,
+                    "y": 64.33
+                },
+                {
+                    "x": 80.12,
+                    "y": 62.88
+                },
+                {
+                    "x": 95.93,
+                    "y": 51.85
+                },
+                {
+                    "x": 85.71,
+                    "y": 61.24
+                },
+                {
+                    "x": 44.16,
+                    "y": 42.35
+                },
+                {
+                    "x": 7.43,
+                    "y": 57.44
+                },
+                {
+                    "x": 67.28,
+                    "y": 21.34
+                },
+                {
+                    "x": 39.97,
+                    "y": 59.74
+                },
+                {
+                    "x": 49.25,
+                    "y": 62.75
+                },
+                {
+                    "x": 91.3,
+                    "y": 59.28
+                },
+                {
+                    "x": 92.1,
+                    "y": 51.15
+                },
+                {
+                    "x": 70.43,
+                    "y": 64.59
+                },
+                {
+                    "x": 82.48,
+                    "y": 64.26
+                },
+                {
+                    "x": 57.68,
+                    "y": 28.79
+                },
+                {
+                    "x": 73.36,
+                    "y": 62.16
+                },
+                {
+                    "x": 72.46,
+                    "y": 51.22
+                },
+                {
+                    "x": 92.7,
+                    "y": 50.59
+                },
+                {
+                    "x": 86.67,
+                    "y": 60.85
+                },
+                {
+                    "x": 43.76,
+                    "y": 49.75
+                },
+                {
+                    "x": 99.21,
+                    "y": 57.51
+                },
+                {
+                    "x": 102.34,
+                    "y": 51.99
+                },
+                {
+                    "x": 97.47,
+                    "y": 60.85
+                },
+                {
+                    "x": 89.7,
+                    "y": 62.03
+                },
+                {
+                    "x": 42.45,
+                    "y": 53.11
+                },
+                {
+                    "x": 11.6,
+                    "y": 37.95
+                },
+                {
+                    "x": 55.85,
+                    "y": 64.46
+                },
+                {
+                    "x": 51.89,
+                    "y": 68
+                },
+                {
+                    "x": 72.91,
+                    "y": 60.26
+                },
+                {
+                    "x": 11.6,
+                    "y": 37.95
+                },
+                {
+                    "x": 98.63,
+                    "y": 64.85
+                },
+                {
+                    "x": 62.21,
+                    "y": 51.22
+                },
+                {
+                    "x": 51.79,
+                    "y": 25.53
+                },
+                {
+                    "x": 66.83,
+                    "y": 16.78
+                },
+                {
+                    "x": 67.62,
+                    "y": 10.1
+                },
+                {
+                    "x": 79.44,
+                    "y": 58.75
+                },
+                {
+                    "x": 49.15,
+                    "y": 64.2
+                },
+                {
+                    "x": 66.83,
+                    "y": 60.85
+                },
+                {
+                    "x": 72.8,
+                    "y": 49.19
+                },
+                {
+                    "x": 93.1,
+                    "y": 43.51
+                },
+                {
+                    "x": 44.57,
+                    "y": 45.19
+                },
+                {
+                    "x": 72.57,
+                    "y": 64.33
+                },
+                {
+                    "x": 96.12,
+                    "y": 51.43
+                },
+                {
+                    "x": 101.97,
+                    "y": 44.84
+                },
+                {
+                    "x": 77.08,
+                    "y": 44.63
+                },
+                {
+                    "x": 47.62,
+                    "y": 31.56
+                },
+                {
+                    "x": 61.76,
+                    "y": 15.8
+                },
+                {
+                    "x": 65.37,
+                    "y": 13.84
+                },
+                {
+                    "x": 70.55,
+                    "y": 20.57
+                },
+                {
+                    "x": 73.81,
+                    "y": 5.25
+                },
+                {
+                    "x": 70.55,
+                    "y": 18.88
+                },
+                {
+                    "x": 74.94,
+                    "y": 6.43
+                },
+                {
+                    "x": 79.22,
+                    "y": 10.23
+                },
+                {
+                    "x": 61.04,
+                    "y": 21.97
+                },
+                {
+                    "x": 46.2,
+                    "y": 23.65
+                },
+                {
+                    "x": 46.2,
+                    "y": 23.65
+                },
+                {
+                    "x": 97.96,
+                    "y": 9.12
+                },
+                {
+                    "x": 101.49,
+                    "y": 14.96
+                },
+                {
+                    "x": 94.39,
+                    "y": 7.41
+                },
+                {
+                    "x": 74.6,
+                    "y": 55.14
+                },
+                {
+                    "x": 63.45,
+                    "y": 4.53
+                },
+                {
+                    "x": 74.26,
+                    "y": 42.41
+                },
+                {
+                    "x": 65.14,
+                    "y": 25.3
+                },
+                {
+                    "x": 49.35,
+                    "y": 19.02
+                },
+                {
+                    "x": 56.77,
+                    "y": 8.4
+                },
+                {
+                    "x": 59.21,
+                    "y": 11.48
+                },
+                {
+                    "x": 91.7,
+                    "y": 32.25
+                },
+                {
+                    "x": 72.46,
+                    "y": 32.86
+                },
+                {
+                    "x": 82.48,
+                    "y": 50.73
+                },
+                {
+                    "x": 77.42,
+                    "y": 23.44
+                },
+                {
+                    "x": 69.76,
+                    "y": 26.23
+                },
+                {
+                    "x": 92.9,
+                    "y": 19.09
+                },
+                {
+                    "x": 86.57,
+                    "y": 5.44
+                },
+                {
+                    "x": 91.3,
+                    "y": 8.46
+                },
+                {
+                    "x": 77.42,
+                    "y": 2.49
+                },
+                {
+                    "x": 59.72,
+                    "y": 4.26
+                },
+                {
+                    "x": 57.79,
+                    "y": 3.87
+                },
+                {
+                    "x": 72.91,
+                    "y": 9.97
+                },
+                {
+                    "x": 25.67,
+                    "y": 22.81
+                },
+                {
+                    "x": 54.74,
+                    "y": 15.52
+                },
+                {
+                    "x": 49.04,
+                    "y": 19.09
+                },
+                {
+                    "x": 58.09,
+                    "y": 17.83
+                },
+                {
+                    "x": 59.82,
+                    "y": 18.18
+                },
+                {
+                    "x": 72.69,
+                    "y": 18.04
+                },
+                {
+                    "x": 103.67,
+                    "y": 16.01
+                },
+                {
+                    "x": 41.89,
+                    "y": 7.28
+                },
+                {
+                    "x": 60.12,
+                    "y": 43.86
+                },
+                {
+                    "x": 70.66,
+                    "y": 48.91
+                },
+                {
+                    "x": 22.52,
+                    "y": 16.08
+                },
+                {
+                    "x": 62.1,
+                    "y": 14.61
+                },
+                {
+                    "x": 38.28,
+                    "y": 25.76
+                },
+                {
+                    "x": 53.72,
+                    "y": 35.98
+                },
+                {
+                    "x": 64.13,
+                    "y": 27.61
+                },
+                {
+                    "x": 78.32,
+                    "y": 47.36
+                },
+                {
+                    "x": 61.76,
+                    "y": 16.78
+                },
+                {
+                    "x": 63.45,
+                    "y": 30.3
+                },
+                {
+                    "x": 66.72,
+                    "y": 31.64
+                }
+            ]
+        },
+        "keeperShotmap": null
+    },
+    "status": "active",
+    "marketValues": null,
+    "relatedLinksData": {
+        "teammates": [
+            {
+                "id": 1967839,
+                "name": "Alberto"
+            },
+            {
+                "id": 1945588,
+                "name": "Bernardo"
+            },
+            {
+                "id": 1796269,
+                "name": "Da Silva"
+            },
+            {
+                "id": 1945400,
+                "name": "Eduardo"
+            },
+            {
+                "id": 1944714,
+                "name": "Gleidson"
+            },
+            {
+                "id": 1941675,
+                "name": "Iago"
+            },
+            {
+                "id": 1984787,
+                "name": "Ígor Rampazzo"
+            },
+            {
+                "id": 1945386,
+                "name": "Kauan Godoy"
+            },
+            {
+                "id": 1941677,
+                "name": "Kauê Arno"
+            },
+            {
+                "id": 1790928,
+                "name": "Luizão"
+            },
+            {
+                "id": 1967838,
+                "name": "Márcio Kalebe"
+            },
+            {
+                "id": 1945402,
+                "name": "Matheus Milani"
+            },
+            {
+                "id": 1944715,
+                "name": "Miguel"
+            },
+            {
+                "id": 1945403,
+                "name": "Talison"
+            },
+            {
+                "id": 1928467,
+                "name": "Wellington"
+            },
+            {
+                "id": 1966173,
+                "name": "Yago"
+            },
+            {
+                "id": 171985,
+                "name": "Rafael Santos"
+            },
+            {
+                "id": 950456,
+                "name": "Marcos Vinícius"
+            },
+            {
+                "id": 1437480,
+                "name": "Doma"
+            },
+            {
+                "id": 1130713,
+                "name": "João Paulo"
+            },
+            {
+                "id": 1441765,
+                "name": "João Vitor"
+            },
+            {
+                "id": 1257284,
+                "name": "Mancha"
+            },
+            {
+                "id": 833990,
+                "name": "Marcinho"
+            },
+            {
+                "id": 1606408,
+                "name": "Robert"
+            },
+            {
+                "id": 202486,
+                "name": "Giovanni Augusto"
+            },
+            {
+                "id": 160194,
+                "name": "Yannick Bolasie"
+            },
+            {
+                "id": 1945592,
+                "name": "Felipe"
+            },
+            {
+                "id": 535799,
+                "name": "Rafael Thyere"
+            },
+            {
+                "id": 1216339,
+                "name": "Bruno Matias"
+            },
+            {
+                "id": 1206576,
+                "name": "Vinícius Balieiro"
+            },
+            {
+                "id": 1248050,
+                "name": "Neto Pessoa"
+            },
+            {
+                "id": 1696054,
+                "name": "David"
+            },
+            {
+                "id": 1660562,
+                "name": "Gustavo Talles"
+            },
+            {
+                "id": 239279,
+                "name": "Jean Carlos"
+            },
+            {
+                "id": 1681803,
+                "name": "Kauan Faria"
+            },
+            {
+                "id": 1033100,
+                "name": "Higor Meritão"
+            },
+            {
+                "id": 816004,
+                "name": "Victor Caetano"
+            },
+            {
+                "id": 1738040,
+                "name": "Everton"
+            },
+            {
+                "id": 1060636,
+                "name": "Camilo"
+            },
+            {
+                "id": 1736942,
+                "name": "Matheus"
+            },
+            {
+                "id": 1283773,
+                "name": "Maurício Garcez"
+            },
+            {
+                "id": 1253905,
+                "name": "Bruno Leonardo"
+            },
+            {
+                "id": 1903407,
+                "name": "Kainã"
+            },
+            {
+                "id": 1931729,
+                "name": "Vinicius"
+            },
+            {
+                "id": 497408,
+                "name": "Walter Clar"
+            },
+            {
+                "id": 1943132,
+                "name": "Wermeson"
+            },
+            {
+                "id": 1791163,
+                "name": "João Bom"
+            },
+            {
+                "id": 1651117,
+                "name": "Rodrigo Endrio"
+            },
+            {
+                "id": 1642126,
+                "name": "Rubens"
+            },
+            {
+                "id": 1669646,
+                "name": "Italo"
+            },
+            {
+                "id": 754373,
+                "name": "Bruno Pacheco"
+            },
+            {
+                "id": 581723,
+                "name": "Kevin Ramírez"
+            },
+            {
+                "id": 950459,
+                "name": "Anderson"
+            },
+            {
+                "id": 1383652,
+                "name": "Rafael Carvalheira"
+            }
+        ],
+        "mensNationalTeam": [
+            {
+                "id": 319784,
+                "name": "Alisson Becker"
+            },
+            {
+                "id": 957203,
+                "name": "Éderson"
+            },
+            {
+                "id": 795179,
+                "name": "Gabriel"
+            },
+            {
+                "id": 267365,
+                "name": "Marquinhos"
+            },
+            {
+                "id": 208494,
+                "name": "Casemiro"
+            },
+            {
+                "id": 157865,
+                "name": "Alex Sandro"
+            },
+            {
+                "id": 846033,
+                "name": "Vinícius Júnior"
+            },
+            {
+                "id": 850354,
+                "name": "Bruno Guimarães"
+            },
+            {
+                "id": 863098,
+                "name": "Matheus Cunha"
+            },
+            {
+                "id": 19533,
+                "name": "Neymar"
+            },
+            {
+                "id": 696679,
+                "name": "Raphinha"
+            },
+            {
+                "id": 267826,
+                "name": "Weverton"
+            },
+            {
+                "id": 208077,
+                "name": "Danilo"
+            },
+            {
+                "id": 857269,
+                "name": "Gleison Bremer"
+            },
+            {
+                "id": 523801,
+                "name": "Léo Pereira"
+            },
+            {
+                "id": 346000,
+                "name": "Douglas Santos"
+            },
+            {
+                "id": 359188,
+                "name": "Fabinho"
+            },
+            {
+                "id": 1181700,
+                "name": "Danilo"
+            },
+            {
+                "id": 1406729,
+                "name": "Endrick"
+            },
+            {
+                "id": 766435,
+                "name": "Lucas Paquetá"
+            },
+            {
+                "id": 1176214,
+                "name": "Luiz Henrique"
+            },
+            {
+                "id": 1021586,
+                "name": "Gabriel Martinelli"
+            },
+            {
+                "id": 363364,
+                "name": "Ederson"
+            },
+            {
+                "id": 862538,
+                "name": "Roger Ibañez"
+            },
+            {
+                "id": 1302005,
+                "name": "Igor Thiago"
+            },
+            {
+                "id": 1478295,
+                "name": "Rayan"
+            }
+        ],
+        "womensNationalTeam": [
+            {
+                "id": 1819219,
+                "name": "Isabela"
+            },
+            {
+                "id": 1838973,
+                "name": "Kemelli"
+            },
+            {
+                "id": 1366882,
+                "name": "Lorena"
+            },
+            {
+                "id": 1442520,
+                "name": "Tarciane"
+            },
+            {
+                "id": 646065,
+                "name": "Rafaelle"
+            },
+            {
+                "id": 1432648,
+                "name": "Thaís Ferreira"
+            },
+            {
+                "id": 887335,
+                "name": "Ludmila"
+            },
+            {
+                "id": 1266142,
+                "name": "Angelina"
+            },
+            {
+                "id": 1345776,
+                "name": "Amanda Gutierres"
+            },
+            {
+                "id": 99818,
+                "name": "Marta"
+            },
+            {
+                "id": 1178009,
+                "name": "Gio Garbelini"
+            },
+            {
+                "id": 646068,
+                "name": "Lelê"
+            },
+            {
+                "id": 1345436,
+                "name": "Lauren"
+            },
+            {
+                "id": 1613726,
+                "name": "Yayá"
+            },
+            {
+                "id": 271422,
+                "name": "Bia Zaneratto"
+            },
+            {
+                "id": 1366878,
+                "name": "Ary Borges"
+            },
+            {
+                "id": 1611594,
+                "name": "Gabi Portilho"
+            },
+            {
+                "id": 1466032,
+                "name": "Duda Sampaio"
+            },
+            {
+                "id": 1737506,
+                "name": "Mariza"
+            },
+            {
+                "id": 1214599,
+                "name": "Ana Vitória"
+            },
+            {
+                "id": 1798391,
+                "name": "Dudinha"
+            },
+            {
+                "id": 1268071,
+                "name": "Kerolin"
+            },
+            {
+                "id": 1611595,
+                "name": "Aline Gomes"
+            },
+            {
+                "id": 1737504,
+                "name": "Isa Haas"
+            }
+        ]
+    },
+    "dataProvider": "opta"
+}

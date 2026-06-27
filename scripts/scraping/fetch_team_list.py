@@ -3,6 +3,8 @@ import requests
 import time
 import os
 
+from fotmob_api import build_api_url, write_json_mapping
+
 def extract_teams_from_data(data):
     """Recursively search for the 'table' -> 'all' structure in the JSON response."""
     teams = []
@@ -49,7 +51,7 @@ def fetch_teams():
         internal_id = league['id']
         print(f"Fetching teams for {league_name} ({internal_id})...")
         
-        url = f"https://www.fotmob.com/api/tltable?leagueId={league_id}"
+        url = build_api_url("tltable", leagueId=league_id)
         
         try:
             response = requests.get(url, headers=headers)
@@ -77,10 +79,9 @@ def fetch_teams():
         
         time.sleep(1)
 
-    with open('scripts/scraping/all_teams.json', 'w', encoding='utf-8') as f:
-        json.dump(all_teams, f, indent=4, ensure_ascii=False)
-    
-    print(f"\nSaved {len(all_teams)} leagues to scripts/scraping/all_teams.json")
+    output_path = 'scripts/scraping/all_teams.json'
+    if write_json_mapping(output_path, all_teams, require_non_empty=True):
+        print(f"\nSaved {len(all_teams)} leagues to {output_path}")
 
 if __name__ == "__main__":
     fetch_teams()

@@ -1,9 +1,13 @@
 import json
 import requests
 import os
+import sys
 import time
 
+from fotmob_api import build_api_url, should_fetch_file
+
 def fetch_team_details():
+    force = "--force" in sys.argv
     teams_path = 'scripts/scraping/all_teams.json'
     output_dir = 'scripts/scraping/data/teams'
     
@@ -33,11 +37,11 @@ def fetch_team_details():
             
             # Check if file already exists with content to avoid redundant calls if restarted
             dest_path = f"{league_team_dir}/{team_id}.json"
-            if os.path.exists(dest_path) and os.path.getsize(dest_path) > 1000:
+            if not should_fetch_file(dest_path, force=force):
                 # print(f"  Skipped (exists)")
                 continue
 
-            url = f"https://www.fotmob.com/api/teams?id={team_id}"
+            url = build_api_url("teams", id=team_id)
             
             try:
                 response = requests.get(url, headers=headers)

@@ -3,6 +3,8 @@ import requests
 import os
 import time
 
+from fotmob_api import build_api_url, extract_table_groups, merge_mapping, write_json_mapping
+
 def fetch_standings():
     mapping_path = 'scripts/scraping/league_mapping.json'
     output_dir = 'scripts/scraping/data/leagues'
@@ -33,9 +35,9 @@ def fetch_standings():
         
         for season in seasons_to_try:
             # We use tltable as it's more consistent for all league types
-            url = f"https://www.fotmob.com/api/tltable?leagueId={fotmob_id}"
+            url = build_api_url("tltable", leagueId=fotmob_id)
             if season:
-                url += f"&season={season}"
+                url = build_api_url("tltable", leagueId=fotmob_id, season=season)
                 
             try:
                 response = requests.get(url, headers=headers)
@@ -55,19 +57,10 @@ def fetch_standings():
                         if not isinstance(target, dict):
                             continue
 
-                        if 'table' in target:
-                            # If 'table' is an object with 'all', 'home', etc.
-                            if isinstance(target['table'], dict):
-                                for table_type in ['all', 'home', 'away', 'form', 'xg']:
-                                    if table_type in target['table']:
-                                        found_tables[table_type] = target['table'][table_type]
-                            # Sometimes it might be a list where each item has 'all', etc.
-                            elif isinstance(target['table'], list):
-                                for item in target['table']:
-                                    if isinstance(item, dict) and 'table' in item and isinstance(item.get('table'), dict):
-                                        for table_type in ['all', 'home', 'away', 'form', 'xg']:
-                                            if table_type in item['table']:
-                                                found_tables[table_type] = item['table'][table_type]
+                        extracted_tables = extract_table_groups(target)
+                        for table_type in ['all', 'home', 'away', 'form', 'xg']:
+                            if table_type in extracted_tables:
+                                found_tables[table_type] = extracted_tables[table_type]
                         
                         if 'selectedSeason' in target:
                             current_working_season = target['selectedSeason']
@@ -75,14 +68,14 @@ def fetch_standings():
                         # Capture Form and Next Opponent
                         # Check both container and target (data) levels
                         if 'teamForm' in container:
-                            team_form.update(container['teamForm'])
+                            merge_mapping(team_form, container['teamForm'])
                         elif 'teamForm' in target:
-                            team_form.update(target['teamForm'])
+                            merge_mapping(team_form, target['teamForm'])
                             
                         if 'nextOpponent' in container:
-                            next_opponent.update(container['nextOpponent'])
+                            merge_mapping(next_opponent, container['nextOpponent'])
                         elif 'nextOpponent' in target:
-                            next_opponent.update(target['nextOpponent'])
+                            merge_mapping(next_opponent, target['nextOpponent'])
                     
                     if found_tables:
                         table_data = found_tables
@@ -111,7 +104,7 @@ def fetch_standings():
                 # --- Fetch TOTW ---
                 # Ensure working_season is valid for TOTW
                 totw_season = working_season if working_season else "2025/2026"
-                rounds_url = f"https://www.fotmob.com/api/data/team-of-the-week/rounds?leagueId={fotmob_id}&season={totw_season}"
+                rounds_url = build_api_url("team-of-the-week/rounds", leagueId=fotmob_id, season=totw_season)
                 rounds_resp = requests.get(rounds_url, headers=headers)
                 if rounds_resp.status_code == 200 and rounds_resp.text and rounds_resp.text != 'null':
                     try:
@@ -144,7 +137,7 @@ def fetch_standings():
                                     round_file = f"{totw_dir}/round_{rid}.json"
                                     # Fetch if doesn't exist (primitive cache)
                                     if not os.path.exists(round_file):
-                                        totw_url = f"https://www.fotmob.com/api/data/team-of-the-week/team?leagueId={fotmob_id}&roundId={rid}&season={totw_season}"
+                                        totw_url = build_api_url("team-of-the-week/team", leagueId=fotmob_id, roundId=rid, season=totw_season)
                                         totw_resp = requests.get(totw_url, headers=headers)
                                         if totw_resp.status_code == 200:
                                             t_data = totw_resp.json()
@@ -163,8 +156,7 @@ def fetch_standings():
         time.sleep(0.5)
 
     # Save consolidated file
-    with open('scripts/scraping/data/all_standings.json', 'w', encoding='utf-8') as af:
-        json.dump(all_standings, af, indent=4, ensure_ascii=False)
+    write_json_mapping('scripts/scraping/data/all_standings.json', all_standings, require_non_empty=True)
     
     print("\nStandings fetch complete.")
 

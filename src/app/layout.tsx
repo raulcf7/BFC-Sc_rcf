@@ -23,8 +23,8 @@ export default function RootLayout({
         <div className="fixed top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-brentford-red via-brentford-yellow to-brentford-black z-[100] shadow-sm" />
         <div className="flex">
           <Sidebar />
-          <main className="flex-1 w-full lg:ml-64 transition-all duration-300 min-h-screen">
-            <div className="p-6 lg:p-10 w-full">
+          <main className="flex-1 w-full transition-all duration-300 min-h-screen overflow-x-hidden">
+            <div className="px-6 pb-6 pt-20 lg:px-10 lg:pb-10 w-full">
               {children}
             </div>
           </main>

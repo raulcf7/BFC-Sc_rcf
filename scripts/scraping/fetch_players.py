@@ -4,6 +4,8 @@ import time
 import os
 import re
 
+from fotmob_api import build_api_url, write_json_mapping
+
 def sanitize_filename(name):
     name = re.sub(r'[^\w\s-]', '', name)
     name = re.sub(r'[\s]+', '_', name).strip('_')
@@ -75,7 +77,7 @@ def fetch_players():
             team_name = team['name']
             print(f"  Fetching players for {team_name} ({team_id})...")
             
-            url = f"https://www.fotmob.com/api/teams?id={team_id}&tab=squad"
+            url = build_api_url("teams", id=team_id, tab="squad")
             
             try:
                 response = requests.get(url, headers=headers)
@@ -116,10 +118,8 @@ def fetch_players():
             
     # Save the massive player list
     output_path = 'scripts/scraping/all_players.json'
-    with open(output_path, 'w', encoding='utf-8') as f:
-        json.dump(all_players, f, indent=4, ensure_ascii=False)
-    
-    print(f"\nPlayer extraction complete. Saved to {output_path}")
+    if write_json_mapping(output_path, all_players, require_non_empty=True):
+        print(f"\nPlayer extraction complete. Saved to {output_path}")
 
 if __name__ == "__main__":
     fetch_players()

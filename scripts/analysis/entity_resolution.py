@@ -148,19 +148,22 @@ def snapshot_from_payload(payload: dict[str, Any]) -> ProviderSnapshot:
 
 
 def build_snapshot_fingerprint(
-    style_selection: dict[str, Path],
+    style_selection: dict[str, list[Path]],
     eventing_selection: dict[str, list[Path]],
     requested_season: str | None,
 ) -> dict[str, Any]:
     return {
         "requested_season": requested_season,
         "style_files": {
-            folder: {
-                "path": str(path),
-                "mtime_ns": path.stat().st_mtime_ns,
-                "size": path.stat().st_size,
-            }
-            for folder, path in sorted(style_selection.items())
+            folder: [
+                {
+                    "path": str(path),
+                    "mtime_ns": path.stat().st_mtime_ns,
+                    "size": path.stat().st_size,
+                }
+                for path in paths
+            ]
+            for folder, paths in sorted(style_selection.items())
         },
         "eventing_files": {
             folder: [
@@ -177,7 +180,7 @@ def build_snapshot_fingerprint(
 
 
 def get_snapshot_cache_path(layout: RepositoryLayout, requested_season: str | None) -> Path:
-    suffix = requested_season or "latest"
+    suffix = requested_season or "all"
     return layout.output_dir / f"provider_snapshot_cache_{suffix}.json"
 
 
@@ -352,12 +355,15 @@ def collect_provider_snapshot(layout: RepositoryLayout, requested_season: str | 
             continue
         style_files_by_folder[match.group("folder")][match.group("season")] = path
 
-    selected_style_files: dict[str, Path] = {}
+    selected_style_files: dict[str, list[Path]] = {}
     for folder, season_paths in style_files_by_folder.items():
-        selected_season = requested_season if requested_season in season_paths else select_latest_season(list(season_paths))
-        if not selected_season:
+        if requested_season:
+            selected_paths = [season_paths[requested_season]] if requested_season in season_paths else []
+        else:
+            selected_paths = [season_paths[season] for season in sorted(season_paths)]
+        if not selected_paths:
             continue
-        selected_style_files[folder] = season_paths[selected_season]
+        selected_style_files[folder] = selected_paths
 
     selected_eventing_files: dict[str, list[Path]] = {}
     if layout.eventing_root.exists():
@@ -366,20 +372,14 @@ def collect_provider_snapshot(layout: RepositoryLayout, requested_season: str | 
                 continue
 
             season_dirs = [path for path in folder_path.iterdir() if path.is_dir()]
-            selected_season = (
-                requested_season
-                if requested_season and any(path.name == requested_season for path in season_dirs)
-                else select_latest_season([path.name for path in season_dirs])
-            )
-            if not selected_season:
-                continue
-
-            season_path = folder_path / selected_season
-            if not season_path.exists():
-                continue
+            if requested_season:
+                selected_season_dirs = [folder_path / requested_season] if (folder_path / requested_season).exists() else []
+            else:
+                selected_season_dirs = sorted(season_dirs)
 
             selected_eventing_files[folder_path.name] = [
                 match_file
+                for season_path in selected_season_dirs
                 for match_file in sorted(season_path.glob("*.json"))
                 if not match_file.name.startswith("_")
             ]
@@ -391,11 +391,12 @@ def collect_provider_snapshot(layout: RepositoryLayout, requested_season: str | 
         print(f"[entity_resolution] Using cached provider snapshot: {cache_path}")
         return snapshot_from_payload(cached_payload.get("snapshot") or {})
 
-    for folder, selected_path in selected_style_files.items():
-        payload = load_json(selected_path, {})
-        snapshot.folders.add(folder)
-        for team_name in (payload.get("teams") or {}).keys():
-            snapshot.style_teams_by_folder[folder].add(str(team_name))
+    for folder, selected_paths in selected_style_files.items():
+        for selected_path in selected_paths:
+            payload = load_json(selected_path, {})
+            snapshot.folders.add(folder)
+            for team_name in (payload.get("teams") or {}).keys():
+                snapshot.style_teams_by_folder[folder].add(str(team_name))
 
     if not layout.eventing_root.exists():
         return snapshot

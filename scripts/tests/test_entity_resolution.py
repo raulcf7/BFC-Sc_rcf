@@ -61,6 +61,17 @@ class EntityResolutionTestCase(unittest.TestCase):
             "player:esp-1:8634:601",
         )
 
+    def test_default_build_includes_provider_aliases_from_all_available_seasons(self) -> None:
+        master, _review = build_master_entities(self.layout)
+        by_team_source = master["lookups"]["by_source"]["team"]
+        by_player_source = master["lookups"]["by_source"]["player"]
+
+        self.assertEqual(by_team_source["opta_scoresway:eng-1:Everton"], "team:eng-1:8668")
+        self.assertEqual(
+            by_player_source["opta_scoresway:eng-1:8668:J. Tarkowski"],
+            "player:eng-1:8668:9010",
+        )
+
     def test_legacy_indices_are_consistent(self) -> None:
         master, _review = build_master_entities(self.layout, season="2025-2026")
         by_legacy = master["lookups"]["by_legacy_id"]

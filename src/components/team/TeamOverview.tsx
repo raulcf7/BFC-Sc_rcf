@@ -34,6 +34,22 @@ const formatMatchTime = (dateString: string) => {
     return new Intl.DateTimeFormat('en-GB', { hour: '2-digit', minute: '2-digit' }).format(date);
 };
 
+const formatLineupPlayerName = (player: any) => {
+    if (player.firstName && player.lastName) {
+        return `${player.firstName.charAt(0)}. ${player.lastName}`;
+    }
+
+    if (player.lastName) return player.lastName;
+
+    const fullName = typeof player.name === 'string' ? player.name.trim() : '';
+    if (!fullName) return '';
+
+    const nameParts = fullName.split(/\s+/);
+    if (nameParts.length === 1) return fullName;
+
+    return `${nameParts[0].charAt(0)}. ${nameParts.slice(1).join(' ')}`;
+};
+
 export function TeamOverview({ team, leagueId, teamColor }: TeamOverviewProps) {
     const overview = team.overview || {};
     const nextMatch = overview.nextMatch || {};
@@ -551,7 +567,7 @@ export function TeamOverview({ team, leagueId, teamColor }: TeamOverviewProps) {
 
                                             {/* Player Name and Stats */}
                                             <div className="mt-2 bg-white/95 backdrop-blur-sm px-2 py-0.5 rounded-md shadow-md border border-gray-100">
-                                                <p className="text-[9px] font-black text-gray-900 whitespace-nowrap">{player.firstName ? `${player.firstName.charAt(0)}. ${player.lastName}` : player.lastName}</p>
+                                                <p className="text-[9px] font-black text-gray-900 whitespace-nowrap">{formatLineupPlayerName(player)}</p>
                                             </div>
                                         </Link>
                                     </div>

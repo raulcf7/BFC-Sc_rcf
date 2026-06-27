@@ -1,15 +1,5121 @@
 {
-    "players": null,
-    "teams": null,
+    "players": [
+        {
+            "header": "Top scorer",
+            "participant": {
+                "id": 941671,
+                "name": "Kevin Viveros",
+                "rank": 1,
+                "teamId": 10273,
+                "teamName": "Athletico Paranaense",
+                "value": 11,
+                "stat": {
+                    "name": "goals",
+                    "value": 11,
+                    "format": "number",
+                    "fractions": 0
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/goals.json",
+            "topThree": [
+                {
+                    "id": 941671,
+                    "name": "Kevin Viveros",
+                    "rank": 1,
+                    "teamId": 10273,
+                    "teamName": "Athletico Paranaense",
+                    "value": 11,
+                    "stat": {
+                        "name": "goals",
+                        "value": 11,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#C8102E",
+                        "lightMode": "#982020",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 750067,
+                    "name": "Pedro",
+                    "rank": 2,
+                    "teamId": 9770,
+                    "teamName": "Flamengo",
+                    "value": 10,
+                    "stat": {
+                        "name": "goals",
+                        "value": 10,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#C80010",
+                        "lightMode": "#C80010",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 1224204,
+                    "name": "John Kennedy",
+                    "rank": 3,
+                    "teamId": 9863,
+                    "teamName": "Fluminense",
+                    "value": 9,
+                    "stat": {
+                        "name": "goals",
+                        "value": 9,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#9c0022",
+                        "lightMode": "#900020",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 1,
+            "name": "goals",
+            "localizedTitleId": "goals_title",
+            "category": "Top Stat"
+        },
+        {
+            "header": "Assists",
+            "participant": {
+                "id": 575779,
+                "name": "Andreas Pereira",
+                "rank": 1,
+                "teamId": 10283,
+                "teamName": "Palmeiras",
+                "value": 9,
+                "stat": {
+                    "name": "goal_assist",
+                    "value": 9,
+                    "format": "number",
+                    "fractions": 0
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/goal_assist.json",
+            "topThree": [
+                {
+                    "id": 575779,
+                    "name": "Andreas Pereira",
+                    "rank": 1,
+                    "teamId": 10283,
+                    "teamName": "Palmeiras",
+                    "value": 9,
+                    "stat": {
+                        "name": "goal_assist",
+                        "value": 9,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#006838",
+                        "lightMode": "#006838",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 163824,
+                    "name": "Josué",
+                    "rank": 2,
+                    "teamId": 9767,
+                    "teamName": "Coritiba",
+                    "value": 7,
+                    "stat": {
+                        "name": "goal_assist",
+                        "value": 7,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#00736C",
+                        "lightMode": "#00736C",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 1082941,
+                    "name": "Samuel Lino",
+                    "rank": 3,
+                    "teamId": 9770,
+                    "teamName": "Flamengo",
+                    "value": 6,
+                    "stat": {
+                        "name": "goal_assist",
+                        "value": 6,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#C80010",
+                        "lightMode": "#C80010",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 2,
+            "name": "goal_assist",
+            "localizedTitleId": "goal_assist_title",
+            "category": "Top Stat"
+        },
+        {
+            "header": "Goals + Assists",
+            "participant": {
+                "id": 750067,
+                "name": "Pedro",
+                "rank": 1,
+                "teamId": 9770,
+                "teamName": "Flamengo",
+                "value": 14,
+                "stat": {
+                    "name": "_goals_and_goal_assist",
+                    "value": 14,
+                    "format": "number",
+                    "fractions": 0
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/_goals_and_goal_assist.json",
+            "topThree": [
+                {
+                    "id": 750067,
+                    "name": "Pedro",
+                    "rank": 1,
+                    "teamId": 9770,
+                    "teamName": "Flamengo",
+                    "value": 14,
+                    "stat": {
+                        "name": "_goals_and_goal_assist",
+                        "value": 14,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#C80010",
+                        "lightMode": "#C80010",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 941671,
+                    "name": "Kevin Viveros",
+                    "rank": 2,
+                    "teamId": 10273,
+                    "teamName": "Athletico Paranaense",
+                    "value": 12,
+                    "stat": {
+                        "name": "_goals_and_goal_assist",
+                        "value": 12,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#C8102E",
+                        "lightMode": "#982020",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 1224204,
+                    "name": "John Kennedy",
+                    "rank": 3,
+                    "teamId": 9863,
+                    "teamName": "Fluminense",
+                    "value": 10,
+                    "stat": {
+                        "name": "_goals_and_goal_assist",
+                        "value": 10,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#9c0022",
+                        "lightMode": "#900020",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 3,
+            "name": "_goals_and_goal_assist",
+            "localizedTitleId": "goals_and_assists",
+            "category": "Top Stat"
+        },
+        {
+            "header": "FotMob rating",
+            "participant": {
+                "id": 521338,
+                "name": "Lucho Acosta",
+                "rank": 1,
+                "teamId": 9863,
+                "teamName": "Fluminense",
+                "value": 7.63,
+                "stat": {
+                    "name": "rating",
+                    "value": 7.63,
+                    "format": "fraction",
+                    "fractions": 2
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/rating.json",
+            "topThree": [
+                {
+                    "id": 521338,
+                    "name": "Lucho Acosta",
+                    "rank": 1,
+                    "teamId": 9863,
+                    "teamName": "Fluminense",
+                    "value": 7.63,
+                    "stat": {
+                        "name": "rating",
+                        "value": 7.63,
+                        "format": "fraction",
+                        "fractions": 2
+                    },
+                    "teamColors": {
+                        "darkMode": "#9c0022",
+                        "lightMode": "#900020",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 1174329,
+                    "name": "Luciano Juba",
+                    "rank": 2,
+                    "teamId": 7877,
+                    "teamName": "Bahia",
+                    "value": 7.55,
+                    "stat": {
+                        "name": "rating",
+                        "value": 7.55,
+                        "format": "fraction",
+                        "fractions": 2
+                    },
+                    "teamColors": {
+                        "darkMode": "#1D669E",
+                        "lightMode": "#044879",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 750067,
+                    "name": "Pedro",
+                    "rank": 3,
+                    "teamId": 9770,
+                    "teamName": "Flamengo",
+                    "value": 7.54,
+                    "stat": {
+                        "name": "rating",
+                        "value": 7.54,
+                        "format": "fraction",
+                        "fractions": 2
+                    },
+                    "teamColors": {
+                        "darkMode": "#C80010",
+                        "lightMode": "#C80010",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 4,
+            "name": "rating",
+            "localizedTitleId": "rating_title",
+            "category": "Top Stat"
+        },
+        {
+            "header": "Minutes played",
+            "participant": {
+                "id": 268171,
+                "name": "Everson",
+                "rank": 1,
+                "teamId": 10272,
+                "teamName": "Atletico MG",
+                "value": 1620,
+                "stat": {
+                    "name": "mins_played",
+                    "value": 1620,
+                    "format": "number",
+                    "fractions": 0
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/mins_played.json",
+            "topThree": [
+                {
+                    "id": 268171,
+                    "name": "Everson",
+                    "rank": 1,
+                    "teamId": 10272,
+                    "teamName": "Atletico MG",
+                    "value": 1620,
+                    "stat": {
+                        "name": "mins_played",
+                        "value": 1620,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#f8f8f8",
+                        "lightMode": "#101010",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 30441,
+                    "name": "Fábio",
+                    "rank": 1,
+                    "teamId": 9863,
+                    "teamName": "Fluminense",
+                    "value": 1620,
+                    "stat": {
+                        "name": "mins_played",
+                        "value": 1620,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#9c0022",
+                        "lightMode": "#900020",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 577950,
+                    "name": "Léo Jardim",
+                    "rank": 1,
+                    "teamId": 10276,
+                    "teamName": "Vasco da Gama",
+                    "value": 1620,
+                    "stat": {
+                        "name": "mins_played",
+                        "value": 1620,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#1a1a1a",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 5,
+            "name": "mins_played",
+            "localizedTitleId": "minutes_played",
+            "category": "Top Stat"
+        },
+        {
+            "header": "Goals per 90",
+            "participant": {
+                "id": 450848,
+                "name": "Gabriel Barbosa",
+                "rank": 1,
+                "teamId": 8514,
+                "teamName": "Santos FC",
+                "value": 0.77,
+                "stat": {
+                    "name": "goals_per_90",
+                    "value": 0.77,
+                    "format": "fraction",
+                    "fractions": 2
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/goals_per_90.json",
+            "topThree": [
+                {
+                    "id": 450848,
+                    "name": "Gabriel Barbosa",
+                    "rank": 1,
+                    "teamId": 8514,
+                    "teamName": "Santos FC",
+                    "value": 0.77,
+                    "stat": {
+                        "name": "goals_per_90",
+                        "value": 0.77,
+                        "format": "fraction",
+                        "fractions": 2
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#1b1b1b",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 1224204,
+                    "name": "John Kennedy",
+                    "rank": 2,
+                    "teamId": 9863,
+                    "teamName": "Fluminense",
+                    "value": 0.74,
+                    "stat": {
+                        "name": "goals_per_90",
+                        "value": 0.74,
+                        "format": "fraction",
+                        "fractions": 2
+                    },
+                    "teamColors": {
+                        "darkMode": "#9c0022",
+                        "lightMode": "#900020",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 1053847,
+                    "name": "Breno Lopes",
+                    "rank": 3,
+                    "teamId": 9767,
+                    "teamName": "Coritiba",
+                    "value": 0.74,
+                    "stat": {
+                        "name": "goals_per_90",
+                        "value": 0.74,
+                        "format": "fraction",
+                        "fractions": 2
+                    },
+                    "teamColors": {
+                        "darkMode": "#00736C",
+                        "lightMode": "#00736C",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 11,
+            "name": "goals_per_90",
+            "localizedTitleId": "goals_per_90_title",
+            "category": "Attacking"
+        },
+        {
+            "header": "Expected goals (xG)",
+            "participant": {
+                "id": 941671,
+                "name": "Kevin Viveros",
+                "rank": 1,
+                "teamId": 10273,
+                "teamName": "Athletico Paranaense",
+                "value": 10.1,
+                "stat": {
+                    "name": "expected_goals",
+                    "value": 10.1,
+                    "format": "fraction",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/expected_goals.json",
+            "topThree": [
+                {
+                    "id": 941671,
+                    "name": "Kevin Viveros",
+                    "rank": 1,
+                    "teamId": 10273,
+                    "teamName": "Athletico Paranaense",
+                    "value": 10.1,
+                    "stat": {
+                        "name": "expected_goals",
+                        "value": 10.1,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#C8102E",
+                        "lightMode": "#982020",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 750067,
+                    "name": "Pedro",
+                    "rank": 2,
+                    "teamId": 9770,
+                    "teamName": "Flamengo",
+                    "value": 7.1,
+                    "stat": {
+                        "name": "expected_goals",
+                        "value": 7.1,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#C80010",
+                        "lightMode": "#C80010",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 1224204,
+                    "name": "John Kennedy",
+                    "rank": 3,
+                    "teamId": 9863,
+                    "teamName": "Fluminense",
+                    "value": 6.6,
+                    "stat": {
+                        "name": "expected_goals",
+                        "value": 6.6,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#9c0022",
+                        "lightMode": "#900020",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 12,
+            "name": "expected_goals",
+            "localizedTitleId": "expected_goals",
+            "category": "Attacking"
+        },
+        {
+            "header": "Expected goals (xG) per 90",
+            "participant": {
+                "id": 951629,
+                "name": "Nathan Fogaça",
+                "rank": 1,
+                "teamId": 163782,
+                "teamName": "Mirassol",
+                "value": 0.87,
+                "stat": {
+                    "name": "expected_goals_per_90",
+                    "value": 0.87,
+                    "format": "fraction",
+                    "fractions": 2
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/expected_goals_per_90.json",
+            "topThree": [
+                {
+                    "id": 951629,
+                    "name": "Nathan Fogaça",
+                    "rank": 1,
+                    "teamId": 163782,
+                    "teamName": "Mirassol",
+                    "value": 0.87,
+                    "stat": {
+                        "name": "expected_goals_per_90",
+                        "value": 0.87,
+                        "format": "fraction",
+                        "fractions": 2
+                    },
+                    "teamColors": {
+                        "darkMode": "#FCDB0C",
+                        "lightMode": "#d99f00",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 834759,
+                    "name": "Claudio Spinelli",
+                    "rank": 2,
+                    "teamId": 10276,
+                    "teamName": "Vasco da Gama",
+                    "value": 0.68,
+                    "stat": {
+                        "name": "expected_goals_per_90",
+                        "value": 0.68,
+                        "format": "fraction",
+                        "fractions": 2
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#1a1a1a",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 1680191,
+                    "name": "Néiser Villarreal",
+                    "rank": 3,
+                    "teamId": 9781,
+                    "teamName": "Cruzeiro",
+                    "value": 0.65,
+                    "stat": {
+                        "name": "expected_goals_per_90",
+                        "value": 0.65,
+                        "format": "fraction",
+                        "fractions": 2
+                    },
+                    "teamColors": {
+                        "darkMode": "#3f54a5",
+                        "lightMode": "#294492",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 13,
+            "name": "expected_goals_per_90",
+            "localizedTitleId": "expected_goals_per_90",
+            "category": "Attacking"
+        },
+        {
+            "header": "Expected goals on target (xGOT)",
+            "participant": {
+                "id": 941671,
+                "name": "Kevin Viveros",
+                "rank": 1,
+                "teamId": 10273,
+                "teamName": "Athletico Paranaense",
+                "value": 12,
+                "stat": {
+                    "name": "expected_goalsontarget",
+                    "value": 12,
+                    "format": "fraction",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/expected_goalsontarget.json",
+            "topThree": [
+                {
+                    "id": 941671,
+                    "name": "Kevin Viveros",
+                    "rank": 1,
+                    "teamId": 10273,
+                    "teamName": "Athletico Paranaense",
+                    "value": 12,
+                    "stat": {
+                        "name": "expected_goalsontarget",
+                        "value": 12,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#C8102E",
+                        "lightMode": "#982020",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 750067,
+                    "name": "Pedro",
+                    "rank": 2,
+                    "teamId": 9770,
+                    "teamName": "Flamengo",
+                    "value": 9.7,
+                    "stat": {
+                        "name": "expected_goalsontarget",
+                        "value": 9.7,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#C80010",
+                        "lightMode": "#C80010",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 1224204,
+                    "name": "John Kennedy",
+                    "rank": 3,
+                    "teamId": 9863,
+                    "teamName": "Fluminense",
+                    "value": 9.7,
+                    "stat": {
+                        "name": "expected_goalsontarget",
+                        "value": 9.7,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#9c0022",
+                        "lightMode": "#900020",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 14,
+            "name": "expected_goalsontarget",
+            "localizedTitleId": "expected_goals_on_target_variant",
+            "category": "Attacking"
+        },
+        {
+            "header": "Shots on target per 90",
+            "participant": {
+                "id": 951629,
+                "name": "Nathan Fogaça",
+                "rank": 1,
+                "teamId": 163782,
+                "teamName": "Mirassol",
+                "value": 2.3,
+                "stat": {
+                    "name": "ontarget_scoring_att",
+                    "value": 2.3,
+                    "format": "fraction",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/ontarget_scoring_att.json",
+            "topThree": [
+                {
+                    "id": 951629,
+                    "name": "Nathan Fogaça",
+                    "rank": 1,
+                    "teamId": 163782,
+                    "teamName": "Mirassol",
+                    "value": 2.3,
+                    "stat": {
+                        "name": "ontarget_scoring_att",
+                        "value": 2.3,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#FCDB0C",
+                        "lightMode": "#d99f00",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 1224204,
+                    "name": "John Kennedy",
+                    "rank": 2,
+                    "teamId": 9863,
+                    "teamName": "Fluminense",
+                    "value": 2.1,
+                    "stat": {
+                        "name": "ontarget_scoring_att",
+                        "value": 2.1,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#9c0022",
+                        "lightMode": "#900020",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 1607054,
+                    "name": "Diego Tarzia",
+                    "rank": 3,
+                    "teamId": 7733,
+                    "teamName": "Vitoria",
+                    "value": 2.1,
+                    "stat": {
+                        "name": "ontarget_scoring_att",
+                        "value": 2.1,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#FF1000",
+                        "lightMode": "#B81808",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 15,
+            "name": "ontarget_scoring_att",
+            "localizedTitleId": "shots_on_target_per_90",
+            "category": "Attacking"
+        },
+        {
+            "header": "Shots per 90",
+            "participant": {
+                "id": 834759,
+                "name": "Claudio Spinelli",
+                "rank": 1,
+                "teamId": 10276,
+                "teamName": "Vasco da Gama",
+                "value": 5,
+                "stat": {
+                    "name": "total_scoring_att",
+                    "value": 5,
+                    "format": "fraction",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/total_scoring_att.json",
+            "topThree": [
+                {
+                    "id": 834759,
+                    "name": "Claudio Spinelli",
+                    "rank": 1,
+                    "teamId": 10276,
+                    "teamName": "Vasco da Gama",
+                    "value": 5,
+                    "stat": {
+                        "name": "total_scoring_att",
+                        "value": 5,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#1a1a1a",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 951629,
+                    "name": "Nathan Fogaça",
+                    "rank": 2,
+                    "teamId": 163782,
+                    "teamName": "Mirassol",
+                    "value": 4.4,
+                    "stat": {
+                        "name": "total_scoring_att",
+                        "value": 4.4,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#FCDB0C",
+                        "lightMode": "#d99f00",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 1338045,
+                    "name": "Mateo Sanabria",
+                    "rank": 3,
+                    "teamId": 7877,
+                    "teamName": "Bahia",
+                    "value": 4,
+                    "stat": {
+                        "name": "total_scoring_att",
+                        "value": 4,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#1D669E",
+                        "lightMode": "#044879",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 16,
+            "name": "total_scoring_att",
+            "localizedTitleId": "shots_per_90",
+            "category": "Attacking"
+        },
+        {
+            "header": "Accurate passes per 90",
+            "participant": {
+                "id": 282775,
+                "name": "Jorginho",
+                "rank": 1,
+                "teamId": 9770,
+                "teamName": "Flamengo",
+                "value": 71.7,
+                "stat": {
+                    "name": "accurate_pass",
+                    "value": 71.7,
+                    "format": "fraction",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/accurate_pass.json",
+            "topThree": [
+                {
+                    "id": 282775,
+                    "name": "Jorginho",
+                    "rank": 1,
+                    "teamId": 9770,
+                    "teamName": "Flamengo",
+                    "value": 71.7,
+                    "stat": {
+                        "name": "accurate_pass",
+                        "value": 71.7,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#C80010",
+                        "lightMode": "#C80010",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 127400,
+                    "name": "Ganso",
+                    "rank": 2,
+                    "teamId": 9863,
+                    "teamName": "Fluminense",
+                    "value": 69.6,
+                    "stat": {
+                        "name": "accurate_pass",
+                        "value": 69.6,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#9c0022",
+                        "lightMode": "#900020",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 523801,
+                    "name": "Léo Pereira",
+                    "rank": 3,
+                    "teamId": 9770,
+                    "teamName": "Flamengo",
+                    "value": 68,
+                    "stat": {
+                        "name": "accurate_pass",
+                        "value": 68,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#C80010",
+                        "lightMode": "#C80010",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 17,
+            "name": "accurate_pass",
+            "localizedTitleId": "accurate_pass_per_90",
+            "category": "Attacking"
+        },
+        {
+            "header": "Big chances created",
+            "participant": {
+                "id": 163824,
+                "name": "Josué",
+                "rank": 1,
+                "teamId": 9767,
+                "teamName": "Coritiba",
+                "value": 9,
+                "stat": {
+                    "name": "big_chance_created",
+                    "value": 9,
+                    "format": "number",
+                    "fractions": 0
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/big_chance_created.json",
+            "topThree": [
+                {
+                    "id": 163824,
+                    "name": "Josué",
+                    "rank": 1,
+                    "teamId": 9767,
+                    "teamName": "Coritiba",
+                    "value": 9,
+                    "stat": {
+                        "name": "big_chance_created",
+                        "value": 9,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#00736C",
+                        "lightMode": "#00736C",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 793876,
+                    "name": "Renan Lodi",
+                    "rank": 2,
+                    "teamId": 10272,
+                    "teamName": "Atletico MG",
+                    "value": 8,
+                    "stat": {
+                        "name": "big_chance_created",
+                        "value": 8,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#f8f8f8",
+                        "lightMode": "#101010",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 521338,
+                    "name": "Lucho Acosta",
+                    "rank": 3,
+                    "teamId": 9863,
+                    "teamName": "Fluminense",
+                    "value": 7,
+                    "stat": {
+                        "name": "big_chance_created",
+                        "value": 7,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#9c0022",
+                        "lightMode": "#900020",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 18,
+            "name": "big_chance_created",
+            "localizedTitleId": "big_chance_created_team_title",
+            "category": "Attacking"
+        },
+        {
+            "header": "Chances created",
+            "participant": {
+                "id": 522651,
+                "name": "Matheus Pereira",
+                "rank": 1,
+                "teamId": 9781,
+                "teamName": "Cruzeiro",
+                "value": 52,
+                "stat": {
+                    "name": "total_att_assist",
+                    "value": 52,
+                    "format": "number",
+                    "fractions": 0
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/total_att_assist.json",
+            "topThree": [
+                {
+                    "id": 522651,
+                    "name": "Matheus Pereira",
+                    "rank": 1,
+                    "teamId": 9781,
+                    "teamName": "Cruzeiro",
+                    "value": 52,
+                    "stat": {
+                        "name": "total_att_assist",
+                        "value": 52,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#3f54a5",
+                        "lightMode": "#294492",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 1093746,
+                    "name": "Rodrigo Garro",
+                    "rank": 2,
+                    "teamId": 9808,
+                    "teamName": "Corinthians",
+                    "value": 37,
+                    "stat": {
+                        "name": "total_att_assist",
+                        "value": 37,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#292929",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 172185,
+                    "name": "Alan Patrick",
+                    "rank": 3,
+                    "teamId": 8702,
+                    "teamName": "Internacional",
+                    "value": 35,
+                    "stat": {
+                        "name": "total_att_assist",
+                        "value": 35,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#C00038",
+                        "lightMode": "#C00038",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 19,
+            "name": "total_att_assist",
+            "localizedTitleId": "chances_created",
+            "category": "Attacking"
+        },
+        {
+            "header": "Accurate long balls per 90",
+            "participant": {
+                "id": 975901,
+                "name": "Juan Pablo Freytes",
+                "rank": 1,
+                "teamId": 9863,
+                "teamName": "Fluminense",
+                "value": 5.6,
+                "stat": {
+                    "name": "accurate_long_balls",
+                    "value": 5.6,
+                    "format": "fraction",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/accurate_long_balls.json",
+            "topThree": [
+                {
+                    "id": 975901,
+                    "name": "Juan Pablo Freytes",
+                    "rank": 1,
+                    "teamId": 9863,
+                    "teamName": "Fluminense",
+                    "value": 5.6,
+                    "stat": {
+                        "name": "accurate_long_balls",
+                        "value": 5.6,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#9c0022",
+                        "lightMode": "#900020",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 535930,
+                    "name": "Neto Moura",
+                    "rank": 2,
+                    "teamId": 163782,
+                    "teamName": "Mirassol",
+                    "value": 5.1,
+                    "stat": {
+                        "name": "accurate_long_balls",
+                        "value": 5.1,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#FCDB0C",
+                        "lightMode": "#d99f00",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 637670,
+                    "name": "Matheus Pereira",
+                    "rank": 3,
+                    "teamId": 9808,
+                    "teamName": "Corinthians",
+                    "value": 5,
+                    "stat": {
+                        "name": "accurate_long_balls",
+                        "value": 5,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#292929",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 20,
+            "name": "accurate_long_balls",
+            "localizedTitleId": "accurate_long_balls_title",
+            "category": "Attacking"
+        },
+        {
+            "header": "Expected assist (xA)",
+            "participant": {
+                "id": 1353421,
+                "name": "Andrés Gómez",
+                "rank": 1,
+                "teamId": 10276,
+                "teamName": "Vasco da Gama",
+                "value": 3.7,
+                "stat": {
+                    "name": "expected_assists",
+                    "value": 3.7,
+                    "format": "fraction",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/expected_assists.json",
+            "topThree": [
+                {
+                    "id": 1353421,
+                    "name": "Andrés Gómez",
+                    "rank": 1,
+                    "teamId": 10276,
+                    "teamName": "Vasco da Gama",
+                    "value": 3.7,
+                    "stat": {
+                        "name": "expected_assists",
+                        "value": 3.7,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#1a1a1a",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 522651,
+                    "name": "Matheus Pereira",
+                    "rank": 2,
+                    "teamId": 9781,
+                    "teamName": "Cruzeiro",
+                    "value": 3.5,
+                    "stat": {
+                        "name": "expected_assists",
+                        "value": 3.5,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#3f54a5",
+                        "lightMode": "#294492",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 1082941,
+                    "name": "Samuel Lino",
+                    "rank": 3,
+                    "teamId": 9770,
+                    "teamName": "Flamengo",
+                    "value": 3.3,
+                    "stat": {
+                        "name": "expected_assists",
+                        "value": 3.3,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#C80010",
+                        "lightMode": "#C80010",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 21,
+            "name": "expected_assists",
+            "localizedTitleId": "expected_assists",
+            "category": "Attacking"
+        },
+        {
+            "header": "Expected assist (xA) per 90",
+            "participant": {
+                "id": 1073365,
+                "name": "Benjamín Rollheiser",
+                "rank": 1,
+                "teamId": 8514,
+                "teamName": "Santos FC",
+                "value": 0.37,
+                "stat": {
+                    "name": "expected_assists_per_90",
+                    "value": 0.37,
+                    "format": "fraction",
+                    "fractions": 2
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/expected_assists_per_90.json",
+            "topThree": [
+                {
+                    "id": 1073365,
+                    "name": "Benjamín Rollheiser",
+                    "rank": 1,
+                    "teamId": 8514,
+                    "teamName": "Santos FC",
+                    "value": 0.37,
+                    "stat": {
+                        "name": "expected_assists_per_90",
+                        "value": 0.37,
+                        "format": "fraction",
+                        "fractions": 2
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#1b1b1b",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 521338,
+                    "name": "Lucho Acosta",
+                    "rank": 2,
+                    "teamId": 9863,
+                    "teamName": "Fluminense",
+                    "value": 0.32,
+                    "stat": {
+                        "name": "expected_assists_per_90",
+                        "value": 0.32,
+                        "format": "fraction",
+                        "fractions": 2
+                    },
+                    "teamColors": {
+                        "darkMode": "#9c0022",
+                        "lightMode": "#900020",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 1118194,
+                    "name": "Rodrigo Nestor",
+                    "rank": 3,
+                    "teamId": 7877,
+                    "teamName": "Bahia",
+                    "value": 0.3,
+                    "stat": {
+                        "name": "expected_assists_per_90",
+                        "value": 0.3,
+                        "format": "fraction",
+                        "fractions": 2
+                    },
+                    "teamColors": {
+                        "darkMode": "#1D669E",
+                        "lightMode": "#044879",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 22,
+            "name": "expected_assists_per_90",
+            "localizedTitleId": "expected_assists_per_90",
+            "category": "Attacking"
+        },
+        {
+            "header": "xG + xA per 90",
+            "participant": {
+                "id": 951629,
+                "name": "Nathan Fogaça",
+                "rank": 1,
+                "teamId": 163782,
+                "teamName": "Mirassol",
+                "value": 0.98,
+                "stat": {
+                    "name": "_expected_goals_and_expected_assists_per_90",
+                    "value": 0.98,
+                    "format": "fraction",
+                    "fractions": 2
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/_expected_goals_and_expected_assists_per_90.json",
+            "topThree": [
+                {
+                    "id": 951629,
+                    "name": "Nathan Fogaça",
+                    "rank": 1,
+                    "teamId": 163782,
+                    "teamName": "Mirassol",
+                    "value": 0.98,
+                    "stat": {
+                        "name": "_expected_goals_and_expected_assists_per_90",
+                        "value": 0.98,
+                        "format": "fraction",
+                        "fractions": 2
+                    },
+                    "teamColors": {
+                        "darkMode": "#FCDB0C",
+                        "lightMode": "#d99f00",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 1073365,
+                    "name": "Benjamín Rollheiser",
+                    "rank": 2,
+                    "teamId": 8514,
+                    "teamName": "Santos FC",
+                    "value": 0.84,
+                    "stat": {
+                        "name": "_expected_goals_and_expected_assists_per_90",
+                        "value": 0.84,
+                        "format": "fraction",
+                        "fractions": 2
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#1b1b1b",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 438647,
+                    "name": "Giorgian de Arrascaeta",
+                    "rank": 3,
+                    "teamId": 9770,
+                    "teamName": "Flamengo",
+                    "value": 0.81,
+                    "stat": {
+                        "name": "_expected_goals_and_expected_assists_per_90",
+                        "value": 0.81,
+                        "format": "fraction",
+                        "fractions": 2
+                    },
+                    "teamColors": {
+                        "darkMode": "#C80010",
+                        "lightMode": "#C80010",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 23,
+            "name": "_expected_goals_and_expected_assists_per_90",
+            "localizedTitleId": "xg_and_xa_per_90",
+            "category": "Attacking"
+        },
+        {
+            "header": "Successful dribbles per 90",
+            "participant": {
+                "id": 1407217,
+                "name": "Henry Mosquera",
+                "rank": 1,
+                "teamId": 109705,
+                "teamName": "Red Bull Bragantino",
+                "value": 5,
+                "stat": {
+                    "name": "won_contest",
+                    "value": 5,
+                    "format": "fraction",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/won_contest.json",
+            "topThree": [
+                {
+                    "id": 1407217,
+                    "name": "Henry Mosquera",
+                    "rank": 1,
+                    "teamId": 109705,
+                    "teamName": "Red Bull Bragantino",
+                    "value": 5,
+                    "stat": {
+                        "name": "won_contest",
+                        "value": 5,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#D2003C",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 1098104,
+                    "name": "Ferreira",
+                    "rank": 2,
+                    "teamId": 10277,
+                    "teamName": "Sao Paulo",
+                    "value": 3.5,
+                    "stat": {
+                        "name": "won_contest",
+                        "value": 3.5,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#A01215",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 1903980,
+                    "name": "Bruninho",
+                    "rank": 3,
+                    "teamId": 10273,
+                    "teamName": "Athletico Paranaense",
+                    "value": 3.2,
+                    "stat": {
+                        "name": "won_contest",
+                        "value": 3.2,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#C8102E",
+                        "lightMode": "#982020",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 24,
+            "name": "won_contest",
+            "localizedTitleId": "won_contest_per_90",
+            "category": "Attacking"
+        },
+        {
+            "header": "Big chances missed",
+            "participant": {
+                "id": 941671,
+                "name": "Kevin Viveros",
+                "rank": 1,
+                "teamId": 10273,
+                "teamName": "Athletico Paranaense",
+                "value": 14,
+                "stat": {
+                    "name": "big_chance_missed",
+                    "value": 14,
+                    "format": "number",
+                    "fractions": 0
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/big_chance_missed.json",
+            "topThree": [
+                {
+                    "id": 941671,
+                    "name": "Kevin Viveros",
+                    "rank": 1,
+                    "teamId": 10273,
+                    "teamName": "Athletico Paranaense",
+                    "value": 14,
+                    "stat": {
+                        "name": "big_chance_missed",
+                        "value": 14,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#C8102E",
+                        "lightMode": "#982020",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 1680191,
+                    "name": "Néiser Villarreal",
+                    "rank": 2,
+                    "teamId": 9781,
+                    "teamName": "Cruzeiro",
+                    "value": 12,
+                    "stat": {
+                        "name": "big_chance_missed",
+                        "value": 12,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#3f54a5",
+                        "lightMode": "#294492",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 935036,
+                    "name": "Alerrandro",
+                    "rank": 3,
+                    "teamId": 8702,
+                    "teamName": "Internacional",
+                    "value": 8,
+                    "stat": {
+                        "name": "big_chance_missed",
+                        "value": 8,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#C00038",
+                        "lightMode": "#C00038",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 25,
+            "name": "big_chance_missed",
+            "localizedTitleId": "big_chance_missed_title",
+            "category": "Attacking"
+        },
+        {
+            "header": "Penalties won",
+            "participant": {
+                "id": 941671,
+                "name": "Kevin Viveros",
+                "rank": 1,
+                "teamId": 10273,
+                "teamName": "Athletico Paranaense",
+                "value": 4,
+                "stat": {
+                    "name": "penalty_won",
+                    "value": 4,
+                    "format": "number",
+                    "fractions": 0
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/penalty_won.json",
+            "topThree": [
+                {
+                    "id": 941671,
+                    "name": "Kevin Viveros",
+                    "rank": 1,
+                    "teamId": 10273,
+                    "teamName": "Athletico Paranaense",
+                    "value": 4,
+                    "stat": {
+                        "name": "penalty_won",
+                        "value": 4,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#C8102E",
+                        "lightMode": "#982020",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 522651,
+                    "name": "Matheus Pereira",
+                    "rank": 2,
+                    "teamId": 9781,
+                    "teamName": "Cruzeiro",
+                    "value": 2,
+                    "stat": {
+                        "name": "penalty_won",
+                        "value": 2,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#3f54a5",
+                        "lightMode": "#294492",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 937552,
+                    "name": "Ademir",
+                    "rank": 3,
+                    "teamId": 7877,
+                    "teamName": "Bahia",
+                    "value": 2,
+                    "stat": {
+                        "name": "penalty_won",
+                        "value": 2,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#1D669E",
+                        "lightMode": "#044879",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 26,
+            "name": "penalty_won",
+            "localizedTitleId": "penalty_won_title",
+            "category": "Attacking"
+        },
+        {
+            "header": "Defensive actions per 90",
+            "participant": {
+                "id": 592922,
+                "name": "Thiago Maia",
+                "rank": 1,
+                "teamId": 8702,
+                "teamName": "Internacional",
+                "value": 13.1,
+                "stat": {
+                    "name": "defensive_contributions",
+                    "value": 13.1,
+                    "format": "fraction",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/defensive_contributions.json",
+            "topThree": [
+                {
+                    "id": 592922,
+                    "name": "Thiago Maia",
+                    "rank": 1,
+                    "teamId": 8702,
+                    "teamName": "Internacional",
+                    "value": 13.1,
+                    "stat": {
+                        "name": "defensive_contributions",
+                        "value": 13.1,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#C00038",
+                        "lightMode": "#C00038",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 847910,
+                    "name": "Nahuel Ferraresi",
+                    "rank": 2,
+                    "teamId": 8517,
+                    "teamName": "Botafogo RJ",
+                    "value": 11.9,
+                    "stat": {
+                        "name": "defensive_contributions",
+                        "value": 11.9,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#181818",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 858829,
+                    "name": "Jacy",
+                    "rank": 3,
+                    "teamId": 9767,
+                    "teamName": "Coritiba",
+                    "value": 11.6,
+                    "stat": {
+                        "name": "defensive_contributions",
+                        "value": 11.6,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#00736C",
+                        "lightMode": "#00736C",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 27,
+            "name": "defensive_contributions",
+            "localizedTitleId": "defensive_actions_per_90",
+            "category": "Defending"
+        },
+        {
+            "header": "Tackles per 90",
+            "participant": {
+                "id": 902826,
+                "name": "Michel Araújo",
+                "rank": 1,
+                "teamId": 7877,
+                "teamName": "Bahia",
+                "value": 5,
+                "stat": {
+                    "name": "total_tackle",
+                    "value": 5,
+                    "format": "fraction",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/total_tackle.json",
+            "topThree": [
+                {
+                    "id": 902826,
+                    "name": "Michel Araújo",
+                    "rank": 1,
+                    "teamId": 7877,
+                    "teamName": "Bahia",
+                    "value": 5,
+                    "stat": {
+                        "name": "total_tackle",
+                        "value": 5,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#1D669E",
+                        "lightMode": "#044879",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 230190,
+                    "name": "Felipe Anderson",
+                    "rank": 2,
+                    "teamId": 10283,
+                    "teamName": "Palmeiras",
+                    "value": 4.2,
+                    "stat": {
+                        "name": "total_tackle",
+                        "value": 4.2,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#006838",
+                        "lightMode": "#006838",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 1476545,
+                    "name": "Cuiabano",
+                    "rank": 3,
+                    "teamId": 10276,
+                    "teamName": "Vasco da Gama",
+                    "value": 4.1,
+                    "stat": {
+                        "name": "total_tackle",
+                        "value": 4.1,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#1a1a1a",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 28,
+            "name": "total_tackle",
+            "localizedTitleId": "tackle_per_90",
+            "category": "Defending"
+        },
+        {
+            "header": "Interceptions per 90",
+            "participant": {
+                "id": 592922,
+                "name": "Thiago Maia",
+                "rank": 1,
+                "teamId": 8702,
+                "teamName": "Internacional",
+                "value": 3.3,
+                "stat": {
+                    "name": "interception",
+                    "value": 3.3,
+                    "format": "fraction",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/interception.json",
+            "topThree": [
+                {
+                    "id": 592922,
+                    "name": "Thiago Maia",
+                    "rank": 1,
+                    "teamId": 8702,
+                    "teamName": "Internacional",
+                    "value": 3.3,
+                    "stat": {
+                        "name": "interception",
+                        "value": 3.3,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#C00038",
+                        "lightMode": "#C00038",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 1388142,
+                    "name": "Wallisson",
+                    "rank": 2,
+                    "teamId": 9767,
+                    "teamName": "Coritiba",
+                    "value": 3.1,
+                    "stat": {
+                        "name": "interception",
+                        "value": 3.1,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#00736C",
+                        "lightMode": "#00736C",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 1097836,
+                    "name": "Leonel Picco",
+                    "rank": 3,
+                    "teamId": 1626,
+                    "teamName": "Remo",
+                    "value": 2.9,
+                    "stat": {
+                        "name": "interception",
+                        "value": 2.9,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#1C1F2F",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 29,
+            "name": "interception",
+            "localizedTitleId": "interception_title",
+            "category": "Defending"
+        },
+        {
+            "header": "Clearances per 90",
+            "participant": {
+                "id": 834641,
+                "name": "Duplexe Tchamba",
+                "rank": 1,
+                "teamId": 1626,
+                "teamName": "Remo",
+                "value": 8.2,
+                "stat": {
+                    "name": "effective_clearance",
+                    "value": 8.2,
+                    "format": "fraction",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/effective_clearance.json",
+            "topThree": [
+                {
+                    "id": 834641,
+                    "name": "Duplexe Tchamba",
+                    "rank": 1,
+                    "teamId": 1626,
+                    "teamName": "Remo",
+                    "value": 8.2,
+                    "stat": {
+                        "name": "effective_clearance",
+                        "value": 8.2,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#1C1F2F",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 858829,
+                    "name": "Jacy",
+                    "rank": 2,
+                    "teamId": 9767,
+                    "teamName": "Coritiba",
+                    "value": 7.4,
+                    "stat": {
+                        "name": "effective_clearance",
+                        "value": 7.4,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#00736C",
+                        "lightMode": "#00736C",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 847910,
+                    "name": "Nahuel Ferraresi",
+                    "rank": 3,
+                    "teamId": 8517,
+                    "teamName": "Botafogo RJ",
+                    "value": 7.4,
+                    "stat": {
+                        "name": "effective_clearance",
+                        "value": 7.4,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#181818",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 30,
+            "name": "effective_clearance",
+            "localizedTitleId": "effective_clearance_per_90",
+            "category": "Defending"
+        },
+        {
+            "header": "Blocks per 90",
+            "participant": {
+                "id": 150041,
+                "name": "Maicon",
+                "rank": 1,
+                "teamId": 9767,
+                "teamName": "Coritiba",
+                "value": 1.6,
+                "stat": {
+                    "name": "outfielder_block",
+                    "value": 1.6,
+                    "format": "fraction",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/outfielder_block.json",
+            "topThree": [
+                {
+                    "id": 150041,
+                    "name": "Maicon",
+                    "rank": 1,
+                    "teamId": 9767,
+                    "teamName": "Coritiba",
+                    "value": 1.6,
+                    "stat": {
+                        "name": "outfielder_block",
+                        "value": 1.6,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#00736C",
+                        "lightMode": "#00736C",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 816015,
+                    "name": "João Victor",
+                    "rank": 2,
+                    "teamId": 163782,
+                    "teamName": "Mirassol",
+                    "value": 1.5,
+                    "stat": {
+                        "name": "outfielder_block",
+                        "value": 1.5,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#FCDB0C",
+                        "lightMode": "#d99f00",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 1257285,
+                    "name": "Tiago Cóser",
+                    "rank": 3,
+                    "teamId": 9767,
+                    "teamName": "Coritiba",
+                    "value": 1.5,
+                    "stat": {
+                        "name": "outfielder_block",
+                        "value": 1.5,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#00736C",
+                        "lightMode": "#00736C",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 31,
+            "name": "outfielder_block",
+            "localizedTitleId": "outfielder_block_title",
+            "category": "Defending"
+        },
+        {
+            "header": "Recoveries per 90",
+            "participant": {
+                "id": 268171,
+                "name": "Everson",
+                "rank": 1,
+                "teamId": 10272,
+                "teamName": "Atletico MG",
+                "value": 8.6,
+                "stat": {
+                    "name": "ball_recovery",
+                    "value": 8.6,
+                    "format": "fraction",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/ball_recovery.json",
+            "topThree": [
+                {
+                    "id": 268171,
+                    "name": "Everson",
+                    "rank": 1,
+                    "teamId": 10272,
+                    "teamName": "Atletico MG",
+                    "value": 8.6,
+                    "stat": {
+                        "name": "ball_recovery",
+                        "value": 8.6,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#f8f8f8",
+                        "lightMode": "#101010",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 409017,
+                    "name": "Tiago Volpi",
+                    "rank": 2,
+                    "teamId": 109705,
+                    "teamName": "Red Bull Bragantino",
+                    "value": 8.5,
+                    "stat": {
+                        "name": "ball_recovery",
+                        "value": 8.5,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#D2003C",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 936701,
+                    "name": "Marcelo Rangel",
+                    "rank": 3,
+                    "teamId": 1626,
+                    "teamName": "Remo",
+                    "value": 8.1,
+                    "stat": {
+                        "name": "ball_recovery",
+                        "value": 8.1,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#1C1F2F",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 32,
+            "name": "ball_recovery",
+            "localizedTitleId": "recoveries_per_90",
+            "category": "Defending"
+        },
+        {
+            "header": "Penalties conceded",
+            "participant": {
+                "id": 1130833,
+                "name": "Matheus Bidu",
+                "rank": 1,
+                "teamId": 9808,
+                "teamName": "Corinthians",
+                "value": 2,
+                "stat": {
+                    "name": "penalty_conceded",
+                    "value": 2,
+                    "format": "number",
+                    "fractions": 0
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/penalty_conceded.json",
+            "topThree": [
+                {
+                    "id": 1130833,
+                    "name": "Matheus Bidu",
+                    "rank": 1,
+                    "teamId": 9808,
+                    "teamName": "Corinthians",
+                    "value": 2,
+                    "stat": {
+                        "name": "penalty_conceded",
+                        "value": 2,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#292929",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 849501,
+                    "name": "Igor Cariús",
+                    "rank": 2,
+                    "teamId": 163782,
+                    "teamName": "Mirassol",
+                    "value": 1,
+                    "stat": {
+                        "name": "penalty_conceded",
+                        "value": 1,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#FCDB0C",
+                        "lightMode": "#d99f00",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 1754229,
+                    "name": "Bernardo Zortea",
+                    "rank": 3,
+                    "teamId": 9769,
+                    "teamName": "Gremio",
+                    "value": 1,
+                    "stat": {
+                        "name": "penalty_conceded",
+                        "value": 1,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#2ebaf2",
+                        "lightMode": "#0783BD",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 33,
+            "name": "penalty_conceded",
+            "localizedTitleId": "penalty_conceded_title",
+            "category": "Defending"
+        },
+        {
+            "header": "Clean sheets",
+            "participant": {
+                "id": 616528,
+                "name": "Agustín Rossi",
+                "rank": 1,
+                "teamId": 9770,
+                "teamName": "Flamengo",
+                "value": 7,
+                "stat": {
+                    "name": "clean_sheet",
+                    "value": 7,
+                    "format": "number",
+                    "fractions": 0
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/clean_sheet.json",
+            "topThree": [
+                {
+                    "id": 616528,
+                    "name": "Agustín Rossi",
+                    "rank": 1,
+                    "teamId": 9770,
+                    "teamName": "Flamengo",
+                    "value": 7,
+                    "stat": {
+                        "name": "clean_sheet",
+                        "value": 7,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#C80010",
+                        "lightMode": "#C80010",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 1043826,
+                    "name": "Carlos Miguel",
+                    "rank": 2,
+                    "teamId": 10283,
+                    "teamName": "Palmeiras",
+                    "value": 6,
+                    "stat": {
+                        "name": "clean_sheet",
+                        "value": 6,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#006838",
+                        "lightMode": "#006838",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 960887,
+                    "name": "Hugo Souza",
+                    "rank": 3,
+                    "teamId": 9808,
+                    "teamName": "Corinthians",
+                    "value": 6,
+                    "stat": {
+                        "name": "clean_sheet",
+                        "value": 6,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#292929",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 35,
+            "name": "clean_sheet",
+            "localizedTitleId": "clean_sheet_title",
+            "category": "Goalkeeping"
+        },
+        {
+            "header": "Save percentage",
+            "participant": {
+                "id": 1043826,
+                "name": "Carlos Miguel",
+                "rank": 1,
+                "teamId": 10283,
+                "teamName": "Palmeiras",
+                "value": 79.7,
+                "stat": {
+                    "name": "_save_percentage",
+                    "value": 79.7,
+                    "format": "percent",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/_save_percentage.json",
+            "topThree": [
+                {
+                    "id": 1043826,
+                    "name": "Carlos Miguel",
+                    "rank": 1,
+                    "teamId": 10283,
+                    "teamName": "Palmeiras",
+                    "value": 79.7,
+                    "stat": {
+                        "name": "_save_percentage",
+                        "value": 79.7,
+                        "format": "percent",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#006838",
+                        "lightMode": "#006838",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 616528,
+                    "name": "Agustín Rossi",
+                    "rank": 2,
+                    "teamId": 9770,
+                    "teamName": "Flamengo",
+                    "value": 75.8,
+                    "stat": {
+                        "name": "_save_percentage",
+                        "value": 75.8,
+                        "format": "percent",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#C80010",
+                        "lightMode": "#C80010",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 124130,
+                    "name": "Léo Vieira",
+                    "rank": 3,
+                    "teamId": 7877,
+                    "teamName": "Bahia",
+                    "value": 74.7,
+                    "stat": {
+                        "name": "_save_percentage",
+                        "value": 74.7,
+                        "format": "percent",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#1D669E",
+                        "lightMode": "#044879",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 36,
+            "name": "_save_percentage",
+            "localizedTitleId": "save_percentage",
+            "category": "Goalkeeping"
+        },
+        {
+            "header": "Saves per 90",
+            "participant": {
+                "id": 124130,
+                "name": "Léo Vieira",
+                "rank": 1,
+                "teamId": 7877,
+                "teamName": "Bahia",
+                "value": 4.4,
+                "stat": {
+                    "name": "saves",
+                    "value": 4.4,
+                    "format": "fraction",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/saves.json",
+            "topThree": [
+                {
+                    "id": 124130,
+                    "name": "Léo Vieira",
+                    "rank": 1,
+                    "teamId": 7877,
+                    "teamName": "Bahia",
+                    "value": 4.4,
+                    "stat": {
+                        "name": "saves",
+                        "value": 4.4,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#1D669E",
+                        "lightMode": "#044879",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 936701,
+                    "name": "Marcelo Rangel",
+                    "rank": 2,
+                    "teamId": 1626,
+                    "teamName": "Remo",
+                    "value": 3.8,
+                    "stat": {
+                        "name": "saves",
+                        "value": 3.8,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#1C1F2F",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 30441,
+                    "name": "Fábio",
+                    "rank": 3,
+                    "teamId": 9863,
+                    "teamName": "Fluminense",
+                    "value": 3.5,
+                    "stat": {
+                        "name": "saves",
+                        "value": 3.5,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#9c0022",
+                        "lightMode": "#900020",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 37,
+            "name": "saves",
+            "localizedTitleId": "saves_per_90",
+            "category": "Goalkeeping"
+        },
+        {
+            "header": "Goals prevented",
+            "participant": {
+                "id": 124130,
+                "name": "Léo Vieira",
+                "rank": 1,
+                "teamId": 7877,
+                "teamName": "Bahia",
+                "value": 3.7,
+                "stat": {
+                    "name": "_goals_prevented",
+                    "value": 3.7,
+                    "format": "fraction",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/_goals_prevented.json",
+            "topThree": [
+                {
+                    "id": 124130,
+                    "name": "Léo Vieira",
+                    "rank": 1,
+                    "teamId": 7877,
+                    "teamName": "Bahia",
+                    "value": 3.7,
+                    "stat": {
+                        "name": "_goals_prevented",
+                        "value": 3.7,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#1D669E",
+                        "lightMode": "#044879",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 1281584,
+                    "name": "Lucas Arcanjo",
+                    "rank": 2,
+                    "teamId": 7733,
+                    "teamName": "Vitoria",
+                    "value": 2.9,
+                    "stat": {
+                        "name": "_goals_prevented",
+                        "value": 2.9,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#FF1000",
+                        "lightMode": "#B81808",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 267826,
+                    "name": "Weverton",
+                    "rank": 3,
+                    "teamId": 9769,
+                    "teamName": "Gremio",
+                    "value": 2.5,
+                    "stat": {
+                        "name": "_goals_prevented",
+                        "value": 2.5,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#2ebaf2",
+                        "lightMode": "#0783BD",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 38,
+            "name": "_goals_prevented",
+            "localizedTitleId": "goals_prevented",
+            "category": "Goalkeeping"
+        },
+        {
+            "header": "Goals conceded per 90",
+            "participant": {
+                "id": 936701,
+                "name": "Marcelo Rangel",
+                "rank": 1,
+                "teamId": 1626,
+                "teamName": "Remo",
+                "value": 1.7,
+                "stat": {
+                    "name": "goals_conceded",
+                    "value": 1.7,
+                    "format": "fraction",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/goals_conceded.json",
+            "topThree": [
+                {
+                    "id": 936701,
+                    "name": "Marcelo Rangel",
+                    "rank": 1,
+                    "teamId": 1626,
+                    "teamName": "Remo",
+                    "value": 1.7,
+                    "stat": {
+                        "name": "goals_conceded",
+                        "value": 1.7,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#1C1F2F",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 982426,
+                    "name": "Gabriel Brazão",
+                    "rank": 2,
+                    "teamId": 8514,
+                    "teamName": "Santos FC",
+                    "value": 1.7,
+                    "stat": {
+                        "name": "goals_conceded",
+                        "value": 1.7,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#1b1b1b",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 577950,
+                    "name": "Léo Jardim",
+                    "rank": 3,
+                    "teamId": 10276,
+                    "teamName": "Vasco da Gama",
+                    "value": 1.6,
+                    "stat": {
+                        "name": "goals_conceded",
+                        "value": 1.6,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#1a1a1a",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 39,
+            "name": "goals_conceded",
+            "localizedTitleId": "goals_conceded_per_90",
+            "category": "Goalkeeping"
+        },
+        {
+            "header": "Fouls committed per 90",
+            "participant": {
+                "id": 1227357,
+                "name": "Diego Hernández",
+                "rank": 1,
+                "teamId": 1626,
+                "teamName": "Remo",
+                "value": 4,
+                "stat": {
+                    "name": "fouls",
+                    "value": 4,
+                    "format": "fraction",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/fouls.json",
+            "topThree": [
+                {
+                    "id": 1227357,
+                    "name": "Diego Hernández",
+                    "rank": 1,
+                    "teamId": 1626,
+                    "teamName": "Remo",
+                    "value": 4,
+                    "stat": {
+                        "name": "fouls",
+                        "value": 4,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#1C1F2F",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 1375764,
+                    "name": "Ignacio Sosa",
+                    "rank": 2,
+                    "teamId": 109705,
+                    "teamName": "Red Bull Bragantino",
+                    "value": 3.6,
+                    "stat": {
+                        "name": "fouls",
+                        "value": 3.6,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#D2003C",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 1336919,
+                    "name": "Rodrigo Castillo",
+                    "rank": 3,
+                    "teamId": 9863,
+                    "teamName": "Fluminense",
+                    "value": 3.6,
+                    "stat": {
+                        "name": "fouls",
+                        "value": 3.6,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#9c0022",
+                        "lightMode": "#900020",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 40,
+            "name": "fouls",
+            "localizedTitleId": "fouls_committed_per_90",
+            "category": "Discipline"
+        },
+        {
+            "header": "Yellow cards",
+            "participant": {
+                "id": 844510,
+                "name": "Juninho Capixaba",
+                "rank": 1,
+                "teamId": 109705,
+                "teamName": "Red Bull Bragantino",
+                "value": 9,
+                "stat": {
+                    "name": "yellow_card",
+                    "value": 9,
+                    "format": "number",
+                    "fractions": 0
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/yellow_card.json",
+            "topThree": [
+                {
+                    "id": 844510,
+                    "name": "Juninho Capixaba",
+                    "rank": 1,
+                    "teamId": 109705,
+                    "teamName": "Red Bull Bragantino",
+                    "value": 9,
+                    "stat": {
+                        "name": "yellow_card",
+                        "value": 9,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#D2003C",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 522651,
+                    "name": "Matheus Pereira",
+                    "rank": 2,
+                    "teamId": 9781,
+                    "teamName": "Cruzeiro",
+                    "value": 8,
+                    "stat": {
+                        "name": "yellow_card",
+                        "value": 8,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#3f54a5",
+                        "lightMode": "#294492",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 808159,
+                    "name": "Enzo Díaz",
+                    "rank": 3,
+                    "teamId": 10277,
+                    "teamName": "Sao Paulo",
+                    "value": 7,
+                    "stat": {
+                        "name": "yellow_card",
+                        "value": 7,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#A01215",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 41,
+            "name": "yellow_card",
+            "localizedTitleId": "yellow_cards",
+            "category": "Discipline"
+        },
+        {
+            "header": "Red cards",
+            "participant": {
+                "id": 1804815,
+                "name": "André",
+                "rank": 1,
+                "teamId": 9808,
+                "teamName": "Corinthians",
+                "value": 2,
+                "stat": {
+                    "name": "red_card",
+                    "value": 2,
+                    "format": "number",
+                    "fractions": 0
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/red_card.json",
+            "topThree": [
+                {
+                    "id": 1804815,
+                    "name": "André",
+                    "rank": 1,
+                    "teamId": 9808,
+                    "teamName": "Corinthians",
+                    "value": 2,
+                    "stat": {
+                        "name": "red_card",
+                        "value": 2,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#292929",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 784834,
+                    "name": "Jorge Carrascal",
+                    "rank": 1,
+                    "teamId": 9770,
+                    "teamName": "Flamengo",
+                    "value": 2,
+                    "stat": {
+                        "name": "red_card",
+                        "value": 2,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#C80010",
+                        "lightMode": "#C80010",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 657969,
+                    "name": "Alexander Barboza",
+                    "rank": 3,
+                    "teamId": 8517,
+                    "teamName": "Botafogo RJ",
+                    "value": 1,
+                    "stat": {
+                        "name": "red_card",
+                        "value": 1,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#181818",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 42,
+            "name": "red_card",
+            "localizedTitleId": "red_cards",
+            "category": "Discipline"
+        }
+    ],
+    "teams": [
+        {
+            "header": "FotMob rating",
+            "participant": {
+                "id": 0,
+                "name": "Flamengo",
+                "rank": 1,
+                "teamId": 9770,
+                "value": 7.04,
+                "stat": {
+                    "name": "rating_team",
+                    "value": 7.04,
+                    "format": "fraction",
+                    "fractions": 2
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/rating_team.json",
+            "topThree": [
+                {
+                    "id": 9770,
+                    "name": "Flamengo",
+                    "rank": 1,
+                    "teamId": 9770,
+                    "value": 7.04,
+                    "stat": {
+                        "name": "rating_team",
+                        "value": 7.04,
+                        "format": "fraction",
+                        "fractions": 2
+                    },
+                    "teamColors": {
+                        "darkMode": "#C80010",
+                        "lightMode": "#C80010",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 10283,
+                    "name": "Palmeiras",
+                    "rank": 2,
+                    "teamId": 10283,
+                    "value": 7.03,
+                    "stat": {
+                        "name": "rating_team",
+                        "value": 7.03,
+                        "format": "fraction",
+                        "fractions": 2
+                    },
+                    "teamColors": {
+                        "darkMode": "#006838",
+                        "lightMode": "#006838",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 9863,
+                    "name": "Fluminense",
+                    "rank": 3,
+                    "teamId": 9863,
+                    "value": 6.95,
+                    "stat": {
+                        "name": "rating_team",
+                        "value": 6.95,
+                        "format": "fraction",
+                        "fractions": 2
+                    },
+                    "teamColors": {
+                        "darkMode": "#9c0022",
+                        "lightMode": "#900020",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 43,
+            "name": "rating_team",
+            "localizedTitleId": "rating_team_title",
+            "category": "Top Stat"
+        },
+        {
+            "header": "Goals per match",
+            "participant": {
+                "id": 0,
+                "name": "Botafogo RJ",
+                "rank": 1,
+                "teamId": 8517,
+                "value": 1.8,
+                "stat": {
+                    "name": "goals_team_match",
+                    "value": 1.8,
+                    "format": "fraction",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/goals_team_match.json",
+            "topThree": [
+                {
+                    "id": 8517,
+                    "name": "Botafogo RJ",
+                    "rank": 1,
+                    "teamId": 8517,
+                    "value": 1.8,
+                    "stat": {
+                        "name": "goals_team_match",
+                        "value": 1.8,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#181818",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 9770,
+                    "name": "Flamengo",
+                    "rank": 1,
+                    "teamId": 9770,
+                    "value": 1.8,
+                    "stat": {
+                        "name": "goals_team_match",
+                        "value": 1.8,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#C80010",
+                        "lightMode": "#C80010",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 10283,
+                    "name": "Palmeiras",
+                    "rank": 3,
+                    "teamId": 10283,
+                    "value": 1.7,
+                    "stat": {
+                        "name": "goals_team_match",
+                        "value": 1.7,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#006838",
+                        "lightMode": "#006838",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 44,
+            "name": "goals_team_match",
+            "localizedTitleId": "goals_team_match_title",
+            "category": "Top Stat"
+        },
+        {
+            "header": "Goals conceded per match",
+            "participant": {
+                "id": 0,
+                "name": "Palmeiras",
+                "rank": 1,
+                "teamId": 10283,
+                "value": 0.7,
+                "stat": {
+                    "name": "goals_conceded_team_match",
+                    "value": 0.7,
+                    "format": "fraction",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/goals_conceded_team_match.json",
+            "topThree": [
+                {
+                    "id": 10283,
+                    "name": "Palmeiras",
+                    "rank": 1,
+                    "teamId": 10283,
+                    "value": 0.7,
+                    "stat": {
+                        "name": "goals_conceded_team_match",
+                        "value": 0.7,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#006838",
+                        "lightMode": "#006838",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 9770,
+                    "name": "Flamengo",
+                    "rank": 2,
+                    "teamId": 9770,
+                    "value": 0.9,
+                    "stat": {
+                        "name": "goals_conceded_team_match",
+                        "value": 0.9,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#C80010",
+                        "lightMode": "#C80010",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 10273,
+                    "name": "Athletico Paranaense",
+                    "rank": 3,
+                    "teamId": 10273,
+                    "value": 1,
+                    "stat": {
+                        "name": "goals_conceded_team_match",
+                        "value": 1,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#C8102E",
+                        "lightMode": "#982020",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 45,
+            "name": "goals_conceded_team_match",
+            "localizedTitleId": "goals_conceded_team_match_title",
+            "category": "Top Stat"
+        },
+        {
+            "header": "Average possession",
+            "participant": {
+                "id": 0,
+                "name": "Fluminense",
+                "rank": 1,
+                "teamId": 9863,
+                "value": 59.1,
+                "stat": {
+                    "name": "possession_percentage_team",
+                    "value": 59.1,
+                    "format": "percent",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/possession_percentage_team.json",
+            "topThree": [
+                {
+                    "id": 9863,
+                    "name": "Fluminense",
+                    "rank": 1,
+                    "teamId": 9863,
+                    "value": 59.1,
+                    "stat": {
+                        "name": "possession_percentage_team",
+                        "value": 59.1,
+                        "format": "percent",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#9c0022",
+                        "lightMode": "#900020",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 9781,
+                    "name": "Cruzeiro",
+                    "rank": 2,
+                    "teamId": 9781,
+                    "value": 56.1,
+                    "stat": {
+                        "name": "possession_percentage_team",
+                        "value": 56.1,
+                        "format": "percent",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#3f54a5",
+                        "lightMode": "#294492",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 9770,
+                    "name": "Flamengo",
+                    "rank": 3,
+                    "teamId": 9770,
+                    "value": 54.7,
+                    "stat": {
+                        "name": "possession_percentage_team",
+                        "value": 54.7,
+                        "format": "percent",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#C80010",
+                        "lightMode": "#C80010",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 46,
+            "name": "possession_percentage_team",
+            "localizedTitleId": "possession_percentage_title",
+            "category": "Top Stat"
+        },
+        {
+            "header": "Clean sheets",
+            "participant": {
+                "id": 0,
+                "name": "Flamengo",
+                "rank": 1,
+                "teamId": 9770,
+                "value": 7,
+                "stat": {
+                    "name": "clean_sheet_team",
+                    "value": 7,
+                    "format": "number",
+                    "fractions": 0
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/clean_sheet_team.json",
+            "topThree": [
+                {
+                    "id": 9770,
+                    "name": "Flamengo",
+                    "rank": 1,
+                    "teamId": 9770,
+                    "value": 7,
+                    "stat": {
+                        "name": "clean_sheet_team",
+                        "value": 7,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#C80010",
+                        "lightMode": "#C80010",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 9808,
+                    "name": "Corinthians",
+                    "rank": 2,
+                    "teamId": 9808,
+                    "value": 7,
+                    "stat": {
+                        "name": "clean_sheet_team",
+                        "value": 7,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#292929",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 10283,
+                    "name": "Palmeiras",
+                    "rank": 2,
+                    "teamId": 10283,
+                    "value": 7,
+                    "stat": {
+                        "name": "clean_sheet_team",
+                        "value": 7,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#006838",
+                        "lightMode": "#006838",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 48,
+            "name": "clean_sheet_team",
+            "localizedTitleId": "clean_sheet_team_title",
+            "category": "Top Stat"
+        },
+        {
+            "header": "Expected goals",
+            "participant": {
+                "id": 0,
+                "name": "Internacional",
+                "rank": 1,
+                "teamId": 8702,
+                "value": 29.5,
+                "stat": {
+                    "name": "expected_goals_team",
+                    "value": 29.5,
+                    "format": "fraction",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/expected_goals_team.json",
+            "topThree": [
+                {
+                    "id": 8702,
+                    "name": "Internacional",
+                    "rank": 1,
+                    "teamId": 8702,
+                    "value": 29.5,
+                    "stat": {
+                        "name": "expected_goals_team",
+                        "value": 29.5,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#C00038",
+                        "lightMode": "#C00038",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 109705,
+                    "name": "Red Bull Bragantino",
+                    "rank": 2,
+                    "teamId": 109705,
+                    "value": 28.6,
+                    "stat": {
+                        "name": "expected_goals_team",
+                        "value": 28.6,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#D2003C",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 10276,
+                    "name": "Vasco da Gama",
+                    "rank": 3,
+                    "teamId": 10276,
+                    "value": 28.1,
+                    "stat": {
+                        "name": "expected_goals_team",
+                        "value": 28.1,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#1a1a1a",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 50,
+            "name": "expected_goals_team",
+            "localizedTitleId": "expected_goals",
+            "category": "Attacking"
+        },
+        {
+            "header": "xG difference",
+            "participant": {
+                "id": 0,
+                "name": "Red Bull Bragantino",
+                "rank": 1,
+                "teamId": 109705,
+                "value": 11.4,
+                "stat": {
+                    "name": "_xg_diff_team",
+                    "value": 11.4,
+                    "format": "fraction",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/_xg_diff_team.json",
+            "topThree": [
+                {
+                    "id": 109705,
+                    "name": "Red Bull Bragantino",
+                    "rank": 1,
+                    "teamId": 109705,
+                    "value": 11.4,
+                    "stat": {
+                        "name": "_xg_diff_team",
+                        "value": 11.4,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#D2003C",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 8702,
+                    "name": "Internacional",
+                    "rank": 2,
+                    "teamId": 8702,
+                    "value": 9.9,
+                    "stat": {
+                        "name": "_xg_diff_team",
+                        "value": 9.9,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#C00038",
+                        "lightMode": "#C00038",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 9770,
+                    "name": "Flamengo",
+                    "rank": 3,
+                    "teamId": 9770,
+                    "value": 9.4,
+                    "stat": {
+                        "name": "_xg_diff_team",
+                        "value": 9.4,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#C80010",
+                        "lightMode": "#C80010",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 51,
+            "name": "_xg_diff_team",
+            "localizedTitleId": "xg_diff_title",
+            "category": "Attacking"
+        },
+        {
+            "header": "Shots on target per match",
+            "participant": {
+                "id": 0,
+                "name": "Fluminense",
+                "rank": 1,
+                "teamId": 9863,
+                "value": 5.7,
+                "stat": {
+                    "name": "ontarget_scoring_att_team",
+                    "value": 5.7,
+                    "format": "fraction",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/ontarget_scoring_att_team.json",
+            "topThree": [
+                {
+                    "id": 9863,
+                    "name": "Fluminense",
+                    "rank": 1,
+                    "teamId": 9863,
+                    "value": 5.7,
+                    "stat": {
+                        "name": "ontarget_scoring_att_team",
+                        "value": 5.7,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#9c0022",
+                        "lightMode": "#900020",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 10276,
+                    "name": "Vasco da Gama",
+                    "rank": 2,
+                    "teamId": 10276,
+                    "value": 5.5,
+                    "stat": {
+                        "name": "ontarget_scoring_att_team",
+                        "value": 5.5,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#1a1a1a",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 7877,
+                    "name": "Bahia",
+                    "rank": 3,
+                    "teamId": 7877,
+                    "value": 5.3,
+                    "stat": {
+                        "name": "ontarget_scoring_att_team",
+                        "value": 5.3,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#1D669E",
+                        "lightMode": "#044879",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 52,
+            "name": "ontarget_scoring_att_team",
+            "localizedTitleId": "ontarget_scoring_att_team_title",
+            "category": "Attacking"
+        },
+        {
+            "header": "Big chances",
+            "participant": {
+                "id": 0,
+                "name": "Fluminense",
+                "rank": 1,
+                "teamId": 9863,
+                "value": 46,
+                "stat": {
+                    "name": "big_chance_team",
+                    "value": 46,
+                    "format": "number",
+                    "fractions": 0
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/big_chance_team.json",
+            "topThree": [
+                {
+                    "id": 9863,
+                    "name": "Fluminense",
+                    "rank": 1,
+                    "teamId": 9863,
+                    "value": 46,
+                    "stat": {
+                        "name": "big_chance_team",
+                        "value": 46,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#9c0022",
+                        "lightMode": "#900020",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 109705,
+                    "name": "Red Bull Bragantino",
+                    "rank": 2,
+                    "teamId": 109705,
+                    "value": 46,
+                    "stat": {
+                        "name": "big_chance_team",
+                        "value": 46,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#D2003C",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 10273,
+                    "name": "Athletico Paranaense",
+                    "rank": 3,
+                    "teamId": 10273,
+                    "value": 45,
+                    "stat": {
+                        "name": "big_chance_team",
+                        "value": 45,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#C8102E",
+                        "lightMode": "#982020",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 53,
+            "name": "big_chance_team",
+            "localizedTitleId": "big_chance",
+            "category": "Attacking"
+        },
+        {
+            "header": "Big chances missed",
+            "participant": {
+                "id": 0,
+                "name": "Red Bull Bragantino",
+                "rank": 1,
+                "teamId": 109705,
+                "value": 34,
+                "stat": {
+                    "name": "big_chance_missed_team",
+                    "value": 34,
+                    "format": "number",
+                    "fractions": 0
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/big_chance_missed_team.json",
+            "topThree": [
+                {
+                    "id": 109705,
+                    "name": "Red Bull Bragantino",
+                    "rank": 1,
+                    "teamId": 109705,
+                    "value": 34,
+                    "stat": {
+                        "name": "big_chance_missed_team",
+                        "value": 34,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#D2003C",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 10272,
+                    "name": "Atletico MG",
+                    "rank": 2,
+                    "teamId": 10272,
+                    "value": 30,
+                    "stat": {
+                        "name": "big_chance_missed_team",
+                        "value": 30,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#f8f8f8",
+                        "lightMode": "#101010",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 8702,
+                    "name": "Internacional",
+                    "rank": 3,
+                    "teamId": 8702,
+                    "value": 30,
+                    "stat": {
+                        "name": "big_chance_missed_team",
+                        "value": 30,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#C00038",
+                        "lightMode": "#C00038",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 54,
+            "name": "big_chance_missed_team",
+            "localizedTitleId": "big_chance_missed_team_title",
+            "category": "Attacking"
+        },
+        {
+            "header": "Accurate passes per match",
+            "participant": {
+                "id": 0,
+                "name": "Fluminense",
+                "rank": 1,
+                "teamId": 9863,
+                "value": 469,
+                "stat": {
+                    "name": "accurate_pass_team",
+                    "value": 469,
+                    "format": "fraction",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/accurate_pass_team.json",
+            "topThree": [
+                {
+                    "id": 9863,
+                    "name": "Fluminense",
+                    "rank": 1,
+                    "teamId": 9863,
+                    "value": 469,
+                    "stat": {
+                        "name": "accurate_pass_team",
+                        "value": 469,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#9c0022",
+                        "lightMode": "#900020",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 9770,
+                    "name": "Flamengo",
+                    "rank": 2,
+                    "teamId": 9770,
+                    "value": 457.9,
+                    "stat": {
+                        "name": "accurate_pass_team",
+                        "value": 457.9,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#C80010",
+                        "lightMode": "#C80010",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 9781,
+                    "name": "Cruzeiro",
+                    "rank": 3,
+                    "teamId": 9781,
+                    "value": 381.9,
+                    "stat": {
+                        "name": "accurate_pass_team",
+                        "value": 381.9,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#3f54a5",
+                        "lightMode": "#294492",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 55,
+            "name": "accurate_pass_team",
+            "localizedTitleId": "accurate_pass_team_title",
+            "category": "Attacking"
+        },
+        {
+            "header": "Accurate long balls per match",
+            "participant": {
+                "id": 0,
+                "name": "Red Bull Bragantino",
+                "rank": 1,
+                "teamId": 109705,
+                "value": 27.6,
+                "stat": {
+                    "name": "accurate_long_balls_team",
+                    "value": 27.6,
+                    "format": "fraction",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/accurate_long_balls_team.json",
+            "topThree": [
+                {
+                    "id": 109705,
+                    "name": "Red Bull Bragantino",
+                    "rank": 1,
+                    "teamId": 109705,
+                    "value": 27.6,
+                    "stat": {
+                        "name": "accurate_long_balls_team",
+                        "value": 27.6,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#D2003C",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 9769,
+                    "name": "Gremio",
+                    "rank": 2,
+                    "teamId": 9769,
+                    "value": 26.8,
+                    "stat": {
+                        "name": "accurate_long_balls_team",
+                        "value": 26.8,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#2ebaf2",
+                        "lightMode": "#0783BD",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 197693,
+                    "name": "Chapecoense AF",
+                    "rank": 3,
+                    "teamId": 197693,
+                    "value": 26.4,
+                    "stat": {
+                        "name": "accurate_long_balls_team",
+                        "value": 26.4,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#007828",
+                        "lightMode": "#007828",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 56,
+            "name": "accurate_long_balls_team",
+            "localizedTitleId": "accurate_long_balls_team_title",
+            "category": "Attacking"
+        },
+        {
+            "header": "Accurate crosses per match",
+            "participant": {
+                "id": 0,
+                "name": "Vasco da Gama",
+                "rank": 1,
+                "teamId": 10276,
+                "value": 6.3,
+                "stat": {
+                    "name": "accurate_cross_team",
+                    "value": 6.3,
+                    "format": "fraction",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/accurate_cross_team.json",
+            "topThree": [
+                {
+                    "id": 10276,
+                    "name": "Vasco da Gama",
+                    "rank": 1,
+                    "teamId": 10276,
+                    "value": 6.3,
+                    "stat": {
+                        "name": "accurate_cross_team",
+                        "value": 6.3,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#1a1a1a",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 109705,
+                    "name": "Red Bull Bragantino",
+                    "rank": 2,
+                    "teamId": 109705,
+                    "value": 5.9,
+                    "stat": {
+                        "name": "accurate_cross_team",
+                        "value": 5.9,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#D2003C",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 197693,
+                    "name": "Chapecoense AF",
+                    "rank": 3,
+                    "teamId": 197693,
+                    "value": 5.1,
+                    "stat": {
+                        "name": "accurate_cross_team",
+                        "value": 5.1,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#007828",
+                        "lightMode": "#007828",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 57,
+            "name": "accurate_cross_team",
+            "localizedTitleId": "accurate_cross_team_title",
+            "category": "Attacking"
+        },
+        {
+            "header": "Penalties awarded",
+            "participant": {
+                "id": 0,
+                "name": "Bahia",
+                "rank": 1,
+                "teamId": 7877,
+                "value": 5,
+                "stat": {
+                    "name": "penalty_won_team",
+                    "value": 5,
+                    "format": "number",
+                    "fractions": 0
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/penalty_won_team.json",
+            "topThree": [
+                {
+                    "id": 7877,
+                    "name": "Bahia",
+                    "rank": 1,
+                    "teamId": 7877,
+                    "value": 5,
+                    "stat": {
+                        "name": "penalty_won_team",
+                        "value": 5,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#1D669E",
+                        "lightMode": "#044879",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 109705,
+                    "name": "Red Bull Bragantino",
+                    "rank": 2,
+                    "teamId": 109705,
+                    "value": 5,
+                    "stat": {
+                        "name": "penalty_won_team",
+                        "value": 5,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#D2003C",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 8514,
+                    "name": "Santos FC",
+                    "rank": 3,
+                    "teamId": 8514,
+                    "value": 4,
+                    "stat": {
+                        "name": "penalty_won_team",
+                        "value": 4,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#1b1b1b",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 58,
+            "name": "penalty_won_team",
+            "localizedTitleId": "penalty_won_team_title",
+            "category": "Attacking"
+        },
+        {
+            "header": "Touches in opposition box",
+            "participant": {
+                "id": 0,
+                "name": "Internacional",
+                "rank": 1,
+                "teamId": 8702,
+                "value": 462,
+                "stat": {
+                    "name": "touches_in_opp_box_team",
+                    "value": 462,
+                    "format": "number",
+                    "fractions": 0
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/touches_in_opp_box_team.json",
+            "topThree": [
+                {
+                    "id": 8702,
+                    "name": "Internacional",
+                    "rank": 1,
+                    "teamId": 8702,
+                    "value": 462,
+                    "stat": {
+                        "name": "touches_in_opp_box_team",
+                        "value": 462,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#C00038",
+                        "lightMode": "#C00038",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 10276,
+                    "name": "Vasco da Gama",
+                    "rank": 2,
+                    "teamId": 10276,
+                    "value": 451,
+                    "stat": {
+                        "name": "touches_in_opp_box_team",
+                        "value": 451,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#1a1a1a",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 9863,
+                    "name": "Fluminense",
+                    "rank": 3,
+                    "teamId": 9863,
+                    "value": 432,
+                    "stat": {
+                        "name": "touches_in_opp_box_team",
+                        "value": 432,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#9c0022",
+                        "lightMode": "#900020",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 59,
+            "name": "touches_in_opp_box_team",
+            "localizedTitleId": "touches_opp_box",
+            "category": "Attacking"
+        },
+        {
+            "header": "Corners",
+            "participant": {
+                "id": 0,
+                "name": "Internacional",
+                "rank": 1,
+                "teamId": 8702,
+                "value": 128,
+                "stat": {
+                    "name": "corner_taken_team",
+                    "value": 128,
+                    "format": "number",
+                    "fractions": 0
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/corner_taken_team.json",
+            "topThree": [
+                {
+                    "id": 8702,
+                    "name": "Internacional",
+                    "rank": 1,
+                    "teamId": 8702,
+                    "value": 128,
+                    "stat": {
+                        "name": "corner_taken_team",
+                        "value": 128,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#C00038",
+                        "lightMode": "#C00038",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 10277,
+                    "name": "Sao Paulo",
+                    "rank": 2,
+                    "teamId": 10277,
+                    "value": 119,
+                    "stat": {
+                        "name": "corner_taken_team",
+                        "value": 119,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#A01215",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 10283,
+                    "name": "Palmeiras",
+                    "rank": 3,
+                    "teamId": 10283,
+                    "value": 108,
+                    "stat": {
+                        "name": "corner_taken_team",
+                        "value": 108,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#006838",
+                        "lightMode": "#006838",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 60,
+            "name": "corner_taken_team",
+            "localizedTitleId": "corners",
+            "category": "Attacking"
+        },
+        {
+            "header": "Set piece goals",
+            "participant": {
+                "id": 0,
+                "name": "Palmeiras",
+                "rank": 1,
+                "teamId": 10283,
+                "value": 8,
+                "stat": {
+                    "name": "_set_piece_goals_team",
+                    "value": 8,
+                    "format": "number",
+                    "fractions": 0
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/_set_piece_goals_team.json",
+            "topThree": [
+                {
+                    "id": 10283,
+                    "name": "Palmeiras",
+                    "rank": 1,
+                    "teamId": 10283,
+                    "value": 8,
+                    "stat": {
+                        "name": "_set_piece_goals_team",
+                        "value": 8,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#006838",
+                        "lightMode": "#006838",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 109705,
+                    "name": "Red Bull Bragantino",
+                    "rank": 2,
+                    "teamId": 109705,
+                    "value": 8,
+                    "stat": {
+                        "name": "_set_piece_goals_team",
+                        "value": 8,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#D2003C",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 10273,
+                    "name": "Athletico Paranaense",
+                    "rank": 3,
+                    "teamId": 10273,
+                    "value": 7,
+                    "stat": {
+                        "name": "_set_piece_goals_team",
+                        "value": 7,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#C8102E",
+                        "lightMode": "#982020",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 61,
+            "name": "_set_piece_goals_team",
+            "localizedTitleId": "set_piece_goals",
+            "category": "Attacking"
+        },
+        {
+            "header": "xG conceded",
+            "participant": {
+                "id": 0,
+                "name": "Palmeiras",
+                "rank": 1,
+                "teamId": 10283,
+                "value": 16.2,
+                "stat": {
+                    "name": "expected_goals_conceded_team",
+                    "value": 16.2,
+                    "format": "fraction",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/expected_goals_conceded_team.json",
+            "topThree": [
+                {
+                    "id": 10283,
+                    "name": "Palmeiras",
+                    "rank": 1,
+                    "teamId": 10283,
+                    "value": 16.2,
+                    "stat": {
+                        "name": "expected_goals_conceded_team",
+                        "value": 16.2,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#006838",
+                        "lightMode": "#006838",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 109705,
+                    "name": "Red Bull Bragantino",
+                    "rank": 2,
+                    "teamId": 109705,
+                    "value": 17.2,
+                    "stat": {
+                        "name": "expected_goals_conceded_team",
+                        "value": 17.2,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#D2003C",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 10273,
+                    "name": "Athletico Paranaense",
+                    "rank": 3,
+                    "teamId": 10273,
+                    "value": 17.3,
+                    "stat": {
+                        "name": "expected_goals_conceded_team",
+                        "value": 17.3,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#C8102E",
+                        "lightMode": "#982020",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 62,
+            "name": "expected_goals_conceded_team",
+            "localizedTitleId": "expected_goals_conceded",
+            "category": "Defending"
+        },
+        {
+            "header": "Interceptions per match",
+            "participant": {
+                "id": 0,
+                "name": "Remo",
+                "rank": 1,
+                "teamId": 1626,
+                "value": 9.7,
+                "stat": {
+                    "name": "interception_team",
+                    "value": 9.7,
+                    "format": "fraction",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/interception_team.json",
+            "topThree": [
+                {
+                    "id": 1626,
+                    "name": "Remo",
+                    "rank": 1,
+                    "teamId": 1626,
+                    "value": 9.7,
+                    "stat": {
+                        "name": "interception_team",
+                        "value": 9.7,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#1C1F2F",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 10276,
+                    "name": "Vasco da Gama",
+                    "rank": 2,
+                    "teamId": 10276,
+                    "value": 9.6,
+                    "stat": {
+                        "name": "interception_team",
+                        "value": 9.6,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#1a1a1a",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 9769,
+                    "name": "Gremio",
+                    "rank": 3,
+                    "teamId": 9769,
+                    "value": 9.4,
+                    "stat": {
+                        "name": "interception_team",
+                        "value": 9.4,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#2ebaf2",
+                        "lightMode": "#0783BD",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 63,
+            "name": "interception_team",
+            "localizedTitleId": "interception_team_title",
+            "category": "Defending"
+        },
+        {
+            "header": "Tackles per match",
+            "participant": {
+                "id": 0,
+                "name": "Santos FC",
+                "rank": 1,
+                "teamId": 8514,
+                "value": 17.9,
+                "stat": {
+                    "name": "total_tackle_team",
+                    "value": 17.9,
+                    "format": "fraction",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/total_tackle_team.json",
+            "topThree": [
+                {
+                    "id": 8514,
+                    "name": "Santos FC",
+                    "rank": 1,
+                    "teamId": 8514,
+                    "value": 17.9,
+                    "stat": {
+                        "name": "total_tackle_team",
+                        "value": 17.9,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#1b1b1b",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 8702,
+                    "name": "Internacional",
+                    "rank": 2,
+                    "teamId": 8702,
+                    "value": 17.4,
+                    "stat": {
+                        "name": "total_tackle_team",
+                        "value": 17.4,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#C00038",
+                        "lightMode": "#C00038",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 7877,
+                    "name": "Bahia",
+                    "rank": 3,
+                    "teamId": 7877,
+                    "value": 15.9,
+                    "stat": {
+                        "name": "total_tackle_team",
+                        "value": 15.9,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#1D669E",
+                        "lightMode": "#044879",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 64,
+            "name": "total_tackle_team",
+            "localizedTitleId": "tackle_title",
+            "category": "Defending"
+        },
+        {
+            "header": "Clearances per match",
+            "participant": {
+                "id": 0,
+                "name": "Coritiba",
+                "rank": 1,
+                "teamId": 9767,
+                "value": 30.2,
+                "stat": {
+                    "name": "effective_clearance_team",
+                    "value": 30.2,
+                    "format": "fraction",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/effective_clearance_team.json",
+            "topThree": [
+                {
+                    "id": 9767,
+                    "name": "Coritiba",
+                    "rank": 1,
+                    "teamId": 9767,
+                    "value": 30.2,
+                    "stat": {
+                        "name": "effective_clearance_team",
+                        "value": 30.2,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#00736C",
+                        "lightMode": "#00736C",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 1626,
+                    "name": "Remo",
+                    "rank": 2,
+                    "teamId": 1626,
+                    "value": 28.8,
+                    "stat": {
+                        "name": "effective_clearance_team",
+                        "value": 28.8,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#1C1F2F",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 197693,
+                    "name": "Chapecoense AF",
+                    "rank": 3,
+                    "teamId": 197693,
+                    "value": 27.8,
+                    "stat": {
+                        "name": "effective_clearance_team",
+                        "value": 27.8,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#007828",
+                        "lightMode": "#007828",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 65,
+            "name": "effective_clearance_team",
+            "localizedTitleId": "effective_clearance_team_title",
+            "category": "Defending"
+        },
+        {
+            "header": "Set piece goals conceded",
+            "participant": {
+                "id": 0,
+                "name": "Palmeiras",
+                "rank": 1,
+                "teamId": 10283,
+                "value": 1,
+                "stat": {
+                    "name": "_set_piece_goals_conceded_team",
+                    "value": 1,
+                    "format": "number",
+                    "fractions": 0
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/_set_piece_goals_conceded_team.json",
+            "topThree": [
+                {
+                    "id": 10283,
+                    "name": "Palmeiras",
+                    "rank": 1,
+                    "teamId": 10283,
+                    "value": 1,
+                    "stat": {
+                        "name": "_set_piece_goals_conceded_team",
+                        "value": 1,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#006838",
+                        "lightMode": "#006838",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 9808,
+                    "name": "Corinthians",
+                    "rank": 2,
+                    "teamId": 9808,
+                    "value": 2,
+                    "stat": {
+                        "name": "_set_piece_goals_conceded_team",
+                        "value": 2,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#292929",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 7877,
+                    "name": "Bahia",
+                    "rank": 3,
+                    "teamId": 7877,
+                    "value": 2,
+                    "stat": {
+                        "name": "_set_piece_goals_conceded_team",
+                        "value": 2,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#1D669E",
+                        "lightMode": "#044879",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 67,
+            "name": "_set_piece_goals_conceded_team",
+            "localizedTitleId": "set_piece_goals_conceded",
+            "category": "Defending"
+        },
+        {
+            "header": "Penalties conceded",
+            "participant": {
+                "id": 0,
+                "name": "Mirassol",
+                "rank": 1,
+                "teamId": 163782,
+                "value": 5,
+                "stat": {
+                    "name": "penalty_conceded_team",
+                    "value": 5,
+                    "format": "number",
+                    "fractions": 0
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/penalty_conceded_team.json",
+            "topThree": [
+                {
+                    "id": 163782,
+                    "name": "Mirassol",
+                    "rank": 1,
+                    "teamId": 163782,
+                    "value": 5,
+                    "stat": {
+                        "name": "penalty_conceded_team",
+                        "value": 5,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#FCDB0C",
+                        "lightMode": "#d99f00",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 197693,
+                    "name": "Chapecoense AF",
+                    "rank": 2,
+                    "teamId": 197693,
+                    "value": 4,
+                    "stat": {
+                        "name": "penalty_conceded_team",
+                        "value": 4,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#007828",
+                        "lightMode": "#007828",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 9781,
+                    "name": "Cruzeiro",
+                    "rank": 2,
+                    "teamId": 9781,
+                    "value": 4,
+                    "stat": {
+                        "name": "penalty_conceded_team",
+                        "value": 4,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#3f54a5",
+                        "lightMode": "#294492",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 68,
+            "name": "penalty_conceded_team",
+            "localizedTitleId": "penalty_conceded_team_title",
+            "category": "Defending"
+        },
+        {
+            "header": "Saves per match",
+            "participant": {
+                "id": 0,
+                "name": "Chapecoense AF",
+                "rank": 1,
+                "teamId": 197693,
+                "value": 4.4,
+                "stat": {
+                    "name": "saves_team",
+                    "value": 4.4,
+                    "format": "fraction",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/saves_team.json",
+            "topThree": [
+                {
+                    "id": 197693,
+                    "name": "Chapecoense AF",
+                    "rank": 1,
+                    "teamId": 197693,
+                    "value": 4.4,
+                    "stat": {
+                        "name": "saves_team",
+                        "value": 4.4,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#007828",
+                        "lightMode": "#007828",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 8517,
+                    "name": "Botafogo RJ",
+                    "rank": 2,
+                    "teamId": 8517,
+                    "value": 3.9,
+                    "stat": {
+                        "name": "saves_team",
+                        "value": 3.9,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#181818",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 9767,
+                    "name": "Coritiba",
+                    "rank": 3,
+                    "teamId": 9767,
+                    "value": 3.8,
+                    "stat": {
+                        "name": "saves_team",
+                        "value": 3.8,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#00736C",
+                        "lightMode": "#00736C",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 69,
+            "name": "saves_team",
+            "localizedTitleId": "saves_title",
+            "category": "Defending"
+        },
+        {
+            "header": "Fouls per match",
+            "participant": {
+                "id": 0,
+                "name": "Internacional",
+                "rank": 1,
+                "teamId": 8702,
+                "value": 16.1,
+                "stat": {
+                    "name": "fk_foul_lost_team",
+                    "value": 16.1,
+                    "format": "fraction",
+                    "fractions": 1
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/fk_foul_lost_team.json",
+            "topThree": [
+                {
+                    "id": 8702,
+                    "name": "Internacional",
+                    "rank": 1,
+                    "teamId": 8702,
+                    "value": 16.1,
+                    "stat": {
+                        "name": "fk_foul_lost_team",
+                        "value": 16.1,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#C00038",
+                        "lightMode": "#C00038",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 109705,
+                    "name": "Red Bull Bragantino",
+                    "rank": 2,
+                    "teamId": 109705,
+                    "value": 15.7,
+                    "stat": {
+                        "name": "fk_foul_lost_team",
+                        "value": 15.7,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#D2003C",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 10277,
+                    "name": "Sao Paulo",
+                    "rank": 3,
+                    "teamId": 10277,
+                    "value": 14.9,
+                    "stat": {
+                        "name": "fk_foul_lost_team",
+                        "value": 14.9,
+                        "format": "fraction",
+                        "fractions": 1
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#A01215",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 70,
+            "name": "fk_foul_lost_team",
+            "localizedTitleId": "fouls_per_match",
+            "category": "Discipline"
+        },
+        {
+            "header": "Red cards",
+            "participant": {
+                "id": 0,
+                "name": "Coritiba",
+                "rank": 1,
+                "teamId": 9767,
+                "value": 7,
+                "stat": {
+                    "name": "total_red_card_team",
+                    "value": 7,
+                    "format": "number",
+                    "fractions": 0
+                }
+            },
+            "fetchAllUrl": "https://data.fotmob.com/stats/268/season/1000000388/total_red_card_team.json",
+            "topThree": [
+                {
+                    "id": 9767,
+                    "name": "Coritiba",
+                    "rank": 1,
+                    "teamId": 9767,
+                    "value": 7,
+                    "stat": {
+                        "name": "total_red_card_team",
+                        "value": 7,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#00736C",
+                        "lightMode": "#00736C",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 9770,
+                    "name": "Flamengo",
+                    "rank": 2,
+                    "teamId": 9770,
+                    "value": 6,
+                    "stat": {
+                        "name": "total_red_card_team",
+                        "value": 6,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#C80010",
+                        "lightMode": "#C80010",
+                        "fontDarkMode": "rgba(255, 255, 255, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                },
+                {
+                    "id": 9808,
+                    "name": "Corinthians",
+                    "rank": 3,
+                    "teamId": 9808,
+                    "value": 4,
+                    "stat": {
+                        "name": "total_red_card_team",
+                        "value": 4,
+                        "format": "number",
+                        "fractions": 0
+                    },
+                    "teamColors": {
+                        "darkMode": "#ffffff",
+                        "lightMode": "#292929",
+                        "fontDarkMode": "rgba(29, 29, 29, 1.0)",
+                        "fontLightMode": "rgba(255, 255, 255, 1.0)"
+                    }
+                }
+            ],
+            "order": 72,
+            "name": "total_red_card_team",
+            "localizedTitleId": "red_cards",
+            "category": "Discipline"
+        }
+    ],
     "seasonStatLinks": [
         {
             "Name": "2026",
             "CountryCode": "BRA",
-            "RelativePath": "stats/268/season/30155/topstats.json",
+            "RelativePath": "stats/268/season/1000000388/topstats.json",
             "League": "Serie A",
             "StageId": 0,
             "TemplateId": 268,
-            "TournamentId": 30155
+            "TournamentId": 1000000388
         },
         {
             "Name": "2025",
@@ -91,6 +5197,15 @@
             "StageId": 0,
             "TemplateId": 268,
             "TournamentId": 11289
+        },
+        {
+            "Name": "2016",
+            "CountryCode": "BRA",
+            "RelativePath": "stats/268/season/10271/topstats.json",
+            "League": "Serie A",
+            "StageId": 0,
+            "TemplateId": 268,
+            "TournamentId": 10271
         }
     ],
     "seasonsWithLinks": [
