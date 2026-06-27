@@ -1,0 +1,90 @@
+:root {
+  --bfc-red: #e30613;
+  --bfc-white: #ffffff;
+  --bfc-charcoal: #1a1a1a;
+  --bfc-gold: #c9a227;
+  --bfc-gray: #6b7280;
+  --bfc-font: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+.reveal {
+  font-family: var(--bfc-font);
+  color: var(--bfc-charcoal);
+}
+
+.reveal .slides {
+  text-align: left;
+}
+
+/* Fondo base de cada slide */
+.reveal .slides section.bfc-slide {
+  width: 1920px;
+  height: 1080px;
+  box-sizing: border-box;
+  padding: 80px 100px;
+  background: var(--bfc-white);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Cabecera con barra roja y título de sección */
+.bfc-header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  border-bottom: 6px solid var(--bfc-red);
+  padding-bottom: 20px;
+  margin-bottom: 40px;
+}
+.bfc-header img.bfc-crest { height: 72px; width: auto; }
+.bfc-header .bfc-section {
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--bfc-red);
+}
+
+/* Pie de página */
+.bfc-footer {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 20px;
+  color: var(--bfc-gray);
+  border-top: 2px solid #e5e7eb;
+  padding-top: 16px;
+}
+
+/* Tipografía de títulos */
+.bfc-title {
+  font-size: 96px;
+  font-weight: 900;
+  line-height: 1.02;
+  color: var(--bfc-charcoal);
+  margin: 0;
+}
+.bfc-title .accent { color: var(--bfc-red); }
+.bfc-subtitle {
+  font-size: 40px;
+  font-weight: 600;
+  color: var(--bfc-gray);
+  margin: 16px 0 0;
+}
+
+/* Slide de portada */
+.bfc-cover {
+  background: linear-gradient(135deg, var(--bfc-charcoal) 0%, #2b2b2b 100%);
+  color: var(--bfc-white);
+  align-items: flex-start;
+  justify-content: center;
+}
+.bfc-cover .bfc-title { color: var(--bfc-white); }
+.bfc-cover .bfc-subtitle { color: #cfcfcf; }
+.bfc-cover .bfc-cover-crest { height: 220px; width: auto; margin-bottom: 48px; }
+.bfc-cover .bfc-redbar {
+  width: 180px; height: 12px; background: var(--bfc-red);
+  margin: 40px 0 0; border-radius: 2px;
+}
+.bfc-cover .bfc-meta { margin-top: 64px; font-size: 26px; color: #bdbdbd; }
