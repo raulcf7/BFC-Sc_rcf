@@ -697,3 +697,45 @@
 .bfc-role-card li.key { color: var(--bfc-charcoal); font-weight: 800; }
 .bfc-role-card li.key::before { background: var(--bfc-red); }
 .bfc-role-card li.neg::before { background: #1a1a1a; transform: rotate(45deg); }
+
+/* ─── Ficha de scouting (slides 15-17) ─── */
+.bfc-scout { display: grid; grid-template-columns: 0.82fr 1.18fr; gap: 56px; flex: 1; min-height: 0; }
+.bfc-scout-left { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.bfc-scout-prio {
+  font-size: 15px; font-weight: 900; text-transform: uppercase; letter-spacing: 1.5px;
+  color: #fff; background: var(--bfc-red); border-radius: 20px; padding: 6px 20px; margin-bottom: 18px;
+}
+.bfc-scout-photo-wrap { position: relative; }
+.bfc-scout-photo {
+  width: 320px; height: 320px; border-radius: 24px; object-fit: cover; object-position: top center;
+  background: #eef1f4; border: 4px solid var(--bfc-charcoal);
+}
+.bfc-scout-logo {
+  position: absolute; right: -14px; bottom: -14px; width: 92px; height: 92px;
+  border-radius: 50%; background: #fff; border: 3px solid #eceff3; padding: 10px;
+  object-fit: contain; box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+.bfc-scout-name { font-size: 46px; font-weight: 900; color: var(--bfc-charcoal); margin: 26px 0 4px; line-height: 1.05; }
+.bfc-scout-team { font-size: 22px; font-weight: 700; color: var(--bfc-gray); }
+.bfc-scout-team strong { color: var(--bfc-red); }
+
+.bfc-scout-right { display: flex; flex-direction: column; }
+.bfc-bio-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 22px; }
+.bfc-bio { background: #f9fafb; border: 1px solid #eceff3; border-radius: 12px; padding: 12px 16px; }
+.bfc-bio .k { font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px; color: var(--bfc-gray); }
+.bfc-bio .v { font-size: 22px; font-weight: 900; color: var(--bfc-charcoal); margin-top: 2px; }
+
+.bfc-scout-scores { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-bottom: 22px; }
+.bfc-score-card { border-radius: 16px; padding: 20px 26px; color: #fff; display: flex; align-items: center; justify-content: space-between; }
+.bfc-score-card.s-score { background: var(--bfc-charcoal); border-left: 8px solid var(--bfc-red); }
+.bfc-score-card.s-fit { background: #16a34a; }
+.bfc-score-card .sl { font-size: 18px; font-weight: 800; }
+.bfc-score-card .sl small { display: block; font-size: 13px; font-weight: 600; opacity: 0.8; }
+.bfc-score-card .sv { font-size: 52px; font-weight: 900; }
+.bfc-score-card .sv small { font-size: 22px; opacity: 0.8; }
+
+.bfc-scout-need { font-size: 18px; font-weight: 800; color: var(--bfc-red); margin-bottom: 6px; }
+.bfc-scout-rationale {
+  background: #f9fafb; border: 1px solid #eceff3; border-left: 8px solid var(--bfc-charcoal);
+  border-radius: 14px; padding: 20px 26px; font-size: 21px; line-height: 1.45; color: #374151; margin-top: auto;
+}
