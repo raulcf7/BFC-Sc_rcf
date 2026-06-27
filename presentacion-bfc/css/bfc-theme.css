@@ -739,3 +739,29 @@
   background: #f9fafb; border: 1px solid #eceff3; border-left: 8px solid var(--bfc-charcoal);
   border-radius: 14px; padding: 20px 26px; font-size: 21px; line-height: 1.45; color: #374151; margin-top: auto;
 }
+
+/* ─── Financials (slide 18) ─── */
+.bfc-fin-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+.bfc-dec.d-buy .bfc-dec-head { background: #2563eb; }
+.bfc-dec.d-buy .cv { color: #2563eb; }
+.bfc-dec-total {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 12px 18px; font-size: 21px; font-weight: 900;
+  border-top: 2px solid #eceff3; color: var(--bfc-charcoal);
+}
+.bfc-dec.d-sell .bfc-dec-total .amt { color: var(--bfc-red); }
+.bfc-dec.d-buy .bfc-dec-total .amt { color: #2563eb; }
+
+.bfc-fin-budget { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 20px; }
+.bfc-budget-card {
+  border-radius: 16px; padding: 18px 26px; background: #f9fafb; border: 1px solid #eceff3;
+}
+.bfc-budget-card.bal { background: var(--bfc-charcoal); border-left: 8px solid #16a34a; }
+.bfc-budget-card .bcl { font-size: 16px; font-weight: 900; text-transform: uppercase; letter-spacing: 1px; color: var(--bfc-gray); margin-bottom: 12px; }
+.bfc-budget-card.bal .bcl { color: var(--bfc-gold); }
+.bfc-budget-card .brow { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 6px; }
+.bfc-budget-card .brow .rk { font-size: 17px; font-weight: 700; color: var(--bfc-gray); }
+.bfc-budget-card .brow .rv { font-size: 26px; font-weight: 900; color: var(--bfc-charcoal); }
+.bfc-budget-card.bal .brow .rk { color: #d1d5db; }
+.bfc-budget-card.bal .brow .rv { color: #fff; }
+.bfc-budget-card.bal .brow .rv.pos { color: #4ade80; }
