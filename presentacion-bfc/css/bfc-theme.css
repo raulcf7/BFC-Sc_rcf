@@ -646,3 +646,54 @@
 .bfc-signing-card .pos { font-size: 28px; font-weight: 900; color: var(--bfc-charcoal); margin-bottom: 12px; }
 .bfc-signing-card .why { font-size: 19px; line-height: 1.4; color: #374151; }
 .bfc-signing-card .why strong { color: var(--bfc-charcoal); }
+
+/* ─── Roles & KPIs por posición (slides 12-14) ─── */
+.bfc-rolesecs { display: flex; flex-direction: column; gap: 18px; flex: 1; min-height: 0; }
+.bfc-rolesec { display: flex; flex-direction: column; gap: 10px; }
+.bfc-rolesec > .ph {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 22px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--bfc-red);
+}
+.bfc-rolesec > .ph::after { content: ""; flex: 1; height: 3px; background: var(--bfc-red); opacity: 0.25; border-radius: 2px; }
+.bfc-role-row { display: flex; gap: 20px; }
+.bfc-role-card {
+  flex: 1;
+  background: #f9fafb;
+  border: 1px solid #eceff3;
+  border-radius: 14px;
+  overflow: hidden;
+}
+.bfc-role-card .rh {
+  background: var(--bfc-charcoal);
+  color: #fff;
+  padding: 9px 16px;
+  font-size: 18px;
+  font-weight: 900;
+}
+.bfc-role-card ul { list-style: none; margin: 0; padding: 10px 16px; display: flex; flex-direction: column; gap: 5px; }
+.bfc-role-card li {
+  position: relative;
+  padding-left: 18px;
+  font-size: 15.5px;
+  line-height: 1.25;
+  color: #4b5563;
+}
+.bfc-role-card li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 7px;
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  background: #c7ccd2;
+}
+.bfc-role-card li.key { color: var(--bfc-charcoal); font-weight: 800; }
+.bfc-role-card li.key::before { background: var(--bfc-red); }
+.bfc-role-card li.neg::before { background: #1a1a1a; transform: rotate(45deg); }
