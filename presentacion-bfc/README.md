@@ -21,8 +21,14 @@ Abrir http://localhost:8099 en el navegador.
 
 ## Exportar a PDF
 
-Abrir http://localhost:8099/?print-pdf y usar "Imprimir → Guardar como PDF"
-(tamaño A4 horizontal, márgenes ninguno, gráficos de fondo activados).
+Abrir **http://localhost:8099/print.html** (versión imprimible, una slide por
+página a 1920×1080) y usar "Imprimir → Guardar como PDF" con:
+- **Márgenes:** Ninguno
+- **Escala:** Predeterminada (o "Ajustar al área de impresión")
+- **Gráficos de fondo:** Activados
+
+`print.html` apila las 20 slides a tamaño completo sin el motor de reveal, así
+que el PDF respeta los márgenes y el diseño exactamente como en pantalla.
 
 ## Estructura
 
