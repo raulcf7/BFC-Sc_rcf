@@ -14,6 +14,8 @@ import type { DerivedPlayerMetricRow, NormalizationMethodId, PositionCardSummary
 
 const DEFAULT_DETAIL_ROW_LIMIT = 25;
 const MAX_DETAIL_ROW_LIMIT = 250;
+const CURRENT_SEASON_ID = "current";
+const PREVIOUS_SEASON_ID = "previous";
 
 export interface PositionDetailFilters {
     positionId: PositionId;
@@ -143,9 +145,16 @@ function searchableRow(row: DerivedPlayerMetricRow, query: string): boolean {
 }
 
 function getAvailableSeasons(rows: DerivedPlayerMetricRow[]): string[] {
-    return [...new Set(rows.map((row) => row.season).filter(Boolean))].sort((left, right) =>
+    const seasons = [...new Set(rows.map((row) => row.season).filter(Boolean))].sort((left, right) =>
         right.localeCompare(left)
     );
+    const hasPreviousSeason = new Set(rows.map((row) => row.provider_league || row.league_id || row.league_uid || row.league_name))
+        .size > 0 && rows.some((row) => rows.some((other) =>
+            (other.provider_league || other.league_id || other.league_uid || other.league_name) ===
+                (row.provider_league || row.league_id || row.league_uid || row.league_name) &&
+            other.season !== row.season
+        ));
+    return seasons.length ? [CURRENT_SEASON_ID, ...(hasPreviousSeason ? [PREVIOUS_SEASON_ID] : []), ...seasons] : seasons;
 }
 
 function resolveSelectedSeason(rows: DerivedPlayerMetricRow[], requestedSeason?: string): string | null {
@@ -154,7 +163,28 @@ function resolveSelectedSeason(rows: DerivedPlayerMetricRow[], requestedSeason?:
         return null;
     }
 
-    return requestedSeason && seasons.includes(requestedSeason) ? requestedSeason : seasons[0];
+    return requestedSeason && seasons.includes(requestedSeason) ? requestedSeason : CURRENT_SEASON_ID;
+}
+
+function rowsForSeasonRank(rows: DerivedPlayerMetricRow[], rank: number): DerivedPlayerMetricRow[] {
+    const seasonsByLeague = new Map<string, string[]>();
+
+    for (const row of rows) {
+        // Provider folders identify the same competition across its season-specific
+        // provider IDs; those IDs must not split one league into two "current" rows.
+        const leagueKey = row.provider_league || row.league_id || row.league_uid || row.league_name;
+        const seasons = seasonsByLeague.get(leagueKey) || [];
+        if (!seasons.includes(row.season)) {
+            seasons.push(row.season);
+            seasons.sort((left, right) => right.localeCompare(left));
+            seasonsByLeague.set(leagueKey, seasons);
+        }
+    }
+
+    return rows.filter((row) => {
+        const leagueKey = row.provider_league || row.league_id || row.league_uid || row.league_name;
+        return row.season === seasonsByLeague.get(leagueKey)?.[rank];
+    });
 }
 
 function addEntityImageIds(rows: PositionScoreRow[]): PositionScoreRow[] {
@@ -211,9 +241,13 @@ export function buildPositionDetailFromRows(
     const rowLimit = clampRowLimit(filters.limit);
     const availableSeasons = getAvailableSeasons(positionRows);
     const selectedSeason = resolveSelectedSeason(positionRows, filters.season);
-    const bfcStyleFitLookup = options.bfcStyleFitLookup ?? loadBfcStyleFitLookup(selectedSeason);
+    const bfcStyleFitLookup = options.bfcStyleFitLookup ?? loadBfcStyleFitLookup(
+        selectedSeason === CURRENT_SEASON_ID ? null : selectedSeason
+    );
     const seasonRows = selectedSeason
-        ? positionRows.filter((row) => row.season === selectedSeason)
+        ? selectedSeason === CURRENT_SEASON_ID || selectedSeason === PREVIOUS_SEASON_ID
+            ? rowsForSeasonRank(positionRows, selectedSeason === CURRENT_SEASON_ID ? 0 : 1)
+            : positionRows.filter((row) => row.season === selectedSeason)
         : [];
     const cohortRows = seasonRows.filter(
         (row) => row.context.matches >= minMatches && row.context.minutes_played >= minMinutes

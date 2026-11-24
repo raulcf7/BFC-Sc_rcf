@@ -16,10 +16,23 @@ DATA_DIR = os.path.join(SCRIPT_DIR, "data", "EventingData")
 
 
 def strip_mapped_fields(event):
-    """Remove previously mapped fields so they can be re-generated cleanly."""
+    """Remove derived labels while retaining the qualifier IDs and values.
+
+    Stored eventing files contain ``qualifiers`` rather than the original raw
+    ``qualifier`` field.  Those entries are therefore the source data needed
+    to rebuild ``qualifierName`` during a remap and must not be discarded.
+    """
     stripped = dict(event)
-    for key in ["typeName", "periodName", "outcomeName", "teamName", "qualifiers"]:
+    for key in ["typeName", "periodName", "outcomeName", "teamName"]:
         stripped.pop(key, None)
+
+    qualifiers = stripped.get("qualifiers")
+    if isinstance(qualifiers, list):
+        stripped["qualifiers"] = [
+            {key: value for key, value in qualifier.items() if key != "qualifierName"}
+            if isinstance(qualifier, dict) else qualifier
+            for qualifier in qualifiers
+        ]
     return stripped
 
 

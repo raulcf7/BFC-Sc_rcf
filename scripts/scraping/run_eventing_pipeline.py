@@ -1,4 +1,4 @@
-"""
+﻿"""
 Scoresway Eventing Pipeline Orchestrator.
 Runs the complete pipeline: discover IDs -> fetch fixtures -> fetch eventing data.
 """
@@ -38,13 +38,13 @@ def run_python_script(script_path, args=None, cwd=None):
     try:
         result = subprocess.run(cmd, capture_output=False, text=True, cwd=cwd or SCRIPT_DIR)
         if result.returncode == 0:
-            log(f"✓ {os.path.basename(script_path)} completed successfully")
+            log(f"âœ“ {os.path.basename(script_path)} completed successfully")
             return True
         else:
-            log(f"✗ {os.path.basename(script_path)} failed with exit code {result.returncode}")
+            log(f"âœ— {os.path.basename(script_path)} failed with exit code {result.returncode}")
             return False
     except Exception as e:
-        log(f"✗ Error running {os.path.basename(script_path)}: {e}")
+        log(f"âœ— Error running {os.path.basename(script_path)}: {e}")
         return False
 
 
@@ -87,7 +87,7 @@ def main():
     target_season = None
     skip_discover = False
     skip_fixtures = False
-
+    all_seasons = "--all-seasons" in sys.argv
     for i, arg in enumerate(sys.argv):
         if arg == "--league" and i + 1 < len(sys.argv):
             target_league = sys.argv[i + 1]
@@ -103,7 +103,8 @@ def main():
         extra_args.extend(["--league", target_league])
     if target_season:
         extra_args.extend(["--season", target_season])
-
+    if all_seasons:
+        extra_args.append("--all-seasons")
     # STEP 1: Discover Scoresway IDs
     if not skip_discover:
         log("\n" + "=" * 60)

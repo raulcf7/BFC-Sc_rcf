@@ -1,11 +1,11 @@
-"""
+﻿"""
 Scoresway League Discovery Script (Selenium version).
 
 Strategy:
 1. Navigate to /soccer/competitions page
 2. For each league, filter by its country using #countryFilter dropdown
 3. Find the matching league link in the filtered results
-4. Visit the league page → extract ALL seasons from #season-select dropdown
+4. Visit the league page â†’ extract ALL seasons from #season-select dropdown
 5. Find tournament_id from a match page (constant across seasons)
 """
 
@@ -86,7 +86,7 @@ LEAGUE_MATCH_KEYWORDS = {
     "swe-1": ["allsvenskan"],
     "nor-1": ["eliteserien"],
     "rus-1": ["premier-liga", "premier-league"],
-    "tur-1": ["süper-lig", "super-lig"],
+    "tur-1": ["sÃ¼per-lig", "super-lig"],
     "gre-1": ["super-league"],
     "bra-1": ["brasileir", "serie-a"],
     "arg-1": ["liga-profesional", "primera-divisi"],
@@ -120,7 +120,7 @@ COUNTRY_FILTER_NAME = {
     "swe-1": "Sweden",
     "nor-1": "Norway",
     "rus-1": "Russia",
-    "tur-1": "Türkiye",
+    "tur-1": "TÃ¼rkiye",
     "gre-1": "Greece",
     "bra-1": "Brazil",
     "arg-1": "Argentina",
@@ -202,7 +202,7 @@ def find_league_on_competitions_page(driver, league_id, continent_name, country_
             
             if not country_found:
                 alt_names = {
-                    "Türkiye": ["Turkey", "Turkiye"],
+                    "TÃ¼rkiye": ["Turkey", "Turkiye"],
                     "South Korea": ["Korea Republic", "Korea"],
                     "USA": ["United States", "US", "America"],
                     "Japan": ["Japan"],
@@ -270,7 +270,7 @@ def find_league_on_competitions_page(driver, league_id, continent_name, country_
 
 def discover_tournament_id(driver, slug, scoresway_id):
     """Visit match pages to find the Perform API tournament_id."""
-    encoded_slug = urllib.parse.quote(slug, safe='/-áéíóúñüÁÉÍÓÚÑÜ')
+    encoded_slug = urllib.parse.quote(slug, safe='/-Ã¡Ã©Ã­Ã³ÃºÃ±Ã¼ÃÃ‰ÃÃ“ÃšÃ‘Ãœ')
     
     for endpoint in ["results", "fixtures"]:
         url = f"{BASE_URL}/en_GB/soccer/{encoded_slug}/{scoresway_id}/{endpoint}"
@@ -394,7 +394,7 @@ def main():
                 print(f"  Have existing: {current_slug}")
             
             # Step 3: Visit league page and extract ALL seasons from dropdown
-            encoded_slug = urllib.parse.quote(current_slug, safe='/-áéíóúñüÁÉÍÓÚÑÜ')
+            encoded_slug = urllib.parse.quote(current_slug, safe='/-Ã¡Ã©Ã­Ã³ÃºÃ±Ã¼ÃÃ‰ÃÃ“ÃšÃ‘Ãœ')
             league_page = f"{BASE_URL}/en_GB/soccer/{encoded_slug}/{current_sid}/fixtures"
             print(f"  Loading league page...")
             
@@ -507,7 +507,7 @@ def main():
             sid = sdata.get("scoresway_id", "")
             tid = sdata.get("tournament_id", "")
             ok = sid and sid != "TO_DISCOVER" and tid and tid != "TO_DISCOVER"
-            status = "✓" if ok else "✗"
+            status = "âœ“" if ok else "âœ—"
             sid_short = (sid[:12] + "...") if sid else "MISSING"
             tid_short = (tid[:12] + "...") if tid and tid != "TO_DISCOVER" else "MISSING"
             print(f"  {status} {league['name']:25s} {s}: sid={sid_short:18s} tid={tid_short}")

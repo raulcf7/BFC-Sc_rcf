@@ -1,4 +1,4 @@
-"""
+﻿"""
 Scoresway Fixtures Fetcher (Selenium version).
 Fetches all match info for each league/season.
 Supports INCREMENTAL mode: only enriches new matches not already in the index.
@@ -27,6 +27,13 @@ def load_config():
     with open(CONFIG_PATH, "r", encoding="utf-8") as f:
         return json.load(f)
 
+def seasons_to_process(league, configured_seasons, all_seasons):
+    """Return all configured seasons, or only the newest valid one for a league."""
+    available = [
+        season for season in configured_seasons
+        if league.get("seasons", {}).get(season, {}).get("scoresway_id") not in ("", "TO_DISCOVER", None)
+    ]
+    return available if all_seasons else available[:1]
 
 def sanitize_name(name):
     return re.sub(r'[^\w\-]', '_', name).strip('_')
@@ -47,7 +54,7 @@ def scrape_match_ids(driver, season_data):
     """Navigate to results/fixtures page and return all matchIds and their URLs."""
     slug = season_data["slug"]
     scoresway_id = season_data["scoresway_id"]
-    encoded_slug = urllib.parse.quote(slug, safe='/-áéíóúñüÁÉÍÓÚÑÜ')
+    encoded_slug = urllib.parse.quote(slug, safe='/-Ã¡Ã©Ã­Ã³ÃºÃ±Ã¼ÃÃ‰ÃÃ“ÃšÃ‘Ãœ')
 
     results_url = f"{BASE_URL}/en_GB/soccer/{encoded_slug}/{scoresway_id}/results"
     print(f"  Navigating to: {results_url}")
@@ -103,7 +110,7 @@ def enrich_matches(driver, match_ids, match_urls):
             match_date = ""
             round_num = "unknown"
 
-            title_match = re.match(r'^(.+?)\s+(?:vs?|[-–])\s+(.+?)\s+[-–]\s+(.+?)[-–]', title)
+            title_match = re.match(r'^(.+?)\s+(?:vs?|[-â€“])\s+(.+?)\s+[-â€“]\s+(.+?)[-â€“]', title)
             if title_match:
                 home_team = title_match.group(1).strip()
                 away_team = title_match.group(2).strip()
@@ -152,6 +159,7 @@ def main():
 
     target_league = None
     target_season = None
+    all_seasons = "--all-seasons" in sys.argv
     for i, arg in enumerate(sys.argv):
         if arg == "--league" and i + 1 < len(sys.argv):
             target_league = sys.argv[i + 1]
@@ -169,10 +177,10 @@ def main():
             if target_league and league["id"] != target_league:
                 continue
 
-            for season in config["seasons"]:
-                if target_season and season != target_season:
-                    continue
-
+            seasons = [target_season] if target_season else seasons_to_process(
+                league, config["seasons"], all_seasons
+            )
+            for season in seasons:
                 season_data = league.get("seasons", {}).get(season, {})
                 if not season_data or not season_data.get("scoresway_id") or season_data.get("scoresway_id") == "TO_DISCOVER":
                     print(f"\nSkipping {league['name']} {season} - no Scoresway ID.")
@@ -195,7 +203,7 @@ def main():
                 all_match_ids, match_urls = scrape_match_ids(driver, season_data)
 
                 if not all_match_ids:
-                    print(f"\n  ✗ No fixtures found")
+                    print(f"\n  âœ— No fixtures found")
                     continue
 
                 # Find new matches only
@@ -208,7 +216,7 @@ def main():
                     all_matches = existing_matches + new_matches
                 else:
                     all_matches = existing_matches
-                    print(f"  ✓ Already up to date!")
+                    print(f"  âœ“ Already up to date!")
 
                 # Save merged index
                 index_data = {
@@ -225,7 +233,7 @@ def main():
                 with open(index_path, 'w', encoding='utf-8') as f:
                     json.dump(index_data, f, indent=4, ensure_ascii=False)
 
-                print(f"\n  ✓ Saved: {len(all_matches)} total matches ({len(new_ids)} new)")
+                print(f"\n  âœ“ Saved: {len(all_matches)} total matches ({len(new_ids)} new)")
 
     finally:
         driver.quit()

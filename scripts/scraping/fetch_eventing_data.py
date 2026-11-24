@@ -1,4 +1,4 @@
-"""
+﻿"""
 Scoresway Eventing Data Fetcher (Selenium version).
 Downloads match eventing data from api.performfeeds.com and maps Opta IDs.
 Saves enriched JSON files in the hierarchical folder structure.
@@ -26,6 +26,13 @@ def load_config():
     with open(CONFIG_PATH, "r", encoding="utf-8") as f:
         return json.load(f)
 
+def seasons_to_process(league, configured_seasons, all_seasons):
+    """Return all configured seasons, or only the newest valid one for a league."""
+    available = [
+        season for season in configured_seasons
+        if league.get("seasons", {}).get(season, {}).get("scoresway_id") not in ("", "TO_DISCOVER", None)
+    ]
+    return available if all_seasons else available[:1]
 
 def sanitize_name(name):
     return re.sub(r'[^\w\-]', '_', name).strip('_')
@@ -240,6 +247,7 @@ def main():
 
     target_league = None
     target_season = None
+    all_seasons = "--all-seasons" in sys.argv
     target_match = None
     force = "--force" in sys.argv
 
@@ -273,11 +281,11 @@ def main():
                     os.makedirs(os.path.dirname(out_path), exist_ok=True)
                     with open(out_path, 'w', encoding='utf-8') as f:
                         json.dump(processed, f, indent=2, ensure_ascii=False)
-                    print(f"✓ Saved: {out_path} ({processed['totalEvents']} events)")
+                    print(f"âœ“ Saved: {out_path} ({processed['totalEvents']} events)")
                 else:
-                    print("✗ Failed to process")
+                    print("âœ— Failed to process")
             else:
-                print("✗ No eventing data captured")
+                print("âœ— No eventing data captured")
             driver.quit()
             return
 
@@ -289,10 +297,10 @@ def main():
             if target_league and league["id"] != target_league:
                 continue
 
-            for season in config["seasons"]:
-                if target_season and season != target_season:
-                    continue
-
+            seasons = [target_season] if target_season else seasons_to_process(
+                league, config["seasons"], all_seasons
+            )
+            for season in seasons:
                 season_data = league.get("seasons", {}).get(season, {})
                 scoresway_id = season_data.get("scoresway_id", "")
                 tournament_id = season_data.get("tournament_id", "")
@@ -343,7 +351,7 @@ def main():
                         try:
                             eventing = fetch_eventing_for_match(driver, match_info, tournament_id)
                         except Exception as e:
-                            print(f"      ✗ Fetch error: {e}")
+                            print(f"      âœ— Fetch error: {e}")
                             total_failed += 1
                             time.sleep(1)
                             continue
@@ -384,16 +392,16 @@ def main():
                                 with open(output_path, 'w', encoding='utf-8') as f:
                                     json.dump(processed, f, indent=2, ensure_ascii=False)
 
-                                print(f"      ✓ {filename} ({processed['totalEvents']} events)")
+                                print(f"      âœ“ {filename} ({processed['totalEvents']} events)")
                                 total_processed += 1
                                 existing_match_ids.add(str(match_id))
 
                                 mark_completed(checkpoint, checkpoint_key)
                             else:
-                                print(f"      ✗ Failed to process")
+                                print(f"      âœ— Failed to process")
                                 total_failed += 1
                         else:
-                            print(f"      ✗ No eventing data")
+                            print(f"      âœ— No eventing data")
                             total_failed += 1
 
                         time.sleep(1)

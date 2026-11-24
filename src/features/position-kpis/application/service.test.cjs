@@ -71,6 +71,59 @@ const forwardRows = [
     }),
 ];
 
+test("current seasons combines the latest snapshot from each league", () => {
+    const rows = [
+        buildRow("English current", { non_penalty_goals: 2 }, {
+            league_id: "eng-1",
+            league_name: "Premier League",
+            provider_league: "Premier_League",
+            season: "2026-2027",
+        }),
+        buildRow("English previous", { non_penalty_goals: 1 }, {
+            league_id: "eng-1",
+            league_name: "Premier League",
+            provider_league: "Premier_League",
+            season: "2025-2026",
+        }),
+        buildRow("Brazil current", { non_penalty_goals: 3 }, {
+            league_id: "bra-1",
+            league_name: "Brasileirão Série A",
+            provider_league: "Brasileirao_Serie_A",
+            season: "2025-2026",
+        }),
+        buildRow("Brazil previous", { non_penalty_goals: 1 }, {
+            league_id: "bra-1",
+            league_name: "Brasileirão Série A",
+            provider_league: "Brasileirao_Serie_A",
+            season: "2024-2025",
+        }),
+    ];
+
+    const detail = buildPositionDetailFromRows(rows, {
+        positionId: "forward",
+        season: "current",
+        limit: 10,
+    });
+
+    assert.equal(detail.selectedSeason, "current");
+    assert.deepEqual(detail.rows.map((row) => row.playerName).sort(), ["Brazil current", "English current"]);
+    assert.equal(detail.totalRows, 2);
+    assert.equal(detail.availableSeasons[0], "current");
+});
+
+test("previous seasons combines the second newest snapshot from each league", () => {
+    const rows = [
+        buildRow("English current", { non_penalty_goals: 3 }, { league_id: "eng-1", provider_league: "Premier_League", season: "2026-2027" }),
+        buildRow("English previous", { non_penalty_goals: 2 }, { league_id: "eng-1", provider_league: "Premier_League", season: "2025-2026" }),
+        buildRow("MLS current", { non_penalty_goals: 3 }, { league_id: "usa-1", provider_league: "MLS", season: "2025-2026" }),
+        buildRow("MLS previous", { non_penalty_goals: 2 }, { league_id: "usa-1", provider_league: "MLS", season: "2024-2025" }),
+    ];
+
+    const detail = buildPositionDetailFromRows(rows, { positionId: "forward", season: "previous", limit: 10 });
+    assert.equal(detail.selectedSeason, "previous");
+    assert.deepEqual(detail.rows.map((row) => row.playerName).sort(), ["English previous", "MLS previous"]);
+});
+
 test("position detail changes metric weights and columns when style changes", () => {
     const striker = buildPositionDetailFromRows(forwardRows, {
         positionId: "forward",

@@ -412,7 +412,7 @@ export function PositionDetail({ detail, currentQuery, viewMode, density }: Posi
                                 ) : (
                                     detail.availableSeasons.map((season) => (
                                         <option key={season} value={season}>
-                                            {season}
+                                            {season === "current" ? "Current seasons" : season === "previous" ? "Previous seasons" : season}
                                         </option>
                                     ))
                                 )}
